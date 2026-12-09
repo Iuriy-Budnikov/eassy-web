@@ -1,112 +1,328 @@
 <script lang="ts">
-	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
+	import { APP_STORE_URL } from '$lib';
+	import { captureAppStoreClick } from '$lib/analytics';
 
 	/**
-	 * The first screen, after Apple's Watch Ultra hero: one short claim set
-	 * huge, then the Hero device itself — the watch mid-workout, a set begun.
-	 * As the page scrolls the watch settles back from slightly oversized and
-	 * the headline fades, driven by CSS scroll timelines; browsers without them
-	 * show the finished state. Below: the download, and the three objections
-	 * that stop one (price, sign-up, data).
-	 */
+	 * The Hero, built to Apple's Watch Ultra 4 media hero
+	 * (section-media-hero, media-layout-inline-center, headline-uppercase):
+	 *
+	 * Measured on apple.com at 1920x873 and copied, from the bottom of the
+	 * sticky header down (the section is as tall as its content):
+	 *
+	 * - 78px, then the headline (8px of it padding, as Apple's): 64/56/32px semibold, set in capitals. Apple's
+	 *   product logo above it is left out; the site header names the app
+	 * - 25px, then the media: a 1680x594 frame, never wider than the
+	 *   viewport, 24px above and below; at most 540x594 on small screens
+	 * - the action laid over the bottom of the media, as Apple's Buy: a 14px
+	 *   pill whose top sits 125px above the media's bottom, then 25px, then
+	 *   two lines of 14px semibold; 60px under them to the next section.
+	 *   On small screens it follows the media instead
+	 *
+ * The media is the Hero watch (GLOSSARY.md, docs/adr/0002): a 3D Apple Watch
+ * Ultra rendered live, the Hero clip looping on its screen (its end
+ * cross-faded into its start). Like Apple's, the watch turns once on load:
+ * three-quarters toward the reader with the case in shadow, it lies back and
+ * turns its crown to the reader as the light comes up, and stays. A render of its first pose sits
+ * under the canvas until the canvas has drawn, and stays if WebGL or the
+ * video fails. Readers who ask for less motion get a render of the last pose
+ * and never load three.js.
+ *
+ * The stills (static/media/hero/hero-3d-*.webp) are this scene rendered at
+ * 2x at each pose, from window.heroWatch in dev; re-render them whenever
+ * the poses in hero-watch.ts change.
+ */
+
+	const art = '/media/hero/hero-3d';
+	const small = '(max-width: 734px)';
+	const still = '(prefers-reduced-motion: reduce)';
+
+	let media = $state<HTMLDivElement>();
+	let canvas = $state<HTMLCanvasElement>();
+	let video = $state<HTMLVideoElement>();
+	let drawn = $state(false);
+
+	$effect(() => {
+		if (!media || !canvas || !video || window.matchMedia(still).matches) return;
+		const clip = video;
+		let disposed = false;
+		let raf = 0;
+		let cleanup = () => {};
+
+		(async () => {
+			const { createHeroWatch, progressAt } = await import('./hero-watch');
+			const watch = await createHeroWatch(canvas!, clip, { model: '/models/hero-watch.glb' });
+			if (disposed) return watch.dispose();
+			if (import.meta.env.DEV) (window as any).heroWatch = { watch, clip };
+
+			// The turn runs once, on its own clock from the first frame played;
+			// the clip loops under it.
+			let started = 0;
+			const draw = () =>
+				watch.render(progressAt(started ? (performance.now() - started) / 1000 : 0));
+			// Draw every frame while the clip plays; paused, only a resize redraws.
+			const loop = () => {
+				draw();
+				if (!clip.paused) raf = requestAnimationFrame(loop);
+			};
+			const resize = new ResizeObserver(() => {
+				watch.resize();
+				draw();
+			});
+			resize.observe(canvas!);
+			clip.addEventListener('playing', () => {
+				started ||= performance.now();
+				cancelAnimationFrame(raf);
+				loop();
+				drawn = true;
+			});
+			cleanup = () => {
+				resize.disconnect();
+				watch.dispose();
+			};
+			// Safari can refuse play() even when muted; the still stays up.
+			await clip.play().catch(() => {});
+		})().catch(() => {
+			// No WebGL, or the model failed: the still stays up.
+		});
+
+		return () => {
+			disposed = true;
+			cancelAnimationFrame(raf);
+			cleanup();
+		};
+	});
 </script>
 
-<section class="hero">
-	<div class="head">
-		<p class="eyebrow">eassy for Apple Watch and iPhone</p>
-		<h1 class="h-hero">Every rep.<br />On your wrist.</h1>
+<section class="hero" aria-labelledby="hero-title">
+	<div class="header">
+		<h1 class="headline" id="hero-title">Every rep.<br />On your wrist.</h1>
 	</div>
 
-	<div class="device">
-		<img
-			src="/media/watch/set.webp"
-			alt="eassy on Apple Watch Ultra during a workout: Barbell Bench Press done, the first set of Dumbbell Incline Bench Press ready at 10 reps."
-			width="620"
-			height="940"
-			fetchpriority="high"
-		/>
+	<div class="media" bind:this={media}>
+		<picture class:behind={drawn}>
+			<source media="{still} and {small}" srcset="{art}-square-end.webp" />
+			<source media={still} srcset="{art}-wide-end.webp" />
+			<source media={small} srcset="{art}-square-start.webp" />
+			<img
+				src="{art}-wide-start.webp"
+				alt="eassy on Apple Watch Ultra mid-workout: set 2 of Dumbbell Incline Bench Press is started, finished, logged at 10 reps of 60 lb, and the rest timer starts."
+				width="3360"
+				height="1188"
+				fetchpriority="high"
+			/>
+		</picture>
+		<canvas bind:this={canvas} class:drawn aria-hidden="true"></canvas>
+		<!-- The screen texture; never shown itself. -->
+		<video bind:this={video} muted loop playsinline preload="auto" aria-hidden="true" hidden>
+			<source src="/media/hero/hero-screen.av1.mp4" type="video/mp4; codecs=av01.0.01M.08" />
+			<source src="/media/hero/hero-screen.mp4" type="video/mp4" />
+		</video>
 	</div>
 
-	<div class="foot">
-		<p class="lead">
-			Log every set from your wrist, see how recovered you are, and know when to add weight.
-			<strong>Strength training for Apple Watch and iPhone.</strong>
-		</p>
-		<AppStoreBadge placement="hero" />
-		<p class="meta">Free. No account. Your data stays on your iPhone.</p>
+	<div class="detail">
+		<a
+			class="button"
+			href={APP_STORE_URL}
+			onclick={() => captureAppStoreClick('hero')}>Download</a
+		>
+		<ul class="pricing">
+			<li>Free on the App Store for iPhone and Apple Watch.</li>
+			<li>No account. Your data stays on your iPhone.</li>
+		</ul>
 	</div>
 </section>
 
 <style>
 	.hero {
+		--marquee-padding: 78px;
+		--marquee-padding-reduced: 24px;
+
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		padding: clamp(3rem, 8vw, 6rem) var(--gutter) 0;
+		box-sizing: border-box;
+		overflow: hidden;
 		text-align: center;
+		background: #000;
 	}
 
-	.head {
+	@media (max-width: 1068px) {
+		.hero {
+			--marquee-padding: 64px;
+		}
+	}
+
+	@media (max-width: 734px) {
+		.hero {
+			--marquee-padding: 48px;
+		}
+	}
+
+	.header {
+		padding: var(--marquee-padding) var(--gutter) 0;
+	}
+
+	.header + .media {
+		margin-top: 25px;
+	}
+
+	/* typography-media-hero-headline-base, in capitals. */
+	.headline {
+		margin: 0;
+		padding-top: 8px;
+		font-family: var(--font-display);
+		font-size: 64px;
+		line-height: 1.0625;
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.009em;
+		text-transform: uppercase;
+		color: #f5f5f7;
+	}
+
+	@media (max-width: 1068px) {
+		.headline {
+			font-size: 56px;
+			line-height: 1.0714285714;
+			letter-spacing: -0.005em;
+		}
+	}
+
+	@media (max-width: 734px) {
+		.headline {
+			font-size: 32px;
+			line-height: 1.125;
+			letter-spacing: 0.004em;
+		}
+	}
+
+	/* As Apple's media-hero video: 1680x594, scaled down with the viewport
+	   below 1680px wide. */
+	.media {
+		--aspect: 1680 / 594;
 		position: relative;
-		z-index: 1;
+		box-sizing: content-box;
+		width: min(100vw, 1680px);
+		aspect-ratio: var(--aspect);
+		padding-block: var(--marquee-padding-reduced);
+		animation: hero-in 1.4s cubic-bezier(0.25, 0.1, 0.25, 1) both;
 	}
 
-	.device {
-		width: min(26rem, 72vw, 50svh);
-		margin-top: clamp(1rem, 3vw, 2.5rem);
+	@media (max-width: 734px) {
+		.media {
+			--aspect: 540 / 594;
+			width: min(100vw, 540px);
+			height: auto;
+		}
 	}
 
-	.device img {
+	/* The band fades into the black at the bottom, under the action. */
+	.media img,
+	.media canvas {
 		display: block;
 		width: 100%;
-		height: auto;
+		height: 100%;
+		mask-image: linear-gradient(to bottom, #000 80%, transparent);
 	}
 
-	.foot {
+	/* Over the still, shown once it has drawn so a slow start never
+	   flashes black. */
+	.media canvas {
+		position: absolute;
+		top: var(--marquee-padding-reduced);
+		left: 0;
+		height: calc(100% - 2 * var(--marquee-padding-reduced));
+		opacity: 0;
+	}
+
+	.media canvas.drawn {
+		opacity: 1;
+	}
+
+	/* The canvas fades out at the bottom; nothing may show through it. */
+	.media picture.behind {
+		visibility: hidden;
+	}
+
+	@keyframes hero-in {
+		from {
+			opacity: 0;
+			transform: translateY(24px) scale(0.98);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.media {
+			animation: none;
+		}
+
+		.media canvas {
+			display: none;
+		}
+	}
+
+	/* Over the bottom of the media, where the band has faded out. Apple's
+	   button sits 125px above the 1680px-wide media's bottom: its 24px
+	   padding plus 101px, which scales with the media. */
+	.detail {
+		position: relative;
+		z-index: 1;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		gap: var(--space-24);
-		max-width: 44rem;
-		margin-top: clamp(2.5rem, 5vw, 4rem);
+		gap: 25px;
+		margin-top: calc(-1 * var(--marquee-padding-reduced) - min(100vw, 1680px) * 101 / 1680);
+		padding: 0 var(--gutter) 60px;
 	}
 
-	.meta {
+	@media (max-width: 734px) {
+		.detail {
+			gap: var(--marquee-padding-reduced);
+			margin-top: 0;
+			padding-bottom: 48px;
+		}
+	}
+
+	/* The marquee button: a 14px pill, 36px tall. Apple's is blue; ours is
+	   the lime. */
+	.button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 60px;
+		padding: 8px 15px;
+		border-radius: 980px;
+		background: var(--btn-bg);
+		color: var(--btn-fg);
+		font-family: var(--font-sans);
+		font-size: 14px;
+		line-height: 1.4285914286;
+		font-weight: var(--weight-regular);
+		letter-spacing: -0.016em;
+		text-decoration: none;
+		transition: opacity var(--duration-fast) var(--ease-out);
+	}
+
+	.button:hover {
+		opacity: 0.85;
+	}
+
+	.button:focus-visible {
+		outline: 2px solid var(--lime-ink);
+		outline-offset: 3px;
+	}
+
+	/* typography-media-hero-body-reduced. */
+	.pricing {
+		display: flex;
+		flex-direction: column;
+		gap: 0;
 		margin: 0;
-		font-size: var(--font-size-150);
-		color: var(--fg-muted);
-	}
-
-	@supports (animation-timeline: scroll()) {
-		@media (prefers-reduced-motion: no-preference) {
-			.device {
-				animation: settle linear both;
-				animation-timeline: scroll(root);
-				animation-range: 0 70svh;
-				transform-origin: 50% 20%;
-			}
-
-			.head {
-				animation: fade linear both;
-				animation-timeline: scroll(root);
-				animation-range: 0 50svh;
-			}
-		}
-	}
-
-	@keyframes settle {
-		from {
-			transform: scale(1.12);
-		}
-		to {
-			transform: scale(0.94);
-		}
-	}
-
-	@keyframes fade {
-		to {
-			opacity: 0.15;
-			transform: translateY(-2rem);
-		}
+		padding: 0;
+		list-style: none;
+		font-size: 14px;
+		line-height: 1.2857742857;
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.016em;
+		color: #f5f5f7;
 	}
 </style>

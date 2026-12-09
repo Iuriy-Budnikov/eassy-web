@@ -1,6 +1,6 @@
 <script lang="ts">
 	import '../app.css';
-	import favicon from '$lib/assets/eassy-icon.svg';
+	import favicon from '$lib/assets/eassy-favicon.svg';
 	import { afterNavigate } from '$app/navigation';
 	import CookieBanner from '$lib/CookieBanner.svelte';
 	import { capturePageview } from '$lib/analytics';

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 207 420 86">
+  <title>eassy</title>
+  <!-- The eyes from eassy-icon.svg, without the square, cropped tight for
+       use beside the wordmark at small sizes. -->
+  <g transform="translate(46 215)">
+    <g transform="translate(228 0)">
+      <ellipse fill="#FFFFFF" cx="90.397351" cy="34.5154207" rx="90.397351" ry="26.0263158"/>
+      <ellipse fill="#000000" cx="90.397351" cy="33.9101576" rx="33.7483444" ry="33.8947368"/>
+    </g>
+    <g transform="translate(0 1)">
+      <ellipse fill="#FFFFFF" cx="90.1033333" cy="33.5154207" rx="89.8966667" ry="26.0263158"/>
+      <ellipse fill="#000000" cx="89.5" cy="34.1206839" rx="33.7866667" ry="33.8947368"/>
+    </g>
+  </g>
+</svg>

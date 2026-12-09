@@ -1,6 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <rect x="0" y="0" width="1024" height="1024" fill="#0E0E10"></rect>
-  <g transform="rotate(22 512 512)">
-    <line x1="512" y1="276.48" x2="512" y2="747.52" stroke="#A8E62A" stroke-width="102.4" stroke-linecap="round"></line>
-  </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500px" height="500px" viewBox="0 0 500 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>logo</title>
+    <g id="logo" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#000000" x="0" y="0" width="500" height="500"></rect>
+        <g id="logo_zuzu_01" transform="translate(28.000000, 28.000000)" fill-rule="nonzero">
+            <g id="Oval" transform="translate(18.000000, 187.000000)">
+                <g transform="translate(228.000000, 0.000000)">
+                    <ellipse fill="#FFFFFF" cx="90.397351" cy="34.5154207" rx="90.397351" ry="26.0263158"></ellipse>
+                    <ellipse fill="#000000" cx="90.397351" cy="33.9101576" rx="33.7483444" ry="33.8947368"></ellipse>
+                </g>
+                <g transform="translate(0.000000, 1.000000)">
+                    <ellipse fill="#FFFFFF" cx="90.1033333" cy="33.5154207" rx="89.8966667" ry="26.0263158"></ellipse>
+                    <ellipse fill="#000000" cx="89.5" cy="34.1206839" rx="33.7866667" ry="33.8947368"></ellipse>
+                </g>
+            </g>
+        </g>
+    </g>
 </svg>

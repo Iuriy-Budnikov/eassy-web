@@ -1,12 +1,12 @@
 <script lang="ts">
-	import icon from '$lib/assets/eassy-icon.svg';
+	import mark from '$lib/assets/eassy-mark.svg';
 	import { reopenConsent } from '$lib/consent.svelte';
 </script>
 
 <footer>
 	<div class="inner">
 		<a class="logo" href="/">
-			<img src={icon} alt="" width="24" height="24" />
+			<img src={mark} alt="" width="54" height="11" />
 			<span>eassy</span>
 		</a>
 
@@ -42,9 +42,10 @@
 		padding: var(--space-40) var(--gutter);
 	}
 
+	/* On the baseline, as in SiteHeader: centres the eyes on the lowercase. */
 	.logo {
 		display: inline-flex;
-		align-items: center;
+		align-items: baseline;
 		gap: var(--space-8);
 		font-size: var(--font-size-200);
 		font-weight: var(--weight-bold);
@@ -53,11 +54,10 @@
 		text-decoration: none;
 	}
 
+	/* The eyes from the app icon, without its square (see SiteHeader). */
 	.logo img {
-		border-radius: 22%;
-		/* The icon's ink matches the dark page, so a hairline keeps its shape. */
-		outline: 1px solid var(--border-strong);
-		outline-offset: -1px;
+		width: auto;
+		height: 11px;
 	}
 
 	nav {

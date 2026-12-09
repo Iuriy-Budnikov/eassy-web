@@ -10,9 +10,21 @@ The marketing site for eassy, a strength-training companion for iPhone and Apple
 The one device the homepage is built around — Apple Watch. iPhone appears only where a feature needs a bigger screen.
 _Avoid_: Main product, featured device
 
+**Hero**:
+The first screen: the headline, a large tilted Apple Watch playing the Hero clip, the download button and the two lines on price and privacy.
+_Avoid_: Banner, header, marquee
+
+**Hero clip**:
+The Real screen recording in the Hero: one set on Apple Watch, started, finished and logged, and the rest timer starting. It loops, its end fading back into its start.
+_Avoid_: Hero video, hero image, animation
+
 **Highlights**:
 The gallery of tiles right after the hero, one per headline feature, each a short line of copy over a real screen.
 _Avoid_: Features grid, cards, carousel (for the section as a whole)
+
+**Highlights tile**:
+One feature in Highlights: its line of copy and its art, shown one at a time as the gallery advances.
+_Avoid_: Slide, card, panel
 
 **Closer look**:
 The section that shows the Hero device one screen at a time, stepping through the moments of a workout.

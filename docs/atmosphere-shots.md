@@ -80,3 +80,56 @@ Drop the originals anywhere and say where. I then:
    1080p, under 4 MB;
 3. pass them to the matching `<AtmosphereBreak>` in `src/routes/+page.svelte` (`image`, or
    `video` + `poster`).
+
+## Highlights photos (slides 1 and 4)
+
+Two of Apple's seven highlight cards are photos rather than device renders: slide 1 (a runner
+in black and white) and slide 4 (a wrist with the watch, the screen the only colour). Ours take
+the same two slots. When they land, slide 4 becomes "Between sets" (the rest screen on the
+wrist) and Training Balance moves to slide 7, in place of Trends, which the Progress section
+already covers. Measurements are from Apple's 2x art (2520×1224) and its small art
+(420×480).
+
+### Slide 1: "Log every set from your wrist" → `static/media/highlights/wrist-{large,small}`
+
+Apple's frame: fully desaturated; the **left 30% is near-black** (brightness 2–6 of 255),
+because the caption sits there, centred vertically and 400px wide; the subject fills the middle
+and right, x 0.35–0.88, head near the top edge, cut off below the knees; the background is a
+streaked horizontal motion blur. On the small 420×480 card the subject is in the upper part and
+the **bottom 20% is pure black** for the caption.
+
+Nano Banana, 16:9, as large as possible (it is cropped to 2520×1224):
+
+> Black-and-white photograph, high contrast, of an athlete in a dark long-sleeve training top
+> mid-movement in a gym: a fast, powerful kettlebell swing seen exactly side-on, arms extended,
+> body in profile facing left. A rugged titanium sports smartwatch with a black band on the left
+> wrist, small in frame, display not legible. The background is a strong horizontal motion
+> blur of a pale concrete wall and dark gym racks. The subject fills the middle and right of the
+> frame, head near the top edge, cut off below the knees. The left third of the frame falls
+> into almost pure black. Fully desaturated, no colour at all. No text, no logos, no brand marks.
+
+For the small card, the same prompt at 7:8 (portrait), with the last sentences replaced by:
+"The subject fills the upper two thirds; the bottom fifth of the frame is pure black."
+
+### Slide 4: "Between sets" → `static/media/highlights/rest-{large,small}`
+
+Apple's frame: dark overall (brightness ~20–60), slightly lighter towards the bottom; hands and
+a wrist in the centre, the watch turned to the camera; the only colour in the frame is the
+watch screen. The caption is top-left, so the top 30% stays dark and simple.
+
+Nano Banana, 16:9:
+
+> Black-and-white photograph, low-key, close-up of a lifter's forearm and hands resting on a
+> barbell in a dark gym between sets, the left wrist turned towards the camera showing a rugged
+> titanium sports smartwatch with a black band; the watch face is plain black and facing the
+> camera squarely. Chalk on the fingers, knurling sharp. Shallow depth of field, the rack
+> behind melting into black. Subject in the centre and lower half; the top third of the frame is
+> dark and empty. Fully desaturated; no text, no logos.
+
+I then fit the real rest screen (rest timer, BPM, calories — `-demo-screen rest`) onto that
+black face, perspective-matched,
+so, as in Apple's, the screen is the only colour in the frame. Watch hardware from generators is
+often wrong (extra buttons, melted crown): keep it small and redo the frame if it looks off.
+
+Drop the four originals (two per slide, large and small) anywhere and say where; I crop, grade
+and encode them to the card sizes.

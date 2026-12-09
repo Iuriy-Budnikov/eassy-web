@@ -28,3 +28,6 @@ vite.config.ts.timestamp-*
 
 .agents
 .claude
+
+# Source models (third-party licences; see docs/adr/0002)
+assets-src/

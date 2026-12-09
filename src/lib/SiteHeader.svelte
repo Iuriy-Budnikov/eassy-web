@@ -1,34 +1,22 @@
 <script lang="ts">
-	import icon from '$lib/assets/eassy-icon.svg';
+	import mark from '$lib/assets/eassy-mark.svg';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 
 	/**
 	 * The site header, after Apple's product-page local nav: the product name
-	 * on the left, a few quiet links and a small pill button on the right, on a
-	 * translucent black bar that sticks to the top. Links are absolute so they
-	 * work from the legal pages too.
+	 * on the left and a small pill button on the right, on a translucent black
+	 * bar that sticks to the top. No section links; Support and the legal
+	 * pages are in the footer.
 	 */
-	const links = [
-		{ href: '/', label: 'Overview' },
-		{ href: '/#closer-look', label: 'On your wrist' },
-		{ href: '/#faq', label: 'FAQ' },
-		{ href: '/support', label: 'Support' }
-	];
 </script>
 
 <header class="topbar">
 	<div class="topbar-inner">
 		<a class="wordmark" href="/">
-			<img src={icon} alt="" width="22" height="22" />
+			<img src={mark} alt="" width="59" height="12" />
 			<span>eassy</span>
 		</a>
-
-		<nav aria-label="Sections">
-			{#each links as link (link.href)}
-				<a href={link.href}>{link.label}</a>
-			{/each}
-		</nav>
 
 		<a class="btn btn-primary cta" href={APP_STORE_URL} onclick={() => captureAppStoreClick('header')}
 			>Download</a
@@ -58,9 +46,12 @@
 		padding-inline: var(--gutter);
 	}
 
+	/* The eyes sit on the text's baseline: 12px tall, that centres them on
+	   the lowercase letters (x-height ~11px at 21px), where centring in the
+	   line box would leave them high. */
 	.wordmark {
 		display: inline-flex;
-		align-items: center;
+		align-items: baseline;
 		gap: var(--space-8);
 		font-size: 1.3125rem;
 		font-weight: var(--weight-semibold);
@@ -69,42 +60,17 @@
 		text-decoration: none;
 	}
 
+	/* The eyes from the app icon, without its square: at this size the
+	   square version reads as four dots. */
 	.wordmark img {
-		border-radius: 22%;
-		outline: 1px solid var(--border-strong);
-		outline-offset: -1px;
-	}
-
-	nav {
-		display: flex;
-		gap: var(--space-24);
-		margin-inline-start: auto;
-	}
-
-	nav a {
-		font-size: var(--type-tag);
-		color: rgb(255 255 255 / 80%);
-		text-decoration: none;
-		transition: color var(--duration-fast) var(--ease-out);
-	}
-
-	nav a:hover {
-		color: var(--fg);
+		width: auto;
+		height: 12px;
 	}
 
 	.cta {
 		height: 1.75rem;
+		margin-inline-start: auto;
 		padding-inline: 0.75rem;
 		font-size: var(--type-tag);
-	}
-
-	@media (max-width: 40rem) {
-		nav {
-			display: none;
-		}
-
-		.cta {
-			margin-inline-start: auto;
-		}
 	}
 </style>
