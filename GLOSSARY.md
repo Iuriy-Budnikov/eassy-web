@@ -34,6 +34,18 @@ _Avoid_: Tour, walkthrough, demo
 One moment in Closer look: a label that opens to one paragraph, and the watch playing a recording of that moment.
 _Avoid_: Slide, step, tab
 
+**Readiness**:
+The section after the first Atmosphere break that explains Training Readiness: a claim, then an iPhone beside the four signals the score is built from. The phone turns a little as the reader scrolls past, playing the readiness breakdown opening.
+_Avoid_: Recovery section, health section
+
+**Progress**:
+The section after the second Atmosphere break: a claim, then one Progress row per feature.
+_Avoid_: Data section, analytics
+
+**Progress row**:
+One feature in Progress (Smart Progression, Training Balance, Trends): its eyebrow, claim and paragraph beside an iPhone, the phone on alternating sides. The phone turns a little as the reader scrolls past, playing a moment of that feature that Highlights doesn't show.
+_Avoid_: Feature card, slide, block
+
 **Stat grid**:
 The two-by-two block of big numbers with a label under each.
 _Avoid_: Counters, metrics, KPIs

@@ -111,9 +111,12 @@ interface Placement {
  *   pair centred, phone 0.33 wide with its top 0.485 down, the case 0.22
  *   tall with its top 0.545 down, 0.03 apart)
  */
-function framing(aspect: number, pair: boolean, aside?: Aside, fan = false, fov = FOV): Placement {
+function framing(aspect: number, pair: boolean, aside?: Aside, fan = false, fov = FOV, fill?: number): Placement {
 	const portrait = aspect < 1.2;
 	const k = 2 * Math.tan(THREE.MathUtils.degToRad(fov / 2)); // view height per unit distance
+	const none = { x: 0, y: 0, scale: 0 };
+	// Filling the frame: the phone centred, `fill` of the frame's height.
+	if (fill) return { distance: PHONE.h / (fill * k), phone: { x: 0, y: 0 }, watch: none };
 	const side = aside && !portrait ? aside : undefined;
 	const phoneW = fan
 		? portrait ? 0.48 : 0.307
@@ -128,7 +131,6 @@ function framing(aspect: number, pair: boolean, aside?: Aside, fan = false, fov 
 	const X = (f: number) => (f - 0.5) * W;
 	const Y = (f: number) => (0.5 - f) * H;
 	const phoneY = Y(phoneTop) - PHONE.h / 2;
-	const none = { x: 0, y: 0, scale: 0 };
 	if (side) return { distance, phone: { x: X(side.x), y: phoneY }, watch: none };
 	if (!pair) return { distance, phone: { x: 0, y: phoneY }, watch: none };
 
@@ -263,6 +265,10 @@ export async function createTilePhone(
 		/** Rise from below the bottom edge, facing the reader, instead of
 		 * turning in from the side. */
 		rise?: boolean;
+		/** The phone alone, centred and this fraction of the frame's height,
+		 * instead of framed like a tile's art (the Readiness section and
+		 * Progress rows, ScrollPhone.svelte). */
+		fill?: number;
 	}
 ): Promise<TilePhone> {
 	let start = START;
@@ -423,7 +429,7 @@ export async function createTilePhone(
 	resize();
 
 	function render(p: number) {
-		const place = framing(camera.aspect, !!watchPivot, opts.aside, !!opts.fan, fov);
+		const place = framing(camera.aspect, !!watchPivot, opts.aside, !!opts.fan, fov, opts.fill);
 		const aside = opts.aside && camera.aspect >= 1.2;
 		if (opts.rise) {
 			// Facing the reader throughout; from just past the bottom edge (a

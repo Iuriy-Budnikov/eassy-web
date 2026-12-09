@@ -67,8 +67,8 @@ clip (`static/media/hero/`) is a recording of the same persona, made by
 `capture-hero-clip.sh` there and encoded here to AV1 + H.264 with WebP start
 and end frames. Do not
 replace them with mockups or generated device imagery. The exceptions are
-the Hero's watch, the devices on the device Highlights tiles, and the
-watch in Closer look: royalty-free 3D
+the Hero's watch, the devices on the device Highlights tiles, the
+watch in Closer look, and the phones in Readiness and Progress: royalty-free 3D
 models rendered live with three.js, with real recordings on their screens
 (`docs/adr/0002-hero-watch-is-a-live-3d-model.md`). Atmosphere shots are
 generated and mood only; prompts and delivery specs are in

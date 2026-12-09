@@ -166,6 +166,18 @@
 		margin-top: 25px;
 	}
 
+	/* Phones: the headline, the watch and the download all fit the first
+	   screen, with Safari's bars showing. */
+	@media (max-width: 734px) {
+		.header {
+			padding-top: 28px;
+		}
+
+		.header + .media {
+			margin-top: 8px;
+		}
+	}
+
 	/* typography-media-hero-headline-base, in capitals. */
 	.headline {
 		margin: 0;
@@ -207,11 +219,15 @@
 		animation: hero-in 1.4s cubic-bezier(0.25, 0.1, 0.25, 1) both;
 	}
 
+	/* Phones: the square frame, cut down to what the screen's height leaves
+	   once the bar, headline, button and pricing lines are counted (about
+	   20.5rem). The watch keeps its width (hero-watch.ts frames by width on
+	   narrow frames), so only the black above and below it goes. */
 	@media (max-width: 734px) {
 		.media {
-			--aspect: 540 / 594;
 			width: min(100vw, 540px);
-			height: auto;
+			aspect-ratio: auto;
+			height: clamp(15rem, calc(100svh - 20.5rem), calc(min(100vw, 540px) * 594 / 540));
 		}
 	}
 
@@ -221,6 +237,7 @@
 		display: block;
 		width: 100%;
 		height: 100%;
+		object-fit: cover;
 		mask-image: linear-gradient(to bottom, #000 80%, transparent);
 	}
 

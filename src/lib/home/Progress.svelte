@@ -1,33 +1,46 @@
 <script lang="ts">
+	import ScrollPhone, { type ScrollClip } from './ScrollPhone.svelte';
+
 	/**
 	 * Progress, after Apple's "Run circles around your data": a large claim,
 	 * then one feature per row — headline, a paragraph, the screen — with the
 	 * screen alternating sides. Copy is condensed from the FAQ and /support.
 	 */
-	const features = [
+	const features: {
+		id: string;
+		clip: ScrollClip;
+		eyebrow: string;
+		title: string;
+		body: string;
+		strong: string;
+		alt: string;
+	}[] = [
 		{
 			id: 'progression',
+			clip: 'progression-note',
 			eyebrow: 'Smart Progression',
 			title: 'Add weight when you’ve earned it.',
 			body: 'After five logged workouts, eassy starts suggesting small, sensible increases in weight or reps from what you actually lifted. It holds steady after a long break or on a low-readiness day.',
 			strong: 'You always decide.',
-			alt: 'An eassy workout on iPhone: Barbell Bent Over Row at 140 lb with a Smart Progression note, +5 lb because you hit your target last time.'
+			alt: 'An eassy workout on iPhone: Barbell Bent Over Row at 140 lb with a Smart Progression note, +5 lb because you hit your target last time; tapping it opens the explanation.'
 		},
 		{
 			id: 'balance',
+			clip: 'balance-scrub',
 			eyebrow: 'Training Balance',
 			title: 'Know when to push, hold, or recover.',
 			body: 'Training Balance compares your recent load with the workload your body has adapted to, and shows whether you’re Optimal, Detraining, or at higher risk.',
 			strong: 'The trend, not the day.',
-			alt: 'The Training Balance screen on iPhone: 0.88, in the sweet spot, with a seven-day chart inside the optimal band.'
+			alt: 'The Training Balance screen on iPhone: a finger walks the seven-day chart day by day, from 1.17 up to 1.28 and down to 0.88 inside the optimal band.'
 		},
 		{
 			id: 'trends',
+			clip: 'trends-metrics',
 			eyebrow: 'Trends',
 			title: 'Progress, without the noise.',
 			body: 'Load, volume, duration and energy by week, month or year, each set beside the period before it. Workouts from Apple Health fill in the rest.',
 			strong: 'Zoom out without losing the thread.',
-			alt: 'The Trends screen on iPhone: last month against October, with training load, volume, duration and energy totals.'
+			alt: 'The Trends screen on iPhone by month: volume, duration, energy and training load tapped in turn, the chart redrawing for each against the month before.'
 		}
 	];
 </script>
@@ -46,14 +59,9 @@
 		<ul class="rows">
 			{#each features as f, i (f.id)}
 				<li class="row" class:flip={i % 2 === 1}>
-					<img
-						class="rise"
-						src="/media/iphone/{f.id}.webp"
-						alt={f.alt}
-						width="735"
-						height="1500"
-						loading="lazy"
-					/>
+					<div class="phone rise">
+						<ScrollPhone clip={f.clip} side={i % 2 === 1 ? 'right' : 'left'} alt={f.alt} />
+					</div>
 					<div class="text">
 						<p class="eyebrow small">{f.eyebrow}</p>
 						<h3 class="h-section">{f.title}</h3>
@@ -90,13 +98,12 @@
 		gap: clamp(2rem, 6vw, 6rem);
 	}
 
-	.row img {
+	.row .phone {
 		justify-self: center;
 		width: min(100%, 20rem);
-		height: auto;
 	}
 
-	.row.flip img {
+	.row.flip .phone {
 		order: 2;
 	}
 
@@ -116,11 +123,11 @@
 			grid-template-columns: minmax(0, 1fr);
 		}
 
-		.row.flip img {
+		.row.flip .phone {
 			order: 0;
 		}
 
-		.row img {
+		.row .phone {
 			width: min(75%, 18rem);
 		}
 	}

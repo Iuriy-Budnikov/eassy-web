@@ -1,16 +1,70 @@
 <script lang="ts">
-	import icon from '$lib/assets/eassy-icon.svg';
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
 
 	/**
 	 * The close, after the buy block that ends Apple's product pages: the app
 	 * icon, the brand line, the download. It sits straight after the last
 	 * Atmosphere break.
+	 *
+	 * The icon's eyes blink as the app's launch splash blinks them (sentiff
+	 * EyesMark.swift): lids shut to 6% in 90 ms, open in 110 ms. Once as the
+	 * close comes into view, then now and again — sometimes twice — while it
+	 * stays there. Readers who ask for less motion get the still icon.
 	 */
+	let eyes = $state<SVGGElement>();
+
+	$effect(() => {
+		const el = eyes;
+		if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+		let timer = 0;
+		const blink = () =>
+			el.animate(
+				[
+					{ transform: 'scaleY(1)', easing: 'ease-in' },
+					{ transform: 'scaleY(0.06)', offset: 0.45, easing: 'ease-out' },
+					{ transform: 'scaleY(1)' }
+				],
+				{ duration: 200 }
+			).finished;
+		const next = (delay: number) => {
+			timer = window.setTimeout(async () => {
+				await blink();
+				if (Math.random() < 0.3) {
+					await new Promise((r) => setTimeout(r, 120));
+					await blink();
+				}
+				next(2500 + Math.random() * 3500);
+			}, delay);
+		};
+		const io = new IntersectionObserver(([e]) => {
+			clearTimeout(timer);
+			if (e.isIntersecting) next(350);
+		});
+		io.observe(el);
+		return () => {
+			clearTimeout(timer);
+			io.disconnect();
+		};
+	});
 </script>
 
 <section class="cta" aria-labelledby="cta-title">
-	<img class="icon" src={icon} alt="" width="96" height="96" />
+	<!-- The app icon ($lib/assets/eassy-icon.svg), inline so its eyes can blink. -->
+	<svg class="icon" viewBox="0 0 500 500" width="96" height="96" aria-hidden="true">
+		<rect width="500" height="500" fill="#000" />
+		<g class="eyes" bind:this={eyes}>
+			<g transform="translate(46 215)">
+				<g transform="translate(228 0)">
+					<ellipse fill="#fff" cx="90.397351" cy="34.5154207" rx="90.397351" ry="26.0263158" />
+					<ellipse fill="#000" cx="90.397351" cy="33.9101576" rx="33.7483444" ry="33.8947368" />
+				</g>
+				<g transform="translate(0 1)">
+					<ellipse fill="#fff" cx="90.1033333" cy="33.5154207" rx="89.8966667" ry="26.0263158" />
+					<ellipse fill="#000" cx="89.5" cy="34.1206839" rx="33.7866667" ry="33.8947368" />
+				</g>
+			</g>
+		</g>
+	</svg>
 	<h2 class="h-xl" id="cta-title">Less app.<br />More training.</h2>
 	<p class="lead">Free on the App Store for iPhone and Apple Watch.</p>
 	<AppStoreBadge placement="cta" />
@@ -33,6 +87,13 @@
 		border-radius: 22.5%;
 		outline: 1px solid var(--border-strong);
 		outline-offset: -1px;
+	}
+
+	/* Both eyes' whites are centred 249.5 down the icon: the lids close
+	   toward that line. */
+	.eyes {
+		transform-box: view-box;
+		transform-origin: 250px 249.5px;
 	}
 
 	.meta {

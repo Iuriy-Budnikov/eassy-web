@@ -1,4 +1,6 @@
 <script lang="ts">
+	import ScrollPhone from './ScrollPhone.svelte';
+
 	/**
 	 * Training Readiness, after Apple's "Advanced Health and Fitness Tracking"
 	 * block: eyebrow, a large claim, grey copy with the point in white, then
@@ -38,14 +40,13 @@
 		</div>
 
 		<div class="body">
-			<img
-				class="phone rise"
-				src="/media/iphone/readiness.webp"
-				alt="The eassy Today screen on iPhone: 83% High Readiness for December 9, with Hydration and Training Balance below."
-				width="735"
-				height="1500"
-				loading="lazy"
-			/>
+			<div class="phone rise">
+				<ScrollPhone
+					clip="readiness-info"
+					side="left"
+					alt="The eassy Today screen on iPhone at 83% High Readiness; the ⓘ button opens Training Readiness Levels, from Prime above 95% down to Low, and it closes again."
+				/>
+			</div>
 
 			<div class="side">
 				<div class="stat">
@@ -88,7 +89,6 @@
 	.phone {
 		justify-self: end;
 		width: min(100%, 22rem);
-		height: auto;
 	}
 
 	.side {
