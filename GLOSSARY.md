@@ -27,11 +27,11 @@ One feature in Highlights: its line of copy and its art, shown one at a time as 
 _Avoid_: Slide, card, panel
 
 **Closer look**:
-The section that shows the Hero device one screen at a time, stepping through the moments of a workout.
+The section that shows the Hero device one screen at a time, stepping through the moments of a workout as the reader scrolls.
 _Avoid_: Tour, walkthrough, demo
 
 **Closer look stop**:
-One moment in Closer look: a labelled watch screen with one paragraph.
+One moment in Closer look: a label that opens to one paragraph, and the watch playing a recording of that moment.
 _Avoid_: Slide, step, tab
 
 **Stat grid**:

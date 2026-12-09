@@ -1,4 +1,4 @@
-# The Hero watch and the device Highlights tiles are live 3D models; every other device is an official bezel
+# The Hero watch, the device Highlights tiles and the Closer look watch are live 3D models; every other device is an official bezel
 
 Apple's Watch Ultra hero shows the watch as a large 3D render, lying back with the crown toward the reader and cut by the bottom edge. A flat Apple Design Resources bezel can't give that angle. So the Hero renders a third-party 3D Apple Watch Ultra 3 live with three.js, recoloured to black titanium, with the Hero clip playing on its screen as a video texture. The model is LunaRende's "Apple Watch Ultra 3" from CGTrader, under CGTrader's Royalty Free License (no AI), which doesn't require credit. The screen is still a Real screen. Only the case around it is a third-party model, and only in the Hero.
 
@@ -19,5 +19,6 @@ The same goes for the three Highlights tiles with an iPhone: Readiness, Training
 - Apple's marketing guidelines expect official product imagery. A third-party model of Apple hardware has not been checked against them.
 - The Effort tile shows two of the Hero's watches, turning in from either side to rest angled toward each other: the Add Effort picker stepping through scores (a 60 fps loop) and the summary loop from the "whole workout" tile.
 - The "whole workout" tile shows three of the Hero's watches, each looping a 60 fps recording (the template list and the summary scrolling, a set logged with its end cross-faded into its start).
-- Do not use the 3D models anywhere else. The other Highlights tiles and Closer look keep the official bezels.
+- Do not use the 3D models anywhere else (Closer look below is the one addition). The other Highlights tiles keep the official bezels.
 - The Smart Progression phone and watch play two 60 fps loops of the same length, the watch kept on the phone's time.
+- Closer look shows the Hero's watch too, band and all, turning a few degrees to a pose of its own for each Closer look stop and playing that stop's recording: the template list, a set confirmed, the rest timer starting, the Add Effort picker and the summary. Set and Rest are cut from the "whole workout" tile's set clip. Readers with reduced motion, and browsers without WebGL, get a render of each stop (`static/media/closer/closer-3d-<stop>.webp`); change the poses or framing in `src/lib/home/closer-watch.ts` and they must be rendered again.

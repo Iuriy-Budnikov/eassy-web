@@ -59,7 +59,7 @@ black (`docs/adr/0001-black-only-site.md`). Page vocabulary (Hero device,
 Highlights, Closer look, Real screen, Atmosphere shot/break) is in
 `GLOSSARY.md`.
 
-Device screens in `static/media/watch/` and `static/media/iphone/` are real
+Device screens in `static/media/iphone/` are real
 captures of the app's demo persona, framed in Apple Design Resources bezels by
 the app repo (`sentiff`, `docs/web/`): `capture-watch.sh` for the watch,
 `frame-iphone.py` for the iPhone. They are re-encoded to WebP here. The Hero
@@ -67,8 +67,8 @@ clip (`static/media/hero/`) is a recording of the same persona, made by
 `capture-hero-clip.sh` there and encoded here to AV1 + H.264 with WebP start
 and end frames. Do not
 replace them with mockups or generated device imagery. The exceptions are
-the Hero's watch and the devices on the Readiness, Training Balance and
-Smart Progression Highlights tiles: royalty-free 3D
+the Hero's watch, the devices on the device Highlights tiles, and the
+watch in Closer look: royalty-free 3D
 models rendered live with three.js, with real recordings on their screens
 (`docs/adr/0002-hero-watch-is-a-live-3d-model.md`). Atmosphere shots are
 generated and mood only; prompts and delivery specs are in
