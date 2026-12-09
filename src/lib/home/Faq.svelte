@@ -1,10 +1,8 @@
 <script lang="ts">
-	import { reveal } from '$lib/reveal';
-
 	/**
 	 * Objections, grouped in the order they come up — before downloading, in
-	 * the first week, and about data — as tabs over the native disclosure rows,
-	 * after qlane.ai's FAQ.
+	 * the first week, and about data — as native disclosure rows in one
+	 * column. Answers match /support, which goes into more depth.
 	 */
 	const groups = [
 		{
@@ -53,218 +51,125 @@
 			]
 		}
 	];
-
-	let active = $state(0);
 </script>
 
-<section class="section" id="faq">
-	<div class="section-inner grid">
-		<div class="section-head" use:reveal>
-			<span class="label">08 Before you download</span>
-			<h2 class="h-section">What people ask before they train with it.</h2>
-			<p class="intro">
-				In the order the questions come up. Anything else, <a href="/support">ask support</a>.
-			</p>
+<section class="section" id="faq" aria-labelledby="faq-title">
+	<div class="wrap">
+		<h2 class="h-section" id="faq-title">Questions? Answers.</h2>
 
-			<div class="tabs" role="tablist" aria-label="Question groups">
-				{#each groups as g, i (g.title)}
-					<button
-						type="button"
-						role="tab"
-						id="faq-tab-{i}"
-						aria-selected={active === i}
-						aria-controls="faq-panel"
-						tabindex={active === i ? 0 : -1}
-						onclick={() => (active = i)}
-						onkeydown={(e) => {
-							if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
-							e.preventDefault();
-							active = (active + (e.key === 'ArrowDown' ? 1 : groups.length - 1)) % groups.length;
-							document.getElementById(`faq-tab-${active}`)?.focus();
-						}}
-					>
-						<span class="tag">{String(i + 1).padStart(2, '0')}</span>
-						{g.title}
-					</button>
-				{/each}
-			</div>
-		</div>
-
-		<div id="faq-panel" role="tabpanel" aria-labelledby="faq-tab-{active}">
-			<span class="tag group">{String(active + 1).padStart(2, '0')} {groups[active].title}</span>
-			<ul class="faq-list">
-				{#each groups[active].items as item (item.q)}
+		{#each groups as g (g.title)}
+			<h3 class="group">{g.title}</h3>
+			<ul>
+				{#each g.items as item (item.q)}
 					<li>
 						<details name="faq">
-							<summary><span>{item.q}</span></summary>
+							<summary>{item.q}</summary>
 							<p>{item.a}</p>
 						</details>
 					</li>
 				{/each}
 			</ul>
-		</div>
+		{/each}
+
+		<p class="intro more">Anything else? <a href="/support">Visit support</a>.</p>
 	</div>
 </section>
 
 <style>
-	.grid {
-		display: grid;
-		grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-		gap: clamp(2rem, 5vw, 5rem);
-		align-items: start;
+	.wrap {
+		max-width: var(--width-prose);
+		margin-inline: auto;
 	}
 
-	.grid .section-head {
-		position: sticky;
-		top: 6rem;
-		margin-bottom: 0;
-	}
-
-	.tabs {
-		display: flex;
-		flex-direction: column;
-		margin-top: var(--space-16);
-		border-top: 1px solid var(--border);
-	}
-
-	.tabs button {
-		display: flex;
-		align-items: center;
-		gap: var(--space-12);
-		padding: var(--space-12) 0;
-		border: 0;
-		border-bottom: 1px solid var(--border);
-		background: none;
-		font: inherit;
-		font-size: var(--font-size-200);
-		font-weight: var(--weight-medium);
-		text-align: left;
-		color: var(--fg-muted);
-		cursor: pointer;
-		transition: color var(--duration-fast) var(--ease-out);
-	}
-
-	.tabs button[aria-selected='true'] {
-		color: var(--fg);
-	}
-
-	.tabs button[aria-selected='true'] .tag {
-		color: var(--lime-ink);
-	}
-
-	.tabs button:focus-visible {
-		outline: 2px solid var(--lime-ink);
-		outline-offset: 2px;
+	.h-section {
+		margin-bottom: clamp(2rem, 4vw, 3rem);
+		text-align: center;
 	}
 
 	.group {
-		display: block;
-		margin-bottom: var(--space-12);
+		margin: var(--space-40) 0 var(--space-8);
+		font-size: var(--font-size-150);
+		font-weight: var(--weight-semibold);
+		color: var(--fg-muted);
 	}
 
-	.faq-list {
+	ul {
 		margin: 0;
 		padding: 0;
 		list-style: none;
-		border-bottom: 1px solid var(--border);
 	}
 
-	.faq-list li {
-		border-top: 1px solid var(--border);
+	li {
+		border-bottom: 1px solid var(--border-strong);
 	}
 
 	summary {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: var(--space-24);
-		padding-block: var(--space-20);
-		cursor: pointer;
-		/* A double-click on an accordion header should open it twice, not select
-		   the question text. */
-		user-select: none;
-		font-size: clamp(1.0625rem, 1.35vw, 1.1875rem);
-		line-height: 1.35;
-		font-weight: var(--weight-medium);
-		transition: color var(--duration-fast) var(--ease-out);
-		/* Hide the native triangle in both engines; the marker below replaces it. */
+		position: relative;
+		padding: var(--space-20) 2.5rem var(--space-20) 0;
+		font-size: var(--font-size-350);
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.015em;
 		list-style: none;
+		cursor: pointer;
 	}
 
 	summary::-webkit-details-marker {
 		display: none;
 	}
 
-	summary:hover {
-		color: var(--lime-ink);
-	}
-
-	summary:focus-visible {
-		outline: 2px solid var(--lime-ink);
-		outline-offset: 2px;
-	}
-
-	/* A plus that becomes a close cross when the row is open. Two bars rather
-	   than a glyph, so the rotation lands exactly on 45°. */
+	/* A plus that turns into a cross when open. */
 	summary::after {
-		content: '';
-		flex: none;
-		width: 0.875rem;
-		height: 0.875rem;
-		background:
-			linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
-			linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
-		color: var(--fg-3);
+		content: '+';
+		position: absolute;
+		top: 50%;
+		right: 0.25rem;
+		font-size: 1.75rem;
+		font-weight: var(--weight-regular);
+		line-height: 1;
+		color: var(--fg-muted);
+		transform: translateY(-50%);
 		transition: transform var(--duration-base) var(--ease-out);
 	}
 
 	details[open] summary::after {
-		transform: rotate(45deg);
+		transform: translateY(-50%) rotate(45deg);
 	}
 
-	/* Open/close animation. `::details-content` is the box the browser toggles,
-	   and `interpolate-size` is what lets height animate to and from `auto`
-	   without measuring anything in JS. Browsers without either simply snap open. */
+	summary:focus-visible {
+		outline: 2px solid var(--lime-ink);
+		outline-offset: 4px;
+		border-radius: var(--radius-200);
+	}
+
 	details::details-content {
 		height: 0;
-		overflow: hidden;
-		opacity: 0;
+		overflow: clip;
 		transition:
 			height var(--duration-base) var(--ease-out),
-			opacity 320ms var(--ease-out),
-			content-visibility var(--duration-base);
-		transition-behavior: allow-discrete;
+			content-visibility var(--duration-base) allow-discrete;
 	}
 
 	details[open]::details-content {
 		height: auto;
-		opacity: 1;
 	}
 
 	details p {
 		margin: 0;
-		padding-bottom: var(--space-24);
-		max-width: 60ch;
-		font-size: var(--font-size-200);
-		line-height: 1.6;
+		padding: 0 2.5rem var(--space-24) 0;
+		font-size: var(--type-intro);
+		line-height: 1.5;
 		color: var(--fg-muted);
 	}
 
-	@media (prefers-reduced-motion: reduce) {
-		summary,
-		summary::after,
-		details::details-content {
-			transition: none;
-		}
+	.more {
+		margin-top: var(--space-40);
+		text-align: center;
 	}
 
-	@media (max-width: 62.5rem) {
-		.grid {
-			grid-template-columns: 1fr;
-		}
-
-		.grid .section-head {
-			position: static;
+	@media (prefers-reduced-motion: reduce) {
+		details::details-content,
+		summary::after {
+			transition: none;
 		}
 	}
 </style>

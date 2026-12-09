@@ -1,37 +1,38 @@
 /*
  * Design tokens.
  *
- * The visual language follows qlane.ai's published stylesheet: a warm paper
- * ground with near-black ink, hairline rules instead of shadows, Outfit for
- * prose and Fira Code for the small uppercase labels, and medium-weight
- * headlines set tight. Every colour is a `light-dark()` pair, so the site
- * follows the system appearance with no script and no flash.
+ * The visual language follows Apple's Watch Ultra product pages: a black page
+ * throughout (docs/adr/0001-black-only-site.md), very large tight headlines,
+ * product shots on pure black, and copy that is mostly grey with the claim in
+ * white. Type is the system stack, which is SF Pro on Apple devices — the
+ * readers the app is for — and costs nothing to load. SF itself is never
+ * embedded: Apple licenses it for its own platforms only.
  *
- * eassy contributes its brand pair from the app icon. The dark theme is built
- * on the icon's ink (#0e0e10) — cool neutrals stepped up from it — with the
- * lime as the accent at full strength. On paper the lime is too light to
- * carry text, so it appears in two forms: `--lime` as a fill (dots, bars,
- * pulses) and `--lime-ink` wherever it has to be read, which in the dark
- * theme is the brand lime itself.
+ * eassy contributes its brand lime from the app icon, used sparingly: eyebrows,
+ * the stat figures and the primary button.
  */
 
-@import '@fontsource-variable/outfit/wght.css';
-@import '@fontsource-variable/fira-code/wght.css';
-
 :root {
-	color-scheme: light dark;
+	color-scheme: dark;
 
-	--font-sans: 'Outfit Variable', ui-sans-serif, system-ui, sans-serif;
-	--font-mono: 'Fira Code Variable', ui-monospace, monospace;
+	--font-sans:
+		-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue',
+		Arial, sans-serif;
+	--font-display:
+		-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue',
+		Arial, sans-serif;
+	--font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
 
-	/* Type — qlane's display/section/step scale. */
-	--type-display: clamp(2.375rem, 5vw, 4rem);
-	--type-section: clamp(1.75rem, 3.2vw, 2.75rem);
-	--type-step: clamp(1.5rem, 2vw, 1.75rem);
-	--type-lead: clamp(1.0625rem, 1.4vw, 1.25rem);
-	--type-intro: clamp(1rem, 1.25vw, 1.125rem);
+	/* Type — Apple's product-page scale. */
+	--type-hero: clamp(3rem, 9vw, 7.5rem);
+	--type-xl: clamp(2.5rem, 6.4vw, 5rem);
+	--type-section: clamp(2rem, 4.4vw, 3.5rem);
+	--type-tile: clamp(1.375rem, 2.2vw, 1.75rem);
+	--type-lead: clamp(1.1875rem, 1.9vw, 1.5rem);
+	--type-intro: clamp(1.0625rem, 1.3vw, 1.1875rem);
+	--type-stat: clamp(3.5rem, 8vw, 6.5rem);
 	--type-label: 0.8125rem;
-	--type-tag: 0.6875rem;
+	--type-tag: 0.75rem;
 
 	--font-size-50: 0.75rem;
 	--font-size-100: 0.875rem;
@@ -66,8 +67,8 @@
 	--space-96: 6rem;
 	--space-128: 8rem;
 
-	--gutter: clamp(1rem, 3.4vw, 3rem);
-	--section-gap: clamp(6rem, 13vw, 11.5rem);
+	--gutter: clamp(1.25rem, 4vw, 3rem);
+	--section-gap: clamp(7rem, 14vw, 12rem);
 
 	/* Radii */
 	--radius-200: 0.25rem;
@@ -75,38 +76,39 @@
 	--radius-500: 0.5rem;
 	--radius-700: 0.75rem;
 	--radius-900: 1rem;
+	--radius-tile: clamp(1.25rem, 2.4vw, 1.75rem);
 	--radius-round: 624.9375rem;
 
 	/* Containers */
 	--width-page: 80rem;
+	--width-copy: 61rem;
 	--width-prose: 48rem;
 
-	/* eassy brand, from the app icon. Constant in both themes. */
+	/* eassy brand, from the app icon. */
 	--brand-ink: #0e0e10;
 	--brand-lime: #a8e62a;
 
-	/* Ground and ink */
-	--bg: light-dark(#f5f4f2, #0e0e10);
-	--p2: light-dark(#efeeeb, #18181c);
-	--p3: light-dark(#e6e4e0, #222227);
-	--card: light-dark(#fbfaf8, #141418);
-	--fg: light-dark(#1c1b1a, #f5f5f7);
-	--fg-muted: light-dark(#5a5752, #a0a0a8);
-	--fg-3: light-dark(#6e6a64, #7e7e87);
-	--border: light-dark(#dedbd6, #232329);
-	--border-strong: light-dark(#cbc7c1, #34343b);
+	/* Ground and ink. Black, as on the product shots. */
+	--bg: #000;
+	--p2: #101012;
+	--p3: #1d1d1f;
+	--card: #161617;
+	--fg: #f5f5f7;
+	--fg-muted: #86868b;
+	--fg-3: #6e6e73;
+	--border: #262628;
+	--border-strong: #3a3a3d;
 
 	/* Accent and states */
 	--lime: var(--brand-lime);
-	--lime-ink: light-dark(#4a7300, var(--brand-lime));
-	--lime-soft: light-dark(rgb(168 230 42 / 22%), rgb(168 230 42 / 13%));
-	--pass: light-dark(#277a4f, #5fb98a);
-	--warn: light-dark(#a66a00, #e2b146);
-	--fail: light-dark(#d54450, #ec6a6f);
+	--lime-ink: var(--brand-lime);
+	--lime-soft: rgb(168 230 42 / 13%);
+	--pass: #5fb98a;
+	--warn: #e2b146;
+	--fail: #ec6a6f;
 
-	/* Buttons — ink on paper; on the dark theme, the brand lime on brand ink. */
-	--btn-bg: light-dark(var(--fg), var(--brand-lime));
-	--btn-fg: light-dark(var(--bg), var(--brand-ink));
+	--btn-bg: var(--brand-lime);
+	--btn-fg: var(--brand-ink);
 
 	/* Legacy names still used by the legal pages and the cookie banner. */
 	--fill: var(--bg);
@@ -114,8 +116,7 @@
 	--accent: var(--lime-ink);
 	--code-bg: var(--p3);
 
-	/* The product clips are rendered on pure black and composited with
-	   `screen`, so whatever holds them must stay black in both themes. */
+	/* Product clips and shots are rendered on pure black. */
 	--stage: #000;
 
 	/* Motion — one curve and three durations for the whole site. */
@@ -136,7 +137,7 @@ body {
 	font-family: var(--font-sans);
 	font-size: var(--font-size-200);
 	line-height: var(--line-height-200);
-	font-feature-settings: 'lnum' 1;
+	letter-spacing: -0.01em;
 	-webkit-font-smoothing: antialiased;
 	text-wrap: pretty;
 }
@@ -146,30 +147,20 @@ body {
 	color: var(--brand-ink);
 }
 
-/* The uppercase monospace kicker that heads every section ("02 How it works"). */
-.label {
-	font-family: var(--font-mono);
-	font-size: var(--type-label);
-	line-height: 1.4;
-	font-weight: var(--weight-medium);
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
-	color: var(--lime-ink);
-}
-
-/* Buttons shared across the homepage blocks. */
+/* Buttons. Apple's are pills. */
 .btn {
 	display: inline-flex;
 	align-items: center;
-	gap: 0.625rem;
+	justify-content: center;
+	gap: 0.5rem;
 	box-sizing: border-box;
-	height: 3rem;
-	padding: 0 1.25rem;
+	height: 2.75rem;
+	padding: 0 1.375rem;
 	border: 1px solid transparent;
-	border-radius: var(--radius-400);
+	border-radius: var(--radius-round);
 	font: inherit;
-	font-size: 0.9375rem;
-	font-weight: var(--weight-medium);
+	font-size: 1.0625rem;
+	font-weight: var(--weight-regular);
 	line-height: 1;
 	white-space: nowrap;
 	text-decoration: none;
@@ -189,88 +180,44 @@ body {
 }
 
 .btn-ghost {
-	border-color: var(--border-strong);
+	border-color: var(--fg);
 	color: var(--fg);
 }
 
 .btn-ghost:hover {
-	background: var(--p2);
+	background: var(--fg);
+	color: var(--bg);
 }
 
-.btn:focus-visible {
+.btn:focus-visible,
+.link:focus-visible {
 	outline: 2px solid var(--lime-ink);
-	outline-offset: 2px;
+	outline-offset: 3px;
 }
 
-/* Animated illustrations start paused and run once their block scrolls into
-   view (see `inview.ts`). With reduced motion they never run, and every
-   illustration's resting styles are its finished state, so a reader who has
-   asked for less motion sees the complete picture straight away. `!important`
-   because each component sets `animation` as a shorthand, which would
-   otherwise reset the play state. */
-.art:not([data-inview]) * {
-	animation-play-state: paused !important;
+/* An inline text link with a chevron, Apple's "Learn more ›". */
+.link {
+	color: var(--lime-ink);
+	text-decoration: none;
+	font-size: var(--type-intro);
 }
 
-@media (prefers-reduced-motion: reduce) {
-	.art * {
-		animation: none !important;
-	}
+.link::after {
+	content: ' ›';
 }
 
-/* The bordered card every illustration sits in, on a faint dot grid. */
-.panel {
-	position: relative;
-	box-sizing: border-box;
-	border: 1px solid var(--border);
-	border-radius: var(--radius-900);
-	background:
-		radial-gradient(circle, var(--border) 1px, transparent 1.5px) 0 0 / 22px 22px,
-		var(--card);
-	overflow: hidden;
-}
-
-.panel > svg {
-	display: block;
-	width: 100%;
-	height: auto;
-}
-
-/* SVG text styles shared by the illustrations. */
-.art .t-mono {
-	font-family: var(--font-mono);
-	font-size: 11px;
-	font-weight: 500;
-	letter-spacing: 0.06em;
-	fill: var(--fg-3);
-}
-
-.art .t-body {
-	font-family: var(--font-sans);
-	font-size: 15px;
-	font-weight: 500;
-	fill: var(--fg);
-}
-
-.art .t-muted {
-	font-family: var(--font-sans);
-	font-size: 13px;
-	fill: var(--fg-muted);
-}
-
-.art .card {
-	fill: var(--card);
-	stroke: var(--border-strong);
+.link:hover {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
 }
 
 /*
- * Homepage section primitives. Every block follows the same shape, after
- * qlane.ai: a numbered mono label, a one-claim headline, an intro sentence,
- * then the animated proof and, where it helps, a numbered list.
+ * Homepage section primitives, after Apple's product pages: an optional
+ * eyebrow, a large headline, then grey copy in which the claim is set white.
  */
 .section {
 	padding: var(--section-gap) var(--gutter) 0;
-	scroll-margin-top: 3.5rem;
+	scroll-margin-top: 3.25rem;
 }
 
 .section-inner {
@@ -278,108 +225,120 @@ body {
 	margin-inline: auto;
 }
 
-.section-head {
-	display: flex;
-	flex-direction: column;
-	gap: var(--space-16);
-	max-width: 48rem;
-	margin-bottom: clamp(2rem, 4vw, 3.5rem);
+.copy-block {
+	max-width: var(--width-copy);
+	margin-inline: auto;
 }
 
-.h-display,
+.eyebrow {
+	display: block;
+	margin: 0 0 var(--space-12);
+	font-size: var(--type-lead);
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.01em;
+	color: var(--lime-ink);
+}
+
+.h-hero,
+.h-xl,
 .h-section {
 	margin: 0;
-	font-weight: var(--weight-medium);
+	font-family: var(--font-display);
+	font-weight: var(--weight-bold);
 	text-wrap: balance;
 }
 
-.h-display {
-	font-size: var(--type-display);
-	line-height: 1.05;
-	letter-spacing: -0.03em;
+.h-hero {
+	font-size: var(--type-hero);
+	line-height: 1;
+	letter-spacing: -0.045em;
+}
+
+.h-xl {
+	font-size: var(--type-xl);
+	line-height: 1.04;
+	letter-spacing: -0.04em;
 }
 
 .h-section {
 	font-size: var(--type-section);
-	line-height: 1.12;
-	letter-spacing: -0.02em;
+	line-height: 1.08;
+	letter-spacing: -0.03em;
+}
+
+/* Grey copy; <strong> inside carries the claim in white. */
+.lead,
+.intro {
+	margin: 0;
+	font-size: var(--type-lead);
+	line-height: 1.38;
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.015em;
+	color: var(--fg-muted);
 }
 
 .intro {
-	margin: 0;
 	font-size: var(--type-intro);
-	line-height: 1.55;
-	color: var(--fg-muted);
+	line-height: 1.5;
+	font-weight: var(--weight-regular);
+}
+
+.lead strong,
+.intro strong {
+	color: var(--fg);
+	font-weight: inherit;
 }
 
 .intro a {
-	color: var(--fg);
-	text-underline-offset: 0.2em;
-	text-decoration-color: var(--border-strong);
+	color: var(--lime-ink);
+	text-decoration: none;
 }
 
 .intro a:hover {
-	text-decoration-color: var(--lime-ink);
+	text-decoration: underline;
 }
 
 .tag {
-	font-family: var(--font-mono);
 	font-size: var(--type-tag);
-	font-weight: var(--weight-medium);
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
+	font-weight: var(--weight-semibold);
+	letter-spacing: 0.02em;
 	color: var(--fg-3);
 }
 
-/* A numbered list with hairlines between rows: "01  Title / body". */
-.numbered {
-	display: flex;
-	flex-direction: column;
-	margin: 0;
-	padding: 0;
-	list-style: none;
+/* A dark rounded card: Highlights tiles, the stat grid, the FAQ. */
+.tile {
+	position: relative;
+	box-sizing: border-box;
+	border-radius: var(--radius-tile);
+	background: var(--p3);
+	overflow: hidden;
 }
 
-.numbered > li {
-	display: flex;
-	gap: var(--space-16);
-	padding-block: var(--space-20);
-	border-top: 1px solid var(--border);
+/* Scroll-linked entrance for product shots, where the browser has
+   scroll-driven animations. Elsewhere — and with reduced motion — the shot
+   simply sits in place, which is its finished state. */
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.rise {
+			animation: rise linear both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 80%;
+		}
+	}
 }
 
-.numbered > li > .tag {
-	flex: none;
-	padding-top: 0.3rem;
+@keyframes rise {
+	from {
+		opacity: 0;
+		transform: translateY(4rem) scale(0.96);
+	}
 }
 
-.numbered h3 {
-	margin: 0;
-	font-size: var(--font-size-300);
-	line-height: 1.35;
-	font-weight: var(--weight-medium);
-	letter-spacing: -0.01em;
-}
-
-.numbered p {
-	margin: var(--space-4) 0 0;
-	font-size: var(--font-size-150);
-	line-height: 1.55;
-	color: var(--fg-muted);
-}
-
-/* Copy beside an illustration, wrapping to one column. */
-.split {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: clamp(2rem, 5vw, 5rem);
-}
-
-.split > * {
-	flex: 1 1 22rem;
-	min-width: 0;
-}
-
-.split > .panel {
-	flex: 1.3 1 26rem;
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
 }

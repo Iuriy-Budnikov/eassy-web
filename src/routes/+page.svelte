@@ -3,26 +3,26 @@
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
 	import Hero from '$lib/home/Hero.svelte';
-	import WorksWith from '$lib/home/WorksWith.svelte';
-	import Demo from '$lib/home/Demo.svelte';
-	import Definition from '$lib/home/Definition.svelte';
-	import Gap from '$lib/home/Gap.svelte';
-	import HowItWorks from '$lib/home/HowItWorks.svelte';
-	import Balance from '$lib/home/Balance.svelte';
-	import Trends from '$lib/home/Trends.svelte';
-	import Offer from '$lib/home/Offer.svelte';
+	import Highlights from '$lib/home/Highlights.svelte';
+	import CloserLook from '$lib/home/CloserLook.svelte';
+	import AtmosphereBreak from '$lib/home/AtmosphereBreak.svelte';
+	import Readiness from '$lib/home/Readiness.svelte';
+	import Progress from '$lib/home/Progress.svelte';
+	import StatGrid from '$lib/home/StatGrid.svelte';
+	import Privacy from '$lib/home/Privacy.svelte';
 	import Faq from '$lib/home/Faq.svelte';
 	import Cta from '$lib/home/Cta.svelte';
-	import BalanceGame from '$lib/home/BalanceGame.svelte';
 
 	/*
-	 * The page follows qlane.ai's narrative, one question per section: what is
-	 * it (hero, definition), can I trust it (works with), show me (demo), why do
-	 * I need it (the gap), how does it work, what's special (Training Balance,
-	 * Trends), what does it cost (offer), what about… (FAQ), what now (CTA).
+	 * The page follows Apple's Watch Ultra product page, built around one Hero
+	 * device — Apple Watch: a huge claim over the watch, Highlights, a Closer
+	 * look at the workout on the wrist, then the deeper sections (Readiness,
+	 * Progress) each opened by an Atmosphere break, the Stat grid, privacy, the
+	 * FAQ and the download. Terms are defined in GLOSSARY.md.
 	 *
-	 * Copy is condensed from text already published on the site — the FAQ and
-	 * /support — rather than written fresh, so the pages never drift apart.
+	 * Every screen shown is a real capture of the app's demo persona (sentiff
+	 * docs/web). Atmosphere shots are generated and mood only; until one is
+	 * supplied its break renders as black with its line.
 	 */
 
 	const jsonLd = {
@@ -72,17 +72,17 @@
 
 <main>
 	<Hero />
-	<WorksWith />
-	<Demo />
-	<Definition />
-	<Gap />
-	<HowItWorks />
-	<Balance />
-	<Trends />
-	<Offer />
+	<Highlights />
+	<CloserLook />
+	<AtmosphereBreak line="Recovery is part of the program." />
+	<Readiness />
+	<AtmosphereBreak line="Every set counts toward the next." />
+	<Progress />
+	<StatGrid />
+	<Privacy />
 	<Faq />
+	<AtmosphereBreak line="Show up. eassy does the rest." />
 	<Cta />
-	<BalanceGame />
 </main>
 
 <Footer />

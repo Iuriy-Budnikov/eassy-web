@@ -1,0 +1,41 @@
+# eassy.app
+
+The marketing site for eassy, a strength-training companion for iPhone and Apple Watch. App-side terms (Training Readiness, Smart Progression, Training Balance, Hydration…) are defined in the app's own glossary; this one covers the site.
+
+## Language
+
+### Page
+
+**Hero device**:
+The one device the homepage is built around — Apple Watch. iPhone appears only where a feature needs a bigger screen.
+_Avoid_: Main product, featured device
+
+**Highlights**:
+The gallery of tiles right after the hero, one per headline feature, each a short line of copy over a real screen.
+_Avoid_: Features grid, cards, carousel (for the section as a whole)
+
+**Closer look**:
+The section that shows the Hero device one screen at a time, stepping through the moments of a workout.
+_Avoid_: Tour, walkthrough, demo
+
+**Closer look stop**:
+One moment in Closer look: a labelled watch screen with one paragraph.
+_Avoid_: Slide, step, tab
+
+**Stat grid**:
+The two-by-two block of big numbers with a label under each.
+_Avoid_: Counters, metrics, KPIs
+
+### Assets
+
+**Real screen**:
+A screenshot or screen recording taken from the app running its demo persona, shown inside an official Apple device bezel.
+_Avoid_: Mockup, render (for these)
+
+**Atmosphere shot**:
+A generated photo or video clip of training — a gym, a lifter, a wrist — used only as backdrop or mood, never to show what the app does. No app screen is legible in it.
+_Avoid_: Lifestyle image, hero image, product shot
+
+**Atmosphere break**:
+A full-bleed Atmosphere shot that sits between two sections as a pause, carrying at most one line of copy. The page has three: before Readiness, before Progress, and behind the closing call to download.
+_Avoid_: Banner, divider, parallax section

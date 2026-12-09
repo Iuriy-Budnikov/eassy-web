@@ -52,6 +52,21 @@ means rerunning `npm run cf-typegen`, which rewrites the generated
 `Env` into `App.Platform`, so `event.platform.env` is typed inside load
 functions and endpoints.
 
+### Homepage and media
+
+The homepage follows Apple's Watch Ultra product page, and the whole site is
+black (`docs/adr/0001-black-only-site.md`). Page vocabulary (Hero device,
+Highlights, Closer look, Real screen, Atmosphere shot/break) is in
+`GLOSSARY.md`.
+
+Device screens in `static/media/watch/` and `static/media/iphone/` are real
+captures of the app's demo persona, framed in Apple Design Resources bezels by
+the app repo (`sentiff`, `docs/web/`): `capture-watch.sh` for the watch,
+`frame-iphone.py` for the iPhone. They are re-encoded to WebP here. Do not
+replace them with mockups or generated device imagery. Atmosphere shots are
+generated and mood only; prompts and delivery specs are in
+`docs/atmosphere-shots.md`.
+
 ### Deployment
 
 Deploys run through **Cloudflare Workers Builds** — the repo is connected in the

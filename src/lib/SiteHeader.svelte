@@ -4,22 +4,23 @@
 	import { captureAppStoreClick } from '$lib/analytics';
 
 	/**
-	 * The site header: wordmark, section links and the download button, on a
-	 * translucent bar that sticks to the top with a hairline beneath it. The
-	 * section links are absolute (`/#how`) so they work from the legal pages too.
+	 * The site header, after Apple's product-page local nav: the product name
+	 * on the left, a few quiet links and a small pill button on the right, on a
+	 * translucent black bar that sticks to the top. Links are absolute so they
+	 * work from the legal pages too.
 	 */
 	const links = [
-		{ href: '/#how', label: 'How it works' },
-		{ href: '/#balance', label: 'Training Balance' },
-		{ href: '/#privacy', label: 'Free' },
-		{ href: '/#faq', label: 'FAQ' }
+		{ href: '/', label: 'Overview' },
+		{ href: '/#closer-look', label: 'On your wrist' },
+		{ href: '/#faq', label: 'FAQ' },
+		{ href: '/support', label: 'Support' }
 	];
 </script>
 
 <header class="topbar">
 	<div class="topbar-inner">
 		<a class="wordmark" href="/">
-			<img src={icon} alt="" width="26" height="26" />
+			<img src={icon} alt="" width="22" height="22" />
 			<span>eassy</span>
 		</a>
 
@@ -40,18 +41,18 @@
 		position: sticky;
 		top: 0;
 		z-index: 20;
-		border-bottom: 1px solid var(--border);
-		background: color-mix(in srgb, var(--bg) 82%, transparent);
-		backdrop-filter: blur(14px) saturate(1.4);
-		-webkit-backdrop-filter: blur(14px) saturate(1.4);
+		border-bottom: 1px solid rgb(255 255 255 / 12%);
+		background: rgb(0 0 0 / 72%);
+		backdrop-filter: blur(20px) saturate(1.8);
+		-webkit-backdrop-filter: blur(20px) saturate(1.8);
 	}
 
 	.topbar-inner {
 		display: flex;
 		align-items: center;
-		gap: var(--space-32);
+		gap: var(--space-24);
 		box-sizing: border-box;
-		height: 3.5rem;
+		height: 3.25rem;
 		max-width: var(--width-page);
 		margin-inline: auto;
 		padding-inline: var(--gutter);
@@ -61,7 +62,7 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--space-8);
-		font-size: var(--font-size-350);
+		font-size: 1.3125rem;
 		font-weight: var(--weight-semibold);
 		letter-spacing: -0.02em;
 		color: var(--fg);
@@ -70,7 +71,6 @@
 
 	.wordmark img {
 		border-radius: 22%;
-		/* The icon's ink matches the dark page, so a hairline keeps its shape. */
 		outline: 1px solid var(--border-strong);
 		outline-offset: -1px;
 	}
@@ -82,9 +82,8 @@
 	}
 
 	nav a {
-		font-size: var(--font-size-150);
-		font-weight: var(--weight-medium);
-		color: var(--fg-muted);
+		font-size: var(--type-tag);
+		color: rgb(255 255 255 / 80%);
 		text-decoration: none;
 		transition: color var(--duration-fast) var(--ease-out);
 	}
@@ -94,12 +93,12 @@
 	}
 
 	.cta {
-		height: 2.25rem;
-		padding-inline: var(--space-16);
-		font-size: var(--font-size-100);
+		height: 1.75rem;
+		padding-inline: 0.75rem;
+		font-size: var(--type-tag);
 	}
 
-	@media (max-width: 52rem) {
+	@media (max-width: 40rem) {
 		nav {
 			display: none;
 		}
