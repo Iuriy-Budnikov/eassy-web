@@ -3,9 +3,9 @@
 	export const meta = {
 		title: "Términos y condiciones — eassy",
 		description:
-			"Los términos que regulan el uso de la app de entrenamiento eassy, su app para Apple Watch, el sitio web, las recomendaciones y las integraciones de salud.",
+			"Los términos de uso de eassy: la app para iPhone, su app para Apple Watch, el sitio web, las recomendaciones de entrenamiento y Apple Health.",
 		ogDescription:
-			"Términos que regulan el uso de eassy: registro de entrenamientos, integraciones con Apple Health y Apple Watch, recomendaciones de entrenamiento, funciones para compartir y servicios de terceros."
+			"Las normas para usar eassy: registro de entrenamientos, Apple Health y Apple Watch, recomendaciones de entrenamiento, compartir y servicios de terceros."
 	};
 </script>
 
@@ -27,10 +27,10 @@
 </p>
 
 <p>
-	Estos Términos y condiciones (los «Términos») regulan tu uso de <strong>eassy</strong>, incluidos la
-	aplicación de eassy para iPhone, la app complementaria para Apple Watch, las Actividades en directo,
-	las funciones de la Dynamic Island, el sitio web de eassy y las funciones y servicios relacionados
-	(en conjunto, el <strong>«Servicio»</strong>).
+	Estos Términos y condiciones (los «Términos») regulan tu uso de <strong>eassy</strong> («eassy» o
+	«nosotros»): la app para iPhone, su app para Apple Watch, sus Actividades en directo y funciones de
+	la Dynamic Island, el sitio web de eassy y las funciones y servicios relacionados (en conjunto, el
+	<strong>«Servicio»</strong>).
 </p>
 
 <p>
@@ -70,7 +70,7 @@
 	<li><a href="#29-apple-specific-terms">29. Términos específicos de Apple</a></li>
 	<li><a href="#30-consumer-rights">30. Derechos de los consumidores</a></li>
 	<li><a href="#31-changes-to-these-terms">31. Cambios en estos Términos</a></li>
-	<li><a href="#32-severability">32. Divisibilidad</a></li>
+	<li><a href="#32-severability">32. Nulidad parcial</a></li>
 	<li><a href="#33-no-waiver">33. No renuncia</a></li>
 	<li><a href="#34-entire-agreement">34. Integridad del acuerdo</a></li>
 	<li><a href="#35-contact">35. Contacto</a></li>
@@ -78,31 +78,27 @@
 
 <h2 id="1-about-eassy">1. Acerca de eassy</h2>
 
-<p>eassy es una aplicación de entrenamiento diseñada para ayudar a los usuarios a:</p>
+<p>eassy es una app de entrenamiento. Te ayuda a:</p>
 
 <ul>
 	<li>registrar entrenamientos de fuerza y de otros tipos;</li>
 	<li>crear y reutilizar plantillas de entrenamiento;</li>
-	<li>consultar su historial y sus tendencias de entrenamiento;</li>
+	<li>repasar tu historial y tus tendencias de entrenamiento;</li>
+	<li>llevar la cuenta de series, repeticiones, peso, duración, descanso, distancia, frecuencia cardíaca y otros detalles del entrenamiento;</li>
+	<li>usar tu Apple Watch mientras entrenas;</li>
+	<li>conectar los datos compatibles de Apple Health;</li>
 	<li>
-		hacer seguimiento de series, repeticiones, peso, duración, descanso, distancia, frecuencia
-		cardíaca y otra información de los entrenamientos;
-	</li>
-	<li>usar el Apple Watch durante los entrenamientos;</li>
-	<li>conectar la información compatible de Apple Health;</li>
-	<li>
-		ver cálculos relacionados con el entrenamiento, como la preparación para entrenar, la
-		información de recuperación, el equilibrio de entrenamiento, las zonas de frecuencia
-		cardíaca y las tendencias de progreso;
+		ver cálculos de entrenamiento como la preparación para entrenar, la recuperación, el equilibrio
+		de entrenamiento, las zonas de frecuencia cardíaca y las tendencias de progreso;
 	</li>
 	<li>recibir recomendaciones de Smart Progression y de plantillas inteligentes;</li>
-	<li>usar funciones de coaching en el dispositivo, cuando sean compatibles;</li>
-	<li>compartir información de entrenamientos y plantillas a través de los servicios que elija el usuario.</li>
+	<li>usar el coaching en el dispositivo, donde sea compatible;</li>
+	<li>compartir entrenamientos y plantillas a través de los servicios que elijas.</li>
 </ul>
 
 <p>
-	Las funciones pueden variar según el dispositivo, la versión del sistema operativo, las capacidades
-	del hardware, los permisos, la región y la versión de la app.
+	Las funciones pueden variar según el dispositivo, la versión del sistema operativo, el hardware,
+	los permisos, la región y la versión de la app.
 </p>
 
 <h2 id="2-eligibility">2. Requisitos de uso</h2>
@@ -110,11 +106,9 @@
 <p>Solo puedes usar eassy si:</p>
 
 <ul>
-	<li>
-		tienes al menos 17 años, o más si en tu lugar de residencia se aplica una edad mínima superior;
-	</li>
+	<li>tienes al menos 17 años, o más si en tu lugar de residencia se aplica una edad mínima superior;</li>
 	<li>tienes capacidad jurídica para aceptar estos Términos; y</li>
-	<li>la legislación aplicable permite tu uso del Servicio.</li>
+	<li>la ley permite tu uso del Servicio.</li>
 </ul>
 
 <p>
@@ -124,36 +118,35 @@
 
 <h2 id="3-no-account-required">3. Sin necesidad de cuenta</h2>
 
-<p>Actualmente eassy no exige a los usuarios que creen una cuenta de eassy.</p>
+<p>Por ahora eassy no requiere una cuenta.</p>
 
 <p>
-	El historial de entrenamientos principal, las plantillas, la información del perfil, las
-	tendencias y los datos relacionados se almacenan principalmente de forma local en el dispositivo
-	del usuario.
+	Tu historial de entrenamientos, tus plantillas, tu perfil, tus tendencias y los datos relacionados
+	se guardan principalmente en tu dispositivo.
 </p>
 
-<p>Como actualmente ninguna cuenta en la nube de eassy almacena la base de datos principal de entrenamientos:</p>
+<p>Como por ahora ninguna cuenta en la nube de eassy guarda tu base de datos de entrenamientos:</p>
 
 <ul>
-	<li>borrar la app o perder el dispositivo puede provocar la pérdida de los datos almacenados localmente;</li>
-	<li>es posible que eassy no pueda restaurar la información almacenada localmente;</li>
-	<li>es posible que eassy no pueda acceder a tu historial de entrenamientos ni recuperarlo en tu nombre.</li>
+	<li>si borras la app o pierdes el dispositivo, puedes perder los datos guardados en él;</li>
+	<li>es posible que no podamos restaurar esos datos;</li>
+	<li>es posible que no podamos acceder a tu historial de entrenamientos ni recuperarlo por ti.</li>
 </ul>
 
 <p>
-	Eres responsable de proteger el acceso a tu dispositivo y de mantener las copias de seguridad del
-	dispositivo que decidas usar.
+	Eres responsable de proteger el acceso a tu dispositivo y de mantener las copias de seguridad que
+	decidas hacer de él.
 </p>
 
 <h2 id="4-app-store-license">4. Licencia del App Store</h2>
 
-<p>La aplicación eassy se ofrece a través del App Store de Apple.</p>
+<p>eassy se distribuye a través del App Store de Apple.</p>
 
 <p>
-	Salvo que eassy proporcione un contrato de licencia de usuario final personalizado e independiente
-	a través del App Store, tu licencia para usar la aplicación para iOS se rige por el
+	Salvo que te proporcionemos un contrato de licencia de usuario final personalizado e independiente
+	a través del App Store, tu licencia para usar la app para iOS se rige por el
 	<strong>Contrato de licencia de usuario final de aplicaciones con licencia (EULA estándar)</strong>
-	de Apple, disponible en:
+	de Apple:
 </p>
 
 <p>
@@ -164,43 +157,43 @@
 </p>
 
 <p>
-	Estos Términos complementan la licencia del App Store aplicable y regulan condiciones adicionales
-	relativas a tu uso del Servicio.
+	Estos Términos complementan esa licencia del App Store y fijan condiciones adicionales para usar el
+	Servicio.
 </p>
 
 <p>
-	Si estos Términos entran en conflicto con una condición obligatoria de la licencia aplicable de
-	Apple únicamente en lo relativo a la licencia de la aplicación para iOS, prevalecerá la licencia
-	aplicable de Apple en la medida de dicho conflicto.
+	Si estos Términos entran en conflicto con una condición obligatoria de la licencia de Apple, y el
+	conflicto afecta solo a la licencia de la app para iOS, prevalece la licencia de Apple en la medida
+	de dicho conflicto.
 </p>
 
 <h2 id="5-permitted-use">5. Uso permitido</h2>
 
 <p>
-	Con sujeción a estos Términos y a la licencia del App Store aplicable, puedes usar eassy para tus
-	fines personales y lícitos de actividad física y entrenamiento.
+	Con sujeción a estos Términos y a la licencia del App Store, puedes usar eassy para entrenar y hacer
+	ejercicio con fines personales y lícitos.
 </p>
 
 <p>No puedes:</p>
 
 <ul>
-	<li>usar el Servicio infringiendo la legislación aplicable;</li>
-	<li>intentar obtener acceso no autorizado a los sistemas de eassy o a la infraestructura relacionada;</li>
+	<li>usar el Servicio para infringir la ley;</li>
+	<li>intentar obtener acceso no autorizado a los sistemas o la infraestructura de eassy;</li>
 	<li>interferir en el Servicio, ni desactivarlo, dañarlo, sobrecargarlo o perturbarlo;</li>
 	<li>
-		aplicar ingeniería inversa, descompilar, desensamblar o intentar obtener el código fuente, salvo
-		cuando la legislación aplicable lo permita expresamente;
+		aplicar ingeniería inversa a la app, descompilarla o desensamblarla, ni intentar obtener su
+		código fuente, salvo cuando la ley lo permita expresamente;
 	</li>
-	<li>eludir limitaciones técnicas, controles de acceso o medidas de seguridad;</li>
+	<li>eludir límites técnicos, controles de acceso o medidas de seguridad;</li>
 	<li>
-		usar sistemas automatizados para extraer, recopilar o reproducir partes sustanciales del
-		contenido de eassy o de sus datos de ejercicios sin autorización;
+		usar herramientas automatizadas para extraer, recopilar o copiar partes sustanciales del
+		contenido o de los datos de ejercicios de eassy sin permiso;
 	</li>
 	<li>
 		copiar, reproducir, distribuir, vender, sublicenciar o explotar comercialmente el software o el
 		contenido propio de eassy, salvo en la medida expresamente permitida;
 	</li>
-	<li>usar el Servicio para distribuir malware, código malicioso o contenido ilícito;</li>
+	<li>usar el Servicio para difundir malware, código malicioso o contenido ilícito;</li>
 	<li>
 		afirmar falsamente que eassy, Apple, OpenAI u otro tercero te respalda a ti, a tu programa de
 		entrenamiento o a tus servicios.
@@ -210,236 +203,221 @@
 <h2 id="6-fitness-information-is-not-medical-advice">6. La información de entrenamiento no es consejo médico</h2>
 
 <p>
-	eassy es un <strong>producto de seguimiento de entrenamientos y actividad física</strong>, no un
+	eassy es un <strong>producto de registro de entrenamientos y actividad física</strong>, no un
 	servicio médico.
 </p>
 
-<p>La información que proporciona eassy, incluidos:</p>
-
-<ul>
-	<li>la preparación para entrenar;</li>
-	<li>la información de recuperación;</li>
-	<li>el equilibrio de entrenamiento;</li>
-	<li>las zonas de frecuencia cardíaca;</li>
-	<li>los cálculos de carga de entrenamiento;</li>
-	<li>las recomendaciones de Smart Progression;</li>
-	<li>las recomendaciones de plantillas inteligentes;</li>
-	<li>el análisis de los entrenamientos;</li>
-	<li>las tendencias de entrenamiento;</li>
-	<li>los textos de coaching generados por IA o deterministas;</li>
-	<li>la información estimada de calorías, ritmo, volumen, esfuerzo o rendimiento;</li>
-</ul>
-
-<p>se ofrece únicamente con fines generales de actividad física, informativos y de planificación del entrenamiento.</p>
+<p>
+	Todo lo que te indica eassy es solo información general sobre actividad física y planificación del
+	entrenamiento. Esto incluye la preparación para entrenar, la información de recuperación, el
+	equilibrio de entrenamiento, las zonas de frecuencia cardíaca, la carga de entrenamiento, las
+	recomendaciones de Smart Progression y de plantillas inteligentes, el análisis de los
+	entrenamientos, las tendencias de entrenamiento, los textos de coaching generados por IA o basados
+	en reglas, y las estimaciones de calorías, ritmo, volumen, esfuerzo o rendimiento.
+</p>
 
 <p>
 	<strong
-		>No constituye consejo médico, diagnóstico, tratamiento, orientación de rehabilitación ni una
-		garantía de que el entrenamiento sea seguro para ti</strong
+		>No es consejo médico, diagnóstico, tratamiento ni orientación de rehabilitación, ni una garantía
+		de que el entrenamiento sea seguro para ti</strong
 	>.
 </p>
 
 <p>
-	La preparación para entrenar, el equilibrio de entrenamiento, los indicadores de
-	recuperación y puntuaciones similares son estimaciones derivadas de la información disponible de
-	entrenamientos, salud, sensores y la introducida por el usuario. No deben interpretarse como un
-	diagnóstico, una medición clínica ni una predicción de que vaya a producirse o no una lesión.
+	La preparación para entrenar, el equilibrio de entrenamiento, los indicadores de recuperación y
+	puntuaciones similares son estimaciones. Las calculamos con los datos disponibles: tus entrenamientos,
+	tu salud, los sensores y lo que introduces tú. No son un diagnóstico ni una medición
+	clínica, ni predicen si vas a lesionarte o no.
 </p>
 
 <p>
-	Eres responsable de decidir si haces ejercicio, qué ejercicios realizas, qué peso o intensidad
-	utilizas y cuándo paras.
+	Eres responsable de decidir si haces ejercicio, qué ejercicios haces, qué peso o intensidad usas y
+	cuándo paras.
 </p>
 
 <p>
-	Si tienes una enfermedad, una lesión, síntomas o dudas sobre la seguridad del ejercicio, o te han
-	aconsejado limitar la actividad física, consulta a un profesional sanitario debidamente cualificado
-	antes de confiar en eassy para planificar o modificar tu entrenamiento.
+	Si tienes una enfermedad, una lesión o síntomas, te preocupa si el ejercicio es seguro para ti o te
+	han dicho que limites la actividad física, consulta a un profesional sanitario cualificado antes de
+	confiar en eassy para planificar o cambiar tu entrenamiento.
 </p>
 
-<p>
-	Deja de hacer ejercicio y busca la ayuda adecuada si tienes síntomas que puedan requerir atención
-	médica.
-</p>
+<p>Si tienes síntomas que puedan necesitar atención médica, deja de hacer ejercicio y busca ayuda.</p>
 
 <h2 id="7-training-recommendations-and-smart-progression">7. Recomendaciones de entrenamiento y Smart Progression</h2>
 
 <p>
-	eassy puede usar tu historial de entrenamientos, tus objetivos, tu nivel de entrenamiento, tu
-	preparación, tu recuperación, tu carga de entrenamiento, tu rendimiento anterior y la información
-	relacionada para recomendarte:
+	eassy puede usar tu historial de entrenamientos, tus objetivos, tu nivel, tu preparación, tu
+	recuperación, tu carga de entrenamiento, tu rendimiento anterior y los datos relacionados para
+	recomendarte:
 </p>
 
 <ul>
-	<li>qué entrenamiento o plantilla realizar;</li>
-	<li>si mantener, aumentar o modificar un objetivo de entrenamiento;</li>
-	<li>pesos o repeticiones sugeridos;</li>
-	<li>la intensidad relativa del entrenamiento;</li>
-	<li>acciones orientadas a la recuperación.</li>
+	<li>qué entrenamiento o plantilla hacer;</li>
+	<li>si mantener, subir o cambiar un objetivo de entrenamiento;</li>
+	<li>pesos o repeticiones;</li>
+	<li>lo duro que debería ser un entrenamiento;</li>
+	<li>pasos para ayudarte a recuperarte.</li>
 </ul>
 
-<p>Estas recomendaciones son estimaciones, no instrucciones que estés obligado a seguir.</p>
+<p>
+	Por ejemplo, Smart Progression puede sugerirte añadir 5&nbsp;lb a un ejercicio porque la última vez
+	alcanzaste tu objetivo, o mantener tus objetivos en un día de preparación baja.
+</p>
+
+<p>Estas recomendaciones son estimaciones. No estás obligado a seguirlas.</p>
 
 <p>
-	Sigues siendo responsable de comprobar los pesos, las repeticiones, los ejercicios, los periodos de
-	descanso y la estructura del entrenamiento sugeridos antes y durante el entrenamiento.
+	Sigues siendo responsable de comprobar los pesos, las repeticiones, los ejercicios, los descansos y
+	la estructura del entrenamiento sugeridos antes y durante el entrenamiento.
 </p>
 
 <p>
-	Una recomendación puede no ser adecuada por circunstancias que eassy no puede conocer, como una
-	enfermedad, dolor, una lesión, diferencias de equipamiento, la técnica de ejecución, la fatiga, la
-	medicación, las condiciones ambientales, un historial incompleto, datos introducidos incorrectamente
-	por el usuario o la falta de datos de sensores.
+	Una recomendación puede no servirte por cosas que eassy no puede saber: una enfermedad, dolor, una
+	lesión, un equipamiento distinto, tu técnica, el cansancio, la medicación, las condiciones en las
+	que entrenas, huecos en tu historial, datos mal introducidos o datos de sensores que faltan.
 </p>
 
 <h2 id="8-apple-health">8. Apple Health</h2>
 
 <p>
-	Si decides conectar Apple Health, eassy puede leer o escribir, o ambas cosas, datos de salud y
-	actividad física compatibles solo después de que concedas los permisos correspondientes.
+	Conectar Apple Health es decisión tuya. eassy solo lee o escribe datos de salud y actividad física
+	compatibles después de que concedas los permisos correspondientes.
 </p>
 
 <p>
-	Según las funciones que uses y los permisos que concedas, la información compatible puede incluir
-	registros de entrenamientos, frecuencia cardíaca, variabilidad de la frecuencia cardíaca,
-	frecuencia cardíaca en reposo, información del sueño, ritmo, altura, peso, fecha de nacimiento,
-	sexo biológico e información relacionada con los entrenamientos.
+	Según las funciones que uses y los permisos que concedas, esos datos pueden incluir entrenamientos, frecuencia
+	cardíaca, variabilidad de la frecuencia cardíaca, frecuencia cardíaca en reposo, sueño, ritmo,
+	altura, peso, fecha de nacimiento, sexo biológico y datos relacionados con los entrenamientos.
 </p>
 
-<p>La información de Apple Health puede usarse para ofrecer funciones de eassy como:</p>
+<p>eassy puede usar los datos de Apple Health para funciones como:</p>
 
 <ul>
 	<li>el historial y los detalles de los entrenamientos;</li>
-	<li>las gráficas de frecuencia cardíaca;</li>
-	<li>las zonas de frecuencia cardíaca;</li>
-	<li>la preparación para entrenar;</li>
-	<li>el equilibrio de entrenamiento;</li>
+	<li>las gráficas y las zonas de frecuencia cardíaca;</li>
+	<li>la preparación para entrenar y el equilibrio de entrenamiento;</li>
 	<li>los cálculos de recuperación;</li>
 	<li>las tendencias y las recomendaciones de entrenamiento.</li>
 </ul>
 
-<p>Controlas los permisos de Apple Health a través de la app Salud de Apple y los ajustes de privacidad del sistema.</p>
+<p>Controlas los permisos de Apple Health en la app Salud y en los ajustes de privacidad de iOS.</p>
 
 <p>
-	eassy no controla la disponibilidad, exactitud, integridad, puntualidad ni continuidad del
-	funcionamiento de Apple Health ni de los datos proporcionados por dispositivos de Apple o por
-	aplicaciones de terceros.
+	eassy no controla si Apple Health está disponible y funciona sin interrupciones, ni si sus datos o
+	los de los dispositivos de Apple u otras apps son exactos y completos y llegan a tiempo.
 </p>
 
 <p>
-	Los retrasos en los datos de Salud, la falta de muestras de frecuencia cardíaca, los permisos
-	incorrectos, los retrasos en la sincronización de dispositivos o los datos proporcionados por otras
-	aplicaciones pueden afectar a los cálculos de eassy.
+	Los datos de Salud que llegan tarde, las muestras de frecuencia cardíaca que faltan, los permisos
+	mal configurados, los retrasos de sincronización entre dispositivos o los datos de otras apps
+	pueden afectar a los cálculos de eassy.
 </p>
 
 <h2 id="9-apple-watch-and-sensor-data">9. Apple Watch y datos de sensores</h2>
 
-<p>La app complementaria de eassy para Apple Watch puede ofrecer:</p>
+<p>La app de eassy para Apple Watch puede ofrecer:</p>
 
 <ul>
 	<li>sesiones de entrenamiento;</li>
-	<li>información de frecuencia cardíaca y energía;</li>
-	<li>seguimiento de series;</li>
-	<li>seguimiento del descanso y de la duración de las series;</li>
-	<li>sincronización de entrenamientos entre el iPhone y el Apple Watch;</li>
-	<li>detección de series manual o basada en el movimiento, cuando sea compatible.</li>
+	<li>datos de frecuencia cardíaca y energía;</li>
+	<li>el registro de series y el tiempo de las series y los descansos;</li>
+	<li>la sincronización del entrenamiento entre el iPhone y el Apple Watch;</li>
+	<li>marcar las series a mano o detectarlas a partir del movimiento, donde sea compatible.</li>
 </ul>
 
-<p>La información obtenida de sensores es aproximada por naturaleza.</p>
+<p>Todo lo que mide un sensor es aproximado.</p>
 
 <p>
-	La detección de movimiento, las mediciones de frecuencia cardíaca, las estimaciones de calorías, la
-	detección de series y las funciones relacionadas pueden contener errores, falsos positivos,
-	detecciones omitidas, retrasos o lecturas incompletas.
+	La detección de movimiento, las lecturas de frecuencia cardíaca, las estimaciones de calorías, la
+	detección de series y funciones similares pueden tener errores, falsos positivos, detecciones
+	omitidas, retrasos o lecturas incompletas.
 </p>
 
-<p>Eres responsable de verificar los registros de tus entrenamientos y de corregirlos cuando sea necesario.</p>
+<p>Eres responsable de comprobar los registros de tus entrenamientos y de corregirlos cuando haga falta.</p>
 
 <p>
-	No interactúes con tu teléfono, tu Apple Watch o eassy de un modo que cree una situación de riesgo
-	mientras haces ejercicio, conduces, vas en bicicleta, manejas maquinaria o realizas cualquier otra
-	actividad que requiera tu atención.
+	No uses tu teléfono, tu Apple Watch ni eassy de un modo que te ponga en riesgo mientras haces
+	ejercicio, conduces, vas en bicicleta, manejas maquinaria o haces cualquier otra cosa que requiera tu
+	atención.
 </p>
 
 <h2 id="10-calculations-estimates-and-data-accuracy">10. Cálculos, estimaciones y exactitud de los datos</h2>
 
-<p>eassy realiza cálculos con la información de la que dispone la app.</p>
+<p>eassy calcula con la información de la que dispone.</p>
 
-<p>La información calculada o derivada puede verse afectada por:</p>
+<p>Esos cálculos pueden desviarse por:</p>
 
 <ul>
-	<li>datos introducidos por el usuario inexactos o incompletos;</li>
-	<li>entrenamientos que faltan;</li>
-	<li>valores de esfuerzo percibido que faltan;</li>
+	<li>datos introducidos mal o de forma incompleta;</li>
+	<li>entrenamientos o valores de esfuerzo percibido que faltan;</li>
 	<li>datos de entrenamientos importados;</li>
-	<li>limitaciones de los sensores;</li>
+	<li>los límites de los sensores;</li>
 	<li>retrasos en la sincronización con Apple Health;</li>
-	<li>datos históricos de referencia limitados;</li>
-	<li>la clasificación de los entrenamientos;</li>
-	<li>supuestos de los algoritmos;</li>
+	<li>un historial demasiado corto para fijar una base;</li>
+	<li>cómo se clasifica un entrenamiento;</li>
+	<li>los supuestos de nuestras fórmulas;</li>
 	<li>errores del software;</li>
-	<li>cambios en las fórmulas o en la lógica del producto.</li>
+	<li>cambios en nuestras fórmulas o en la lógica del producto.</li>
 </ul>
 
 <p>
-	Algunos ejemplos son la repetición máxima estimada, la carga de entrenamiento, la preparación para
-	entrenar, el equilibrio de entrenamiento, el estado de recuperación, las zonas de frecuencia
-	cardíaca, las comparaciones de progreso y las puntuaciones de las recomendaciones.
+	Esto afecta, por ejemplo, a la repetición máxima estimada, la carga de entrenamiento, la
+	preparación para entrenar, el equilibrio de entrenamiento, el estado de recuperación, las zonas de
+	frecuencia cardíaca, las comparaciones de progreso y las puntuaciones de las recomendaciones.
 </p>
 
 <p>
 	No garantizamos que ningún cálculo o recomendación sea exacto, completo, actual o adecuado para tus
-	circunstancias personales.
+	circunstancias.
 </p>
 
 <h2 id="11-on-device-ai-features">11. Funciones de IA en el dispositivo</h2>
 
 <p>
-	En los dispositivos y versiones del sistema operativo compatibles, eassy puede usar las tecnologías
-	de IA de Apple en el dispositivo para generar textos relacionados con el entrenamiento.
+	En los dispositivos y versiones del sistema operativo compatibles, eassy puede usar la IA de Apple
+	en el dispositivo para escribir textos relacionados con el entrenamiento.
 </p>
 
-<p>Estas funciones pueden producir resultados incompletos, inexactos o inadecuados.</p>
+<p>Estos textos pueden ser incompletos, inexactos o inadecuados.</p>
 
 <p>
-	El contenido generado por IA se ofrece únicamente como información general de entrenamiento y está
-	sujeto a las mismas limitaciones descritas en estos Términos.
+	El contenido generado por IA es solo información general sobre actividad física, y los límites de
+	estos Términos se le aplican igual.
 </p>
 
-<p>Debes revisar las sugerencias generadas por IA antes de actuar en consecuencia.</p>
+<p>Revisa las sugerencias generadas por IA antes de seguirlas.</p>
 
 <p>
-	La disponibilidad depende de la compatibilidad del dispositivo de Apple y del sistema operativo, de
-	la disponibilidad de Apple Intelligence, de los idiomas compatibles y de los ajustes del sistema.
+	Que estas funciones estén disponibles depende de tu dispositivo, la versión del sistema operativo,
+	la disponibilidad de Apple Intelligence, el idioma y los ajustes del sistema.
 </p>
 
-<p>Cuando la IA en el dispositivo no está disponible, eassy puede usar contenido alternativo determinista.</p>
+<p>Cuando la IA en el dispositivo no está disponible, eassy puede mostrar en su lugar textos alternativos basados en reglas.</p>
 
 <h2 id="12-analyze-with-chatgpt">12. Analizar con ChatGPT</h2>
 
-<p>
-	eassy puede ofrecer una acción opcional, <strong>Analizar con ChatGPT</strong>.
-</p>
+<p>eassy puede ofrecer una acción opcional, <strong>Analizar con ChatGPT</strong>.</p>
 
 <p>
-	Cuando eliges esta función, eassy prepara información del entrenamiento y abre ChatGPT en la web, en
-	tu navegador. La información puede incluir detalles del entrenamiento, ejercicios, series,
-	repeticiones, pesos, esfuerzo de la sesión, objetivo de entrenamiento y rendimiento anterior
-	comparable.
+	Cuando la eliges, eassy prepara la información de tu entrenamiento y abre ChatGPT en la web, en tu
+	navegador. La información puede incluir detalles del entrenamiento, ejercicios, series,
+	repeticiones, pesos, esfuerzo de la sesión, objetivo de entrenamiento y cómo te fue en un
+	entrenamiento anterior comparable.
 </p>
 
 <p>Esta acción la inicias tú.</p>
 
 <p>
-	OpenAI es un servicio de terceros independiente. Tu uso de ChatGPT está sujeto a las condiciones,
-	políticas, requisitos de cuenta, disponibilidad y funcionamiento del servicio propios de OpenAI.
+	OpenAI es un servicio de terceros independiente. Cuando usas ChatGPT, se aplican las
+	condiciones y políticas de OpenAI, y la cuenta, la disponibilidad y el funcionamiento del servicio
+	dependen de OpenAI.
 </p>
 
 <p>eassy:</p>
 
 <ul>
 	<li>no controla las respuestas de ChatGPT;</li>
-	<li>no garantiza la exactitud ni la seguridad de los consejos de entrenamiento generados por ChatGPT;</li>
+	<li>no garantiza que los consejos de entrenamiento de ChatGPT sean exactos o seguros;</li>
 	<li>no es responsable de la disponibilidad de ChatGPT ni de los cambios que se hagan en él;</li>
 	<li>no incorpora las condiciones de OpenAI a estos Términos.</li>
 </ul>
@@ -449,22 +427,20 @@
 <h2 id="13-notifications-live-activities-and-dynamic-island">13. Notificaciones, Actividades en directo y Dynamic Island</h2>
 
 <p>
-	eassy puede usar notificaciones, Actividades en directo y la Dynamic Island para ofrecer
-	información relacionada con el entrenamiento, como:
+	eassy puede usar notificaciones, Actividades en directo y la Dynamic Island para mostrar
+	información del entrenamiento, como:
 </p>
 
 <ul>
-	<li>avisos de descanso;</li>
-	<li>el estado actual del entrenamiento;</li>
+	<li>avisos y tiempo de descanso;</li>
+	<li>en qué punto del entrenamiento estás;</li>
 	<li>el ejercicio o la serie en curso;</li>
-	<li>el tiempo de descanso;</li>
 	<li>acciones para iniciar o continuar un entrenamiento.</li>
 </ul>
 
 <p>
-	Estas funciones dependen de los ajustes de iOS, de los permisos de notificaciones, de la ejecución
-	en segundo plano, del estado del dispositivo, de los servicios de Apple y de otras condiciones
-	técnicas.
+	Estas funciones dependen de los ajustes de iOS, los permisos de notificaciones, la ejecución en
+	segundo plano, el estado de tu dispositivo, los servicios de Apple y otras condiciones técnicas.
 </p>
 
 <p>
@@ -472,19 +448,19 @@
 	aparecer, actualizarse o llegar siempre en un momento determinado.
 </p>
 
-<p>No confíes en las notificaciones de eassy como sistema de alerta crítico para la seguridad.</p>
+<p>No dependas de las notificaciones de eassy para avisos críticos para tu seguridad.</p>
 
 <h2 id="14-push-to-start">14. Push-to-Start</h2>
 
 <p>
-	Cuando esté disponible, Push-to-Start puede permitir que una Actividad en directo o una acción
-	relacionada con el entrenamiento se inicie mediante una notificación push o un sistema remoto.
+	Donde esté disponible, Push-to-Start puede permitir que una Actividad en directo o una acción del
+	entrenamiento se inicie mediante una notificación push o un sistema remoto.
 </p>
 
 <p>
-	La entrega de notificaciones push depende de la infraestructura de notificaciones push de Apple, de
-	tokens de dispositivo válidos, de la conectividad, de los permisos y de cualquier componente de
-	servidor que se use para solicitar la entrega.
+	Que una notificación push llegue depende de la infraestructura de notificaciones push de
+	Apple, de tokens de dispositivo válidos, de la conexión, de los permisos y de cualquier servidor
+	que se use para solicitar la entrega.
 </p>
 
 <p>Push-to-Start no está pensado para emergencias ni para otros fines de seguridad en los que el tiempo sea crítico.</p>
@@ -493,204 +469,174 @@
 
 <p>
 	eassy puede permitirte compartir resúmenes de entrenamientos, plantillas, imágenes, texto u otra
-	información mediante la hoja para compartir de iOS u otras acciones que inicies tú.
+	información con la hoja para compartir de iOS u otras acciones que inicies tú.
 </p>
 
 <p>Eres responsable de:</p>
 
 <ul>
-	<li>elegir qué compartes;</li>
-	<li>seleccionar el destino;</li>
-	<li>
-		confirmar que la información compartida no contiene información que no quieras que reciban
-		otras personas;
-	</li>
-	<li>cumplir las condiciones del servicio de destino.</li>
+	<li>elegir qué compartes y adónde lo envías;</li>
+	<li>asegurarte de que no contiene nada que no quieras que vean otros;</li>
+	<li>cumplir las condiciones del servicio con el que compartes.</li>
 </ul>
 
 <p>
 	Una vez que compartes información con otra persona, app o servicio, eassy no puede controlar cómo
-	la usa, la almacena o la redistribuye el destinatario.
+	la usan, la guardan o la transmiten.
 </p>
 
 <h2 id="16-user-created-content">16. Contenido creado por el usuario</h2>
 
-<p>Puedes crear contenido dentro de eassy, por ejemplo:</p>
+<p>Puedes crear contenido en eassy, por ejemplo:</p>
 
 <ul>
 	<li>títulos de entrenamientos;</li>
 	<li>plantillas de entrenamiento;</li>
-	<li>selecciones o estructuras de ejercicios personalizadas;</li>
-	<li>notas o valores de entrenamiento, cuando sea compatible.</li>
+	<li>tu propia selección y orden de ejercicios;</li>
+	<li>notas o valores de entrenamiento, donde sea compatible.</li>
 </ul>
 
 <p>Conservas tus derechos sobre el contenido que creas.</p>
 
 <p>
-	Concedes a eassy únicamente los derechos limitados necesarios para tratar, mostrar, almacenar
-	localmente y gestionar de otro modo ese contenido con el fin de prestar el Servicio.
+	Concedes a eassy solo los derechos limitados que necesita para tratar, mostrar, guardar en tu
+	dispositivo y gestionar de otro modo ese contenido con el fin de prestar el Servicio.
 </p>
 
 <p>
-	Como los datos principales del usuario se almacenan actualmente de forma local en tu dispositivo,
-	esta disposición no implica que eassy reciba o almacene en sus servidores todo el contenido creado
-	por el usuario.
+	Como por ahora tus datos se guardan en tu dispositivo, esto no significa que eassy reciba o guarde
+	todo tu contenido en sus servidores.
 </p>
 
 <p>
-	Eres responsable de asegurarte de que el contenido que introduces o compartes no infringe la
-	legislación aplicable ni derechos de terceros.
+	Eres responsable de asegurarte de que el contenido que introduces o compartes no infringe la ley ni
+	los derechos de nadie.
 </p>
 
 <h2 id="17-exercise-content-and-intellectual-property">17. Contenido de ejercicios y propiedad intelectual</h2>
 
 <p>
-	La aplicación eassy, el software, el diseño, la marca, la interfaz de usuario, la biblioteca de
-	ejercicios incluida, las ilustraciones, los textos, los gráficos, los algoritmos y demás materiales
-	propios son propiedad de eassy o se le han concedido bajo licencia, salvo que se indique lo
-	contrario.
+	La app eassy, el software, el diseño, la marca, la interfaz de usuario, la biblioteca de ejercicios
+	integrada, las ilustraciones, los textos, los gráficos, los algoritmos y demás materiales propios
+	son propiedad de eassy o se le han concedido bajo licencia, salvo que se indique lo contrario.
 </p>
 
-<p>Estos materiales están protegidos por la legislación de propiedad intelectual e industrial aplicable.</p>
+<p>Estos materiales están protegidos por la legislación de propiedad intelectual e industrial.</p>
 
-<p>Salvo los derechos limitados necesarios para usar el Servicio, no se te transfiere ningún derecho.</p>
+<p>No te transferimos ningún derecho, salvo los derechos limitados que necesitas para usar el Servicio.</p>
 
 <p>
-	Puedes usar las plantillas de entrenamiento y la información generada mediante el funcionamiento
-	normal de la app para tu entrenamiento personal, y puedes compartir contenido mediante las
-	funciones que eassy ofrece expresamente para ello.
+	Puedes usar las plantillas y la información que genera la app para tu entrenamiento personal, y
+	puedes compartir contenido con las funciones que eassy ofrece para ello.
 </p>
 
 <p>
 	No puedes reproducir ni redistribuir comercialmente partes sustanciales de la base de datos de
-	ejercicios, las imágenes, el diseño de la aplicación o el software propios de eassy sin permiso.
+	ejercicios, las imágenes, el diseño de la app o el software propios de eassy sin permiso.
 </p>
 
 <h2 id="18-third-party-services">18. Servicios de terceros</h2>
 
 <p>
-	eassy depende de plataformas y servicios de terceros, o interactúa con ellos, entre los que pueden
-	estar los servicios de Apple y los servicios opcionales que decidas abrir o con los que decidas
+	eassy depende de plataformas y servicios de terceros o funciona con ellos, como pueden ser
+	los servicios de Apple y los servicios opcionales que decidas abrir o con los que decidas
 	compartir datos.
 </p>
 
 <p>Los servicios de terceros se rigen por sus propias condiciones y políticas.</p>
 
-<p>No somos responsables de:</p>
+<p>No respondemos de los servicios de terceros en cuanto a:</p>
 
 <ul>
-	<li>la disponibilidad de los servicios de terceros;</li>
-	<li>las interrupciones de servicios de terceros;</li>
-	<li>los cambios que hagan terceros;</li>
-	<li>el contenido de terceros;</li>
-	<li>las prácticas de privacidad o seguridad de terceros;</li>
-	<li>las acciones que realices a través de un servicio de terceros.</li>
+	<li>su disponibilidad o sus interrupciones;</li>
+	<li>sus cambios;</li>
+	<li>su contenido;</li>
+	<li>sus prácticas de privacidad o seguridad.</li>
 </ul>
+
+<p>Tampoco somos responsables de las acciones que realices a través de un servicio de terceros.</p>
 
 <p>
 	El Servicio puede dejar de admitir una integración si un tercero cambia o deja de ofrecer la
-	tecnología correspondiente.
+	tecnología de la que depende.
 </p>
 
 <h2 id="19-changes-to-features">19. Cambios en las funciones</h2>
 
-<p>Podemos añadir, modificar, suspender o eliminar funciones de eassy.</p>
-
-<p>Esto puede incluir cambios en:</p>
-
-<ul>
-	<li>el funcionamiento del registro de entrenamientos;</li>
-	<li>las fórmulas y las métricas derivadas;</li>
-	<li>las reglas de Smart Progression;</li>
-	<li>la lógica de las recomendaciones;</li>
-	<li>las integraciones con Apple Health;</li>
-	<li>las funciones del Apple Watch;</li>
-	<li>las funciones de IA;</li>
-	<li>el contenido de ejercicios;</li>
-	<li>los idiomas disponibles;</li>
-	<li>los requisitos de la plataforma.</li>
-</ul>
+<p>Podemos añadir, cambiar, suspender o eliminar funciones de eassy.</p>
 
 <p>
-	No se garantiza que una función que aparezca en la documentación, en capturas de pantalla, en
-	material de marketing, en software beta o en una versión anterior siga disponible indefinidamente.
+	Esto incluye cómo funciona el registro de entrenamientos, las fórmulas y las métricas derivadas, las
+	reglas de Smart Progression, la lógica de las recomendaciones, la integración con Apple Health, las
+	funciones del Apple Watch, las funciones de IA, el contenido de ejercicios, los idiomas disponibles
+	y los requisitos de la plataforma.
 </p>
 
 <p>
-	Cuando la ley lo exija, los cambios contractuales sustanciales se gestionarán conforme a los
-	requisitos de aviso o consentimiento aplicables.
+	Puede que una función que aparezca en la documentación, en capturas de pantalla, en material de
+	marketing, en software beta o en una versión anterior no siga disponible para siempre.
+</p>
+
+<p>
+	Cuando la ley exija aviso o consentimiento para un cambio sustancial en nuestro contrato contigo,
+	daremos ese aviso o pediremos ese consentimiento.
 </p>
 
 <h2 id="20-beta-learning-phase-and-experimental-features">20. Funciones beta, en fase de aprendizaje y experimentales</h2>
 
-<p>
-	Algunas funciones pueden describirse como beta, en fase de aprendizaje, experimentales, en vista
-	previa o de forma similar.
-</p>
+<p>Algunas funciones pueden llevar la etiqueta de beta, fase de aprendizaje, experimental, vista previa o similar.</p>
 
 <p>Estas funciones pueden:</p>
 
 <ul>
-	<li>cambiar con más frecuencia;</li>
-	<li>producir resultados incompletos o inexactos;</li>
-	<li>necesitar más datos históricos;</li>
+	<li>cambiar más a menudo;</li>
+	<li>dar resultados incompletos o inexactos;</li>
+	<li>necesitar más historial antes de funcionar bien;</li>
 	<li>desactivarse o eliminarse;</li>
 	<li>comportarse de forma distinta según el usuario o el dispositivo.</li>
 </ul>
 
-<p>
-	No debes confiar en funciones experimentales o en fase de aprendizaje para tomar decisiones
-	críticas para la seguridad.
-</p>
+<p>No confíes en funciones experimentales o en fase de aprendizaje para tomar decisiones críticas para la seguridad.</p>
 
 <h2 id="21-availability-and-compatibility">21. Disponibilidad y compatibilidad</h2>
 
 <p>eassy está diseñada para dispositivos de Apple y versiones del sistema operativo compatibles.</p>
 
-<p>Algunas funciones requieren:</p>
+<p>Algunas funciones necesitan:</p>
 
 <ul>
-	<li>un iPhone compatible;</li>
-	<li>un Apple Watch compatible;</li>
-	<li>permiso de Apple Health;</li>
-	<li>permiso de notificaciones;</li>
+	<li>un iPhone o un Apple Watch compatible;</li>
+	<li>permiso de Apple Health o de notificaciones;</li>
 	<li>versiones concretas de iOS o watchOS;</li>
 	<li>compatibilidad con Apple Intelligence;</li>
 	<li>conexión a la red;</li>
-	<li>idiomas o regiones compatibles.</li>
+	<li>un idioma o una región compatible.</li>
 </ul>
 
 <p>
-	No prometemos una compatibilidad perpetua con todos los dispositivos, versiones del sistema
+	No prometemos que eassy vaya a funcionar siempre con todos los dispositivos, versiones del sistema
 	operativo, integraciones o servicios de terceros.
 </p>
 
 <h2 id="22-maintenance-and-support">22. Mantenimiento y soporte</h2>
 
-<p>
-	Podemos ofrecer mantenimiento y soporte para eassy a nuestra discreción o cuando lo exija la
-	legislación aplicable.
-</p>
+<p>Podemos ofrecer mantenimiento y soporte para eassy a nuestra discreción o cuando lo exija la ley.</p>
 
 <p>Contacto de soporte: <a href="mailto:info@eassy.app">info@eassy.app</a></p>
 
 <p>
-	Apple no tiene ninguna obligación de ofrecer mantenimiento ni soporte para eassy, salvo en la
-	medida exigida por las condiciones aplicables de la propia Apple.
+	Apple no tiene ninguna obligación de ofrecer mantenimiento ni soporte para eassy, salvo lo que
+	exijan las propias condiciones de Apple.
 </p>
 
 <h2 id="23-fees-and-paid-features">23. Tarifas y funciones de pago</h2>
 
-<p>
-	La especificación actual del producto no contempla suscripciones, cobros recurrentes ni compras
-	dentro de la app.
-</p>
+<p>Por ahora eassy no tiene suscripciones, cobros recurrentes ni compras dentro de la app.</p>
 
 <p>
-	Si eassy introduce funciones de pago, suscripciones u otras compras, el precio, el periodo de
-	facturación, las condiciones de renovación, el procedimiento de cancelación y cualquier condición de
-	compra adicional se mostrarán antes de la compra y se gestionarán conforme a las normas del App
-	Store y la legislación aplicables.
+	Si introducimos funciones de pago, suscripciones u otras compras, te mostraremos, antes de la
+	compra, el precio, el periodo de facturación, las condiciones de renovación, cómo cancelar y cualquier otra
+	condición de compra, y las gestionaremos conforme a las normas del App Store y a la ley.
 </p>
 
 <p>Estos Términos, por sí solos, no implican ninguna función de pago futura.</p>
@@ -702,19 +648,19 @@
 <p><a href={href('/privacy-policy')}>{absolute(href('/privacy-policy'))}</a></p>
 
 <p>
-	La Política de privacidad explica cómo trata eassy la información de entrenamientos, salud,
-	dispositivos, integraciones y la información relacionada.
+	En ella se explica cómo trata eassy tus datos de entrenamiento, salud, dispositivos e
+	integraciones, y la información relacionada.
 </p>
 
 <h2 id="25-suspension-and-termination">25. Suspensión y terminación</h2>
 
 <p>
-	Como actualmente eassy no requiere una cuenta, muchos mecanismos tradicionales de suspensión de
-	cuentas no son aplicables.
+	Como por ahora eassy no requiere una cuenta, la mayoría de las formas habituales de suspender una
+	cuenta no se aplican.
 </p>
 
 <p>
-	No obstante, podemos suspender o restringir el acceso a las partes del Servicio que funcionen en
+	Aun así, podemos suspender o restringir el acceso a las partes del Servicio que funcionen en
 	línea, dependan de un servidor o se basen en futuras cuentas cuando sea razonablemente necesario
 	para:
 </p>
@@ -730,9 +676,9 @@
 <p>Puedes dejar de usar eassy en cualquier momento.</p>
 
 <p>
-	Eliminar la aplicación puede borrar los datos de la app almacenados localmente, según el
-	comportamiento de iOS y sin perjuicio de los datos almacenados por separado en Apple Health o en
-	otro servicio de terceros.
+	Al eliminar la app pueden borrarse los datos que guardó en tu dispositivo, según cómo funcione iOS.
+	Pueden conservarse los datos guardados por separado en Apple Health o en otro servicio de
+	terceros.
 </p>
 
 <h2 id="26-disclaimer-of-warranties">26. Exclusión de garantías</h2>
@@ -748,10 +694,10 @@
 	<li>el Servicio vaya a estar siempre disponible, sin interrupciones o sin errores;</li>
 	<li>la información de entrenamientos, salud, sensores o importada vaya a ser siempre exacta;</li>
 	<li>las recomendaciones vayan a mejorar tu rendimiento;</li>
-	<li>el uso del Servicio vaya a evitar lesiones;</li>
+	<li>usar el Servicio vaya a evitar lesiones;</li>
 	<li>
-		la preparación para entrenar, el equilibrio de entrenamiento, las métricas de recuperación
-		u otros cálculos vayan a reflejar correctamente tu condición física;
+		la preparación para entrenar, el equilibrio de entrenamiento, las métricas de recuperación u
+		otros cálculos vayan a reflejar correctamente tu condición física;
 	</li>
 	<li>se vayan a corregir todos los errores o problemas de compatibilidad;</li>
 	<li>las integraciones de terceros vayan a seguir disponibles.</li>
@@ -771,22 +717,19 @@
 	imposibilidad de usarlo, o relacionados con ello.
 </p>
 
-<p>Esto incluye, cuando la ley lo permita, las pérdidas derivadas de:</p>
+<p>Cuando la ley lo permita, esto incluye las pérdidas derivadas de:</p>
 
 <ul>
-	<li>la pérdida del historial de entrenamientos o de datos almacenados localmente;</li>
+	<li>la pérdida del historial de entrenamientos u otros datos guardados en tu dispositivo;</li>
 	<li>recomendaciones o cálculos inexactos;</li>
 	<li>haber confiado en orientaciones de entrenamiento;</li>
-	<li>notificaciones o temporizadores que no se hayan recibido;</li>
+	<li>notificaciones o temporizadores que no llegan;</li>
 	<li>fallos de servicios de terceros;</li>
 	<li>imprecisiones de dispositivos o sensores;</li>
 	<li>la interrupción de la sincronización con Apple Health o con el Apple Watch.</li>
 </ul>
 
-<p>
-	Sigues siendo responsable de tus decisiones de ejercicio y de usar el equipamiento y los
-	dispositivos de forma segura.
-</p>
+<p>Sigues siendo responsable de tus decisiones de ejercicio y de usar el equipamiento y los dispositivos de forma segura.</p>
 
 <p>
 	Nada de lo dispuesto en estos Términos limita ni excluye la responsabilidad que no pueda limitarse
@@ -813,24 +756,23 @@
 
 <h2 id="29-apple-specific-terms">29. Términos específicos de Apple</h2>
 
-<p>Si has descargado eassy a través del App Store de Apple:</p>
+<p>Si has descargado eassy del App Store de Apple:</p>
 
 <ol>
 	<li>
-		Estos Términos se celebran entre tú y eassy, no con Apple, con la salvedad de que la licencia del
-		App Store se rige por el EULA estándar de Apple aplicable, salvo que se proporcione un EULA
-		personalizado.
+		Estos Términos se celebran entre tú y eassy, no con Apple. La excepción es la licencia del App
+		Store, que se rige por el EULA estándar de Apple salvo que se proporcione un EULA personalizado.
 	</li>
 	<li>Apple no es responsable de ofrecer mantenimiento ni soporte para eassy.</li>
 	<li>
-		En la medida exigida por las condiciones aplicables de Apple, si eassy no cumple una garantía
+		En la medida en que lo exijan las condiciones de Apple, si eassy no cumple una garantía
 		aplicable, puedes notificarlo a Apple, y Apple puede tener responsabilidades en relación con el
-		precio de compra según lo previsto en las condiciones de Apple. Cualquier otra responsabilidad
-		en materia de garantía corresponde a eassy en la medida exigida por la ley.
+		precio de compra según lo previsto en sus condiciones. Cualquier otra responsabilidad en materia
+		de garantía corresponde a eassy en la medida en que lo exija la ley.
 	</li>
 	<li>
 		eassy, y no Apple, es responsable de atender las reclamaciones relativas a eassy o a tu posesión
-		y uso de eassy, incluidas las reclamaciones por responsabilidad del producto, por incumplimiento
+		y uso de ella, incluidas las reclamaciones por responsabilidad del producto, por incumplimiento
 		normativo y en materia de protección de los consumidores, en la medida exigida por la
 		legislación aplicable.
 	</li>
@@ -841,14 +783,14 @@
 	</li>
 	<li>
 		Declaras que no te encuentras en un país o región sujeto a un embargo del Gobierno de los
-		EE.&nbsp;UU. de un modo prohibido por la legislación aplicable y que no tienes prohibido recibir
-		la aplicación en virtud de las sanciones o normas sobre partes restringidas aplicables.
+		EE.&nbsp;UU. de un modo prohibido por la legislación aplicable, y que no tienes prohibido recibir
+		la app en virtud de las sanciones o normas sobre partes restringidas aplicables.
 	</li>
 	<li>Debes cumplir las condiciones de los acuerdos con terceros aplicables cuando uses eassy.</li>
 	<li>
 		Apple y sus filiales son terceros beneficiarios previstos de las disposiciones específicas de
-		Apple aplicables a la aplicación con licencia y pueden hacer cumplir dichas disposiciones cuando
-		las condiciones aplicables de Apple les otorguen ese derecho.
+		Apple que se aplican a la app con licencia, y pueden hacer cumplir esas disposiciones cuando las
+		condiciones de Apple les otorguen ese derecho.
 	</li>
 </ol>
 
@@ -857,76 +799,66 @@
 <p>Estos Términos no eliminan los derechos que te otorga la normativa imperativa de protección de los consumidores.</p>
 
 <p>
-	Si la legislación de tu país o región te otorga derechos a los que no se puede renunciar o que no
+	Si la ley de tu lugar de residencia te otorga derechos irrenunciables o que no
 	pueden limitarse por contrato, esos derechos siguen siendo aplicables.
 </p>
 
 <p>
-	Cualquier exclusión de garantías, limitación de responsabilidad, disposición sobre la ley aplicable
-	o disposición sobre la resolución de controversias de estos Términos se aplica solo en la medida en
-	que lo permita la legislación aplicable.
+	Toda exclusión de garantías, limitación de responsabilidad, disposición sobre la ley aplicable y
+	disposición sobre controversias de estos Términos se aplica solo en la medida en que lo permita la
+	legislación aplicable.
 </p>
 
 <h2 id="31-changes-to-these-terms">31. Cambios en estos Términos</h2>
 
-<p>Podemos actualizar estos Términos para reflejar:</p>
+<p>
+	Podemos actualizar estos Términos para reflejar cambios en el producto, en la ley, en nuestra
+	actividad o en el Servicio, nuevas integraciones o requisitos de seguridad.
+</p>
 
-<ul>
-	<li>cambios en el producto;</li>
-	<li>nuevas integraciones;</li>
-	<li>cambios en la legislación;</li>
-	<li>requisitos de seguridad;</li>
-	<li>cambios en nuestra actividad o en el Servicio.</li>
-</ul>
+<p>Actualizaremos la fecha de <strong>Última actualización</strong> cuando cambien estos Términos.</p>
+
+<p>Cuando la ley exija un aviso o consentimiento adicional para un cambio sustancial, lo proporcionaremos.</p>
 
 <p>
-	Actualizaremos la fecha de <strong>Última actualización</strong> cuando cambien estos Términos.
+	Seguir usando eassy después de que un cambio entre en vigor equivale a aceptarlo solo en la medida
+	en que lo permita la legislación aplicable.
+</p>
+
+<h2 id="32-severability">32. Nulidad parcial</h2>
+
+<p>
+	Si alguna parte de estos Términos se considera nula o inaplicable, el resto sigue en vigor en la
+	medida en que lo permita la ley.
 </p>
 
 <p>
-	Cuando la legislación aplicable exija un aviso o consentimiento adicional para un cambio
-	sustancial, lo proporcionaremos.
-</p>
-
-<p>
-	Seguir usando el Servicio después de que un cambio entre en vigor constituye su aceptación solo en
-	la medida en que lo permita la legislación aplicable.
-</p>
-
-<h2 id="32-severability">32. Divisibilidad</h2>
-
-<p>
-	Si alguna disposición de estos Términos se considera nula o inaplicable, las disposiciones
-	restantes seguirán en vigor en la medida en que lo permita la ley.
-</p>
-
-<p>
-	Una disposición nula se interpretará o limitará solo en la medida necesaria para hacerla aplicable,
-	cuando la ley lo permita.
+	Una disposición nula se interpretará o limitará solo lo necesario para hacerla aplicable, cuando la
+	ley lo permita.
 </p>
 
 <h2 id="33-no-waiver">33. No renuncia</h2>
 
 <p>
-	Que no exijamos de inmediato el cumplimiento de una disposición de estos Términos no supone una
-	renuncia a nuestro derecho a exigirlo más adelante.
+	Si no exigimos de inmediato el cumplimiento de una disposición de estos Términos, podemos exigirlo
+	más adelante.
 </p>
 
 <h2 id="34-entire-agreement">34. Integridad del acuerdo</h2>
 
 <p>
 	Estos Términos, la Política de privacidad de eassy, la licencia del App Store de Apple aplicable y
-	cualquier condición adicional presentada expresamente para una función o transacción concreta
-	constituyen el acuerdo que regula tu uso de eassy.
+	cualquier condición adicional que presentemos expresamente para una función o transacción concreta
+	forman el acuerdo que regula tu uso de eassy.
 </p>
 
 <p>
-	Si una función concreta está sujeta a condiciones adicionales, esas condiciones adicionales
-	prevalecen para dicha función en la medida de cualquier conflicto.
+	Si una función concreta tiene condiciones adicionales, esas condiciones prevalecen para esa función
+	en todo aquello en lo que entren en conflicto con estos Términos.
 </p>
 
 <h2 id="35-contact">35. Contacto</h2>
 
-<p>Puedes enviar tus preguntas sobre estos Términos a:</p>
+<p>Envía tus preguntas sobre estos Términos a:</p>
 
 <p>Correo electrónico: <a href="mailto:info@eassy.app">info@eassy.app</a></p>

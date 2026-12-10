@@ -3,9 +3,9 @@
 	export const meta = {
 		title: "Datenschutzerklärung — eassy",
 		description:
-			"Wie eassy Trainings- und Gesundheitsdaten, Apple Health, Apple Watch, Mitteilungen und Teilen behandelt: Die Daten bleiben vorrangig auf deinem Gerät.",
+			"Wie eassy mit deinen Trainings, Daten aus Apple Health und Apple Watch, Mitteilungen und Teilen umgeht. Deine Trainingsdaten bleiben auf deinem iPhone.",
 		ogDescription:
-			"Wie eassy mit Trainings- und Gesundheitsdaten, Berechtigungen für Apple Health, KI auf dem Gerät, Daten der Apple Watch, Mitteilungen und selbst ausgelöstem Teilen umgeht."
+			"Was eassy aus Apple Health und von der Apple Watch liest, was auf deinem iPhone bleibt, was es verlässt und wie du die Nutzungsanalyse ausschaltest."
 	};
 </script>
 
@@ -27,9 +27,9 @@
 </p>
 
 <p>
-	Diese Datenschutzerklärung erläutert, wie <strong>eassy</strong> („eassy“, „wir“, „uns“ oder
-	„unser“) mit Informationen umgeht, wenn du die eassy-App für das iPhone, die Begleit-App für die
-	Apple Watch, Live-Aktivitäten, Funktionen der Dynamic Island und zugehörige Dienste nutzt.
+	Diese Erklärung beschreibt, wie <strong>eassy</strong> („eassy“, „wir“, „uns“ oder „unser“) mit
+	deinen Informationen umgeht, wenn du die eassy-App für das iPhone, ihre Begleit-App für die Apple
+	Watch, ihre Live-Aktivitäten und Funktionen der Dynamic Island sowie zugehörige Dienste nutzt.
 </p>
 
 <p>
@@ -39,33 +39,32 @@
 </p>
 
 <p>
-	eassy ist nach einem <strong>Datenschutzmodell „zuerst auf dem Gerät“</strong> aufgebaut. eassy
-	setzt derzeit kein Konto voraus, und der zentrale Trainingsverlauf, das Profil, Vorlagen, Trends
-	und Empfehlungsdaten werden lokal auf deinem iPhone gespeichert, statt mit einem eassy-Cloud-Konto
-	synchronisiert zu werden.
+	eassy ist so gebaut, dass deine Daten auf deinem Gerät bleiben. Ein Konto ist derzeit nicht
+	nötig. Trainingsverlauf, Profil, Vorlagen, Trends und Empfehlungen liegen auf deinem iPhone und
+	werden nicht mit einem eassy-Cloud-Konto synchronisiert.
 </p>
 
 <ul class="toc">
 	<li><a href="#1-privacy-at-a-glance">1. Datenschutz auf einen Blick</a></li>
-	<li><a href="#2-information-eassy-processes">2. Von eassy verarbeitete Informationen</a></li>
+	<li><a href="#2-information-eassy-processes">2. Welche Informationen eassy verarbeitet</a></li>
 	<li><a href="#3-apple-health">3. Apple Health</a></li>
 	<li><a href="#4-apple-watch">4. Apple Watch</a></li>
 	<li><a href="#5-notifications-live-activities-and-push-to-start">5. Mitteilungen, Live-Aktivitäten und Push-to-Start</a></li>
 	<li><a href="#6-on-device-ai">6. KI auf dem Gerät</a></li>
 	<li><a href="#7-analyze-with-chatgpt">7. Mit ChatGPT analysieren</a></li>
 	<li><a href="#8-sharing">8. Teilen</a></li>
-	<li><a href="#9-how-we-use-information">9. Wie wir Informationen verwenden</a></li>
+	<li><a href="#9-how-we-use-information">9. Wofür wir Informationen verwenden</a></li>
 	<li><a href="#10-on-device-storage">10. Speicherung auf dem Gerät</a></li>
-	<li><a href="#11-data-sharing-and-third-parties">11. Weitergabe von Daten und Dritte</a></li>
+	<li><a href="#11-data-sharing-and-third-parties">11. Weitergabe an Dritte</a></li>
 	<li><a href="#12-data-retention-and-deletion">12. Speicherdauer und Löschung</a></li>
-	<li><a href="#13-your-choices-and-controls">13. Deine Wahlmöglichkeiten und Einstellungen</a></li>
-	<li><a href="#14-your-privacy-rights">14. Deine Datenschutzrechte</a></li>
+	<li><a href="#13-your-choices-and-controls">13. Deine Einstellungen</a></li>
+	<li><a href="#14-your-privacy-rights">14. Deine Rechte</a></li>
 	<li><a href="#15-security">15. Sicherheit</a></li>
-	<li><a href="#16-health-and-fitness-information">16. Gesundheits- und Fitnessinformationen</a></li>
-	<li><a href="#17-childrens-privacy">17. Datenschutz bei Kindern</a></li>
+	<li><a href="#16-health-and-fitness-information">16. Gesundheits- und Fitnessdaten</a></li>
+	<li><a href="#17-childrens-privacy">17. Kinder</a></li>
 	<li><a href="#18-international-users">18. Internationale Nutzer</a></li>
 	<li><a href="#19-website-privacy">19. Datenschutz auf der Website</a></li>
-	<li><a href="#20-changes-to-this-policy">20. Änderungen dieser Datenschutzerklärung</a></li>
+	<li><a href="#20-changes-to-this-policy">20. Änderungen dieser Erklärung</a></li>
 	<li><a href="#21-contact">21. Kontakt</a></li>
 </ul>
 
@@ -73,97 +72,87 @@
 
 <ul>
 	<li>
-		<strong>Ein eassy-Konto ist nicht erforderlich.</strong> Dein Profil und deine zentralen
-		Trainingsdaten werden lokal auf deinem Gerät gespeichert.
+		<strong>Du brauchst kein eassy-Konto.</strong> Dein Profil und deine Trainingsdaten liegen auf
+		deinem Gerät.
 	</li>
 	<li>
-		<strong>Keine Synchronisierung über iCloud oder CloudKit durch eassy.</strong> eassy
-		synchronisiert deine Trainingsdatenbank derzeit weder mit iCloud noch mit CloudKit noch mit
-		einem eassy-Cloud-Konto.
+		<strong>Keine Synchronisierung über iCloud oder CloudKit.</strong> Wir synchronisieren deine
+		Trainingsdatenbank derzeit weder mit iCloud noch mit CloudKit noch mit einem eassy-Cloud-Konto.
 	</li>
 	<li>
-		<strong>Der Zugriff auf Apple Health ist freiwillig und erfordert deine Erlaubnis.</strong> Du
-		entscheidest, welche unterstützten Health-Daten eassy lesen oder schreiben darf.
+		<strong>Apple Health ist freiwillig.</strong> Du entscheidest, welche unterstützten
+		Health-Daten eassy lesen oder schreiben darf.
 	</li>
 	<li>
-		<strong>Gesundheits- und Fitnessdaten werden für Fitnessfunktionen verwendet, nicht für
+		<strong>Gesundheits- und Fitnessdaten nutzen wir für Fitnessfunktionen, nicht für
 		Werbung.</strong>
 	</li>
 	<li>
-		<strong>KI auf dem Gerät bleibt auf dem Gerät.</strong> Integrierte Funktionen von Apple
-		Intelligence verarbeiten Trainingsinformationen auf unterstützten Geräten lokal.
+		<strong>KI auf dem Gerät bleibt auf deinem Gerät.</strong> Auf unterstützten Geräten
+		verarbeitet Apple Intelligence deine Trainingsdaten direkt auf dem Gerät.
 	</li>
 	<li>
-		<strong>Die Weitergabe nach außen erfolgt auf deine Veranlassung.</strong> Das Teilen-Menü von
-		iOS und „Mit ChatGPT analysieren“ werden von dir ausgelöst.
+		<strong>Du entscheidest, wann geteilt wird.</strong> Das Teilen-Menü von iOS und „Mit ChatGPT
+		analysieren“ laufen nur, wenn du sie startest.
 	</li>
 	<li>
-		<strong>Die Nutzungsanalyse ist anonym und optional.</strong> Sie enthält nie Daten aus Apple
+		<strong>Die Nutzungsanalyse ist anonym und freiwillig.</strong> Sie enthält nie Daten aus Apple
 		Health, und du kannst sie in der App ausschalten.
 	</li>
-	<li>
-		<strong>Wir verkaufen weder personenbezogene Daten noch Gesundheitsdaten.</strong>
-	</li>
+	<li><strong>Wir verkaufen weder personenbezogene Daten noch Gesundheitsdaten.</strong></li>
 </ul>
 
-<h2 id="2-information-eassy-processes">2. Von eassy verarbeitete Informationen</h2>
+<h2 id="2-information-eassy-processes">2. Welche Informationen eassy verarbeitet</h2>
 
-<h3>Trainings- und Fitnessinformationen</h3>
+<h3>Trainings- und Fitnessdaten</h3>
 
-<p>
-	eassy kann Informationen verarbeiten, die du bei der Nutzung der App eingibst oder erzeugst,
-	darunter:
-</p>
+<p>eassy verarbeitet, was du in der App eingibst oder aufzeichnest, zum Beispiel:</p>
 
 <ul>
-	<li>Namen, Datum und Dauer von Trainings, Übungen, Sätze, Wiederholungen und Gewichte;</li>
-	<li>Distanz- und Dauerangaben;</li>
-	<li>Pausenzeiten und Satzdauer;</li>
-	<li>empfundene Anstrengung / Session-RPE;</li>
+	<li>Name, Datum, Dauer, Übungen, Sätze, Wiederholungen und Gewichte jedes Trainings;</li>
+	<li>Distanz, Pausen und Satzdauer;</li>
+	<li>empfundene Anstrengung (Session-RPE);</li>
 	<li>Trainingsvolumen und persönliche Rekorde;</li>
-	<li>Trainingsvorlagen und Supersätze;</li>
-	<li>Trainingsverlauf und Trends;</li>
-	<li>Trainingsziel und Trainingsniveau;</li>
-	<li>Einstellungen zu Einheiten, Wochenbeginn und Training;</li>
+	<li>Vorlagen und Supersätze;</li>
+	<li>deinen Trainingsverlauf und deine Trends;</li>
+	<li>dein Trainingsziel und dein Trainingsniveau;</li>
+	<li>deine Einstellungen, etwa Einheiten, Wochenbeginn und Trainingsoptionen;</li>
 	<li>
-		abgeleitete Kennzahlen wie Trainingsbereitschaft, Erholungsinformationen, die
-		Trainingsbalance, Zusammenfassungen der Herzfrequenzzonen,
-		Empfehlungen von Smart Progression und Empfehlungen für smarte Vorlagen.
+		Werte, die eassy daraus berechnet: Trainingsbereitschaft, Erholung, Trainingsbalance,
+		Zusammenfassungen der Herzfrequenzzonen sowie Empfehlungen von Smart Progression und smarten
+		Vorlagen.
 	</li>
 </ul>
 
-<p>Diese Informationen werden in erster Linie lokal auf deinem iPhone gespeichert.</p>
+<p>Diese Informationen liegen in erster Linie auf deinem iPhone.</p>
 
-<h3>Informationen im Trainingsprofil</h3>
+<h3>Trainingsprofil</h3>
 
-<p>
-	Wenn du sie direkt eingibst oder eassy erlaubst, sie aus Apple Health zu lesen, kann eassy
-	Folgendes verarbeiten:
-</p>
+<p>Wenn du sie eingibst oder eassy erlaubst, sie aus Apple Health zu lesen, nutzt eassy folgende Angaben:</p>
 
 <ul>
-	<li>biologisches Geschlecht / Geschlecht bei der Geburt;</li>
+	<li>biologisches Geschlecht (Geschlecht bei der Geburt);</li>
 	<li>Geburtsdatum;</li>
 	<li>Körpergröße;</li>
 	<li>Körpergewicht.</li>
 </ul>
 
 <p>
-	Diese Informationen dienen dazu, Fitnessberechnungen wie Herzfrequenzzonen,
-	Trainingsbereitschaft, Trainingskennzahlen und Empfehlungen zu personalisieren.
+	Damit personalisieren wir Fitnessberechnungen, etwa deine Herzfrequenzzonen, die
+	Trainingsbereitschaft, weitere Trainingswerte und Empfehlungen.
 </p>
 
 <h3>Nutzungsanalyse</h3>
 
 <p>
-	Sofern du sie nicht ausschaltest, sendet eassy anonyme Nutzungsdaten an PostHog, damit wir sehen,
-	welche Funktionen genutzt werden und ob die App Menschen hilft, beim Training zu bleiben. Jedes
-	Ereignis ist mit einer zufälligen Kennung verknüpft, die beim ersten Öffnen der App erzeugt und auf
-	deinem Gerät gespeichert wird. Sie ist nicht mit deinem Namen, deiner E-Mail-Adresse, deinem Apple
-	Account oder deinen Daten aus Apple Health verknüpft.
+	Wenn du sie nicht ausschaltest, sendet eassy anonyme Nutzungsdaten an PostHog. So sehen wir,
+	welche Funktionen genutzt werden und ob die App Menschen hilft, beim Training dranzubleiben. Jedes
+	Ereignis trägt eine zufällige Kennung, die die App beim ersten Start erzeugt und auf deinem Gerät
+	speichert. Sie ist nicht mit deinem Namen, deiner E-Mail-Adresse, deinem Apple Account oder deinen
+	Daten aus Apple Health verknüpft.
 </p>
 
-<p>Die Nutzungsanalyse kann Folgendes umfassen:</p>
+<p>Die Nutzungsanalyse kann Folgendes enthalten:</p>
 
 <ul>
 	<li>
@@ -171,16 +160,16 @@
 		mit zusammenfassenden Werten wie Trainingsdauer, Anzahl der Übungen und absolvierten Sätzen;
 	</li>
 	<li>
-		ob ein Vorschlag von Smart Progression angenommen wurde, mit dem vorgeschlagenen und dem
-		gewählten Gewicht;
+		ob du einen Vorschlag von Smart Progression angenommen hast, mit vorgeschlagenem und gewähltem
+		Gewicht;
 	</li>
 	<li>
-		das beim Einrichten gewählte Trainingsziel, Trainingsniveau und die gewählten Trainingsstile
-		sowie ob Apple Health verbunden ist;
+		das Trainingsziel, das Trainingsniveau und die Trainingsstile, die du beim Einrichten gewählt
+		hast, und ob Apple Health verbunden ist;
 	</li>
 	<li>
 		Trainingsbereitschaft und Trainingsbalance als Kategorien (zum Beispiel „gut“ oder „optimal“),
-		nie die zugrunde liegenden Messwerte;
+		nie die Messwerte dahinter;
 	</li>
 	<li>wann die App geöffnet oder in den Hintergrund verschoben wird;</li>
 	<li>
@@ -206,115 +195,105 @@
 <p>Die Verbindung mit Apple Health ist freiwillig.</p>
 
 <p>
-	Wenn du die Erlaubnis erteilst, kann eassy unterstützte Gesundheits- und Fitnessinformationen
-	lesen, die für die von dir genutzten Funktionen erforderlich sind, darunter:
+	Wenn du es erlaubst, liest eassy die Health-Daten, die die von dir genutzten Funktionen brauchen.
+	Dazu können gehören:
 </p>
 
 <ul>
 	<li>abgeschlossene Trainings;</li>
-	<li>Herzfrequenzmesswerte;</li>
-	<li>Tempodaten von Trainings;</li>
-	<li>Schlafdauer und schlafbezogene Informationen;</li>
-	<li>Herzfrequenzvariabilität (HRV / SDNN);</li>
-	<li>Ruhepuls;</li>
-	<li>biologisches Geschlecht;</li>
-	<li>Geburtsdatum;</li>
-	<li>Körpergröße;</li>
-	<li>Körpergewicht.</li>
+	<li>Herzfrequenzmesswerte und Trainingstempo;</li>
+	<li>Schlafdauer und weitere Schlafdaten;</li>
+	<li>Herzfrequenzvariabilität (HRV / SDNN) und Ruhepuls;</li>
+	<li>biologisches Geschlecht, Geburtsdatum, Körpergröße und Körpergewicht.</li>
 </ul>
 
 <p>
-	Mit deiner Erlaubnis kann eassy außerdem unterstützte Informationen in Apple Health schreiben,
-	darunter abgeschlossene Trainings und unterstützte Werte zur empfundenen Anstrengung.
+	Wenn du es erlaubst, kann eassy außerdem unterstützte Daten in Apple Health schreiben, etwa
+	abgeschlossene Trainings und Werte zur empfundenen Anstrengung.
 </p>
 
 <p>
-	Informationen aus Apple Health werden genutzt, um Funktionen wie den Trainingsverlauf,
-	Diagramme in den Trainingsdetails, Herzfrequenzzonen, die Trainingsbereitschaft, die
-	Trainingsbalance, Erholungsberechnungen, Trends und Fitnessempfehlungen bereitzustellen.
+	Wir nutzen Daten aus Apple Health für deinen Trainingsverlauf, Trainingsdiagramme,
+	Herzfrequenzzonen, Trainingsbereitschaft, Trainingsbalance, Erholung, Trends und Empfehlungen. Die
+	Trainingsbereitschaft zum Beispiel verbindet Schlaf, HRV und Ruhepuls mit deiner jüngsten
+	Trainingsbelastung.
 </p>
 
 <p>
 	<strong
-		>eassy verwendet Informationen aus Apple Health / HealthKit nicht für Werbung, gezieltes
-		Marketing oder Data-Mining durch Dritte.</strong
+		>eassy verwendet Daten aus Apple Health / HealthKit nicht für Werbung, gezieltes Marketing oder
+		Data-Mining durch Dritte.</strong
 	>
 </p>
 
 <p>eassy speichert keine personenbezogenen Gesundheitsdaten in iCloud oder CloudKit.</p>
 
 <p>
-	Die Berechtigungen für Apple Health werden von iOS gesteuert. Du kannst unterstützte
-	Berechtigungen in der Health-App und den jeweiligen Datenschutzeinstellungen von iOS erteilen oder
-	widerrufen.
+	Die Berechtigungen für Apple Health steuert iOS. Du kannst sie in der Health-App und in den
+	Datenschutzeinstellungen von iOS erteilen oder widerrufen.
 </p>
 
 <h2 id="4-apple-watch">4. Apple Watch</h2>
 
 <p>
-	Wenn du die Begleit-App von eassy für die Apple Watch nutzt, kann eassy Trainingsinformationen
-	verarbeiten, die während deiner Einheit entstehen, darunter:
+	Wenn du mit der Begleit-App von eassy für die Apple Watch trainierst, verarbeitet eassy Daten aus
+	der Einheit, zum Beispiel:
 </p>
 
 <ul>
-	<li>Trainingsstatus und Fortschritt bei den Übungen;</li>
-	<li>Start und Abschluss von Sätzen;</li>
-	<li>Satz- und Pausendauer;</li>
-	<li>Herzfrequenz- und Energieinformationen, die über die Trainingssitzung der Apple Watch verfügbar sind;</li>
+	<li>wo du im Training stehst und bei welcher Übung du bist;</li>
+	<li>wann jeder Satz beginnt und endet und wie lange Sätze und Pausen dauern;</li>
+	<li>Herzfrequenz- und Energiedaten aus der Trainingssitzung der Apple Watch;</li>
 	<li>Gewicht, Wiederholungen, Pause und andere Satzwerte;</li>
-	<li>Änderungen während eines laufenden Trainings.</li>
+	<li>Änderungen, die du während eines laufenden Trainings vornimmst.</li>
 </ul>
 
-<p>
-	Trainingsinformationen werden zwischen deinem iPhone und deiner Apple Watch ausgetauscht, damit
-	die laufende Einheit synchron bleibt.
-</p>
+<p>iPhone und Apple Watch tauschen diese Daten aus, damit das laufende Training synchron bleibt.</p>
 
 <p>
-	Ist eine automatische, bewegungsbasierte Satzerkennung in deiner eassy-Version verfügbar und
-	aktiviert, können Bewegungssignale auf der Apple Watch verarbeitet werden, um zu erkennen, wann ein
-	Satz offenbar beginnt oder endet. Diese Signale und die daraus entstehenden Ereignisse werden für
-	Trainingsfunktionen verwendet, nicht für Werbung.
+	Manche Versionen von eassy können Sätze an deinen Bewegungen erkennen. Kann deine Version das und
+	schaltest du es ein, verarbeitet die Apple Watch Bewegungssignale, um zu erkennen, wann ein Satz
+	offenbar beginnt oder endet. Diese Signale und die daraus entstehenden Ereignisse nutzen wir für
+	Trainingsfunktionen, nicht für Werbung.
 </p>
 
 <h2 id="5-notifications-live-activities-and-push-to-start">5. Mitteilungen, Live-Aktivitäten und Push-to-Start</h2>
 
-<p>Wenn du Mitteilungen erlaubst, kann eassy Mitteilungen verwenden für:</p>
+<p>Wenn du Mitteilungen erlaubst, nutzt eassy sie für:</p>
 
 <ul>
-	<li>Hinweise des Pausen-Timers;</li>
-	<li>trainingsbezogene Hinweise;</li>
-	<li>Funktionen von Live-Aktivitäten und der Dynamic Island;</li>
-	<li>Push-to-Start-Funktionen.</li>
+	<li>Hinweise des Pausen-Timers und andere Trainingshinweise;</li>
+	<li>Live-Aktivitäten und die Dynamic Island;</li>
+	<li>Push-to-Start.</li>
 </ul>
 
 <p>
 	Für Push-to-Start muss gegebenenfalls ein technisches Push- oder Live-Activity-Token bei dem
-	Mitteilungssystem oder Dienst registriert werden, der die Anfrage an dein Gerät zustellt.
+	Mitteilungsdienst registriert werden, der die Anfrage an dein Gerät zustellt.
 </p>
 
 <p>
-	Solche Kennungen dienen ausschließlich dazu, die angeforderte Mitteilung oder Live-Aktivität
-	zuzustellen, und nicht der Werbung oder Verhaltensverfolgung.
+	Diese Tokens dienen nur dazu, die Mitteilung oder Live-Aktivität zuzustellen, die du angefordert hast.
+	Für Werbung oder Verhaltensverfolgung nutzen wir sie nicht.
 </p>
 
 <h2 id="6-on-device-ai">6. KI auf dem Gerät</h2>
 
 <p>
-	Auf unterstützten iOS-Versionen kann eassy Apples Foundation Models auf dem Gerät bzw. Apple
-	Intelligence nutzen, um anhand deines Trainings Coaching-Informationen zu erstellen.
+	Auf unterstützten iOS-Versionen kann eassy Apples Foundation Models auf dem Gerät (Apple
+	Intelligence) nutzen, um Coaching-Texte zu deinem Training zu schreiben.
 </p>
 
 <p>Für diese integrierten KI-Funktionen gilt:</p>
 
 <ul>
-	<li>die Erstellung erfolgt auf deinem Gerät;</li>
+	<li>der Text entsteht auf deinem Gerät;</li>
 	<li>
-		Trainings- und Gesundheitsdaten werden für diese Erstellung nicht an OpenAI oder einen anderen
-		externen LLM-Anbieter gesendet;
+		deine Trainings- und Gesundheitsdaten werden dafür nicht an OpenAI oder einen anderen externen
+		LLM-Anbieter gesendet;
 	</li>
-	<li>ein externer KI-API-Schlüssel oder ein Konto ist nicht erforderlich;</li>
-	<li>ist KI auf dem Gerät nicht verfügbar, nutzt eassy fest vorgegebene Ersatzinhalte.</li>
+	<li>du brauchst keinen externen KI-API-Schlüssel und kein Konto;</li>
+	<li>ist KI auf dem Gerät nicht verfügbar, zeigt eassy stattdessen regelbasierte Ersatztexte.</li>
 </ul>
 
 <h2 id="7-analyze-with-chatgpt">7. Mit ChatGPT analysieren</h2>
@@ -324,119 +303,106 @@
 	<strong>Mit ChatGPT analysieren</strong>.
 </p>
 
-<p>
-	Wenn du diese Funktion auswählst, erstellt eassy eine Zusammenfassung des Trainings, die etwa
-	folgende Informationen enthalten kann:
-</p>
+<p>Tippst du darauf, erstellt eassy eine Zusammenfassung des Trainings. Sie kann enthalten:</p>
 
 <ul>
-	<li>Titel und Datum des Trainings;</li>
-	<li>Dauer des Trainings;</li>
-	<li>empfundene Anstrengung / RPE;</li>
-	<li>Trainingsziel;</li>
-	<li>Übungen;</li>
-	<li>Zielsätze;</li>
-	<li>absolvierte Gewichte und Wiederholungen;</li>
-	<li>Leistung in vergleichbaren früheren Trainings.</li>
+	<li>Titel, Datum und Dauer des Trainings;</li>
+	<li>empfundene Anstrengung (RPE);</li>
+	<li>dein Trainingsziel;</li>
+	<li>die Übungen und Zielsätze;</li>
+	<li>die absolvierten Gewichte und Wiederholungen;</li>
+	<li>wie du in einem vergleichbaren früheren Training abgeschnitten hast.</li>
 </ul>
 
 <p>
-	eassy öffnet dann <code>chatgpt.com</code> in deinem Browser, mit den vorbereiteten
-	Trainingsinformationen für eine neue ChatGPT-Unterhaltung.
+	eassy öffnet dann <code>chatgpt.com</code> in deinem Browser, mit der Zusammenfassung bereit für
+	eine neue ChatGPT-Unterhaltung.
 </p>
 
 <p>
-	Diese Aktion wird <strong>von dir ausgelöst</strong>. eassy nutzt nicht die OpenAI-API und sendet
-	deine Trainingsinformationen nicht automatisch im Hintergrund an OpenAI.
+	<strong>Du startest diese Aktion.</strong> eassy nutzt nicht die OpenAI-API und sendet deine
+	Trainingsdaten nicht automatisch im Hintergrund an OpenAI.
 </p>
 
 <p>
-	Sobald Informationen in ChatGPT geöffnet oder dort abgeschickt werden, werden sie nach den
-	eigenen Bedingungen und Datenschutzpraktiken von OpenAI verarbeitet.
+	Sobald die Zusammenfassung in ChatGPT geöffnet oder dort abgeschickt wird, verarbeitet OpenAI sie
+	nach den eigenen Bedingungen und Datenschutzpraktiken.
 </p>
 
 <p>
-	Bei ungewöhnlich umfangreichen Trainings kann eassy den vorbereiteten Trainingstext stattdessen
-	in die Zwischenablage deines Geräts kopieren. Informationen in deiner Zwischenablage können in
-	Apps oder Dienste deiner Wahl eingefügt werden.
+	Ist ein Training sehr umfangreich, kopiert eassy die Zusammenfassung stattdessen möglicherweise in
+	deine Zwischenablage. Von dort kannst du sie in jede App und jeden Dienst deiner Wahl einfügen.
 </p>
 
 <h2 id="8-sharing">8. Teilen</h2>
 
-<p>
-	Mit eassy kannst du Trainingszusammenfassungen und Trainingsvorlagen über das Standard-Teilen-Menü
-	von iOS teilen.
-</p>
+<p>Du kannst Trainingszusammenfassungen und Vorlagen über das Standard-Teilen-Menü von iOS teilen.</p>
 
-<p>Informationen werden nur geteilt, wenn du die Aktion auslöst und ein Ziel auswählst.</p>
+<p>Geteilt wird erst, wenn du die Aktion startest und ein Ziel auswählst.</p>
 
 <p>
-	Die App, die Person oder der Dienst, die bzw. den du auswählst, kann die geteilten Informationen
-	nach den eigenen Datenschutzpraktiken verarbeiten. eassy hat keine Kontrolle über Informationen,
-	nachdem du sie bewusst einem anderen Dienst bereitgestellt hast.
+	Die App, die Person oder der Dienst, die bzw. den du auswählst, kann das Geteilte nach den eigenen
+	Datenschutzpraktiken verarbeiten. Hast du Informationen bewusst an einen anderen Dienst gegeben,
+	hat eassy keine Kontrolle mehr darüber.
 </p>
 
-<h2 id="9-how-we-use-information">9. Wie wir Informationen verwenden</h2>
+<h2 id="9-how-we-use-information">9. Wofür wir Informationen verwenden</h2>
 
-<p>Von eassy verarbeitete Informationen können verwendet werden, um:</p>
+<p>Wir nutzen die Informationen, die eassy verarbeitet, um:</p>
 
 <ul>
-	<li>Trainings aufzuzeichnen und anzuzeigen;</li>
-	<li>Trainingsverlauf und Vorlagen zu führen;</li>
+	<li>deine Trainings aufzuzeichnen und anzuzeigen;</li>
+	<li>deinen Trainingsverlauf und deine Vorlagen zu führen;</li>
 	<li>Trainingsstatistiken und persönliche Rekorde zu berechnen;</li>
-	<li>die Trainingsbereitschaft und Erholungsinformationen zu berechnen;</li>
-	<li>die Trainingsbalance und verwandte Kennzahlen zu berechnen;</li>
-	<li>Trainingstrends zu erstellen;</li>
-	<li>Herzfrequenzzonen zu personalisieren;</li>
-	<li>Smart Progression bereitzustellen;</li>
-	<li>Empfehlungen für smarte Vorlagen bereitzustellen;</li>
-	<li>Trainings zwischen iPhone und Apple Watch zu synchronisieren;</li>
-	<li>ein unterbrochenes laufendes Training wiederherzustellen;</li>
-	<li>Informationen in Live-Aktivitäten und der Dynamic Island anzuzeigen;</li>
-	<li>freigegebene Informationen aus Apple Health zu importieren;</li>
-	<li>freigegebene Trainingsdaten in Apple Health zu schreiben;</li>
-	<li>von dir aktivierte Mitteilungen bereitzustellen;</li>
-	<li>von dir ausgelöste Teilen-Aktionen auszuführen;</li>
-	<li>Funktionsfähigkeit, Sicherheit, Integrität und Zuverlässigkeit der App zu erhalten.</li>
+	<li>Trainingsbereitschaft, Erholung, Trainingsbalance und verwandte Werte zu berechnen;</li>
+	<li>Trainingstrends anzuzeigen;</li>
+	<li>deine Herzfrequenzzonen zu personalisieren;</li>
+	<li>Empfehlungen von Smart Progression und smarten Vorlagen bereitzustellen;</li>
+	<li>Trainings zwischen iPhone und Apple Watch synchron zu halten;</li>
+	<li>ein unterbrochenes Training wiederherzustellen;</li>
+	<li>Live-Aktivitäten und Informationen in der Dynamic Island anzuzeigen;</li>
+	<li>
+		die Daten aus Apple Health zu importieren, die du freigibst, und Trainingsdaten in Apple Health
+		zu schreiben, wenn du es erlaubst;
+	</li>
+	<li>die Mitteilungen zu senden, die du einschaltest;</li>
+	<li>das Teilen auszuführen, das du startest;</li>
+	<li>die App funktionsfähig, sicher, intakt und zuverlässig zu halten.</li>
 </ul>
 
-<p>
-	Wir verwenden HealthKit-Informationen nicht für Werbung oder Marketingprofile Dritter.
-</p>
+<p>Wir nutzen HealthKit-Daten nicht für Werbung oder Marketingprofile Dritter.</p>
 
 <h2 id="10-on-device-storage">10. Speicherung auf dem Gerät</h2>
 
-<p>
-	Das eassy-Kernprodukt speichert deine Trainingsdatenbank und dein Trainingsprofil lokal auf deinem
-	Gerät.
-</p>
+<p>eassy speichert deine Trainingsdatenbank und dein Trainingsprofil auf deinem Gerät.</p>
 
-<p>eassy:</p>
+<p>Derzeit gilt für eassy:</p>
 
 <ul>
-	<li>setzt derzeit kein Nutzerkonto voraus;</li>
-	<li>betreibt derzeit keine Cloud-Synchronisierung für deine Trainingsdatenbank;</li>
-	<li>synchronisiert diese Datenbank derzeit nicht mit einem eassy-Cloud-Konto;</li>
-	<li>synchronisiert diese Datenbank derzeit nicht über iCloud oder CloudKit.</li>
+	<li>es braucht kein Konto;</li>
+	<li>
+		es synchronisiert deine Trainingsdatenbank mit keiner Cloud, weder mit einem eassy-Cloud-Konto
+		noch mit iCloud oder CloudKit.
+	</li>
 </ul>
 
 <p>
-	Da Informationen, die nur auf deinem Gerät verbleiben, nicht an Server von eassy übertragen
-	werden, können wir in der Regel nicht aus der Ferne auf sie zugreifen und sie nicht für dich
-	exportieren, wiederherstellen oder löschen.
+	Daten, die nur auf deinem Gerät liegen, erreichen nie die Server von eassy. Deshalb können wir in
+	der Regel nicht aus der Ferne auf sie zugreifen und sie nicht für dich exportieren,
+	wiederherstellen oder löschen.
 </p>
 
 <p>
-	Begrenzte technische Informationen können das Gerät verlassen, soweit dies für eine von dir
-	aktivierte Plattformfunktion erforderlich ist, etwa für die Zustellung von Push-Mitteilungen oder
-	für ein von dir ausgelöstes Teilen nach außen.
+	Eine kleine Menge technischer Daten kann dein Gerät verlassen, wenn eine von dir eingeschaltete
+	Plattformfunktion sie braucht, etwa für die Zustellung von Push-Mitteilungen, oder wenn du ein
+	Teilen nach außen startest.
 </p>
 
-<h2 id="11-data-sharing-and-third-parties">11. Weitergabe von Daten und Dritte</h2>
+<h2 id="11-data-sharing-and-third-parties">11. Weitergabe an Dritte</h2>
 
 <p>Wir verkaufen weder deine personenbezogenen Daten noch deine Gesundheitsdaten.</p>
 
-<p>Informationen können in folgenden Fällen von anderen Stellen verarbeitet werden:</p>
+<p>In diesen Fällen können andere Stellen Informationen verarbeiten:</p>
 
 <h3>Apple</h3>
 
@@ -448,31 +414,27 @@
 <h3>OpenAI / ChatGPT</h3>
 
 <p>
-	Wenn – und nur wenn – du <strong>Mit ChatGPT analysieren</strong> wählst, können ausgewählte
-	Trainingsinformationen über deinen Browser in ChatGPT geöffnet werden.
+	Wenn du <strong>Mit ChatGPT analysieren</strong> wählst, und nur dann, werden die von eassy
+	vorbereiteten Trainingsinformationen in ChatGPT in deinem Browser geöffnet.
 </p>
 
 <h3>Apps, die du beim Teilen auswählst</h3>
 
-<p>
-	Informationen, die du über das Teilen-Menü von iOS teilst, werden dem von dir ausgewählten Ziel
-	bereitgestellt.
-</p>
+<p>Was du über das Teilen-Menü von iOS teilst, geht an das Ziel, das du auswählst.</p>
 
 <h3>Dienstleister für Push-to-Start</h3>
 
 <p>
-	Wird ein von eassy betriebener Server oder ein anderer Anbieter genutzt, um Push-to-Start-Tokens
-	zu registrieren, kann dieser Dienst die technischen Mindestinformationen verarbeiten, die für die
-	Bereitstellung der Funktion erforderlich sind.
+	Registriert ein von eassy betriebener Server oder ein anderer Anbieter Push-to-Start-Tokens, kann
+	er die technischen Mindestinformationen verarbeiten, die für die Funktion nötig sind.
 </p>
 
 <h3>PostHog (Nutzungsanalyse)</h3>
 
 <p>
-	Ist die Nutzungsanalyse aktiviert, werden die in Abschnitt 2 unter „Nutzungsanalyse“
-	beschriebenen Informationen an PostHog gesendet, das sie in unserem Auftrag auf Servern in den
-	USA verarbeitet. Siehe die
+	Ist die Nutzungsanalyse eingeschaltet, werden die in Abschnitt 2 unter „Nutzungsanalyse“
+	aufgeführten Informationen an PostHog gesendet. PostHog verarbeitet sie in unserem Auftrag auf
+	Servern in den USA. Siehe die
 	<a href="https://posthog.com/privacy" rel="noopener noreferrer" target="_blank"
 		>Datenschutzerklärung von PostHog</a
 	>.
@@ -481,43 +443,35 @@
 <h3>Gesetzliche Vorgaben</h3>
 
 <p>
-	Informationen, die wir tatsächlich außerhalb deines Geräts kontrollieren, können wir offenlegen,
-	soweit dies vernünftigerweise erforderlich ist, um geltendes Recht einzuhalten, auf rechtmäßige
-	behördliche oder gerichtliche Anordnungen zu reagieren, Rechte zu schützen oder Nutzer und die
-	Öffentlichkeit zu schützen.
+	Informationen, die wir außerhalb deines Geräts tatsächlich kontrollieren, können wir offenlegen,
+	soweit dies vernünftigerweise nötig ist, um geltendes Recht einzuhalten, auf rechtmäßige behördliche oder gerichtliche Anordnungen zu reagieren
+	oder Rechte, Nutzer und die Öffentlichkeit zu schützen.
 </p>
 
-<p>
-	Dadurch erhalten wir keinen Zugriff auf Informationen, die nur im lokalen eassy-Speicher deines
-	Geräts vorhanden sind.
-</p>
+<p>Auf Informationen, die nur im eassy-Speicher auf deinem Gerät liegen, erhalten wir dadurch keinen Zugriff.</p>
 
 <h2 id="12-data-retention-and-deletion">12. Speicherdauer und Löschung</h2>
 
 <h3>Lokale Daten</h3>
 
 <p>
-	Trainingsverlauf, Vorlagen, Profilinformationen, Einstellungen und abgeleitete Kennzahlen bleiben
-	lokal gespeichert, bis sie über die verfügbaren Funktionen der App oder des Geräts geändert oder
-	entfernt werden.
+	Trainingsverlauf, Vorlagen, Profil, Einstellungen und berechnete Werte bleiben auf deinem Gerät,
+	bis sie in der App oder über die Einstellungen deines Geräts geändert oder entfernt werden.
 </p>
 
 <p>
-	Ein Wiederherstellungsstand eines laufenden Trainings wird nur für den kurzen Zeitraum
-	gespeichert, der zur Wiederherstellung eines unterbrochenen Trainings nötig ist. Die aktuelle
-	Version verwirft Wiederherstellungsstände, die älter als etwa 12 Stunden sind.
+	Wird ein Training unterbrochen, bewahrt eassy einen Wiederherstellungsstand nur so lange auf, wie es ihn braucht, um dieses Training wiederherzustellen. Die aktuelle Version verwirft Stände, die
+	älter als etwa 12 Stunden sind.
 </p>
 
 <h3>Apple Health</h3>
 
-<p>
-	In Apple Health gespeicherte Informationen werden weiterhin über Apple Health verwaltet.
-</p>
+<p>Daten in Apple Health bleiben unter der Kontrolle von Apple Health.</p>
 
 <p>
-	Widerrufst du die Health-Berechtigung von eassy, endet der künftige Zugriff auf den betroffenen
-	HealthKit-Datentyp. Bereits in Apple Health gespeicherte Informationen oder lokale eassy-Einträge,
-	die zuvor aus Apple Health importiert wurden, werden dadurch nicht zwingend entfernt.
+	Widerrufst du die Health-Berechtigung von eassy, endet der künftige Zugriff auf diesen
+	HealthKit-Datentyp. Daten, die schon in Apple Health liegen, oder Einträge, die eassy bereits
+	daraus importiert hat, werden dadurch nicht zwingend entfernt.
 </p>
 
 <h3>Nutzungsanalyse</h3>
@@ -533,64 +487,62 @@
 <h3>Mit Dritten geteilte Informationen</h3>
 
 <p>
-	Für Informationen, die du bewusst an ChatGPT oder einen anderen Dienst sendest, gelten die
-	Regeln dieses Dienstes zu Speicherdauer und Löschung.
+	Was du bewusst an ChatGPT oder einen anderen Dienst sendest, wird nach den Regeln dieses Dienstes
+	gespeichert und gelöscht.
 </p>
 
-<h2 id="13-your-choices-and-controls">13. Deine Wahlmöglichkeiten und Einstellungen</h2>
+<h2 id="13-your-choices-and-controls">13. Deine Einstellungen</h2>
 
-<p>Den Zugriff auf deine Informationen steuerst du über eassy, iOS und Apple Health.</p>
-
-<p>Du kannst:</p>
+<p>Den Zugriff auf deine Informationen steuerst du über eassy, iOS und Apple Health. Du kannst:</p>
 
 <ul>
-	<li>Lese- und Schreibberechtigungen für Apple Health verwalten;</li>
+	<li>festlegen, was eassy aus Apple Health lesen und in Apple Health schreiben darf;</li>
 	<li>Berechtigungen für Mitteilungen ändern;</li>
 	<li>die Kopplung der Apple Watch und den App-Zugriff verwalten;</li>
-	<li>entscheiden, ob du das Teilen nach außen nutzt;</li>
+	<li>entscheiden, ob du nach außen teilst;</li>
 	<li>entscheiden, ob du „Mit ChatGPT analysieren“ nutzt;</li>
 	<li>
 		die Nutzungsanalyse unter <strong>Du</strong> → <strong>Datenschutz</strong> →
 		<strong>Nutzungsanalyse</strong> ausschalten;
 	</li>
-	<li>Informationen über die verfügbaren Funktionen der App bearbeiten oder entfernen;</li>
-	<li>die betreffenden lokalen App-Daten über die Einstellungen deines Geräts entfernen.</li>
+	<li>Informationen in der App bearbeiten oder entfernen;</li>
+	<li>lokale App-Daten über die Einstellungen deines Geräts entfernen.</li>
 </ul>
 
 <p>
-	Lehnst du eine optionale Berechtigung ab, funktioniert die entsprechende Funktion möglicherweise
-	nicht; eassy erhält dadurch aber keinen Zugriff auf die geschützten Informationen.
+	Lehnst du eine optionale Berechtigung ab, funktioniert die Funktion, die sie braucht,
+	möglicherweise nicht. Durch die Ablehnung erhält eassy keinen Zugriff auf die geschützten
+	Informationen.
 </p>
 
-<h2 id="14-your-privacy-rights">14. Deine Datenschutzrechte</h2>
+<h2 id="14-your-privacy-rights">14. Deine Rechte</h2>
 
 <p>
 	Je nachdem, wo du wohnst und welche Datenschutzgesetze gelten, hast du möglicherweise Rechte in
-	Bezug auf personenbezogene Daten, über die wir verfügen. Dazu können folgende Rechte gehören:
+	Bezug auf personenbezogene Daten, über die wir verfügen. Dazu kann das Recht gehören:
 </p>
 
 <ul>
-	<li>Informationen über die Verarbeitung zu erhalten;</li>
-	<li>Auskunft zu verlangen;</li>
-	<li>Berichtigung zu verlangen;</li>
-	<li>Löschung zu verlangen;</li>
+	<li>Informationen über ihre Verarbeitung zu erhalten;</li>
+	<li>Auskunft über sie zu verlangen;</li>
+	<li>ihre Berichtigung zu verlangen;</li>
+	<li>ihre Löschung zu verlangen;</li>
 	<li>die Einschränkung bestimmter Verarbeitungen zu verlangen;</li>
-	<li>gegebenenfalls Datenübertragbarkeit zu verlangen;</li>
+	<li>gegebenenfalls eine übertragbare Kopie zu verlangen (Datenübertragbarkeit);</li>
 	<li>bestimmten Verarbeitungen zu widersprechen;</li>
 	<li>eine Einwilligung zu widerrufen, wenn die Verarbeitung auf einer Einwilligung beruht.</li>
 </ul>
 
 <p>
-	Für Informationen, die ausschließlich auf deinem Gerät gespeichert und nie an uns übermittelt
-	werden, haben wir möglicherweise keine serverseitige Kopie, auf die wir für dich zugreifen oder die
-	wir für dich löschen könnten. Diese Informationen kannst du stattdessen über eassy, iOS oder Apple
-	Health verwalten.
+	Liegen Informationen nur auf deinem Gerät und wurden nie an uns gesendet, haben wir
+	möglicherweise keine Kopie, auf die wir für dich zugreifen oder die wir für dich löschen könnten.
+	Du kannst sie selbst über eassy, iOS oder Apple Health verwalten.
 </p>
 
 <p>
-	Falls kalifornisches Datenschutzrecht auf uns anwendbar ist, hast du möglicherweise zusätzlich
-	Rechte in Bezug auf Auskunft, Berichtigung, Löschung sowie bestimmte Formen des Verkaufs oder der
-	Weitergabe personenbezogener Daten.
+	Gilt für uns kalifornisches Datenschutzrecht, hast du möglicherweise zusätzlich das Recht auf
+	Auskunft, Berichtigung und Löschung personenbezogener Daten sowie Rechte in Bezug auf bestimmte
+	Formen ihres Verkaufs oder ihrer Weitergabe.
 </p>
 
 <p>
@@ -600,45 +552,40 @@
 	>
 </p>
 
-<p>Anfragen zum Datenschutz zu Informationen, über die wir tatsächlich verfügen, kannst du richten an:</p>
+<p>Hast du ein Anliegen zu Daten, über die wir tatsächlich verfügen, schreib an:</p>
 
 <p><a href="mailto:info@eassy.app">info@eassy.app</a></p>
 
 <h2 id="15-security">15. Sicherheit</h2>
 
 <p>
-	eassy ist darauf ausgelegt, unnötige Übertragungen von Gesundheits- und Fitnessinformationen zu
-	vermeiden, und stützt sich beim Schutz von Gerätedaten auf die Sicherheits- und
+	eassy ist so gebaut, dass Gesundheits- und Fitnessdaten dein Gerät nur verlassen, wenn es nötig
+	ist. Zum Schutz der Daten auf deinem Gerät stützt sich eassy auf die Sicherheits- und
 	Berechtigungsmechanismen der Apple-Plattform.
 </p>
 
+<p>Trotzdem lässt sich bei keiner Art der Speicherung oder Übertragung vollständige Sicherheit garantieren.</p>
+
 <p>
-	Kein Speicher- oder Übertragungssystem kann jedoch vollständige Sicherheit garantieren.
+	Du solltest den Zugang zu deinem iPhone, deiner Apple Watch und deinem Apple Account schützen,
+	ebenso zu jedem Dienst Dritter, mit dem du Informationen teilst.
 </p>
 
-<p>
-	Du solltest den Zugang zu deinem iPhone, deiner Apple Watch, deinem Apple Account und allen Diensten
-	Dritter schützen, mit denen du Informationen teilst.
-</p>
+<h2 id="16-health-and-fitness-information">16. Gesundheits- und Fitnessdaten</h2>
 
-<h2 id="16-health-and-fitness-information">16. Gesundheits- und Fitnessinformationen</h2>
-
-<p>Gesundheits- und Fitnessinformationen können sensibel sein.</p>
+<p>Gesundheits- und Fitnessdaten können sensibel sein.</p>
 
 <p>
-	eassy greift auf unterstützte Gesundheitsinformationen nur für Gesundheits- und Fitnessfunktionen
-	zu, die dir angezeigt werden, etwa:
+	eassy greift auf unterstützte Gesundheitsdaten nur für die Gesundheits- und Fitnessfunktionen zu,
+	die du nutzt, etwa:
 </p>
 
 <ul>
-	<li>Trainingsaufzeichnung;</li>
-	<li>Trainingsverlauf;</li>
+	<li>Trainingsaufzeichnung und Trainingsverlauf;</li>
 	<li>Herzfrequenzanalyse;</li>
-	<li>Trainingsbereitschaft;</li>
-	<li>Trainingsbalance;</li>
-	<li>Erholungsinformationen;</li>
-	<li>Fitnesstrends;</li>
-	<li>Trainingsempfehlungen.</li>
+	<li>Trainingsbereitschaft und Trainingsbalance;</li>
+	<li>Erholung;</li>
+	<li>Fitnesstrends und Trainingsempfehlungen.</li>
 </ul>
 
 <p>
@@ -647,57 +594,48 @@
 </p>
 
 <p>
-	Trainingsbereitschaft, Trainingsbalance, Herzfrequenzzonen, Erholungsindikatoren und
-	verwandte Funktionen geben Orientierung fürs Training und sind nicht als medizinische Diagnose
-	gedacht.
+	Trainingsbereitschaft, Trainingsbalance, Herzfrequenzzonen, Erholungsindikatoren und ähnliche
+	Funktionen geben Orientierung fürs Training. Sie sind nicht als medizinische Diagnose gedacht.
 </p>
 
-<h2 id="17-childrens-privacy">17. Datenschutz bei Kindern</h2>
+<h2 id="17-childrens-privacy">17. Kinder</h2>
 
-<p>
-	Die aktuelle Version von eassy enthält kein System für Kinderkonten und verlangt von Nutzern nicht,
-	ein Konto anzulegen.
-</p>
+<p>eassy hat derzeit keine Kinderkonten und verlangt von niemandem, ein Konto anzulegen.</p>
 
 <h2 id="18-international-users">18. Internationale Nutzer</h2>
 
 <p>
-	Die zentrale Trainingsdatenbank von eassy wird auf dem Gerät gespeichert und derzeit nicht über
-	einen eassy-Clouddienst synchronisiert.
+	Deine zentrale eassy-Trainingsdatenbank liegt auf deinem Gerät. Sie wird derzeit nicht über einen
+	eassy-Clouddienst synchronisiert.
 </p>
 
 <h2 id="19-website-privacy">19. Datenschutz auf der Website</h2>
 
-<p>Diese Erklärung gilt auch als Datenschutzerklärung für die Website der eassy-App.</p>
+<p>Diese Erklärung ist auch die Datenschutzerklärung für die Website von eassy.</p>
 
-<p>Die Website verwendet keine:</p>
-
-<ul>
-	<li>Konten;</li>
-	<li>Werbung oder websiteübergreifenden Tracking-Technologien;</li>
-	<li>Kontaktformulare;</li>
-	<li>Zahlungsabwicklung.</li>
-</ul>
+<p>
+	Die Website verwendet keine Konten, keine Werbung oder websiteübergreifenden
+	Tracking-Technologien, keine Kontaktformulare und keine Zahlungsabwicklung.
+</p>
 
 <h3>Webanalyse</h3>
 
 <p>
 	Mit deiner Einwilligung nutzt diese Website PostHog, um zu messen, wie die Website genutzt wird,
-	zum Beispiel welche Seiten aufgerufen werden, von welcher Website du gekommen bist und ob der Link
-	zum App Store genutzt wurde. So erfahren wir, ob die Website ihren Zweck erfüllt. Die Daten werden
-	nicht für Werbung verwendet und nicht mit den Trainingsdaten in der eassy-App zusammengeführt.
+	zum Beispiel welche Seiten aufgerufen werden, von welcher Website du gekommen bist und ob jemand den
+	Link zum App Store antippt. So erfahren wir, ob die Website ihren Zweck erfüllt. Wir verwenden die
+	Daten nicht für Werbung und führen sie nicht mit den Trainingsdaten in der eassy-App zusammen.
 </p>
 
 <p>
-	Es werden keine Analyse-Cookies gesetzt und keine Analysedaten erhoben, bevor du im Banner bei
-	deinem ersten Besuch zustimmst. Lehnst du ab, wird nichts erhoben. Deine Entscheidung kannst du
+	Bevor du im Banner bei deinem ersten Besuch zustimmst, setzen wir keine Analyse-Cookies und erheben
+	keine Analysedaten. Lehnst du ab, wird nichts erhoben. Deine Entscheidung kannst du
 	jederzeit über den Link <strong>Cookies</strong> in der Fußzeile der Website ändern.
 </p>
 
 <p>
-	Die Webanalyse ist anonym. Wir erstellen keine Nutzerprofile von Besuchern der Website, und die
-	Aktivität auf der Website wird weder mit einer Installation der eassy-App noch mit einer Identität
-	verknüpft.
+	Die Webanalyse ist anonym. Wir erstellen keine Nutzerprofile von Besuchern der Website und verknüpfen die Aktivität auf der
+	Website weder mit einer Installation der eassy-App noch mit einer Identität.
 </p>
 
 <p>
@@ -708,16 +646,16 @@
 	>.
 </p>
 
-<h2 id="20-changes-to-this-policy">20. Änderungen dieser Datenschutzerklärung</h2>
+<h2 id="20-changes-to-this-policy">20. Änderungen dieser Erklärung</h2>
 
 <p>
-	Wir können diese Datenschutzerklärung aktualisieren, wenn sich unser Produkt, unsere
-	Integrationen, gesetzliche Anforderungen oder unsere Datenschutzpraktiken ändern.
+	Wir können diese Erklärung aktualisieren, wenn sich unser Produkt, unsere Integrationen,
+	gesetzliche Anforderungen oder unsere Datenschutzpraktiken ändern.
 </p>
 
 <p>
-	Ändert sich die Erklärung, aktualisieren wir oben das Datum unter <strong>Zuletzt aktualisiert</strong>
-	und geben alle weiteren Hinweise, die das geltende Recht vorschreibt.
+	Dann aktualisieren wir oben das Datum unter <strong>Zuletzt aktualisiert</strong> und geben alle
+	weiteren Hinweise, die das Gesetz verlangt.
 </p>
 
 <h2 id="21-contact">21. Kontakt</h2>
