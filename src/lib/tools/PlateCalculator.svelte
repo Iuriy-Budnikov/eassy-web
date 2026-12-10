@@ -3,16 +3,17 @@
 
 	import { captureToolUsed } from '$lib/analytics';
 	import { fill, m, num } from '$lib/i18n';
+	import BarPicker from './BarPicker.svelte';
 	import LoadedBar from './LoadedBar.svelte';
 	import {
-		BARS,
-		MAX_TARGET,
-		PLATE_PRESET,
-		PLATE_SIZES,
-		groupPlates,
-		loadBar,
-		type BarId
-	} from './plates';
+		barWeight,
+		platesOn,
+		restoreSetup,
+		saveSetup,
+		setup,
+		switchSetupUnit
+	} from './plate-setup.svelte';
+	import { MAX_TARGET, PLATE_PRESET, PLATE_SIZES, groupPlates, loadBar, readPlateLink } from './plates';
 	import { PLATE_STEP, convertWeight, loadUnit, setUnit, units, type Unit } from './units.svelte';
 
 	/**
@@ -20,73 +21,38 @@
 	 * the target, the bar and the plates on hand on the left, the loaded bar
 	 * on the right.
 	 *
-	 * The bar and the plates switched off are remembered between visits, next
-	 * to the unit, so a returning lifter sees their own gym.
+	 * The bar and plates are the shared plate setup, remembered between
+	 * visits. A link from another Tool can carry the target
+	 * (`?weight=135&unit=lb`), read once the page is running.
 	 */
-
-	const SETUP_KEY = 'eassy_plate_setup';
-
-	type Setup = {
-		bar: BarId;
-		custom: { unit: Unit; weight: number };
-		off: Record<Unit, number[]>;
-	};
-
-	const defaultOff = (unit: Unit) => PLATE_SIZES[unit].filter((p) => !p.on).map((p) => p.weight);
 
 	// Prerendered in lb, like the One rep max calculator: 225 lb on a 45 lb bar.
 	let target = $state(PLATE_PRESET.lb);
-	let barId = $state<BarId>('barbell');
-	let custom = $state(BARS[0].weight.lb);
-	let off = $state<Record<Unit, number[]>>({ lb: defaultOff('lb'), kg: defaultOff('kg') });
-	let restored = false;
 
 	const unit = $derived(units.unit);
-	const barWeight = $derived(
-		barId === 'custom' ? custom : BARS.find((b) => b.id === barId)!.weight[unit]
-	);
+	const bar = $derived(barWeight(unit));
 	const sizes = $derived(PLATE_SIZES[unit]);
-	const available = $derived(
-		sizes.filter((p) => !off[unit].includes(p.weight)).map((p) => p.weight)
-	);
+	const available = $derived(platesOn(unit));
 	const tooHeavy = $derived(target > MAX_TARGET[unit]);
-	const load = $derived(tooHeavy ? ({ kind: 'none' } as const) : loadBar(target, barWeight, available));
+	const load = $derived(tooHeavy ? ({ kind: 'none' } as const) : loadBar(target, bar, available));
 	const groups = $derived(load.kind === 'plates' ? groupPlates(load.perSide) : []);
 
 	onMount(() => {
 		const before = units.unit;
 		loadUnit();
-		// A kg reader gets the kg preset, not a converted one (100 kg, not 102).
-		if (units.unit !== before) {
+		const link = readPlateLink(location.search);
+		if (link) {
+			// The linking Tool's unit, for this view only.
+			units.unit = link.unit;
+			target = link.weight;
+		} else if (units.unit !== before) {
+			// A kg reader gets the kg preset, not a converted one (100 kg, not 102).
 			target = PLATE_PRESET[units.unit];
-			custom = BARS[0].weight[units.unit];
 		}
-		try {
-			const saved = JSON.parse(localStorage.getItem(SETUP_KEY) ?? 'null') as Setup | null;
-			if (saved) {
-				if (saved.bar === 'custom' || BARS.some((b) => b.id === saved.bar)) barId = saved.bar;
-				if (saved.bar === 'custom' && Number.isFinite(saved.custom?.weight)) {
-					custom = convertWeight(saved.custom.weight, saved.custom.unit, units.unit);
-				}
-				for (const u of ['lb', 'kg'] as const) {
-					if (Array.isArray(saved.off?.[u])) off[u] = saved.off[u].filter(Number.isFinite);
-				}
-			}
-		} catch {
-			// Private modes and stale data: start from the defaults.
-		}
-		restored = true;
+		restoreSetup(units.unit);
 	});
 
-	$effect(() => {
-		const setup: Setup = { bar: barId, custom: { unit, weight: custom }, off: $state.snapshot(off) };
-		if (!restored) return;
-		try {
-			localStorage.setItem(SETUP_KEY, JSON.stringify(setup));
-		} catch {
-			// Non-fatal: the setup lasts for this page only.
-		}
-	});
+	$effect(() => saveSetup(unit));
 
 	function used() {
 		if (load.kind === 'plates') captureToolUsed('plate-calculator');
@@ -95,8 +61,7 @@
 	function chooseUnit(next: Unit) {
 		if (next === unit) return;
 		target = convertWeight(target, unit, next);
-		// A custom bar in use converts; one never picked keeps a round default.
-		custom = barId === 'custom' ? convertWeight(custom, unit, next) : BARS[0].weight[next];
+		switchSetupUnit(unit, next);
 		setUnit(next);
 	}
 
@@ -112,15 +77,9 @@
 		used();
 	}
 
-	function chooseBar(id: BarId) {
-		barId = id;
-		used();
-	}
-
 	function togglePlate(weight: number) {
-		off[unit] = off[unit].includes(weight)
-			? off[unit].filter((w) => w !== weight)
-			: [...off[unit], weight];
+		const off = setup.off[unit];
+		setup.off[unit] = off.includes(weight) ? off.filter((w) => w !== weight) : [...off, weight];
 		used();
 	}
 
@@ -173,48 +132,7 @@
 			</div>
 		</div>
 
-		<div class="field">
-			<span class="label" id="bar-label">{t.bar}</span>
-			<div class="pills bars" role="radiogroup" aria-labelledby="bar-label">
-				{#each BARS as bar (bar.id)}
-					<button
-						type="button"
-						role="radio"
-						aria-checked={barId === bar.id}
-						onclick={() => chooseBar(bar.id)}
-					>
-						<span>{t.bars[bar.id]}</span>
-						<span class="sub">{w(bar.weight[unit])}</span>
-					</button>
-				{/each}
-				<button
-					type="button"
-					role="radio"
-					aria-checked={barId === 'custom'}
-					onclick={() => chooseBar('custom')}
-				>
-					<span>{t.bars.custom}</span>
-					<span class="sub">{w(custom)}</span>
-				</button>
-			</div>
-			{#if barId === 'custom'}
-				<div class="custom">
-					<label for="custom-bar">{t.barWeight}</label>
-					<span class="small-number">
-						<input
-							id="custom-bar"
-							type="number"
-							inputmode="decimal"
-							min="0"
-							step="any"
-							bind:value={custom}
-							oninput={used}
-						/>
-						<span class="unit">{unit}</span>
-					</span>
-				</div>
-			{/if}
-		</div>
+		<BarPicker {unit} onchange={used} />
 
 		<div class="field">
 			<span class="label" id="plates-label">{t.plates}</span>
@@ -222,7 +140,7 @@
 				{#each sizes as plate (plate.weight)}
 					<button
 						type="button"
-						aria-pressed={!off[unit].includes(plate.weight)}
+						aria-pressed={!setup.off[unit].includes(plate.weight)}
 						aria-label={fill(t.plateLabel, { weight: num(plate.weight), unit })}
 						onclick={() => togglePlate(plate.weight)}>{num(plate.weight)}</button
 					>
@@ -262,8 +180,8 @@
 				{:else if load.short === 0}
 					{@html fill(t.exact, {
 						total: w(load.total),
-						bar: w(barWeight),
-						side: w((load.total - barWeight) / 2)
+						bar: w(bar),
+						side: w((load.total - bar) / 2)
 					})}
 				{:else}
 					{@html fill(t.short, { short: w(load.short), target: w(target), total: w(load.total) })}
@@ -377,8 +295,7 @@
 		transform: scale(0.94);
 	}
 
-	.number,
-	.small-number {
+	.number {
 		display: flex;
 		align-items: baseline;
 		gap: var(--space-8);
@@ -391,8 +308,7 @@
 		justify-content: center;
 	}
 
-	.number:focus-within,
-	.small-number:focus-within {
+	.number:focus-within {
 		border-color: var(--lime-ink);
 	}
 
@@ -416,14 +332,6 @@
 		text-align: center;
 	}
 
-	.small-number input {
-		width: 5ch;
-		font: inherit;
-		font-size: var(--font-size-350);
-		font-weight: var(--weight-semibold);
-		text-align: right;
-	}
-
 	input::-webkit-inner-spin-button,
 	input::-webkit-outer-spin-button {
 		appearance: none;
@@ -439,25 +347,10 @@
 		font-size: var(--font-size-350);
 	}
 
-	.small-number .unit {
-		font-size: var(--font-size-150);
-	}
-
-	.custom {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: var(--space-16);
-	}
-
 	/* Apple Store-style option pills. */
 	.pills {
 		display: grid;
 		gap: var(--space-8);
-	}
-
-	.pills.bars {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 
 	.pills.plates {
@@ -485,21 +378,10 @@
 			color var(--duration-fast) var(--ease-out);
 	}
 
-	.pills.bars button {
-		justify-content: space-between;
-	}
-
-	.pills .sub {
-		white-space: nowrap;
-		color: var(--fg-muted);
-		font-size: var(--font-size-150);
-	}
-
 	.pills button:hover {
 		border-color: var(--fg-muted);
 	}
 
-	.pills button[aria-checked='true'],
 	.pills button[aria-pressed='true'] {
 		border-color: var(--lime-ink);
 		box-shadow: inset 0 0 0 1px var(--lime-ink);
@@ -577,13 +459,6 @@
 		.answer {
 			border-inline-start: 0;
 			border-top: 1px solid var(--border-strong);
-		}
-
-		/* Name over weight, so "Women’s 35 lb" never wraps mid-pill. */
-		.pills.bars button {
-			flex-direction: column;
-			align-items: flex-start;
-			gap: 0;
 		}
 	}
 </style>

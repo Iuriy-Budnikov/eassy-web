@@ -50,6 +50,11 @@ const pt: Messages = {
 		plates: {
 			name: 'Calculadora de discos',
 			summary: 'Vê que discos pôr de cada lado da barra, em kg ou lb.'
+		},
+		warmUp: {
+			name: 'Calculadora de aquecimento',
+			summary:
+				'Séries de aquecimento para qualquer carga de trabalho, arredondadas aos discos que tens.'
 		}
 	},
 
@@ -131,6 +136,8 @@ const pt: Messages = {
 		},
 		toPlates:
 			'Para pôr qualquer uma destas cargas na barra, usa a <a href="{href}">calculadora de discos</a>: mostra os discos para cada lado.',
+		toWarmUp:
+			'As séries de aquecimento até à tua carga de trabalho estão na <a href="{href}">calculadora de aquecimento</a>.',
 		byLift: 'Por exercício',
 		allLifts: 'Todos os exercícios',
 		variant: {
@@ -281,6 +288,8 @@ const pt: Messages = {
 		lead: 'Introduz o peso que queres na barra. Vê <strong>os discos a pôr de cada lado</strong>, para a tua barra e os discos que o teu ginásio tem.',
 		toOneRepMax:
 			'Sabes o teu máximo? A <a href="{href}">calculadora de 1RM</a> dá-te o peso para cada percentagem.',
+		toWarmUp:
+			'Vais fazer uma série pesada? A <a href="{href}">calculadora de aquecimento</a> mostra-te as séries até lá.',
 		loading: {
 			title: ['Carrega bem.', 'Sempre.'],
 			intro:
@@ -349,6 +358,85 @@ const pt: Messages = {
 			exact: '<strong>{total}</strong>: a barra de {bar} e {side} de cada lado.',
 			short: '<strong>Faltam {short} para {target}.</strong> {total} é o mais próximo que consegues carregar com estes discos.',
 			next: 'A seguir: {next}.'
+		}
+	},
+
+	warmUp: {
+		title: 'Calculadora de aquecimento e séries de aproximação — kg e lb — eassy',
+		description:
+			'Introduz a tua carga de trabalho e vê as séries de aquecimento desde a barra vazia, arredondadas aos teus discos e com o que pôr de cada lado. Em kg e lb.',
+		ldDescription:
+			'Calcula as séries de aquecimento para qualquer carga de trabalho, desde a barra vazia e arredondadas aos teus discos, em kg ou lb.',
+		eyebrow: 'Calculadora de aquecimento',
+		claim: ['Da barra vazia', 'à tua carga de trabalho.'],
+		lead: 'Introduz o peso das tuas séries de trabalho. Vê as <strong>séries de aquecimento para lá chegar</strong>, desde a barra vazia e sempre com pesos que podes pôr na barra com os teus discos.',
+		toOneRepMax:
+			'Treinas com percentagens? A <a href="{href}">calculadora de 1RM</a> dá-te o peso para cada uma.',
+		why: {
+			title: ['Aquece no próprio exercício.', 'Não só na passadeira.'],
+			intro:
+				'Algumas séries do próprio exercício, cada uma mais pesada e mais curta do que a anterior, levam-te à primeira série de trabalho com a técnica no ponto e as forças intactas.',
+			steps: [
+				{
+					title: 'Começa com a barra vazia.',
+					text: 'Duas séries fáceis só com a barra afinam o movimento e aquecem as articulações em toda a amplitude.'
+				},
+				{
+					title: 'Mais peso, menos repetições.',
+					text: 'A cada passo, o peso sobe e as repetições descem: habituas-te à carga sem gastar a energia de que vais precisar a seguir.'
+				},
+				{
+					title: 'Descanso curto, depois a sério.',
+					text: 'Entre as séries de aquecimento chega cerca de um minuto. Antes da primeira série de trabalho, descansa o tempo do costume.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: 'Quantas séries de aquecimento devo fazer?',
+				a: 'Para a maioria, três a cinco. A calculadora começa com duas séries só com a barra e acrescenta até três, a 40, 60 e 80% da tua carga de trabalho. Com cargas leves saem menos, porque alguns passos dariam o mesmo peso.'
+			},
+			{
+				q: 'As séries de aquecimento contam para o volume de treino?',
+				a: 'Normalmente, não. São leves e curtas o suficiente para não te cansarem, por isso a maioria conta só as séries de trabalho.'
+			},
+			{
+				q: 'Porque é que não são exatamente 40, 60 e 80%?',
+				a: 'Cada peso é arredondado ao mais próximo que consegues montar com a tua barra e os teus discos. A calculadora usa os discos que escolheste na calculadora de discos: se te faltar um, as séries mudam.'
+			},
+			{
+				q: 'Tenho de aquecer antes de cada exercício?',
+				a: 'Faz o aquecimento completo antes do primeiro exercício pesado do treino e antes de qualquer exercício para outros músculos. Se os músculos já estiverem quentes, costumam bastar uma ou duas séries perto dos 60 e 80%.'
+			},
+			{
+				q: 'E se a minha carga de trabalho for pouco mais do que o peso da barra?',
+				a: 'Então a barra é o teu aquecimento. Faz uma ou duas séries com ela e começa.'
+			}
+		],
+		app: {
+			title: ['Regista o aquecimento.', 'Só contam as séries de trabalho.'],
+			text: '<strong>Marca uma série como aquecimento na eassy</strong>, no iPhone ou no Apple Watch, e essa série não entra nas contas do teu volume de treino nem da tua recuperação.'
+		},
+		calc: {
+			label: 'Calculadora de aquecimento',
+			yourLift: 'O teu exercício',
+			working: 'Carga de trabalho',
+			less: 'Menos peso',
+			more: 'Mais peso',
+			platesNote: 'Os discos são os que escolheste na <a href="{href}">calculadora de discos</a>.',
+			ramp: 'Séries de aquecimento',
+			weight: 'Peso',
+			reps: 'Repetições',
+			eachSide: 'Cada lado',
+			emptyBar: 'Barra vazia',
+			workSets: 'Séries de trabalho',
+			barOnly: 'Sem discos',
+			openPlates: 'Discos para {weight} na calculadora de discos',
+			empty: 'Introduz o peso das tuas séries de trabalho.',
+			tooHeavy: 'Isso ultrapassa qualquer recorde. Introduz até {max} {unit}.',
+			atBar: '{working} não passa do peso da barra. Faz uma ou duas séries com a barra vazia e começa.',
+			short: '<strong>Faltam {short} para {working}.</strong> {total} é o mais próximo que consegues carregar com os teus discos, por isso o aquecimento sobe até esse peso.',
+			howTo: 'Descansa cerca de um minuto entre as séries de aquecimento. Escolhe uma série para veres os discos na calculadora de discos.'
 		}
 	},
 

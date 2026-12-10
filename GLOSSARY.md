@@ -84,6 +84,10 @@ _Avoid_: Glossary entry (`GLOSSARY.md` is this file), wiki page
 A calculator or chart people use on the page itself, such as the 1RM or plate calculator.
 _Avoid_: Widget, app
 
+**Warm-up ramp**:
+The sets a lifter does before their working weight: the empty bar first, then heavier sets with fewer reps each, ending at the work sets.
+_Avoid_: Warm-up table, progression (the app's Smart Progression is something else)
+
 **Lift variant**:
 A Tool set up for one lift (bench, squat or deadlift) and written for that lift's own search. It is the same Tool, not a new one.
 _Avoid_: Preset page, sub-calculator

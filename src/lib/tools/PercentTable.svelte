@@ -3,6 +3,7 @@
 	import { MAX_REPS } from './one-rep-max';
 	import { PLATE_CALCULATOR_PATH } from './plates';
 	import { formatWeight, roundToPlates, units } from './units.svelte';
+	import { WARM_UP_PATH } from './warm-up';
 
 	/**
 	 * Training weights as a percentage of a one rep max, 100% down to 50% in
@@ -59,8 +60,11 @@
 		</tbody>
 	</table>
 </div>
-<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-<p class="intro next">{@html m().oneRepMax.toPlates.replace('{href}', href(PLATE_CALCULATOR_PATH))}</p>
+<!-- eslint-disable svelte/no-at-html-tags -->
+<p class="intro next">
+	{@html m().oneRepMax.toPlates.replace('{href}', href(PLATE_CALCULATOR_PATH))}
+	{@html m().oneRepMax.toWarmUp.replace('{href}', href(WARM_UP_PATH))}
+</p>
 
 <style>
 	.table-tile {

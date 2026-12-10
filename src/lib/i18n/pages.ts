@@ -55,6 +55,13 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		fr: '/calculateurs/calculateur-de-disques',
 		pt: '/calculadoras/calculadora-de-discos'
 	},
+	'/tools/warm-up-calculator': {
+		uk: '/kalkuliatory/kalkuliator-rozmynky',
+		de: '/rechner/aufwaermsaetze-rechner',
+		es: '/calculadoras/calculadora-de-calentamiento',
+		fr: '/calculateurs/calculateur-echauffement',
+		pt: '/calculadoras/calculadora-de-aquecimento'
+	},
 	'/support': {
 		uk: '/pidtrymka',
 		de: '/support',

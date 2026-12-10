@@ -50,6 +50,11 @@ const fr: Messages = {
 		plates: {
 			name: 'Calculateur de disques',
 			summary: 'Trouve les disques à charger de chaque côté de la barre, en kg ou en lb.'
+		},
+		warmUp: {
+			name: 'Calculateur d’échauffement',
+			summary:
+				'Tes séries d’échauffement jusqu’à ta charge de travail, arrondies aux disques que tu peux charger.'
 		}
 	},
 
@@ -131,6 +136,8 @@ const fr: Messages = {
 		},
 		toPlates:
 			'Pour monter l’une de ces charges sur la barre, le <a href="{href}">calculateur de disques</a> indique les disques à mettre de chaque côté.',
+		toWarmUp:
+			'Pour monter jusqu’à ta charge de travail, le <a href="{href}">calculateur d’échauffement</a> te donne les séries d’approche.',
 		byLift: 'Par mouvement',
 		allLifts: 'Tous les mouvements',
 		variant: {
@@ -281,6 +288,8 @@ const fr: Messages = {
 		lead: 'Entre le poids que tu veux sur la barre. Le calculateur affiche <strong>les disques à charger de chaque côté</strong>, selon ta barre et les disques de ta salle.',
 		toOneRepMax:
 			'Tu connais ton max ? Le <a href="{href}">calculateur de 1RM</a> donne ta charge à chaque pourcentage.',
+		toWarmUp:
+			'Tu montes vers une série lourde ? Le <a href="{href}">calculateur d’échauffement</a> te donne les séries pour y arriver.',
 		loading: {
 			title: ['Bien charger.', 'À chaque fois.'],
 			intro:
@@ -349,6 +358,85 @@ const fr: Messages = {
 			exact: '<strong>{total}</strong> : la barre de {bar} et {side} de chaque côté.',
 			short: '<strong>Il manque {short} pour {target}.</strong> {total} est le poids le plus proche que tu puisses charger avec ces disques.',
 			next: 'Juste au-dessus : {next}.'
+		}
+	},
+
+	warmUp: {
+		title: 'Calculateur d’échauffement musculation : séries d’approche, kg et lb — eassy',
+		description:
+			'Entre ta charge de travail et obtiens tes séries d’échauffement depuis la barre à vide, arrondies à tes disques, avec le chargement par côté. En kg et lb.',
+		ldDescription:
+			'Calcule les séries d’échauffement pour n’importe quelle charge de travail, depuis la barre à vide et arrondies à tes disques, en kg ou en lb.',
+		eyebrow: 'Calculateur d’échauffement',
+		claim: ['Monte par paliers.', 'Puis passe au lourd.'],
+		lead: 'Entre la charge de tes séries de travail. Tu obtiens les <strong>séries d’approche pour y arriver</strong>, depuis la barre à vide, chacune arrondie à un poids que tu peux charger.',
+		toOneRepMax:
+			'Tu travailles en pourcentages de ton max ? Le <a href="{href}">calculateur de 1RM</a> te donne la charge qui correspond à chacun.',
+		why: {
+			title: ['Prépare le geste.', 'Palier par palier.'],
+			intro:
+				'Quelques séries sur le mouvement lui-même, plus lourdes et plus courtes à chaque palier, t’amènent à ta première série de travail le geste calé et sans fatigue.',
+			steps: [
+				{
+					title: 'Commence barre à vide.',
+					text: 'Deux séries faciles avec la barre seule calent le geste et chauffent les articulations sur toute l’amplitude.'
+				},
+				{
+					title: 'Plus lourd, moins de répétitions.',
+					text: 'À chaque palier, la charge monte et les répétitions baissent : tu t’habitues au poids sans gaspiller l’énergie de tes séries de travail.'
+				},
+				{
+					title: 'Peu de repos, puis au travail.',
+					text: 'Une minute environ entre les séries d’échauffement suffit. Avant ta première série de travail, prends ton repos habituel.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: 'Combien de séries d’échauffement faire ?',
+				a: 'Trois à cinq pour la plupart des pratiquants. Le calculateur commence par deux séries barre à vide, puis en ajoute jusqu’à trois à 40, 60 et 80 % de ta charge de travail. Avec une charge légère, il y en a moins, car certains paliers tomberaient sur le même poids.'
+			},
+			{
+				q: 'Les séries d’échauffement comptent-elles dans le volume ?',
+				a: 'En général, non. Elles sont assez légères et courtes pour ne pas te fatiguer : la plupart des pratiquants ne comptent que leurs séries de travail.'
+			},
+			{
+				q: 'Pourquoi pas exactement 40, 60 et 80 % ?',
+				a: 'Chaque charge est arrondie à la plus proche que tu peux charger avec ta barre et tes disques. Il reprend les disques choisis dans le calculateur de disques : s’il t’en manque un, les séries changent.'
+			},
+			{
+				q: 'Faut-il s’échauffer avant chaque exercice ?',
+				a: 'Fais une montée complète avant le premier mouvement lourd de la séance et avant chaque exercice qui sollicite d’autres muscles. Si les muscles sont déjà chauds, une ou deux séries vers 60 et 80 % suffisent en général.'
+			},
+			{
+				q: 'Et si ma charge de travail dépasse à peine la barre ?',
+				a: 'Alors la barre est ton échauffement. Fais une ou deux séries avec, puis commence.'
+			}
+		],
+		app: {
+			title: ['Enregistre ton échauffement.', 'Seul le travail compte.'],
+			text: '<strong>Marque une série comme échauffement dans eassy</strong>, sur iPhone ou Apple Watch : elle n’entre ni dans ton volume d’entraînement ni dans le calcul de ta récupération.'
+		},
+		calc: {
+			label: 'Calculateur d’échauffement',
+			yourLift: 'Ton mouvement',
+			working: 'Charge de travail',
+			less: 'Moins de poids',
+			more: 'Plus de poids',
+			platesNote: 'Les disques sont ceux choisis dans le <a href="{href}">calculateur de disques</a>.',
+			ramp: 'Séries d’échauffement',
+			weight: 'Poids',
+			reps: 'Rép.',
+			eachSide: 'De chaque côté',
+			emptyBar: 'Barre à vide',
+			workSets: 'Séries de travail',
+			barOnly: 'Aucun disque',
+			openPlates: 'Disques pour {weight} dans le calculateur de disques',
+			empty: 'Entre la charge de tes séries de travail.',
+			tooHeavy: 'C’est au-delà de tous les records. Entre au maximum {max} {unit}.',
+			atBar: '{working}, ce n’est pas plus que la barre elle-même. Fais une ou deux séries barre à vide, puis commence.',
+			short: '<strong>Il manque {short} pour {working}.</strong> {total} est le poids le plus proche que tu puisses charger avec tes disques : les séries montent jusque-là.',
+			howTo: 'Récupère une minute environ entre les séries d’échauffement. Choisis une série pour l’ouvrir dans le calculateur de disques.'
 		}
 	},
 

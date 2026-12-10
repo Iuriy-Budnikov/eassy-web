@@ -2,6 +2,23 @@ import type { Unit } from './units.svelte';
 
 export const PLATE_CALCULATOR_PATH = '/tools/plate-calculator';
 
+/**
+ * A link that opens the Plate calculator at a weight, from another Tool:
+ * `plateLink(href(PLATE_CALCULATOR_PATH), 135, 'lb')` →
+ * `/tools/plate-calculator?weight=135&unit=lb`.
+ */
+export const plateLink = (path: string, weight: number, unit: Unit) =>
+	`${path}?weight=${weight}&unit=${unit}`;
+
+/** The weight and unit a `plateLink` carries, if it carries a usable one. */
+export function readPlateLink(search: string): { weight: number; unit: Unit } | null {
+	const params = new URLSearchParams(search);
+	const unit = params.get('unit');
+	const weight = Number(params.get('weight'));
+	if ((unit !== 'kg' && unit !== 'lb') || !(weight > 0) || weight > MAX_TARGET[unit]) return null;
+	return { weight, unit };
+}
+
 /** The Plate calculator's starting target: 225 lb / 100 kg. */
 export const PLATE_PRESET: Record<Unit, number> = { lb: 225, kg: 100 };
 

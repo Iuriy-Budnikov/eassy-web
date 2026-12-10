@@ -59,6 +59,11 @@ const en = {
 		plates: {
 			name: 'Plate calculator',
 			summary: 'See which plates to load on each side of the bar, in kg or lb.'
+		},
+		warmUp: {
+			name: 'Warm-up calculator',
+			summary:
+				'Get warm-up sets for any working weight, rounded to plates you can load.'
 		}
 	},
 
@@ -140,6 +145,8 @@ const en = {
 		},
 		toPlates:
 			'Load any of these with the <a href="{href}">plate calculator</a>: it shows the plates for each side of the bar.',
+		toWarmUp:
+			'The <a href="{href}">warm-up calculator</a> works out the sets that lead up to your working weight.',
 		byLift: 'By lift',
 		allLifts: 'All lifts',
 		variant: {
@@ -290,6 +297,8 @@ const en = {
 		lead: 'Enter the weight you want on the bar. See the <strong>plates to load on each side</strong>, for your bar and the plates your gym has.',
 		toOneRepMax:
 			'Know your max? The <a href="{href}">one rep max calculator</a> gives your weight at every percentage.',
+		toWarmUp:
+			'Building up to a heavy set? The <a href="{href}">warm-up calculator</a> works out the sets on the way up.',
 		loading: {
 			title: ['Load it right.', 'Every time.'],
 			intro:
@@ -358,6 +367,85 @@ const en = {
 			exact: '<strong>{total}</strong>: the {bar} bar and {side} on each side.',
 			short: '<strong>{short} short of {target}.</strong> {total} is the closest you can load with these plates.',
 			next: 'Next up: {next}.'
+		}
+	},
+
+	warmUp: {
+		title: 'Warm-Up Calculator — Barbell Warm-Up Sets, kg & lb — eassy',
+		description:
+			'Enter your working weight and get warm-up sets from the empty bar up, rounded to the plates you have, with the plates for each side. Works in kg and lb.',
+		ldDescription:
+			'Work out warm-up sets for any working weight, from the empty bar up, rounded to the plates you have, in kg or lb.',
+		eyebrow: 'Warm-up calculator',
+		claim: ['Ramp up.', 'Then lift heavy.'],
+		lead: 'Enter the weight of your work sets. Get the <strong>warm-up sets that build up to it</strong>, from the empty bar, each one rounded to plates you can load.',
+		toOneRepMax:
+			'Training off percentages? The <a href="{href}">one rep max calculator</a> gives your weight at each one.',
+		why: {
+			title: ['Build to it.', 'Set by set.'],
+			intro:
+				'A few sets of the lift itself, heavier and shorter as they climb, get you to the first work set ready, not tired.',
+			steps: [
+				{
+					title: 'Start with the empty bar.',
+					text: 'Two easy sets with just the bar let you groove the movement and work through the full range before any weight goes on.'
+				},
+				{
+					title: 'Heavier, with fewer reps.',
+					text: 'Each jump adds weight and takes reps away, so you feel the load build without spending energy you need later.'
+				},
+				{
+					title: 'Rest briefly, then work.',
+					text: 'About a minute between warm-up sets is plenty. Take your usual rest before the first work set.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: 'How many warm-up sets should I do?',
+				a: 'Three to five for most lifters. The calculator starts with two sets on the empty bar and adds up to three more at 40, 60 and 80% of your working weight. A light working weight gets fewer, because some steps would land on the same weight.'
+			},
+			{
+				q: 'Do warm-up sets count toward my training volume?',
+				a: 'Usually not. They are light and short enough not to tire you, so most lifters count only their work sets.'
+			},
+			{
+				q: 'Why aren’t the weights exactly 40, 60 and 80%?',
+				a: 'Each one is rounded to the nearest weight your bar and plates can make. The calculator uses the plates you set in the plate calculator, so leave a plate size out there and the sets change to match.'
+			},
+			{
+				q: 'Should I warm up before every exercise?',
+				a: 'Do a full ramp before the first heavy lift of the session, and before any lift that uses different muscles. For a lift that works muscles you’ve already warmed up, one or two sets around 60 and 80% are usually enough.'
+			},
+			{
+				q: 'What if my working weight is barely more than the bar?',
+				a: 'Then the bar is your warm-up. Do a set or two with it, then your work sets.'
+			}
+		],
+		app: {
+			title: ['Log your warm-ups.', 'Only work sets count.'],
+			text: '<strong>Mark a set as a warm-up in eassy</strong>, on iPhone or Apple Watch, and it’s kept out of your training volume and recovery.'
+		},
+		calc: {
+			label: 'Warm-up calculator',
+			yourLift: 'Your lift',
+			working: 'Working weight',
+			less: 'Less weight',
+			more: 'More weight',
+			platesNote: 'Plates are the ones you set in the <a href="{href}">plate calculator</a>.',
+			ramp: 'Warm-up sets',
+			weight: 'Weight',
+			reps: 'Reps',
+			eachSide: 'Each side',
+			emptyBar: 'Empty bar',
+			workSets: 'Work sets',
+			barOnly: 'No plates',
+			openPlates: 'Plates for {weight} in the plate calculator',
+			empty: 'Enter the weight of your work sets.',
+			tooHeavy: 'That’s past any lift on record. Enter up to {max} {unit}.',
+			atBar: '{working} is no more than the bar itself. Do a set or two with the empty bar, then your work sets.',
+			short: '<strong>{short} short of {working}.</strong> {total} is the closest your plates can load, so the sets build to that.',
+			howTo: 'Rest about a minute between warm-up sets. Choose a set to open it in the plate calculator.'
 		}
 	},
 

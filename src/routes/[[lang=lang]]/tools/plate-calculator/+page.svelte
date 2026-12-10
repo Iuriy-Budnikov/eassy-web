@@ -7,6 +7,7 @@
 	import PlateCalculator from '$lib/tools/PlateCalculator.svelte';
 	import { PLATE_CALCULATOR_PATH } from '$lib/tools/plates';
 	import ToolInApp from '$lib/tools/ToolInApp.svelte';
+	import { WARM_UP_PATH } from '$lib/tools/warm-up';
 
 	/*
 	 * After Apple's product pages: a centred claim, the calculator as one large
@@ -53,7 +54,10 @@
 
 	<PlateCalculator />
 
-	<p class="intro next">{@html t.toOneRepMax.replace('{href}', href(ONE_REP_MAX_PATH))}</p>
+	<p class="intro next">
+		{@html t.toOneRepMax.replace('{href}', href(ONE_REP_MAX_PATH))}
+		{@html t.toWarmUp.replace('{href}', href(WARM_UP_PATH))}
+	</p>
 
 	<section class="block" aria-labelledby="loading-title">
 		<div class="copy">

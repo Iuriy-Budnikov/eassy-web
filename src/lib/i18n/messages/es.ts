@@ -50,6 +50,11 @@ const es: Messages = {
 		plates: {
 			name: 'Calculadora de discos',
 			summary: 'Mira qué discos cargar a cada lado de la barra, en kg o lb.'
+		},
+		warmUp: {
+			name: 'Calculadora de calentamiento',
+			summary:
+				'Series de calentamiento para cualquier peso de trabajo, redondeadas a los discos que puedes cargar.'
 		}
 	},
 
@@ -131,6 +136,8 @@ const es: Messages = {
 		},
 		toPlates:
 			'Carga cualquiera de estos pesos con la <a href="{href}">calculadora de discos</a>: te dice qué discos poner a cada lado de la barra.',
+		toWarmUp:
+			'Las series de aproximación hasta tu peso de trabajo te las da la <a href="{href}">calculadora de calentamiento</a>.',
 		byLift: 'Por ejercicio',
 		allLifts: 'Todos los ejercicios',
 		variant: {
@@ -281,6 +288,8 @@ const es: Messages = {
 		lead: 'Introduce el peso que quieres en la barra. Verás los <strong>discos que van a cada lado</strong>, según tu barra y los discos de tu gimnasio.',
 		toOneRepMax:
 			'¿Sabes tu máximo? La <a href="{href}">calculadora RM</a> te da el peso para cada porcentaje.',
+		toWarmUp:
+			'¿Vas a por una serie pesada? La <a href="{href}">calculadora de calentamiento</a> te marca las series de aproximación.',
 		loading: {
 			title: ['Carga bien la barra.', 'Todas las veces.'],
 			intro:
@@ -349,6 +358,85 @@ const es: Messages = {
 			exact: '<strong>{total}</strong>: la barra de {bar} y {side} a cada lado.',
 			short: '<strong>Faltan {short} para {target}.</strong> {total} es lo más cercano que puedes cargar con estos discos.',
 			next: 'El siguiente peso posible: {next}.'
+		}
+	},
+
+	warmUp: {
+		title: 'Calculadora de calentamiento y series de aproximación, en kg y lb — eassy',
+		description:
+			'Introduce tu peso de trabajo y obtén las series de calentamiento desde la barra vacía, redondeadas a tus discos y con los discos por lado. En kg y lb.',
+		ldDescription:
+			'Calcula las series de calentamiento para cualquier peso de trabajo, desde la barra vacía y redondeadas a tus discos, en kg o lb.',
+		eyebrow: 'Calculadora de calentamiento',
+		claim: ['Calienta bien.', 'Levanta pesado.'],
+		lead: 'Introduce el peso de tus series de trabajo. Verás las <strong>series de aproximación para llegar a él</strong>, desde la barra vacía y siempre con pesos que puedes cargar con tus discos.',
+		toOneRepMax:
+			'¿Entrenas por porcentajes? La <a href="{href}">calculadora RM</a> te da el peso para cada uno.',
+		why: {
+			title: ['Calienta con el propio ejercicio.', 'No solo con cardio.'],
+			intro:
+				'Unas pocas series del propio ejercicio, cada vez más pesadas y más cortas, te llevan a la primera serie de trabajo a punto y sin fatiga.',
+			steps: [
+				{
+					title: 'Empieza con la barra vacía.',
+					text: 'Dos series fáciles solo con la barra te sirven para afinar la técnica y calentar las articulaciones en todo el recorrido.'
+				},
+				{
+					title: 'Más peso, menos repeticiones.',
+					text: 'En cada salto sube el peso y bajan las repeticiones: te vas haciendo a la carga sin gastar la energía que necesitarás después.'
+				},
+				{
+					title: 'Descansa poco y a trabajar.',
+					text: 'Entre series de calentamiento basta con un minuto más o menos. Antes de la primera serie de trabajo, descansa lo de siempre.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: '¿Cuántas series de calentamiento debo hacer?',
+				a: 'De tres a cinco para la mayoría. La calculadora empieza con dos series con la barra vacía y añade hasta tres más al 40, 60 y 80 % de tu peso de trabajo. Con un peso de trabajo ligero salen menos, porque algunas series coincidirían en el mismo peso.'
+			},
+			{
+				q: '¿Las series de calentamiento cuentan como volumen?',
+				a: 'Normalmente no. Son ligeras y cortas, así que no te cansan, y la mayoría cuenta solo sus series de trabajo.'
+			},
+			{
+				q: '¿Por qué no son exactamente el 40, 60 y 80 %?',
+				a: 'Cada peso se redondea al más cercano que puedes cargar con tu barra y tus discos. La calculadora usa los discos que marcaste en la calculadora de discos, así que si te falta uno, las series cambian.'
+			},
+			{
+				q: '¿Hay que calentar antes de cada ejercicio?',
+				a: 'Haz el calentamiento completo antes del primer ejercicio pesado de la sesión y antes de cualquier ejercicio que trabaje otros músculos. Si el ejercicio trabaja músculos que ya están calientes, suelen bastar una o dos series en torno al 60 y al 80 %.'
+			},
+			{
+				q: '¿Y si mi peso de trabajo apenas supera el de la barra?',
+				a: 'Entonces la barra es tu calentamiento. Haz una o dos series con ella y empieza.'
+			}
+		],
+		app: {
+			title: ['Registra tu calentamiento.', 'Solo cuentan las series de trabajo.'],
+			text: '<strong>Marca una serie como calentamiento en eassy</strong>, en el iPhone o el Apple Watch, y no contará ni en tu volumen de entrenamiento ni en tu recuperación.'
+		},
+		calc: {
+			label: 'Calculadora de calentamiento',
+			yourLift: 'Tu ejercicio',
+			working: 'Peso de trabajo',
+			less: 'Menos peso',
+			more: 'Más peso',
+			platesNote: 'Los discos son los que marcaste en la <a href="{href}">calculadora de discos</a>.',
+			ramp: 'Series de calentamiento',
+			weight: 'Peso',
+			reps: 'Repeticiones',
+			eachSide: 'A cada lado',
+			emptyBar: 'Barra vacía',
+			workSets: 'Series de trabajo',
+			barOnly: 'Sin discos',
+			openPlates: 'Discos para {weight} en la calculadora de discos',
+			empty: 'Introduce el peso de tus series de trabajo.',
+			tooHeavy: 'Eso supera cualquier récord del mundo. Introduce hasta {max} {unit}.',
+			atBar: '{working} no supera el peso de la barra. Haz una o dos series con la barra vacía y empieza.',
+			short: '<strong>Faltan {short} para {working}.</strong> {total} es lo más cercano que puedes cargar con tus discos, así que las series llegan hasta ese peso.',
+			howTo: 'Descansa un minuto más o menos entre series de calentamiento. Elige una serie para abrirla en la calculadora de discos.'
 		}
 	},
 

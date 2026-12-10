@@ -50,6 +50,11 @@ const de: Messages = {
 		plates: {
 			name: 'Hantelscheiben-Rechner',
 			summary: 'Sieh, welche Scheiben auf jede Seite der Stange gehören, in kg oder lb.'
+		},
+		warmUp: {
+			name: 'Aufwärm-Rechner',
+			summary:
+				'Aufwärmsätze für jedes Arbeitsgewicht, gerundet auf Scheiben, die du auflegen kannst.'
 		}
 	},
 
@@ -131,6 +136,8 @@ const de: Messages = {
 		},
 		toPlates:
 			'Welche Scheiben du für jedes dieser Gewichte brauchst, zeigt dir der <a href="{href}">Hantelscheiben-Rechner</a>, Seite für Seite.',
+		toWarmUp:
+			'Die Aufwärmsätze bis zu deinem Arbeitsgewicht plant der <a href="{href}">Aufwärm-Rechner</a>.',
 		byLift: 'Nach Übung',
 		allLifts: 'Alle Übungen',
 		variant: {
@@ -281,6 +288,8 @@ const de: Messages = {
 		lead: 'Gib das Gewicht ein, das auf die Stange soll. Du siehst die <strong>Scheiben für jede Seite</strong>, passend zu deiner Stange und den Scheiben in deinem Gym.',
 		toOneRepMax:
 			'Du kennst dein Maximum? Der <a href="{href}">1RM-Rechner</a> zeigt dir dein Gewicht für jeden Prozentsatz.',
+		toWarmUp:
+			'Du arbeitest dich an einen schweren Satz heran? Der <a href="{href}">Aufwärm-Rechner</a> plant die Sätze bis dorthin.',
 		loading: {
 			title: ['Richtig beladen.', 'Jedes Mal.'],
 			intro:
@@ -349,6 +358,85 @@ const de: Messages = {
 			exact: '<strong>{total}</strong>: Stange mit {bar} und {side} pro Seite.',
 			short: '<strong>{short} unter {target}.</strong> Näher als {total} kommst du mit diesen Scheiben nicht.',
 			next: 'Nächste Stufe: {next}.'
+		}
+	},
+
+	warmUp: {
+		title: 'Aufwärm-Rechner: Aufwärmsätze berechnen, in kg & lb — eassy',
+		description:
+			'Aufwärmsätze berechnen: von der leeren Stange bis zu deinem Arbeitsgewicht, gerundet auf deine Hantelscheiben, mit den Scheiben pro Seite. In kg und lb.',
+		ldDescription:
+			'Berechnet Aufwärmsätze für jedes Arbeitsgewicht, ab der leeren Stange und gerundet auf deine Scheiben, in kg oder lb.',
+		eyebrow: 'Aufwärm-Rechner',
+		claim: ['Erst aufwärmen.', 'Dann schwer heben.'],
+		lead: 'Gib das Gewicht deiner Arbeitssätze ein und sieh <strong>jeden Aufwärmsatz bis dahin</strong>: ab der leeren Stange und immer mit Gewichten, die du mit deinen Scheiben auflegen kannst.',
+		toOneRepMax:
+			'Du trainierst nach Prozent? Der <a href="{href}">1RM-Rechner</a> zeigt dir das Gewicht für jeden Prozentsatz.',
+		why: {
+			title: ['Spezifisch aufwärmen.', 'Mit der Übung selbst.'],
+			intro:
+				'Ein paar Sätze der Übung selbst, jeder etwas schwerer und kürzer als der davor: So gehst du vorbereitet in den ersten Arbeitssatz, nicht erschöpft.',
+			steps: [
+				{
+					title: 'Mit der leeren Stange anfangen.',
+					text: 'Zwei lockere Sätze nur mit der Stange schleifen den Ablauf ein und wärmen die Gelenke im vollen Bewegungsumfang auf.'
+				},
+				{
+					title: 'Mehr Gewicht, weniger Wiederholungen.',
+					text: 'Mit jedem Satz kommt Gewicht dazu, und Wiederholungen fallen weg. So gewöhnst du dich an die Last, ohne Kraft zu verschwenden, die dir in den Arbeitssätzen fehlt.'
+				},
+				{
+					title: 'Kurze Pausen, dann geht’s los.',
+					text: 'Zwischen den Aufwärmsätzen reicht etwa eine Minute. Vor dem ersten Arbeitssatz machst du deine gewohnte Pause.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: 'Wie viele Aufwärmsätze sollte ich machen?',
+				a: 'Für die meisten drei bis fünf. Der Rechner beginnt mit zwei Sätzen an der leeren Stange und ergänzt bis zu drei weitere bei 40, 60 und 80 % deines Arbeitsgewichts. Bei leichtem Arbeitsgewicht werden es weniger, weil manche Stufen sonst dasselbe Gewicht hätten.'
+			},
+			{
+				q: 'Zählen Aufwärmsätze zum Trainingsvolumen?',
+				a: 'Meist nicht. Sie sind leicht und kurz genug, um dich nicht zu ermüden, deshalb zählen die meisten nur ihre Arbeitssätze.'
+			},
+			{
+				q: 'Warum sind es nicht genau 40, 60 und 80 %?',
+				a: 'Jedes Gewicht wird auf das nächstliegende gerundet, das du mit deiner Stange und deinen Scheiben auflegen kannst. Der Rechner nimmt die Scheiben, die du im Hantelscheiben-Rechner eingestellt hast. Fehlt dir eine Scheibe, ändern sich die Sätze.'
+			},
+			{
+				q: 'Muss ich mich vor jeder Übung aufwärmen?',
+				a: 'Vor der ersten schweren Übung des Trainings und vor jeder Übung für andere Muskeln: ja, mit allen Sätzen. Trainiert die nächste Übung Muskeln, die schon warm sind, reichen meist ein, zwei Sätze bei etwa 60 und 80 %.'
+			},
+			{
+				q: 'Und wenn mein Arbeitsgewicht kaum schwerer ist als die Stange?',
+				a: 'Dann ist die Stange dein Aufwärmen. Mach einen oder zwei Sätze damit und leg los.'
+			}
+		],
+		app: {
+			title: ['Aufwärmsätze erfassen.', 'Nur Arbeitssätze zählen.'],
+			text: '<strong>Markiere einen Satz in eassy als Aufwärmsatz</strong>, auf iPhone oder Apple Watch, und er fließt weder in dein Trainingsvolumen noch in deine Erholung ein.'
+		},
+		calc: {
+			label: 'Aufwärm-Rechner',
+			yourLift: 'Deine Übung',
+			working: 'Arbeitsgewicht',
+			less: 'Weniger Gewicht',
+			more: 'Mehr Gewicht',
+			platesNote: 'Die Scheiben kommen aus deinem <a href="{href}">Hantelscheiben-Rechner</a>.',
+			ramp: 'Aufwärmsätze',
+			weight: 'Gewicht',
+			reps: 'Wdh.',
+			eachSide: 'Pro Seite',
+			emptyBar: 'Leere Stange',
+			workSets: 'Arbeitssätze',
+			barOnly: 'Keine Scheiben',
+			openPlates: 'Scheiben für {weight} im Hantelscheiben-Rechner',
+			empty: 'Gib das Gewicht deiner Arbeitssätze ein.',
+			tooHeavy: 'Das ist mehr, als je jemand gehoben hat. Gib höchstens {max} {unit} ein.',
+			atBar: '{working} wiegt nicht mehr als die leere Stange. Mach einen oder zwei Sätze damit und leg los.',
+			short: '<strong>{short} unter {working}.</strong> Näher kommst du mit deinen Scheiben nicht heran, deshalb steigern sich die Sätze bis {total}.',
+			howTo: 'Zwischen den Aufwärmsätzen reicht etwa eine Minute Pause. Wähl einen Satz aus, und der Hantelscheiben-Rechner zeigt dir seine Scheiben.'
 		}
 	},
 
