@@ -84,6 +84,10 @@ _Avoid_: Glossary entry (`GLOSSARY.md` is this file), wiki page
 A calculator or chart people use on the page itself, such as the 1RM or plate calculator.
 _Avoid_: Widget, app
 
+**Lift variant**:
+A Tool set up for one lift (bench, squat or deadlift) and written for that lift's own search. It is the same Tool, not a new one.
+_Avoid_: Preset page, sub-calculator
+
 **Comparison page**:
 eassy set against one named competitor, side by side.
 _Avoid_: Review, versus post

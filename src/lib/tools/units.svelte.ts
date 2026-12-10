@@ -34,3 +34,29 @@ export function setUnit(unit: Unit): void {
 		// Non-fatal: the choice lasts for this page only.
 	}
 }
+
+export const LB_PER_KG = 2.20462;
+
+/** The smallest jump a lifter can load on a barbell: a pair of plates. */
+export const PLATE_STEP: Record<Unit, number> = { lb: 5, kg: 2.5 };
+
+/** Rounded to what a lifter would read: whole lb, half kg. */
+export function roundWeight(value: number, unit: Unit): number {
+	const step = unit === 'kg' ? 0.5 : 1;
+	return Math.round(value / step) * step;
+}
+
+/** Rounded to what a lifter can load on a barbell: 5 lb, 2.5 kg. */
+export function roundToPlates(value: number, unit: Unit): number {
+	const step = PLATE_STEP[unit];
+	return Math.round(value / step) * step;
+}
+
+export function formatWeight(value: number | null, unit: Unit): string {
+	return value === null ? '—' : roundWeight(value, unit).toLocaleString('en-US');
+}
+
+export function convertWeight(value: number, from: Unit, to: Unit): number {
+	if (from === to) return value;
+	return roundWeight(to === 'kg' ? value / LB_PER_KG : value * LB_PER_KG, to);
+}

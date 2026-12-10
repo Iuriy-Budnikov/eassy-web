@@ -32,11 +32,18 @@
 
 	<ul class="tools">
 		{#each TOOLS as tool (tool.path)}
-			<li>
-				<a class="tile" href={tool.path}>
+			<li class="tile">
+				<a class="main" href={tool.path}>
 					<h2>{tool.name}</h2>
 					<p>{tool.summary}</p>
 				</a>
+				{#if tool.variants}
+					<ul class="variants" aria-label="{tool.name} by lift">
+						{#each tool.variants as v (v.path)}
+							<li><a href={v.path}>{v.name}</a></li>
+						{/each}
+					</ul>
+				{/if}
 			</li>
 		{/each}
 	</ul>
@@ -66,21 +73,53 @@
 	}
 
 	.tile {
-		display: block;
+		display: flex;
+		flex-direction: column;
 		height: 100%;
-		padding: var(--space-32);
-		color: var(--fg);
-		text-decoration: none;
 		transition: background-color var(--duration-fast) var(--ease-out);
 	}
 
-	.tile:hover {
+	.tile:has(.main:hover) {
 		background: var(--border);
 	}
 
-	.tile:focus-visible {
+	.main {
+		display: block;
+		flex: 1;
+		padding: var(--space-32) var(--space-32) var(--space-20);
+		border-radius: inherit;
+		color: var(--fg);
+		text-decoration: none;
+	}
+
+	a:focus-visible {
 		outline: 2px solid var(--lime-ink);
 		outline-offset: 3px;
+	}
+
+	.variants {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-8);
+		margin: 0;
+		padding: 0 var(--space-32) var(--space-32);
+		list-style: none;
+	}
+
+	.variants a {
+		display: inline-flex;
+		align-items: center;
+		height: 2rem;
+		padding: 0 var(--space-16);
+		border: 1px solid var(--border-strong);
+		border-radius: var(--radius-round);
+		color: var(--fg);
+		font-size: var(--font-size-150);
+		text-decoration: none;
+	}
+
+	.variants a:hover {
+		border-color: var(--fg-muted);
 	}
 
 	h2 {
@@ -90,7 +129,7 @@
 		letter-spacing: -0.02em;
 	}
 
-	.tile p {
+	.main p {
 		margin: 0;
 		color: var(--fg-muted);
 	}

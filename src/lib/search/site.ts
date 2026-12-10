@@ -12,6 +12,9 @@ export const INDEXED_PATHS = [
 	'/',
 	'/tools',
 	'/tools/one-rep-max-calculator',
+	'/tools/one-rep-max-calculator/bench',
+	'/tools/one-rep-max-calculator/squat',
+	'/tools/one-rep-max-calculator/deadlift',
 	'/support',
 	'/privacy-policy',
 	'/terms-and-conditions'

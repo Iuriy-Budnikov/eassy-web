@@ -143,10 +143,12 @@ const toolsUsed = new Set<string>();
 
 /**
  * The first calculation a visitor makes with a Tool on this visit. Carries
- * only which Tool it was — never the numbers entered.
+ * only which Tool it was, and the lift for a Lift variant — never the
+ * numbers entered.
  */
-export function captureToolUsed(tool: string): void {
-	if (!client || toolsUsed.has(tool)) return;
-	toolsUsed.add(tool);
-	client.capture('tool_used', { tool });
+export function captureToolUsed(tool: string, lift?: string): void {
+	const key = lift ? `${tool}/${lift}` : tool;
+	if (!client || toolsUsed.has(key)) return;
+	toolsUsed.add(key);
+	client.capture('tool_used', lift ? { tool, lift } : { tool });
 }
