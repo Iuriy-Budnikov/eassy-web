@@ -5,6 +5,7 @@ import features from './parts/fr-features';
 import free from './parts/fr-free';
 import compare from './parts/fr-compare';
 import alternatives from './parts/fr-alternatives';
+import roundups from './parts/fr-roundups';
 
 /** The site's copy in French (France), translated from en.ts (docs/translation.md). */
 const fr: Messages = {
@@ -14,6 +15,7 @@ const fr: Messages = {
 	free,
 	compare,
 	alternatives,
+	roundups,
 	common: {
 		download: 'Télécharger',
 		home: 'Accueil',

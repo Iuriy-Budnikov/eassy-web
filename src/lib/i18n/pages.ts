@@ -1,4 +1,4 @@
-import { ALTERNATIVES, COMPARED } from '../compare/ids';
+import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/ids';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -178,6 +178,32 @@ for (const id of Object.keys(ALTERNATIVES)) {
 		Object.entries(ALTERNATIVES_PREFIX).map(([lang, prefix]) => [lang, `${prefix}/${id}`])
 	) as Record<Exclude<Lang, 'en'>, string>;
 }
+
+// The Roundups, under /best/ with slugs written for each language's search.
+const ROUNDUPS: Record<RoundupId, Record<Exclude<Lang, 'en'>, string>> = {
+	'apple-watch-weightlifting-app': {
+		uk: '/naikrashchi/dodatky-dlia-trenuvan-apple-watch',
+		de: '/beste/krafttraining-apps-apple-watch',
+		es: '/mejores/apps-gimnasio-apple-watch',
+		fr: '/meilleures/applications-musculation-apple-watch',
+		pt: '/melhores/apps-ginasio-apple-watch'
+	},
+	'free-workout-tracker': {
+		uk: '/naikrashchi/bezkoshtovni-shchodennyky-trenuvan',
+		de: '/beste/kostenlose-trainingstracker',
+		es: '/mejores/apps-registro-entrenamiento-gratis',
+		fr: '/meilleures/carnets-entrainement-gratuits',
+		pt: '/melhores/apps-registo-treino-gratis'
+	},
+	'gym-app-iphone': {
+		uk: '/naikrashchi/dodatky-dlia-zaly-iphone',
+		de: '/beste/gym-apps-iphone',
+		es: '/mejores/apps-gimnasio-iphone',
+		fr: '/meilleures/applications-salle-de-sport-iphone',
+		pt: '/melhores/apps-ginasio-iphone'
+	}
+};
+for (const id of ROUNDUP_IDS) SLUGS[`/best/${id}`] = ROUNDUPS[id];
 
 /** Every page, by its English path. */
 export const PAGE_KEYS = Object.keys(SLUGS);

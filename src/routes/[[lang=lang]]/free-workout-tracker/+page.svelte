@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { m } from '$lib/i18n';
+	import { href, m } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
@@ -55,6 +55,11 @@
 	<Privacy more={false} />
 	<div class="section">
 		<Questions items={t.faq} />
+		<p class="intro roundup">
+			<a class="link" href={href('/best/free-workout-tracker')}
+				>{m().roundups.items['free-workout-tracker'].heading}</a
+			>
+		</p>
 	</div>
 	<MoreFeatures current="/free-workout-tracker" />
 	<AtmosphereBreak line={m().home.atmosphere.close} />
@@ -66,6 +71,11 @@
 <style>
 	.top {
 		padding-top: clamp(3rem, 7vw, 5.5rem);
+	}
+
+	.roundup {
+		margin: var(--space-40) 0 0;
+		text-align: center;
 	}
 
 	.head {

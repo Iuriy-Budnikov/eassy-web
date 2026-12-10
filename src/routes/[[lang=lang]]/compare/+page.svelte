@@ -1,12 +1,13 @@
 <script lang="ts">
-	import { ALTERNATIVES, app, COMPARED, type CompetitorId } from '$lib/compare';
+	import { ALTERNATIVES, app, COMPARED, ROUNDUP_IDS, type CompetitorId } from '$lib/compare';
 	import { fill, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
 	/*
 	 * The /compare/ hub: every Comparison page that exists, as tiles, in the
-	 * order of the competitor dataset, then the Alternatives pages.
+	 * order of the competitor dataset, then the Alternatives pages and the
+	 * Roundups.
 	 */
 	const t = $derived(m().compare);
 	const items = $derived(
@@ -21,6 +22,10 @@
 			path: href(`/alternatives/${id}`),
 			title: fill(t.hub.alternativesTo, { name: app(id).name })
 		}))
+	);
+
+	const best = $derived(
+		ROUNDUP_IDS.map((id) => ({ path: href(`/best/${id}`), title: m().roundups.items[id].crumb }))
 	);
 
 	const jsonLd = $derived([
@@ -63,6 +68,15 @@
 	<h2 class="h-section switch">{t.hub.alternatives}</h2>
 	<ul class="tiles">
 		{#each switching as item (item.path)}
+			<li class="tile">
+				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
+			</li>
+		{/each}
+	</ul>
+
+	<h2 class="h-section switch">{m().roundups.hub}</h2>
+	<ul class="tiles">
+		{#each best as item (item.path)}
 			<li class="tile">
 				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
 			</li>

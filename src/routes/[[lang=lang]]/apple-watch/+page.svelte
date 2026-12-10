@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { m } from '$lib/i18n';
+	import { href, m } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
@@ -46,6 +46,11 @@
 	<Wrist />
 	<div class="section">
 		<Questions items={t.faq} />
+		<p class="intro roundup">
+			<a class="link" href={href('/best/apple-watch-weightlifting-app')}
+				>{m().roundups.items['apple-watch-weightlifting-app'].heading}</a
+			>
+		</p>
 	</div>
 	<MoreFeatures current="/apple-watch" />
 	<AtmosphereBreak line={m().home.atmosphere.close} />
@@ -53,3 +58,10 @@
 </main>
 
 <Footer />
+
+<style>
+	.roundup {
+		margin: var(--space-40) 0 0;
+		text-align: center;
+	}
+</style>

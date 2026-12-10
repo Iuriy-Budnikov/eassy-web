@@ -3,7 +3,15 @@ import type { Lang } from '$lib/i18n';
 import type { CompetitorId } from './ids';
 import type { App, Fact, FactKey } from './types';
 
-export { ALTERNATIVES, COMPARED, COMPETITOR_IDS, type CompetitorId } from './ids';
+export {
+	ALTERNATIVES,
+	COMPARED,
+	COMPETITOR_IDS,
+	ROUNDUP_IDS,
+	type CompetitorId,
+	type RoundupId
+} from './ids';
+export { ROUNDUPS } from './roundups';
 export { FACT_KEYS, type App, type Fact, type FactKey } from './types';
 
 /**

@@ -5,6 +5,7 @@ import features from './parts/uk-features';
 import free from './parts/uk-free';
 import compare from './parts/uk-compare';
 import alternatives from './parts/uk-alternatives';
+import roundups from './parts/uk-roundups';
 
 /** The site's copy in Ukrainian, translated from en.ts (docs/translation.md). */
 const uk: Messages = {
@@ -14,6 +15,7 @@ const uk: Messages = {
 	free,
 	compare,
 	alternatives,
+	roundups,
 	common: {
 		download: 'Завантажити',
 		home: 'Головна',

@@ -5,6 +5,7 @@ import features from './parts/pt-features';
 import free from './parts/pt-free';
 import compare from './parts/pt-compare';
 import alternatives from './parts/pt-alternatives';
+import roundups from './parts/pt-roundups';
 
 /** The site's copy in European Portuguese (pt-PT), translated from en.ts (docs/translation.md). */
 const pt: Messages = {
@@ -14,6 +15,7 @@ const pt: Messages = {
 	free,
 	compare,
 	alternatives,
+	roundups,
 	common: {
 		download: 'Descarregar',
 		home: 'Início',

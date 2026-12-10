@@ -23,3 +23,8 @@ export const ALTERNATIVES: Partial<Record<CompetitorId, readonly CompetitorId[]>
 	jefit: ['hevy', 'strong', 'fitbod'],
 	stronglifts: ['strong', 'hevy', 'alpha-progression']
 };
+
+/** The Roundups, `/best/<id>`. Their contents are in ./roundups.ts. */
+export const ROUNDUP_IDS = ['apple-watch-weightlifting-app', 'free-workout-tracker', 'gym-app-iphone'] as const;
+
+export type RoundupId = (typeof ROUNDUP_IDS)[number];
