@@ -64,6 +64,11 @@ const en = {
 			name: 'Warm-up calculator',
 			summary:
 				'Get warm-up sets for any working weight, rounded to plates you can load.'
+		},
+		rpe: {
+			name: 'RPE chart',
+			summary:
+				'See the % of your 1RM for 1 to 12 reps at RPE 6 to 10, or the weights from your own max.'
 		}
 	},
 
@@ -147,6 +152,8 @@ const en = {
 			'Load any of these with the <a href="{href}">plate calculator</a>: it shows the plates for each side of the bar.',
 		toWarmUp:
 			'The <a href="{href}">warm-up calculator</a> works out the sets that lead up to your working weight.',
+		toRpe:
+			'Training by RPE? The <a href="{href}">RPE chart</a> turns your max into a weight for any reps and RPE.',
 		byLift: 'By lift',
 		allLifts: 'All lifts',
 		variant: {
@@ -446,6 +453,94 @@ const en = {
 			atBar: '{working} is no more than the bar itself. Do a set or two with the empty bar, then your work sets.',
 			short: '<strong>{short} short of {working}.</strong> {total} is the closest your plates can load, so the sets build to that.',
 			howTo: 'Rest about a minute between warm-up sets. Choose a set to open it in the plate calculator.'
+		}
+	},
+
+	rpe: {
+		title: 'RPE Chart — RPE & RIR to % of 1RM, 1–12 Reps — eassy',
+		description:
+			'RPE and RIR chart for 1 to 12 reps: the % of your one rep max for each, from the Epley formula. Enter your 1RM to get the weights in kg or lb.',
+		ldDescription:
+			'An RPE and RIR chart that turns reps and reps in reserve into a percentage of your one rep max, and into weights from your own max, in kg or lb.',
+		eyebrow: 'RPE chart',
+		claim: ['Rate the set.', 'Find the weight.'],
+		lead: 'Pick your reps and how many you’ll leave in the tank. The chart gives <strong>the share of your one rep max that set takes</strong>, or the weight itself once you enter your max.',
+		toOneRepMax:
+			'Don’t know your max? The <a href="{href}">one rep max calculator</a> estimates it from any hard set, then brings you back here with it.',
+		read: {
+			title: ['Count what’s left.', 'Not how it felt.'],
+			intro:
+				'RPE here is about one set, scored by the reps you still had when you racked the bar. RIR is the same count, said the other way.',
+			steps: [
+				{
+					tag: 'RPE',
+					title: 'Reps left, on a 10-point scale.',
+					text: 'RPE 10 means nothing left. 9 means one more rep was there, 8 means two. A half step, like 8.5, means maybe one more.'
+				},
+				{
+					tag: 'RIR',
+					title: 'Reps in reserve.',
+					text: 'RIR counts those reps directly: RPE 8 is RIR 2. Every column is headed with both, so a program written either way reads off the same chart.'
+				},
+				{
+					tag: 'Reading it',
+					title: 'Across, then down.',
+					text: 'Find your reps on the left and the RPE your program asks for along the top. Where they meet is the share of your max to load.'
+				}
+			]
+		},
+		source: {
+			title: 'Where the numbers come from.',
+			intro:
+				'Each cell adds the reps you did to the reps you left, and runs the total through the Epley formula, the same one the one rep max calculator uses.',
+			expression: '% of 1RM = 1 ÷ (1 + (reps + RIR) ÷ 30)',
+			caveat:
+				'A single to failure is 100%. Epley is roughest at singles, where it reads a few points under other charts, and where reps and RIR together pass 12. Treat those cells as a starting point and let the bar have the last word.',
+			refs: [
+				'Epley B. <em>Poundage chart.</em> Boyd Epley Workout. Lincoln, NE: Body Enterprises; 1985.',
+				'Helms ER, Cronin J, Storey A, Zourdos MC. <em>Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training.</em> Strength and Conditioning Journal. 2016;38(4):42–49.'
+			]
+		},
+		questions: [
+			{
+				q: 'What is RPE in lifting?',
+				a: 'Rate of perceived exertion: how hard a set was, on a scale of 1 to 10. In strength training it is scored by reps in reserve, so RPE 10 is a set to failure and RPE 8 leaves two reps in the tank.'
+			},
+			{
+				q: 'What is the difference between RPE and RIR?',
+				a: 'They measure the same thing from opposite ends. RIR counts the reps you had left; RPE is 10 minus that. RPE 7 is RIR 3.'
+			},
+			{
+				q: 'What RPE should I train at?',
+				a: 'Most work sets land between RPE 7 and 9: hard enough to build strength, with a rep or two left so you keep good form and recover for the next session. Save RPE 10 for the occasional test.'
+			},
+			{
+				q: 'Why do other RPE charts give slightly different numbers?',
+				a: 'Each chart comes from a different formula or set of lifters. This one uses Epley so it agrees with our one rep max calculator; others, such as the one from Reactive Training Systems, read a few points higher on singles. The gap is smaller than your strength swings from day to day.'
+			},
+			{
+				q: 'How do I know my RPE during a set?',
+				a: 'When you rack the bar, ask how many more clean reps you could have done. Lifters new to it tend to underestimate what they had left, so film a few sets or take one to failure now and then to calibrate.'
+			}
+		],
+		app: {
+			title: ['Rate the workout.', 'eassy sets the next weight.'],
+			text: '<strong>After each workout in eassy, rate how hard it felt</strong> on Apple’s 0–10 effort scale. It’s one rating for the whole session, not for each set, and Smart Progression uses it: after a maximal day it holds your weight, after an easy one it adds a little more.'
+		},
+		calc: {
+			label: 'RPE chart',
+			yourMax: 'Your one rep max',
+			less: 'Less weight',
+			more: 'More weight',
+			empty: 'Enter your one rep max to see weights. Until then, the chart shows % of 1RM.',
+			filled: 'Weights are rounded to {step} {unit}, a pair of the smallest plates.',
+			tooHeavy: 'That’s past any lift on record. Enter up to {max} {unit}.',
+			legend: 'Reps down the side, RPE and RIR across the top.',
+			caption: 'Percentage of one rep max by reps and RPE',
+			rpe: 'RPE',
+			rir: 'RIR',
+			openPlates: 'Plates for {weight} in the plate calculator',
+			foot: 'The <a href="{href}">plate calculator</a> shows the plates for any of these weights.'
 		}
 	},
 

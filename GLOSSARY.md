@@ -88,6 +88,18 @@ _Avoid_: Widget, app
 The sets a lifter does before their working weight: the empty bar first, then heavier sets with fewer reps each, ending at the work sets.
 _Avoid_: Warm-up table, progression (the app's Smart Progression is something else)
 
+**RPE**:
+How hard one set was, on a 10-point scale counted from the reps left in reserve: 10 is nothing left, 9 is one rep left, 8 is two. Half steps mean "maybe one more".
+_Avoid_: Effort, intensity, Session effort (that one is the whole workout)
+
+**RIR**:
+Reps in reserve: the reps a lifter could still have done when they stopped a set. It is RPE counted the other way, 10 − RPE.
+_Avoid_: Reps left, buffer
+
+**Session effort**:
+How hard a whole workout felt, rated once after it on Apple's 0–10 Perceived Exertion scale. It is what eassy records, and it is not RPE: the app never asks how hard a single set was.
+_Avoid_: RPE (for this), workout RPE, set RPE
+
 **Lift variant**:
 A Tool set up for one lift (bench, squat or deadlift) and written for that lift's own search. It is the same Tool, not a new one.
 _Avoid_: Preset page, sub-calculator

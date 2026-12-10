@@ -55,6 +55,11 @@ const fr: Messages = {
 			name: 'Calculateur d’échauffement',
 			summary:
 				'Tes séries d’échauffement jusqu’à ta charge de travail, arrondies aux disques que tu peux charger.'
+		},
+		rpe: {
+			name: 'Tableau RPE',
+			summary:
+				'Le pourcentage de ton 1RM pour 1 à 12 répétitions à RPE 6 à 10, ou directement les charges.'
 		}
 	},
 
@@ -138,6 +143,8 @@ const fr: Messages = {
 			'Pour monter l’une de ces charges sur la barre, le <a href="{href}">calculateur de disques</a> indique les disques à mettre de chaque côté.',
 		toWarmUp:
 			'Pour monter jusqu’à ta charge de travail, le <a href="{href}">calculateur d’échauffement</a> te donne les séries d’approche.',
+		toRpe:
+			'Tu t’entraînes au RPE ? Le <a href="{href}">tableau RPE</a> transforme ton 1RM en charge pour chaque nombre de répétitions et chaque RPE.',
 		byLift: 'Par mouvement',
 		allLifts: 'Tous les mouvements',
 		variant: {
@@ -437,6 +444,94 @@ const fr: Messages = {
 			atBar: '{working}, ce n’est pas plus que la barre elle-même. Fais une ou deux séries barre à vide, puis commence.',
 			short: '<strong>Il manque {short} pour {working}.</strong> {total} est le poids le plus proche que tu puisses charger avec tes disques : les séries montent jusque-là.',
 			howTo: 'Récupère une minute environ entre les séries d’échauffement. Choisis une série pour l’ouvrir dans le calculateur de disques.'
+		}
+	},
+
+	rpe: {
+		title: 'Tableau RPE et RIR : % du 1RM de 1 à 12 répétitions — eassy',
+		description:
+			'Tableau RPE et RIR de 1 à 12 répétitions : le pourcentage de ton 1RM selon la formule d’Epley. Entre ton 1RM pour obtenir les charges en kg ou en lb.',
+		ldDescription:
+			'Un tableau RPE et RIR qui convertit répétitions et réserve en pourcentage de ton 1RM, et en charges à partir de ton 1RM, en kg ou en lb.',
+		eyebrow: 'Tableau RPE',
+		claim: ['Évalue ta série.', 'Trouve ta charge.'],
+		lead: 'Choisis tes répétitions et combien tu en gardes en réserve. Le tableau te donne <strong>la part de ton 1RM que demande cette série</strong>, et la charge elle-même une fois ton 1RM entré.',
+		toOneRepMax:
+			'Tu ne connais pas ton 1RM ? Le <a href="{href}">calculateur de 1RM</a> l’estime à partir d’une série difficile et te ramène ici avec.',
+		read: {
+			title: ['Compte ce qui reste.', 'Pas ce que tu ressens.'],
+			intro:
+				'Ici, le RPE porte sur une seule série et se compte en répétitions qu’il te restait quand tu as reposé la barre. Le RIR, c’est le même chiffre pris à l’envers.',
+			steps: [
+				{
+					tag: 'RPE',
+					title: 'La réserve, notée sur 10.',
+					text: 'RPE 10 : plus rien. 9 : il restait une répétition ; 8 : deux. Un demi-point, comme 8,5, veut dire « peut-être une de plus ».'
+				},
+				{
+					tag: 'RIR',
+					title: 'Répétitions en réserve.',
+					text: 'Le RIR compte ces répétitions directement : RPE 8, c’est RIR 2. Chaque colonne affiche les deux, donc tout programme se lit dans le même tableau.'
+				},
+				{
+					tag: 'Mode d’emploi',
+					title: 'La ligne, puis la colonne.',
+					text: 'Trouve tes répétitions à gauche et le RPE de ton programme en haut. À leur croisement, le pourcentage de ton 1RM à charger.'
+				}
+			]
+		},
+		source: {
+			title: 'D’où viennent les chiffres.',
+			intro:
+				'Chaque case additionne les répétitions faites et celles qui restaient, puis passe le total dans la formule d’Epley, celle du calculateur de 1RM.',
+			expression: '% du 1RM = 1 ÷ (1 + (rép. + RIR) ÷ 30)',
+			caveat:
+				'Une répétition jusqu’à l’échec, c’est 100 %. Epley est le moins précis sur les singles, où il donne quelques points de moins que d’autres tableaux, et là où répétitions et RIR dépassent 12 au total. Prends ces cases comme point de départ et laisse le dernier mot à la barre.',
+			refs: [
+				'Epley B. <em>Poundage chart.</em> Boyd Epley Workout. Lincoln, NE: Body Enterprises; 1985.',
+				'Helms ER, Cronin J, Storey A, Zourdos MC. <em>Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training.</em> Strength and Conditioning Journal. 2016;38(4):42–49.'
+			]
+		},
+		questions: [
+			{
+				q: 'C’est quoi le RPE en musculation ?',
+				a: 'Rate of Perceived Exertion, l’effort perçu : la difficulté d’une série, sur une échelle de 1 à 10. En force, on le mesure en répétitions en réserve : RPE 10 est une série jusqu’à l’échec, RPE 8 en laisse deux en réserve.'
+			},
+			{
+				q: 'Quelle différence entre RPE et RIR ?',
+				a: 'Ils mesurent la même chose par les deux bouts. Le RIR compte les répétitions qu’il te restait ; le RPE, c’est 10 moins ce chiffre. RPE 7 = RIR 3.'
+			},
+			{
+				q: 'À quel RPE m’entraîner ?',
+				a: 'La plupart des séries de travail se font entre RPE 7 et 9 : assez dur pour progresser en force, avec une ou deux répétitions en réserve pour garder une bonne technique et récupérer avant la séance suivante. Garde le RPE 10 pour un test de temps en temps.'
+			},
+			{
+				q: 'Pourquoi d’autres tableaux RPE donnent-ils des chiffres un peu différents ?',
+				a: 'Chaque tableau vient d’une formule ou de données différentes. Celui-ci utilise Epley pour concorder avec notre calculateur de 1RM ; d’autres, comme celui de Reactive Training Systems, donnent quelques points de plus sur les singles. L’écart est plus petit que les variations de ta force d’un jour à l’autre.'
+			},
+			{
+				q: 'Comment évaluer mon RPE pendant une série ?',
+				a: 'En reposant la barre, demande-toi combien de répétitions propres tu aurais encore pu faire. Au début, on sous-estime souvent ce qui reste : filme quelques séries ou va jusqu’à l’échec de temps en temps pour te calibrer.'
+			}
+		],
+		app: {
+			title: ['Note ta séance.', 'eassy choisit la charge suivante.'],
+			text: '<strong>Après chaque séance dans eassy, note la difficulté ressentie</strong> sur l’échelle d’effort d’Apple, de 0 à 10. C’est une seule note pour toute la séance, pas pour chaque série, et la Progression intelligente s’en sert : après une journée au maximum, elle garde ta charge ; après une séance facile, elle ajoute un peu.'
+		},
+		calc: {
+			label: 'Tableau RPE',
+			yourMax: 'Ton 1RM',
+			less: 'Moins de poids',
+			more: 'Plus de poids',
+			empty: 'Entre ton 1RM pour voir les charges. En attendant, le tableau affiche le % du 1RM.',
+			filled: 'Charges arrondies à {step} {unit}, une paire des plus petits disques.',
+			tooHeavy: 'C’est au-delà de tous les records. Entre au maximum {max} {unit}.',
+			legend: 'Répétitions à gauche, RPE et RIR en haut.',
+			caption: 'Pourcentage du 1RM selon les répétitions et le RPE',
+			rpe: 'RPE',
+			rir: 'RIR',
+			openPlates: 'Disques pour {weight} dans le calculateur de disques',
+			foot: 'Le <a href="{href}">calculateur de disques</a> te montre les disques pour chacune de ces charges.'
 		}
 	},
 

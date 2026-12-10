@@ -55,6 +55,11 @@ const de: Messages = {
 			name: 'Aufwärm-Rechner',
 			summary:
 				'Aufwärmsätze für jedes Arbeitsgewicht, gerundet auf Scheiben, die du auflegen kannst.'
+		},
+		rpe: {
+			name: 'RPE-Tabelle',
+			summary:
+				'Der Anteil an deinem 1RM für 1 bis 12 Wiederholungen bei RPE 6 bis 10, oder gleich die Gewichte.'
 		}
 	},
 
@@ -138,6 +143,8 @@ const de: Messages = {
 			'Welche Scheiben du für jedes dieser Gewichte brauchst, zeigt dir der <a href="{href}">Hantelscheiben-Rechner</a>, Seite für Seite.',
 		toWarmUp:
 			'Die Aufwärmsätze bis zu deinem Arbeitsgewicht plant der <a href="{href}">Aufwärm-Rechner</a>.',
+		toRpe:
+			'Du trainierst nach RPE? Die <a href="{href}">RPE-Tabelle</a> macht aus deinem 1RM ein Gewicht für jede Wiederholungszahl und jedes RPE.',
 		byLift: 'Nach Übung',
 		allLifts: 'Alle Übungen',
 		variant: {
@@ -437,6 +444,94 @@ const de: Messages = {
 			atBar: '{working} wiegt nicht mehr als die leere Stange. Mach einen oder zwei Sätze damit und leg los.',
 			short: '<strong>{short} unter {working}.</strong> Näher kommst du mit deinen Scheiben nicht heran, deshalb steigern sich die Sätze bis {total}.',
 			howTo: 'Zwischen den Aufwärmsätzen reicht etwa eine Minute Pause. Wähl einen Satz aus, und der Hantelscheiben-Rechner zeigt dir seine Scheiben.'
+		}
+	},
+
+	rpe: {
+		title: 'RPE-Tabelle mit RIR: Prozent vom 1RM für 1–12 Wiederholungen — eassy',
+		description:
+			'RPE- und RIR-Tabelle für 1 bis 12 Wiederholungen: Prozent vom 1RM nach der Epley-Formel. Gib dein 1RM ein und lies die Gewichte in kg oder lb ab.',
+		ldDescription:
+			'Eine RPE- und RIR-Tabelle, die Wiederholungen und Reserve in Prozent deines 1RM umrechnet und mit deinem 1RM in Gewichte, in kg oder lb.',
+		eyebrow: 'RPE-Tabelle',
+		claim: ['Satz einschätzen.', 'Gewicht ablesen.'],
+		lead: 'Wähl deine Wiederholungen und wie viele du in Reserve lässt. Die Tabelle zeigt, <strong>welchen Anteil deines 1RM dieser Satz braucht</strong>, und mit deinem 1RM gleich das Gewicht.',
+		toOneRepMax:
+			'Du kennst dein 1RM nicht? Der <a href="{href}">1RM-Rechner</a> schätzt es aus einem harten Satz und bringt dich damit hierher zurück.',
+		read: {
+			title: ['Zähl, was noch geht.', 'Nicht, wie es sich anfühlt.'],
+			intro:
+				'RPE meint hier einen einzelnen Satz und zählt die Wiederholungen, die noch drin waren, als du die Hantel abgelegt hast. RIR ist dieselbe Zahl, nur andersherum.',
+			steps: [
+				{
+					tag: 'RPE',
+					title: 'Reserve auf einer Zehnerskala.',
+					text: 'RPE 10 heißt: nichts mehr drin. 9 heißt: eine Wiederholung wäre noch gegangen, 8: zwei. Ein halber Schritt wie 8,5 heißt: vielleicht noch eine.'
+				},
+				{
+					tag: 'RIR',
+					title: 'Wiederholungen in Reserve.',
+					text: 'RIR zählt diese Wiederholungen direkt: RPE 8 ist RIR 2. Über jeder Spalte stehen beide, so liest du jeden Plan aus derselben Tabelle ab.'
+				},
+				{
+					tag: 'So liest du sie',
+					title: 'Erst die Zeile, dann die Spalte.',
+					text: 'Such links deine Wiederholungen und oben das RPE aus deinem Plan. Wo sie sich treffen, steht der Anteil deines 1RM, den du auflegst.'
+				}
+			]
+		},
+		source: {
+			title: 'Woher die Zahlen kommen.',
+			intro:
+				'Jede Zelle zählt die gemachten Wiederholungen und die Reserve zusammen und rechnet die Summe mit der Epley-Formel um, derselben wie im 1RM-Rechner.',
+			expression: '% vom 1RM = 1 ÷ (1 + (Wdh. + RIR) ÷ 30)',
+			caveat:
+				'Eine Wiederholung bis zum Muskelversagen sind 100 %. Am ungenauesten ist Epley bei Einzelwiederholungen, wo die Werte ein paar Punkte unter anderen Tabellen liegen, und dort, wo Wiederholungen und RIR zusammen über 12 gehen. Nimm diese Zellen als Ausgangspunkt, das letzte Wort hat die Hantel.',
+			refs: [
+				'Epley B. <em>Poundage chart.</em> Boyd Epley Workout. Lincoln, NE: Body Enterprises; 1985.',
+				'Helms ER, Cronin J, Storey A, Zourdos MC. <em>Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training.</em> Strength and Conditioning Journal. 2016;38(4):42–49.'
+			]
+		},
+		questions: [
+			{
+				q: 'Was ist RPE im Krafttraining?',
+				a: 'Rate of Perceived Exertion, das subjektive Belastungsempfinden: wie schwer ein Satz war, auf einer Skala von 1 bis 10. Im Krafttraining zählt man dafür die Wiederholungen in Reserve. RPE 10 ist also ein Satz bis zum Muskelversagen, RPE 8 lässt zwei Wiederholungen übrig.'
+			},
+			{
+				q: 'Was ist der Unterschied zwischen RPE und RIR?',
+				a: 'Beide messen dasselbe, nur von zwei Seiten. RIR zählt die Wiederholungen, die noch übrig waren, RPE ist 10 minus diese Zahl. RPE 7 ist RIR 3.'
+			},
+			{
+				q: 'Mit welchem RPE sollte ich trainieren?',
+				a: 'Die meisten Arbeitssätze liegen zwischen RPE 7 und 9: schwer genug, um stärker zu werden, mit ein, zwei Wiederholungen Reserve für saubere Technik und die Erholung bis zum nächsten Training. RPE 10 bleibt für gelegentliche Tests.'
+			},
+			{
+				q: 'Warum zeigen andere RPE-Tabellen leicht andere Werte?',
+				a: 'Jede Tabelle beruht auf einer eigenen Formel oder eigenen Daten. Diese nutzt Epley, damit sie zu unserem 1RM-Rechner passt. Andere, etwa die von Reactive Training Systems, liegen bei Einzelwiederholungen ein paar Punkte höher. Der Unterschied ist kleiner als die Schwankung deiner Kraft von Tag zu Tag.'
+			},
+			{
+				q: 'Wie schätze ich mein RPE im Satz ein?',
+				a: 'Wenn du die Hantel ablegst, frag dich, wie viele saubere Wiederholungen noch gegangen wären. Am Anfang unterschätzt man meist, wie viel noch drin ist. Filme ein paar Sätze oder geh ab und zu bis zum Versagen, um dein Gefühl zu eichen.'
+			}
+		],
+		app: {
+			title: ['Training bewerten.', 'eassy plant das nächste Gewicht.'],
+			text: '<strong>Trag nach jedem Training in eassy ein, wie anstrengend es war</strong>, auf Apples Skala von 0 bis 10. Das ist eine Bewertung für die ganze Einheit, nicht für einzelne Sätze, und Smart Progression rechnet damit: Nach einem Tag am Limit bleibt dein Gewicht gleich, nach einem leichten kommt etwas drauf.'
+		},
+		calc: {
+			label: 'RPE-Tabelle',
+			yourMax: 'Dein 1RM',
+			less: 'Weniger Gewicht',
+			more: 'Mehr Gewicht',
+			empty: 'Gib dein 1RM ein, um Gewichte zu sehen. Bis dahin zeigt die Tabelle Prozent vom 1RM.',
+			filled: 'Gewichte gerundet auf {step} {unit}, ein Paar der kleinsten Scheiben.',
+			tooHeavy: 'Das ist mehr, als je jemand gehoben hat. Gib höchstens {max} {unit} ein.',
+			legend: 'Links die Wiederholungen, oben RPE und RIR.',
+			caption: 'Prozent vom 1RM nach Wiederholungen und RPE',
+			rpe: 'RPE',
+			rir: 'RIR',
+			openPlates: 'Scheiben für {weight} im Hantelscheiben-Rechner',
+			foot: 'Die Scheiben für jedes dieser Gewichte zeigt dir der <a href="{href}">Hantelscheiben-Rechner</a>.'
 		}
 	},
 

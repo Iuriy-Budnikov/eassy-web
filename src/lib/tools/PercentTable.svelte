@@ -2,7 +2,8 @@
 	import { href, m, num, pct } from '$lib/i18n';
 	import { MAX_REPS } from './one-rep-max';
 	import { PLATE_CALCULATOR_PATH } from './plates';
-	import { formatWeight, roundToPlates, units } from './units.svelte';
+	import { RPE_CHART_PATH, rpeLink } from './rpe';
+	import { formatWeight, roundToPlates, roundWeight, units } from './units.svelte';
 	import { WARM_UP_PATH } from './warm-up';
 
 	/**
@@ -22,6 +23,13 @@
 		const reps = Math.round(30 * (100 / percent - 1));
 		return reps > MAX_REPS ? `${MAX_REPS}+` : String(reps);
 	}
+
+	// The RPE chart opens at this max, as it reads on screen.
+	const rpeHref = $derived(
+		oneRepMax === null
+			? href(RPE_CHART_PATH)
+			: rpeLink(href(RPE_CHART_PATH), roundWeight(oneRepMax, units.unit), units.unit)
+	);
 
 	const rows = $derived(
 		PERCENTS.map((percent) => ({
@@ -64,6 +72,7 @@
 <p class="intro next">
 	{@html m().oneRepMax.toPlates.replace('{href}', href(PLATE_CALCULATOR_PATH))}
 	{@html m().oneRepMax.toWarmUp.replace('{href}', href(WARM_UP_PATH))}
+	{@html m().oneRepMax.toRpe.replace('{href}', rpeHref)}
 </p>
 
 <style>

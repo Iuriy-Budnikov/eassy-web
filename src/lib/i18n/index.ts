@@ -29,8 +29,12 @@ export const num = (value: number, maximumFractionDigits = 2) =>
 	value.toLocaleString(LANGUAGES[lang()].numbers, { maximumFractionDigits });
 
 /** A percentage as the language writes it: "50%", "50 %" in French and German. */
-export const pct = (value: number) =>
-	(value / 100).toLocaleString(LANGUAGES[lang()].numbers, { style: 'percent' });
+export const pct = (value: number, fractionDigits = 0) =>
+	(value / 100).toLocaleString(LANGUAGES[lang()].numbers, {
+		style: 'percent',
+		minimumFractionDigits: fractionDigits,
+		maximumFractionDigits: fractionDigits
+	});
 
 /** The form of a word for a count, by the language's plural rules. */
 export function plural(count: number, forms: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }) {

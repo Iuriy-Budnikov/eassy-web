@@ -62,6 +62,13 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		fr: '/calculateurs/calculateur-echauffement',
 		pt: '/calculadoras/calculadora-de-aquecimento'
 	},
+	'/tools/rpe-chart': {
+		uk: '/kalkuliatory/tablytsia-rpe',
+		de: '/rechner/rpe-tabelle',
+		es: '/calculadoras/tabla-rpe',
+		fr: '/calculateurs/tableau-rpe',
+		pt: '/calculadoras/tabela-rpe'
+	},
 	'/support': {
 		uk: '/pidtrymka',
 		de: '/support',
