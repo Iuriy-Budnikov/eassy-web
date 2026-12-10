@@ -141,47 +141,49 @@
 <div class="tile table-tile">
 	<p class="legend" id="rpe-legend">{t.legend}</p>
 	<div class="scroll" role="region" aria-labelledby="rpe-legend" tabindex="-1">
-		<table>
-			<caption class="visually-hidden">{t.caption}</caption>
-			<thead>
-				<tr>
-					<th scope="row" class="corner">{t.rpe}</th>
-					{#each RPE_STEPS as rpe (rpe)}
-						<th scope="col" id="rpe-{rpe}">{num(rpe, 1)}</th>
-					{/each}
-				</tr>
-				<tr class="rir">
-					<th scope="row" class="corner">{t.rir}</th>
-					{#each RPE_STEPS as rpe (rpe)}
-						<th scope="col">{num(rirOf(rpe), 1)}</th>
-					{/each}
-				</tr>
-			</thead>
-			<tbody>
-				{#each rows as row (row.reps)}
+		<div class="inner">
+			<table>
+				<caption class="visually-hidden">{t.caption}</caption>
+				<thead>
 					<tr>
-						<th scope="row">
-							{row.reps}<span class="visually-hidden">&nbsp;{plural(row.reps, m().oneRepMax.repsWord)}</span>
-						</th>
-						{#each row.cells as cell (cell.rpe)}
-							<td class:top={cell.rpe === 10 && row.reps === 1}>
-								{#if cell.weight === null}
-									<span class="pct">{pct(cell.percent, 1)}</span>
-								{:else}
-									<a
-										href={plateLink(platesPath, cell.weight, unit)}
-										aria-label={fill(t.openPlates, { weight: `${num(cell.weight)} ${unit}` })}
-									>
-										<span class="weight">{num(cell.weight)}</span>
-										<span class="sub">{pct(cell.percent, 1)}</span>
-									</a>
-								{/if}
-							</td>
+						<th scope="row" class="corner">{t.rpe}</th>
+						{#each RPE_STEPS as rpe (rpe)}
+							<th scope="col" id="rpe-{rpe}">{num(rpe, 1)}</th>
 						{/each}
 					</tr>
-				{/each}
-			</tbody>
-		</table>
+					<tr class="rir">
+						<th scope="row" class="corner">{t.rir}</th>
+						{#each RPE_STEPS as rpe (rpe)}
+							<th scope="col">{num(rirOf(rpe), 1)}</th>
+						{/each}
+					</tr>
+				</thead>
+				<tbody>
+					{#each rows as row (row.reps)}
+						<tr>
+							<th scope="row">
+								{row.reps}<span class="visually-hidden">&nbsp;{plural(row.reps, m().oneRepMax.repsWord)}</span>
+							</th>
+							{#each row.cells as cell (cell.rpe)}
+								<td class:top={cell.rpe === 10 && row.reps === 1}>
+									{#if cell.weight === null}
+										<span class="pct">{pct(cell.percent, 1)}</span>
+									{:else}
+										<a
+											href={plateLink(platesPath, cell.weight, unit)}
+											aria-label={fill(t.openPlates, { weight: `${num(cell.weight)} ${unit}` })}
+										>
+											<span class="weight">{num(cell.weight)}</span>
+											<span class="sub">{pct(cell.percent, 1)}</span>
+										</a>
+									{/if}
+								</td>
+							{/each}
+						</tr>
+					{/each}
+				</tbody>
+			</table>
+		</div>
 	</div>
 	<p class="foot">{@html t.foot.replace('{href}', platesPath)}</p>
 </div>
@@ -355,14 +357,25 @@
 
 	/*
 	 * Sideways on a phone, the reps column pinned. The tile's inset lives on
-	 * the first and last cells, not the scroller, so nothing shows to the
-	 * left of the pinned column.
+	 * the first cell and the table's wrapper, not the scroller, so nothing
+	 * shows to the left of the pinned column.
 	 */
 	.scroll {
 		--inset: clamp(var(--space-20), 4vw, var(--space-48));
 		overflow-x: auto;
 		margin-top: var(--space-16);
 		outline: none;
+	}
+
+	/*
+	 * The right inset is the wrapper's, so every RPE column is the same width
+	 * and the inset still scrolls with the table.
+	 */
+	.inner {
+		box-sizing: border-box;
+		width: max-content;
+		min-width: 100%;
+		padding-inline-end: var(--inset);
 	}
 
 	table {
@@ -388,11 +401,6 @@
 		text-align: left;
 	}
 
-	th:last-child,
-	td:last-child {
-		padding-inline-end: var(--inset);
-	}
-
 	thead th {
 		font-size: var(--font-size-300);
 		font-weight: var(--weight-semibold);
@@ -411,8 +419,20 @@
 		color: var(--fg-muted);
 	}
 
+	/*
+	 * Row rules are drawn, not bordered, so they can stop at the inset on
+	 * both sides: the pinned cell draws its own from the inset on.
+	 */
 	tbody tr {
-		border-top: 1px solid var(--border-strong);
+		background: linear-gradient(var(--border-strong), var(--border-strong)) no-repeat 0 0 / 100%
+			1px;
+	}
+
+	tbody th:first-child {
+		background:
+			linear-gradient(var(--border-strong), var(--border-strong)) no-repeat var(--inset) 0 /
+				100% 1px,
+			var(--p3);
 	}
 
 	tbody th {
