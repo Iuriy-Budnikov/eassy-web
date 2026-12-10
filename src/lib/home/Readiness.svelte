@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { m, num } from '$lib/i18n';
+	import { href, m, num } from '$lib/i18n';
+	import { featurePath } from '$lib/features';
 	import ScrollPhone from './ScrollPhone.svelte';
 
 	/**
@@ -44,6 +45,7 @@
 				</ul>
 
 				<p class="intro note">{t.note}</p>
+				<p class="more"><a class="link" href={href(featurePath('readiness'))}>{m().features.readiness.link}</a></p>
 			</div>
 		</div>
 	</div>
@@ -108,6 +110,10 @@
 
 	.signals strong {
 		font-weight: var(--weight-semibold);
+	}
+
+	.more {
+		margin: 0;
 	}
 
 	.note {

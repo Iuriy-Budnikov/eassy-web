@@ -20,6 +20,27 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		fr: '/application-musculation-apple-watch',
 		pt: '/app-ginasio-apple-watch'
 	},
+	'/features/training-readiness': {
+		uk: '/mozhlyvosti/hotovnist-do-trenuvan',
+		de: '/funktionen/trainingsbereitschaft',
+		es: '/funciones/preparacion-para-entrenar',
+		fr: '/fonctionnalites/forme-entrainement',
+		pt: '/funcionalidades/prontidao-de-treino'
+	},
+	'/features/smart-progression': {
+		uk: '/mozhlyvosti/rozumna-prohresiia',
+		de: '/funktionen/smart-progression',
+		es: '/funciones/smart-progression',
+		fr: '/fonctionnalites/progression-intelligente',
+		pt: '/funcionalidades/progressao-inteligente'
+	},
+	'/features/training-balance': {
+		uk: '/mozhlyvosti/balans-navantazhennia',
+		de: '/funktionen/trainingsbalance',
+		es: '/funciones/equilibrio-de-entrenamiento',
+		fr: '/fonctionnalites/equilibre-entrainement',
+		pt: '/funcionalidades/equilibrio-de-treino'
+	},
 	'/tools': {
 		uk: '/kalkuliatory',
 		de: '/rechner',

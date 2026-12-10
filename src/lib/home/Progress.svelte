@@ -1,12 +1,14 @@
 <script lang="ts">
-	import { m } from '$lib/i18n';
+	import { href, m } from '$lib/i18n';
+	import { featurePath } from '$lib/features';
 	import ScrollPhone, { type ScrollClip } from './ScrollPhone.svelte';
 
 	/**
 	 * Progress, after Apple's "Run circles around your data": a large claim,
 	 * then one feature per row — headline, a paragraph, the screen — with the
 	 * screen alternating sides. Copy is condensed from the FAQ and /support;
-	 * each row's is under its id in home.progress.
+	 * each row's is under its id in home.progress. Rows with a Feature
+	 * landing link to it.
 	 */
 	const ROWS: { id: 'progression' | 'balance' | 'trends'; clip: ScrollClip }[] = [
 		{ id: 'progression', clip: 'progression-note' },
@@ -36,6 +38,11 @@
 						<p class="eyebrow small">{f.eyebrow}</p>
 						<h3 class="h-section">{f.title}</h3>
 						<p class="intro">{f.body} <strong>{f.strong}</strong></p>
+						{#if f.id !== 'trends'}
+							<p class="more">
+								<a class="link" href={href(featurePath(f.id))}>{m().features[f.id].link}</a>
+							</p>
+						{/if}
 					</div>
 				</li>
 			{/each}
@@ -75,6 +82,10 @@
 
 	.row.flip .phone {
 		order: 2;
+	}
+
+	.more {
+		margin: 0;
 	}
 
 	.text {

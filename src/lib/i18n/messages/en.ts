@@ -1,5 +1,6 @@
 import home from './parts/en-home';
 import watch from './parts/en-watch';
+import features from './parts/en-features';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -15,6 +16,7 @@ export type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other
 const en = {
 	home,
 	watch,
+	features,
 	common: {
 		download: 'Download',
 		home: 'Home',

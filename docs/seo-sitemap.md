@@ -94,7 +94,7 @@ Phase 3: programs, guides, terms
                                           lists and concepts tied to app features
                                           (progressive overload → Smart Progression,
                                           deload / HRV → Training Readiness,
-                                          training volume → Training Balance, RPE / RIR)
+                                          training load / acute:chronic workload ratio → Training Balance, RPE / RIR)
 /glossary/                                Hub
 /glossary/<term>                          Term page
 

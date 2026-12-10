@@ -1,11 +1,13 @@
 import type { Messages } from './en';
 import home from './parts/uk-home';
 import watch from './parts/uk-watch';
+import features from './parts/uk-features';
 
 /** The site's copy in Ukrainian, translated from en.ts (docs/translation.md). */
 const uk: Messages = {
 	home,
 	watch,
+	features,
 	common: {
 		download: 'Завантажити',
 		home: 'Головна',

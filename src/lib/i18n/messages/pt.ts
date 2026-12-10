@@ -1,11 +1,13 @@
 import type { Messages } from './en';
 import home from './parts/pt-home';
 import watch from './parts/pt-watch';
+import features from './parts/pt-features';
 
 /** The site's copy in European Portuguese (pt-PT), translated from en.ts (docs/translation.md). */
 const pt: Messages = {
 	home,
 	watch,
+	features,
 	common: {
 		download: 'Descarregar',
 		home: 'Início',

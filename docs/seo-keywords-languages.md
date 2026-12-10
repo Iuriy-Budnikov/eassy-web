@@ -54,3 +54,13 @@ without a fresh Ahrefs pull: check them before the page is promoted.
 | fr | /application-musculation-apple-watch | application musculation |
 | pt | /app-ginasio-apple-watch | app ginasio |
 | uk | /dodatok-dlia-trenuvan-apple-watch | додаток для тренувань |
+
+## Feature landings
+
+English targets: Training Readiness → "recovery score", "HRV training";
+Smart Progression → "progressive overload app"; Training Balance → "acute
+chronic workload ratio", "training load". Training Balance is the app's
+acute:chronic workload ratio, not a balance of volume between muscles, so it
+does not target "muscle volume balance". Slugs in the other languages are a
+translated `/features` plus the feature's name as the site already writes it
+(de-home.ts and the rest), picked without an Ahrefs pull.

@@ -2,6 +2,7 @@
 	import { page } from '$app/state';
 	import mark from '$lib/assets/eassy-mark.svg';
 	import { reopenConsent } from '$lib/consent.svelte';
+	import { FEATURES } from '$lib/features';
 	import { LANGS, LANGUAGES, href, lang, localise, lookup, m } from '$lib/i18n';
 
 	/**
@@ -26,19 +27,27 @@
 		</a>
 
 		<nav aria-label={t.label}>
-			<a href={href('/apple-watch')}>{t.watch}</a>
-			<span aria-hidden="true">·</span>
-			<a href={href('/tools')}>{t.tools}</a>
-			<span aria-hidden="true">·</span>
-			<a href={href('/privacy-policy')}>{t.privacy}</a>
-			<span aria-hidden="true">·</span>
-			<a href={href('/terms-and-conditions')}>{t.terms}</a>
-			<span aria-hidden="true">·</span>
-			<a href={href('/support')}>{t.support}</a>
-			<span aria-hidden="true">·</span>
-			<!-- Withdrawing consent has to be as easy as granting it, so this
-			     re-opens the banner rather than living behind a settings page. -->
-			<button type="button" onclick={reopenConsent}>{t.cookies}</button>
+			<!-- What eassy does, then the small print. -->
+			<div class="row">
+				<a href={href('/apple-watch')}>{t.watch}</a>
+				{#each FEATURES as f (f.id)}
+					<span aria-hidden="true">·</span>
+					<a href={href(f.path)}>{m().features[f.id].name}</a>
+				{/each}
+				<span aria-hidden="true">·</span>
+				<a href={href('/tools')}>{t.tools}</a>
+			</div>
+			<div class="row">
+				<a href={href('/privacy-policy')}>{t.privacy}</a>
+				<span aria-hidden="true">·</span>
+				<a href={href('/terms-and-conditions')}>{t.terms}</a>
+				<span aria-hidden="true">·</span>
+				<a href={href('/support')}>{t.support}</a>
+				<span aria-hidden="true">·</span>
+				<!-- Withdrawing consent has to be as easy as granting it, so this
+				     re-opens the banner rather than living behind a settings page. -->
+				<button type="button" onclick={reopenConsent}>{t.cookies}</button>
+			</div>
 		</nav>
 
 		<details class="languages">
@@ -105,6 +114,12 @@
 	}
 
 	nav {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-8);
+	}
+
+	.row {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;

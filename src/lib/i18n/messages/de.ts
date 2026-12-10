@@ -1,11 +1,13 @@
 import type { Messages } from './en';
 import home from './parts/de-home';
 import watch from './parts/de-watch';
+import features from './parts/de-features';
 
 /** The site's copy in German, translated from en.ts (docs/translation.md). */
 const de: Messages = {
 	home,
 	watch,
+	features,
 	common: {
 		download: 'Laden',
 		home: 'Startseite',
