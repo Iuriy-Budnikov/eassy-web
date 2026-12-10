@@ -117,3 +117,17 @@ _Avoid_: Lifestyle image, hero image, product shot
 **Atmosphere break**:
 A full-bleed Atmosphere shot that sits between two sections as a pause, carrying at most one line of copy. The page has three: before Readiness, before Progress, and behind the closing call to download.
 _Avoid_: Banner, divider, parallax section
+
+### Languages
+
+**Site language**:
+One of the six languages the site is written in, the same as the app's: English, Ukrainian, German, Spanish, French and European Portuguese. English is the source; the other five are translated from it.
+_Avoid_: Locale (that one also means a unit and number format), market, region
+
+**Language version**:
+One page in one Site language. Every page has a Language version in each, and they point to each other.
+_Avoid_: Translation (for the page), localised page, mirror
+
+**Language switcher**:
+The line at the foot of every page that names the reader's Site language and lists the others, each linking to the same page's Language version.
+_Avoid_: Language picker, locale selector, flag menu

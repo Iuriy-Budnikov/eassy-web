@@ -3,6 +3,7 @@
 </script>
 
 <script lang="ts">
+	import { screen } from '$lib/i18n';
 	import { build3D } from './three-gate';
 	import { framesShown } from './first-frame';
 
@@ -37,7 +38,7 @@
 		side: 'left' | 'right';
 	} = $props();
 
-	const base = $derived(`/media/${clip.split('-')[0]}/${clip}`);
+	const base = $derived(screen(`/media/${clip.split('-')[0]}/${clip}`));
 	const narrow = '(max-width: 48rem)';
 	const still = '(prefers-reduced-motion: reduce)';
 	/** The canvas overhangs the phone's box so the turn is never clipped:

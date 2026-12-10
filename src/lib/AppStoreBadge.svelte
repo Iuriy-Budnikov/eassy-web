@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
+	import { m } from '$lib/i18n';
 
 	/**
 	 * The App Store badge, in Apple's black-on-dark treatment: black fill, hairline
@@ -23,8 +24,8 @@
 	</svg>
 
 	<span class="lockup">
-		<span class="kicker">Download on the</span>
-		<span class="wordmark">App Store</span>
+		<span class="kicker">{m().common.badge.kicker}</span>
+		<span class="wordmark">{m().common.badge.wordmark}</span>
 	</span>
 </a>
 

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { consent, loadConsent, chooseConsent } from '$lib/consent.svelte';
+	import { href, m } from '$lib/i18n';
 
 	onMount(loadConsent);
 </script>
@@ -8,16 +9,16 @@
 {#if consent.value === 'pending'}
 	<div class="banner" role="dialog" aria-modal="false" aria-labelledby="cookie-banner-text">
 		<p id="cookie-banner-text">
-			We use analytics cookies to understand how the site is used. Nothing is collected until you
-			accept. See our <a href="/privacy-policy">Privacy Policy</a>.
+			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+			{@html m().common.cookie.text.replace('{privacy}', href('/privacy-policy'))}
 		</p>
 
 		<div class="actions">
 			<button type="button" class="decline" onclick={() => chooseConsent('declined')}>
-				Decline
+				{m().common.cookie.decline}
 			</button>
 			<button type="button" class="accept" onclick={() => chooseConsent('accepted')}>
-				Accept
+				{m().common.cookie.accept}
 			</button>
 		</div>
 	</div>
@@ -54,7 +55,7 @@
 		line-height: var(--line-height-100);
 	}
 
-	p a {
+	p :global(a) {
 		color: var(--fg);
 		text-underline-offset: 0.15em;
 	}

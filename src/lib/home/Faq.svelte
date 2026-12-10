@@ -1,63 +1,19 @@
 <script lang="ts">
+	import { fill, href, m } from '$lib/i18n';
+
 	/**
 	 * Objections, grouped in the order they come up — before downloading, in
 	 * the first week, and about data — as native disclosure rows in one
 	 * column. Answers match /support, which goes into more depth.
 	 */
-	const groups = [
-		{
-			title: 'Before you download',
-			items: [
-				{ q: 'How much does eassy cost?', a: 'eassy is free to download and use.' },
-				{
-					q: 'Do I need an Apple Watch?',
-					a: 'No. eassy works fully on iPhone. Apple Watch adds wrist-based workout tracking and keeps your session in sync.'
-				},
-				{ q: 'Do I need to create an account?', a: 'No. There is no sign-up or account required.' }
-			]
-		},
-		{
-			title: 'Your first week',
-			items: [
-				{
-					q: 'What is Training Readiness?',
-					a: 'A daily score that combines your recent training load, sleep, HRV, and resting heart rate to show how ready you are to train.'
-				},
-				{
-					q: 'What is Training Balance?',
-					a: 'It shows how your recent training load compares with the workload your body has adapted to — helping you see when you’re in a productive range or pushing too hard.'
-				},
-				{
-					q: 'Does eassy automatically increase my weights?',
-					a: 'Smart Progression can suggest small increases in weight or reps based on your previous workouts. You always stay in control.'
-				},
-				{
-					q: 'Can I use my own workout plans?',
-					a: 'Yes. Create your own templates, edit exercises, sets and reps, build supersets, and reuse them whenever you train.'
-				}
-			]
-		},
-		{
-			title: 'Your data',
-			items: [
-				{
-					q: 'Does eassy work with Apple Health?',
-					a: 'Yes. eassy can import workouts and use permitted health data to power features like Readiness, heart-rate charts, and Training Balance.'
-				},
-				{
-					q: 'Where is my data stored?',
-					a: 'Your workout and health data stays on your device. eassy does not require cloud storage or an account to work.'
-				}
-			]
-		}
-	];
+	const t = $derived(m().home.faq);
 </script>
 
 <section class="section" id="faq" aria-labelledby="faq-title">
 	<div class="wrap">
-		<h2 class="h-section" id="faq-title">Questions? Answers.</h2>
+		<h2 class="h-section" id="faq-title">{t.title}</h2>
 
-		{#each groups as g (g.title)}
+		{#each t.groups as g (g.title)}
 			<h3 class="group">{g.title}</h3>
 			<ul>
 				{#each g.items as item (item.q)}
@@ -71,7 +27,8 @@
 			</ul>
 		{/each}
 
-		<p class="intro more">Anything else? <a href="/support">Visit support</a>.</p>
+		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+		<p class="intro more">{@html fill(t.more, { support: href('/support') })}</p>
 	</div>
 </section>
 

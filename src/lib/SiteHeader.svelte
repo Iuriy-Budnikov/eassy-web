@@ -2,6 +2,7 @@
 	import mark from '$lib/assets/eassy-mark.svg';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
+	import { href, m } from '$lib/i18n';
 
 	/**
 	 * The site header, after Apple's product-page local nav: the product name
@@ -13,13 +14,13 @@
 
 <header class="topbar">
 	<div class="topbar-inner">
-		<a class="wordmark" href="/">
+		<a class="wordmark" href={href('/')}>
 			<img src={mark} alt="" width="59" height="12" />
 			<span>eassy</span>
 		</a>
 
 		<a class="btn btn-primary cta" href={APP_STORE_URL} onclick={() => captureAppStoreClick('header')}
-			>Download</a
+			>{m().common.download}</a
 		>
 	</div>
 </header>

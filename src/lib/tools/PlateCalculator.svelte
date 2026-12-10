@@ -2,13 +2,13 @@
 	import { onMount } from 'svelte';
 
 	import { captureToolUsed } from '$lib/analytics';
+	import { fill, m, num } from '$lib/i18n';
 	import LoadedBar from './LoadedBar.svelte';
 	import {
 		BARS,
 		MAX_TARGET,
 		PLATE_PRESET,
 		PLATE_SIZES,
-		formatPlate,
 		groupPlates,
 		loadBar,
 		type BarId
@@ -124,14 +124,17 @@
 		used();
 	}
 
-	const fmt = (n: number) => formatPlate(Math.round(n * 100) / 100);
+	const t = $derived(m().plates.calc);
+
+	/** A weight with its unit, as the language writes it: "2,5 kg". */
+	const w = (n: number) => `${num(Math.round(n * 100) / 100)}\u00a0${unit}`;
 </script>
 
-<form class="tile calc" onsubmit={(e) => e.preventDefault()} aria-label="Plate calculator">
+<form class="tile calc" onsubmit={(e) => e.preventDefault()} aria-label={t.label}>
 	<div class="inputs">
 		<div class="row head">
-			<span class="step-label">Your bar</span>
-			<div class="segmented" role="radiogroup" aria-label="Units">
+			<span class="step-label">{t.yourBar}</span>
+			<div class="segmented" role="radiogroup" aria-label={m().common.units}>
 				{#each ['lb', 'kg'] as const as u (u)}
 					<button
 						type="button"
@@ -144,12 +147,12 @@
 		</div>
 
 		<div class="field">
-			<label for="target">Target weight</label>
+			<label for="target">{t.target}</label>
 			<div class="stepper">
 				<button
 					type="button"
 					class="round"
-					aria-label="Less weight"
+					aria-label={t.less}
 					onclick={() => stepTarget(-1)}>−</button
 				>
 				<span class="number">
@@ -164,14 +167,14 @@
 					/>
 					<span class="unit">{unit}</span>
 				</span>
-				<button type="button" class="round" aria-label="More weight" onclick={() => stepTarget(1)}
+				<button type="button" class="round" aria-label={t.more} onclick={() => stepTarget(1)}
 					>+</button
 				>
 			</div>
 		</div>
 
 		<div class="field">
-			<span class="label" id="bar-label">Bar</span>
+			<span class="label" id="bar-label">{t.bar}</span>
 			<div class="pills bars" role="radiogroup" aria-labelledby="bar-label">
 				{#each BARS as bar (bar.id)}
 					<button
@@ -180,8 +183,8 @@
 						aria-checked={barId === bar.id}
 						onclick={() => chooseBar(bar.id)}
 					>
-						<span>{bar.name}</span>
-						<span class="sub">{bar.weight[unit]} {unit}</span>
+						<span>{t.bars[bar.id]}</span>
+						<span class="sub">{w(bar.weight[unit])}</span>
 					</button>
 				{/each}
 				<button
@@ -190,13 +193,13 @@
 					aria-checked={barId === 'custom'}
 					onclick={() => chooseBar('custom')}
 				>
-					<span>Custom</span>
-					<span class="sub">{fmt(custom)} {unit}</span>
+					<span>{t.bars.custom}</span>
+					<span class="sub">{w(custom)}</span>
 				</button>
 			</div>
 			{#if barId === 'custom'}
 				<div class="custom">
-					<label for="custom-bar">Bar weight</label>
+					<label for="custom-bar">{t.barWeight}</label>
 					<span class="small-number">
 						<input
 							id="custom-bar"
@@ -214,14 +217,14 @@
 		</div>
 
 		<div class="field">
-			<span class="label" id="plates-label">Plates you have</span>
+			<span class="label" id="plates-label">{t.plates}</span>
 			<div class="pills plates" role="group" aria-labelledby="plates-label">
 				{#each sizes as plate (plate.weight)}
 					<button
 						type="button"
 						aria-pressed={!off[unit].includes(plate.weight)}
-						aria-label="{formatPlate(plate.weight)} {unit} plates"
-						onclick={() => togglePlate(plate.weight)}>{formatPlate(plate.weight)}</button
+						aria-label={fill(t.plateLabel, { weight: num(plate.weight), unit })}
+						onclick={() => togglePlate(plate.weight)}>{num(plate.weight)}</button
 					>
 				{/each}
 			</div>
@@ -230,7 +233,7 @@
 
 	<div class="answer">
 		<output for="target custom-bar" aria-live="polite">
-			<span class="step-label">Each side</span>
+			<span class="step-label">{t.eachSide}</span>
 
 			<LoadedBar plates={load.kind === 'plates' ? load.perSide : []} {unit} />
 
@@ -239,37 +242,32 @@
 					{#each groups as g, i (g.weight)}
 						{#if i > 0}<span class="sep" aria-hidden="true">·</span>{/if}
 						<span class="group"
-							>{formatPlate(g.weight)}{#if g.count > 1}<span class="times"
+							>{num(g.weight)}{#if g.count > 1}<span class="times"
 									>&nbsp;×&nbsp;{g.count}</span
 								>{/if}</span
 						>
 					{/each}
 					<span class="value-unit">{unit}</span>
 				{:else}
-					<span class="empty">No plates</span>
+					<span class="empty">{t.noPlates}</span>
 				{/if}
 			</span>
 
 			<span class="basis">
+				<!-- eslint-disable svelte/no-at-html-tags -->
 				{#if load.kind === 'none'}
-					{#if tooHeavy}
-						That’s past any lift on record. Enter up to {MAX_TARGET[unit].toLocaleString('en-US')}
-						{unit}.
-					{:else}
-						Enter the weight you want on the bar.
-					{/if}
+					{tooHeavy ? fill(t.tooHeavy, { max: num(MAX_TARGET[unit]), unit }) : t.empty}
 				{:else if load.kind === 'bar-only'}
-					{fmt(load.target)}&nbsp;{unit} is no more than the bar itself: {fmt(load.bar)}&nbsp;{unit}
-					on its own.
+					{fill(t.barOnly, { target: w(load.target), bar: w(load.bar) })}
 				{:else if load.short === 0}
-					<strong>{fmt(load.total)}&nbsp;{unit}</strong>: the {fmt(barWeight)}&nbsp;{unit} bar and
-					{fmt((load.total - barWeight) / 2)}&nbsp;{unit} on each side.
+					{@html fill(t.exact, {
+						total: w(load.total),
+						bar: w(barWeight),
+						side: w((load.total - barWeight) / 2)
+					})}
 				{:else}
-					<strong
-						>{fmt(load.short)}&nbsp;{unit} short of {fmt(target)}&nbsp;{unit}.</strong
-					>
-					{fmt(load.total)}&nbsp;{unit} is the closest you can load with these plates.
-					{#if load.next !== null}Next up: {fmt(load.next)}&nbsp;{unit}.{/if}
+					{@html fill(t.short, { short: w(load.short), target: w(target), total: w(load.total) })}
+					{#if load.next !== null}{fill(t.next, { next: w(load.next) })}{/if}
 				{/if}
 			</span>
 		</output>
@@ -566,7 +564,7 @@
 		line-height: 1.5;
 	}
 
-	.basis strong {
+	.basis :global(strong) {
 		color: var(--fg);
 		font-weight: var(--weight-semibold);
 	}

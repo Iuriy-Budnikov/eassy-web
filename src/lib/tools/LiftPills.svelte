@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { href, m } from '$lib/i18n';
 	import { LIFTS, ONE_REP_MAX_PATH, type Lift } from './lifts';
 
 	/**
@@ -7,14 +8,14 @@
 	 */
 	let { current }: { current?: Lift['slug'] } = $props();
 
-	const links = [
-		{ slug: undefined, short: 'All lifts', path: ONE_REP_MAX_PATH },
-		...LIFTS.map((l) => ({ slug: l.slug, short: l.short, path: l.path }))
-	];
+	const links = $derived([
+		{ slug: undefined, short: m().oneRepMax.allLifts, path: href(ONE_REP_MAX_PATH) },
+		...LIFTS.map((l) => ({ slug: l.slug, short: m().lifts[l.slug].short, path: href(l.path) }))
+	]);
 </script>
 
 <nav class="by-lift" aria-labelledby="by-lift-label">
-	<span class="label" id="by-lift-label">By lift</span>
+	<span class="label" id="by-lift-label">{m().oneRepMax.byLift}</span>
 	<ul>
 		{#each links as link (link.path)}
 			<li>

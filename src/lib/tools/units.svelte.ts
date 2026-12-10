@@ -1,4 +1,5 @@
 import { browser } from '$app/environment';
+import { num } from '$lib/i18n';
 
 export type Unit = 'kg' | 'lb';
 
@@ -53,7 +54,7 @@ export function roundToPlates(value: number, unit: Unit): number {
 }
 
 export function formatWeight(value: number | null, unit: Unit): string {
-	return value === null ? '—' : roundWeight(value, unit).toLocaleString('en-US');
+	return value === null ? '—' : num(roundWeight(value, unit), 1);
 }
 
 export function convertWeight(value: number, from: Unit, to: Unit): number {

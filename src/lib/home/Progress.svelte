@@ -1,59 +1,29 @@
 <script lang="ts">
+	import { m } from '$lib/i18n';
 	import ScrollPhone, { type ScrollClip } from './ScrollPhone.svelte';
 
 	/**
 	 * Progress, after Apple's "Run circles around your data": a large claim,
 	 * then one feature per row — headline, a paragraph, the screen — with the
-	 * screen alternating sides. Copy is condensed from the FAQ and /support.
+	 * screen alternating sides. Copy is condensed from the FAQ and /support;
+	 * each row's is under its id in home.progress.
 	 */
-	const features: {
-		id: string;
-		clip: ScrollClip;
-		eyebrow: string;
-		title: string;
-		body: string;
-		strong: string;
-		alt: string;
-	}[] = [
-		{
-			id: 'progression',
-			clip: 'progression-note',
-			eyebrow: 'Smart Progression',
-			title: 'Add weight when you’ve earned it.',
-			body: 'After five logged workouts, eassy starts suggesting small, sensible increases in weight or reps from what you actually lifted. It holds steady after a long break or on a low-readiness day.',
-			strong: 'You always decide.',
-			alt: 'An eassy workout on iPhone: Barbell Bent Over Row at 140 lb with a Smart Progression note, +5 lb because you hit your target last time; tapping it opens the explanation.'
-		},
-		{
-			id: 'balance',
-			clip: 'balance-scrub',
-			eyebrow: 'Training Balance',
-			title: 'Know when to push, hold, or recover.',
-			body: 'Training Balance compares your recent load with the workload your body has adapted to, and shows whether you’re Optimal, Detraining, or at higher risk.',
-			strong: 'The trend, not the day.',
-			alt: 'The Training Balance screen on iPhone: a finger walks the seven-day chart day by day, from 1.17 up to 1.28 and down to 0.88 inside the optimal band.'
-		},
-		{
-			id: 'trends',
-			clip: 'trends-metrics',
-			eyebrow: 'Trends',
-			title: 'Progress, without the noise.',
-			body: 'Load, volume, duration and energy by week, month or year, each set beside the period before it. Workouts from Apple Health fill in the rest.',
-			strong: 'Zoom out without losing the thread.',
-			alt: 'The Trends screen on iPhone by month: volume, duration, energy and training load tapped in turn, the chart redrawing for each against the month before.'
-		}
+	const ROWS: { id: 'progression' | 'balance' | 'trends'; clip: ScrollClip }[] = [
+		{ id: 'progression', clip: 'progression-note' },
+		{ id: 'balance', clip: 'balance-scrub' },
+		{ id: 'trends', clip: 'trends-metrics' }
 	];
+	const t = $derived(m().home.progress);
+	const features = $derived(ROWS.map((row) => ({ ...row, ...t.features[row.id] })));
 </script>
 
 <section class="section" id="progress" aria-labelledby="progress-title">
 	<div class="section-inner">
 		<div class="copy-block head">
-			<p class="eyebrow">Progress</p>
-			<h2 class="h-xl" id="progress-title">Strength you can read.</h2>
-			<p class="lead">
-				Every set you log adds to the picture. <strong>eassy turns it into what to do next</strong> —
-				more weight, more reps, or the same again until you’re ready.
-			</p>
+			<p class="eyebrow">{t.eyebrow}</p>
+			<h2 class="h-xl" id="progress-title">{t.title}</h2>
+			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+			<p class="lead">{@html t.lead}</p>
 		</div>
 
 		<ul class="rows">

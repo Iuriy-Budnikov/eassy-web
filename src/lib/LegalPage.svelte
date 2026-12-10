@@ -1,11 +1,29 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 
+	import { page } from '$app/state';
+	import type { ContentMeta } from '$lib/content';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
+	import { absolute } from '$lib/search/site';
 
-	let { children }: { children: Snippet } = $props();
+	/** A long-form page (support, privacy, terms) and its head tags. */
+	let { meta, children }: { meta: ContentMeta; children: Snippet } = $props();
+
+	const url = $derived(absolute(page.url.pathname));
 </script>
+
+<svelte:head>
+	<title>{meta.title}</title>
+	<meta name="description" content={meta.description} />
+	<link rel="canonical" href={url} />
+	<meta name="robots" content="index, follow" />
+	<meta property="og:title" content={meta.title} />
+	<meta property="og:description" content={meta.ogDescription} />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content={url} />
+	<meta name="twitter:card" content="summary" />
+</svelte:head>
 
 <div class="page">
 	<SiteHeader />
@@ -35,6 +53,14 @@
 		max-width: var(--width-prose);
 		margin-inline: auto;
 		padding: var(--space-56) var(--gutter) clamp(var(--space-80), 10vw, var(--space-128));
+	}
+
+	/* German and Ukrainian headings can be one long word ("Nutzungsbedingungen"),
+	   wider than a phone; they break by the page language's own rules. */
+	main :global(h1),
+	main :global(h2) {
+		hyphens: auto;
+		overflow-wrap: break-word;
 	}
 
 	main :global(h1) {

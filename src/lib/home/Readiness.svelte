@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { m, num } from '$lib/i18n';
 	import ScrollPhone from './ScrollPhone.svelte';
 
 	/**
@@ -7,36 +8,18 @@
 	 * the screen beside bold lead-in paragraphs — one per signal the score is
 	 * built from — and a big stat callout. Copy follows the FAQ and /support.
 	 */
-	const signals = [
-		{
-			name: 'Sleep, HRV and resting heart rate.',
-			body: 'Read from Apple Health and compared with your own normal over the preceding weeks, not a population average.'
-		},
-		{
-			name: 'Recent training load.',
-			body: 'What your last sessions asked of you, from the workouts you log in eassy.'
-		},
-		{
-			name: 'It changes the plan.',
-			body: 'On a low-readiness day Smart Progression holds your targets instead of pushing you.'
-		},
-		{
-			name: 'No guessing.',
-			body: 'Until there’s enough history to compare against, eassy shows that it’s building your baseline rather than inventing a score.'
-		}
-	];
+	const t = $derived(m().home.readiness);
+	/** Sleep, HRV, resting heart rate and recent training load. */
+	const SIGNALS = 4;
 </script>
 
 <section class="section" id="readiness" aria-labelledby="readiness-title">
 	<div class="section-inner">
 		<div class="copy-block head">
-			<p class="eyebrow">Training Readiness</p>
-			<h2 class="h-xl" id="readiness-title">Train by how you’ve recovered.</h2>
-			<p class="lead">
-				Some days are for a new best, some are for holding steady.
-				<strong>Training Readiness turns your recovery into one daily score</strong>, so you know
-				which day it is before the first set.
-			</p>
+			<p class="eyebrow">{t.eyebrow}</p>
+			<h2 class="h-xl" id="readiness-title">{t.title}</h2>
+			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+			<p class="lead">{@html t.lead}</p>
 		</div>
 
 		<div class="body">
@@ -44,26 +27,23 @@
 				<ScrollPhone
 					clip="readiness-info"
 					side="left"
-					alt="The eassy Today screen on iPhone at 83% High Readiness; the ⓘ button opens Training Readiness Levels, from Prime above 95% down to Low, and it closes again."
+					alt={t.alt}
 				/>
 			</div>
 
 			<div class="side">
 				<div class="stat">
-					<span class="figure">4</span>
-					<span class="what">signals in one score, every day</span>
+					<span class="figure">{num(SIGNALS)}</span>
+					<span class="what">{t.stat}</span>
 				</div>
 
 				<ul class="signals">
-					{#each signals as s (s.name)}
+					{#each t.signals as s (s.name)}
 						<li class="intro"><strong>{s.name}</strong> {s.body}</li>
 					{/each}
 				</ul>
 
-				<p class="intro note">
-					Readiness needs Apple Health access and works best with Apple Watch. Without them, eassy
-					still logs and plans your training.
-				</p>
+				<p class="intro note">{t.note}</p>
 			</div>
 		</div>
 	</div>

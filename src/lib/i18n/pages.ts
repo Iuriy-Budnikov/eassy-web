@@ -1,0 +1,110 @@
+import { LANGS, PREFIXED, type Lang } from './languages';
+
+/**
+ * Every page's path in each Site language, keyed by its English path. Slugs
+ * are translated, Ukrainian ones transliterated (KMU 2010); see
+ * docs/adr/0003-language-url-scheme.md. A page renamed here needs a 301 from
+ * its old path. Add every new page here: this map drives prerendering,
+ * `hreflang`, the Language switcher and `sitemap.xml`.
+ *
+ * Internally every Language version renders the English route under its
+ * prefix (`/de/rechner/hantelscheiben-rechner` → `/de/tools/plate-calculator`):
+ * `reroute` in src/hooks.ts does the mapping.
+ */
+const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
+	'/': { uk: '', de: '', es: '', fr: '', pt: '' },
+	'/tools': {
+		uk: '/kalkuliatory',
+		de: '/rechner',
+		es: '/calculadoras',
+		fr: '/calculateurs',
+		pt: '/calculadoras'
+	},
+	'/tools/one-rep-max-calculator': {
+		uk: '/kalkuliatory/kalkuliator-1pm',
+		de: '/rechner/1rm-rechner',
+		es: '/calculadoras/calculadora-rm',
+		fr: '/calculateurs/calcul-1rm',
+		pt: '/calculadoras/calculadora-rm'
+	},
+	'/tools/one-rep-max-calculator/bench': {
+		uk: '/kalkuliatory/kalkuliator-1pm/zhym-lezhachy',
+		de: '/rechner/1rm-rechner/bankdruecken',
+		es: '/calculadoras/calculadora-rm/press-banca',
+		fr: '/calculateurs/calcul-1rm/developpe-couche',
+		pt: '/calculadoras/calculadora-rm/supino'
+	},
+	'/tools/one-rep-max-calculator/squat': {
+		uk: '/kalkuliatory/kalkuliator-1pm/prysidannia',
+		de: '/rechner/1rm-rechner/kniebeuge',
+		es: '/calculadoras/calculadora-rm/sentadilla',
+		fr: '/calculateurs/calcul-1rm/squat',
+		pt: '/calculadoras/calculadora-rm/agachamento'
+	},
+	'/tools/one-rep-max-calculator/deadlift': {
+		uk: '/kalkuliatory/kalkuliator-1pm/stanova-tiaha',
+		de: '/rechner/1rm-rechner/kreuzheben',
+		es: '/calculadoras/calculadora-rm/peso-muerto',
+		fr: '/calculateurs/calcul-1rm/souleve-de-terre',
+		pt: '/calculadoras/calculadora-rm/peso-morto'
+	},
+	'/tools/plate-calculator': {
+		uk: '/kalkuliatory/kalkuliator-mlyntsiv',
+		de: '/rechner/hantelscheiben-rechner',
+		es: '/calculadoras/calculadora-de-discos',
+		fr: '/calculateurs/calculateur-de-disques',
+		pt: '/calculadoras/calculadora-de-discos'
+	},
+	'/support': {
+		uk: '/pidtrymka',
+		de: '/support',
+		es: '/soporte',
+		fr: '/assistance',
+		pt: '/suporte'
+	},
+	'/privacy-policy': {
+		uk: '/konfidentsiinist',
+		de: '/datenschutz',
+		es: '/privacidad',
+		fr: '/confidentialite',
+		pt: '/privacidade'
+	},
+	'/terms-and-conditions': {
+		uk: '/umovy',
+		de: '/nutzungsbedingungen',
+		es: '/terminos',
+		fr: '/conditions',
+		pt: '/termos'
+	}
+};
+
+/** Every page, by its English path. */
+export const PAGE_KEYS = Object.keys(SLUGS);
+
+/** A page's path in one language: `localise('/tools', 'de')` → `/de/rechner`. */
+export function localise(key: string, lang: Lang): string {
+	if (lang === 'en') return key;
+	const slug = SLUGS[key]?.[lang];
+	if (slug === undefined) throw new Error(`No ${lang} path for ${key}`);
+	return `/${lang}${slug}`;
+}
+
+/** Each language's path for one page. */
+export const alternates = (key: string) =>
+	LANGS.map((lang) => ({ lang, path: localise(key, lang) }));
+
+// Translated path → the page's English path and language.
+const BY_PATH = new Map<string, { key: string; lang: Lang }>();
+for (const key of PAGE_KEYS) {
+	BY_PATH.set(key, { key, lang: 'en' });
+	for (const lang of PREFIXED) BY_PATH.set(localise(key, lang), { key, lang });
+}
+
+/** Which page and language a path is, or undefined if it is none of them. */
+export function lookup(pathname: string): { key: string; lang: Lang } | undefined {
+	const path = pathname.length > 1 ? pathname.replace(/\/$/, '') : pathname;
+	return BY_PATH.get(path);
+}
+
+/** Every page in every language: what gets prerendered and listed in the sitemap. */
+export const ALL_PATHS = PAGE_KEYS.flatMap((key) => alternates(key).map((a) => a.path));

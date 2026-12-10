@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { screen as realScreen } from '$lib/i18n';
 	import { framesShown, prime } from './first-frame';
 	import { build3D, near } from './three-gate';
 	/**
@@ -36,8 +37,8 @@
 		workout: ['/media/workout/workout-loop-left', '/media/workout/workout-loop-center', '/media/workout/workout-loop-right'],
 		effort: ['/media/effort/effort-loop-picker', '/media/workout/workout-loop-right']
 	};
-	const screens = $derived(SCREENS[clip]);
-	const art = $derived(`/media/${clip}/${clip}-3d`);
+	const screens = $derived(SCREENS[clip].map(realScreen));
+	const art = $derived(realScreen(`/media/${clip}/${clip}-3d`));
 	const small = '(max-width: 734px)';
 	const still = '(prefers-reduced-motion: reduce)';
 

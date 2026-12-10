@@ -1,21 +1,24 @@
 <script lang="ts">
+	import { fill, m, num } from '$lib/i18n';
+
 	/**
 	 * The Stat grid, after Apple's battery block: two by two, a big number
 	 * over a short label. Catalogue sizes are floored to the hundred below the
 	 * app's bundled catalogue (1,178 templates, 1,742 exercises in December
 	 * 2026) so pruning it never makes the page wrong.
 	 */
-	const stats = [
-		{ figure: '1,100+', label: 'workout templates to start from' },
-		{ figure: '1,700+', label: 'exercises in the library' },
-		{ figure: '$0', label: 'to download and use' },
-		{ figure: '0', label: 'accounts to create' }
-	];
+	const t = $derived(m().home.stats);
+	const stats = $derived([
+		{ figure: fill(t.atLeast, { n: num(1100) }), label: t.templates },
+		{ figure: fill(t.atLeast, { n: num(1700) }), label: t.exercises },
+		{ figure: t.price, label: t.free },
+		{ figure: num(0), label: t.accounts }
+	]);
 </script>
 
 <section class="section" aria-labelledby="stats-title">
 	<div class="section-inner">
-		<h2 class="h-section copy-block" id="stats-title">Everything you need to train.<br />Nothing you don’t.</h2>
+		<h2 class="h-section copy-block" id="stats-title">{t.title[0]}<br />{t.title[1]}</h2>
 
 		<ul class="grid">
 			{#each stats as s (s.label)}

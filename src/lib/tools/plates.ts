@@ -9,7 +9,6 @@ export type BarId = 'barbell' | 'womens' | 'ez' | 'custom';
 
 export type Bar = {
 	id: BarId;
-	name: string;
 	/** The bar's weight in each unit; a custom bar's is typed instead. */
 	weight: Record<Unit, number>;
 };
@@ -20,9 +19,9 @@ export type Bar = {
  * vary by make; the copy says to check yours.
  */
 export const BARS: Bar[] = [
-	{ id: 'barbell', name: 'Barbell', weight: { lb: 45, kg: 20 } },
-	{ id: 'womens', name: 'Women’s', weight: { lb: 35, kg: 15 } },
-	{ id: 'ez', name: 'EZ bar', weight: { lb: 25, kg: 10 } }
+	{ id: 'barbell', weight: { lb: 45, kg: 20 } },
+	{ id: 'womens', weight: { lb: 35, kg: 15 } },
+	{ id: 'ez', weight: { lb: 25, kg: 10 } }
 ];
 
 export type PlateSize = {
@@ -155,7 +154,3 @@ export function groupPlates(perSide: number[]): { weight: number; count: number 
 	}
 	return groups;
 }
-
-/** A plate or bar weight without trailing zeros: 2.5, 1.25, 45. */
-export const formatPlate = (n: number) =>
-	n.toLocaleString('en-US', { maximumFractionDigits: 2 });

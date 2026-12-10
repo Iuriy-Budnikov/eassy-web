@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { href, m, num, pct } from '$lib/i18n';
 	import { MAX_REPS } from './one-rep-max';
 	import { PLATE_CALCULATOR_PATH } from './plates';
 	import { formatWeight, roundToPlates, units } from './units.svelte';
@@ -31,7 +32,7 @@
 					? '—'
 					: percent === 100
 						? formatWeight(oneRepMax, units.unit)
-						: roundToPlates((oneRepMax * percent) / 100, units.unit).toLocaleString('en-US'),
+						: num(roundToPlates((oneRepMax * percent) / 100, units.unit)),
 			reps: repsAt(percent)
 		}))
 	);
@@ -39,18 +40,18 @@
 
 <div class="tile table-tile">
 	<table>
-		<caption class="visually-hidden">Training weights by percentage of your one rep max</caption>
+		<caption class="visually-hidden">{m().oneRepMax.table.caption}</caption>
 		<thead>
 			<tr>
-				<th scope="col">% of 1RM</th>
-				<th scope="col">Weight</th>
-				<th scope="col">Reps, roughly</th>
+				<th scope="col">{m().oneRepMax.table.percent}</th>
+				<th scope="col">{m().oneRepMax.table.weight}</th>
+				<th scope="col">{m().oneRepMax.table.reps}</th>
 			</tr>
 		</thead>
 		<tbody>
 			{#each rows as row (row.percent)}
 				<tr class:max={row.percent === 100}>
-					<th scope="row">{row.percent}%</th>
+					<th scope="row">{pct(row.percent)}</th>
 					<td>{row.weight}<span class="unit">&nbsp;{units.unit}</span></td>
 					<td>{row.reps}</td>
 				</tr>
@@ -58,10 +59,8 @@
 		</tbody>
 	</table>
 </div>
-<p class="intro next">
-	Load any of these with the <a href={PLATE_CALCULATOR_PATH}>plate calculator</a>: it shows the
-	plates for each side of the bar.
-</p>
+<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+<p class="intro next">{@html m().oneRepMax.toPlates.replace('{href}', href(PLATE_CALCULATOR_PATH))}</p>
 
 <style>
 	.table-tile {

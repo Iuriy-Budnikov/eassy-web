@@ -3,6 +3,7 @@
 	import { build3D } from './three-gate';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
+	import { m, screen } from '$lib/i18n';
 
 	/**
 	 * The Hero, built to Apple's Watch Ultra 4 media hero
@@ -35,7 +36,9 @@
  * the poses in hero-watch.ts change.
  */
 
-	const art = '/media/hero/hero-3d';
+	const t = $derived(m().home.hero);
+	const art = $derived(screen('/media/hero/hero-3d'));
+	const recording = $derived(screen('/media/hero/hero-screen'));
 	const small = '(max-width: 734px)';
 	const still = '(prefers-reduced-motion: reduce)';
 
@@ -103,7 +106,7 @@
 
 <section class="hero" aria-labelledby="hero-title">
 	<div class="header">
-		<h1 class="headline" id="hero-title">Every rep.<br />On your wrist.</h1>
+		<h1 class="headline" id="hero-title">{t.title[0]}<br />{t.title[1]}</h1>
 	</div>
 
 	<div class="media" bind:this={media}>
@@ -114,7 +117,7 @@
 			<img
 				src="{art}-wide-start-1x.webp"
 				srcset="{art}-wide-start-1x.webp 1x, {art}-wide-start.webp 2x"
-				alt="eassy on Apple Watch Ultra mid-workout: set 2 of Dumbbell Incline Bench Press is started, finished, logged at 10 reps of 60 lb, and the rest timer starts."
+				alt={t.alt}
 				width="3360"
 				height="1188"
 				fetchpriority="high"
@@ -123,8 +126,8 @@
 		<canvas bind:this={canvas} class:drawn aria-hidden="true"></canvas>
 		<!-- The screen texture; never shown itself. -->
 		<video bind:this={video} muted loop playsinline preload="auto" aria-hidden="true" hidden>
-			<source src="/media/hero/hero-screen.av1.mp4" type="video/mp4; codecs=av01.0.01M.08" />
-			<source src="/media/hero/hero-screen.mp4" type="video/mp4" />
+			<source src="{recording}.av1.mp4" type="video/mp4; codecs=av01.0.01M.08" />
+			<source src="{recording}.mp4" type="video/mp4" />
 		</video>
 	</div>
 
@@ -132,11 +135,12 @@
 		<a
 			class="button"
 			href={APP_STORE_URL}
-			onclick={() => captureAppStoreClick('hero')}>Download</a
+			onclick={() => captureAppStoreClick('hero')}>{m().common.download}</a
 		>
 		<ul class="pricing">
-			<li>Free on the App Store for iPhone and Apple Watch.</li>
-			<li>No account. Your data stays on your iPhone.</li>
+			{#each t.pricing as line (line)}
+				<li>{line}</li>
+			{/each}
 		</ul>
 	</div>
 </section>

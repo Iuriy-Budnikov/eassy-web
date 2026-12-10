@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "eassy-web",
-	"main": ".svelte-kit/cloudflare/_worker.js",
+	"main": "worker/index.ts",
 	"compatibility_date": "2026-08-12",
 	"compatibility_flags": ["nodejs_compat"],
 	// Hostnames live here rather than only in the Cloudflare dashboard, so the
@@ -22,7 +22,10 @@
 	],
 	"assets": {
 		"binding": "ASSETS",
-		"directory": ".svelte-kit/cloudflare"
+		"directory": ".svelte-kit/cloudflare",
+		// The homepage redirect by language runs in worker/index.ts, so "/"
+		// must reach the Worker before the static index.html is served.
+		"run_worker_first": ["/"]
 	},
 	"observability": {
 		"enabled": true

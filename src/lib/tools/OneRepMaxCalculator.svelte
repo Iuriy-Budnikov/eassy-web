@@ -4,6 +4,7 @@
 	import { cubicOut } from 'svelte/easing';
 
 	import { captureToolUsed } from '$lib/analytics';
+	import { fill, m, plural } from '$lib/i18n';
 	import type { LiftSet } from './lift-set.svelte';
 	import { FORMULAS, MAX_REPS, isValidSet } from './one-rep-max';
 	import {
@@ -26,15 +27,17 @@
 	 */
 	let {
 		set,
-		label = 'One rep max calculator',
+		label,
 		lift
 	}: {
 		set: LiftSet;
-		/** The form's accessible name. */
+		/** The form's accessible name; the main calculator's by default. */
 		label?: string;
 		/** The Lift variant's slug, for analytics. */
 		lift?: string;
 	} = $props();
+
+	const t = $derived(m().oneRepMax);
 
 	const REP_CHOICES = Array.from({ length: MAX_REPS }, (_, i) => i + 1);
 
@@ -91,11 +94,11 @@
 	}
 </script>
 
-<form class="tile calc" onsubmit={(e) => e.preventDefault()} aria-label={label}>
+<form class="tile calc" onsubmit={(e) => e.preventDefault()} aria-label={label ?? t.name}>
 	<div class="inputs">
 		<div class="row head">
-			<span class="step-label">Your set</span>
-			<div class="segmented" role="radiogroup" aria-label="Units">
+			<span class="step-label">{t.calc.yourSet}</span>
+			<div class="segmented" role="radiogroup" aria-label={m().common.units}>
 				{#each ['lb', 'kg'] as const as unit (unit)}
 					<button
 						type="button"
@@ -108,12 +111,12 @@
 		</div>
 
 		<div class="field">
-			<label for="weight">Weight</label>
+			<label for="weight">{t.calc.weight}</label>
 			<div class="stepper">
 				<button
 					type="button"
 					class="round"
-					aria-label="Less weight"
+					aria-label={t.calc.less}
 					onclick={() => stepWeight(-1)}>−</button
 				>
 				<span class="number">
@@ -128,14 +131,14 @@
 					/>
 					<span class="unit">{units.unit}</span>
 				</span>
-				<button type="button" class="round" aria-label="More weight" onclick={() => stepWeight(1)}
+				<button type="button" class="round" aria-label={t.calc.more} onclick={() => stepWeight(1)}
 					>+</button
 				>
 			</div>
 		</div>
 
 		<div class="field">
-			<span class="label" id="reps-label">Reps</span>
+			<span class="label" id="reps-label">{t.calc.reps}</span>
 			<div class="pills" role="radiogroup" aria-labelledby="reps-label">
 				{#each REP_CHOICES as n (n)}
 					<button
@@ -151,7 +154,7 @@
 
 	<div class="answer">
 		<output for="weight" aria-live="polite">
-			<span class="step-label">Estimated one rep max</span>
+			<span class="step-label">{t.calc.estimated}</span>
 			<span class="value">
 				{headline === null ? '—' : formatWeight(shown.current, units.unit)}<span class="value-unit"
 					>{units.unit}</span
@@ -159,10 +162,12 @@
 			</span>
 			<span class="basis">
 				{#if set.valid}
-					From {formatWeight(set.weight, units.unit)}&nbsp;{units.unit} × {set.reps}
-					{set.reps === 1 ? 'rep' : 'reps'}, with the Epley formula.
+					{fill(t.calc.from, {
+						weight: `${formatWeight(set.weight, units.unit)}\u00a0${units.unit}`,
+						reps: `${set.reps}\u00a0${plural(set.reps, t.repsWord)}`
+					})}
 				{:else}
-					Enter the weight you lifted.
+					{t.calc.enter}
 				{/if}
 			</span>
 		</output>

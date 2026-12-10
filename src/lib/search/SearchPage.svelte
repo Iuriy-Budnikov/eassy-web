@@ -4,6 +4,7 @@
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
+	import { m } from '$lib/i18n';
 	import { absolute, type Crumb } from '$lib/search/site';
 
 	/**
@@ -77,7 +78,7 @@
 <SiteHeader />
 
 <div class="page">
-	<nav class="crumbs" aria-label="Breadcrumb">
+	<nav class="crumbs" aria-label={m().common.breadcrumb}>
 		<ol>
 			{#each crumbs as crumb, i (crumb.path)}
 				<li>
@@ -96,10 +97,10 @@
 	</main>
 
 	<section class="close" aria-labelledby="close-title">
-		<h2 class="h-section" id="close-title">Log every set on your wrist.</h2>
-		<p class="lead">eassy is a free strength tracker for iPhone and Apple Watch.</p>
+		<h2 class="h-section" id="close-title">{m().common.close.title}</h2>
+		<p class="lead">{m().common.close.lead}</p>
 		<AppStoreBadge {placement} />
-		<p class="meta">No account. Your data stays on your iPhone.</p>
+		<p class="meta">{m().common.close.meta}</p>
 	</section>
 </div>
 

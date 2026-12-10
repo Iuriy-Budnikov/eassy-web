@@ -35,7 +35,7 @@ Machine and cable exercises rank well for every competitor.
 
 ## Decisions
 
-- English only, aimed at US/UK/CA/AU, until Phase 5 localises the site.
+- English only, aimed at US/UK/CA/AU, until Phase 5 adds the app's other five languages.
 - Claude drafts the copy and the owner edits it.
 - Content is stored in this repo (exercise data as JSON, articles as Markdown) and
   prerendered. No CMS.
@@ -103,11 +103,10 @@ Phase 4: long tail
 /exercises/muscle/<muscle>/<group>        Muscle × equipment ("dumbbell chest exercises")
 
 Phase 5: languages
-The site in the app's languages: es, pt-PT, fr, de (each ~98% translated in
-`sentiff/eassy/Localizable.xcstrings`) and uk (~57%). Not yet designed:
-URL scheme (path prefix such as /de/… vs subdomains), translated or English
-slugs, hreflang and sitemap alternates, and whether uk waits for the app's
-translation. The URL scheme gets an ADR before any localised page ships.
+The site in the app's six languages. English stays at the root; the others are
+/uk/ /de/ /es/ /fr/ /pt/ with translated slugs (docs/adr/0003-language-url-scheme.md).
+Every page ships in all six at once, with Real screens recaptured per language;
+uk waits for the app's own Ukrainian translation. Copy rules: docs/translation.md.
 ```
 
 ## Linking

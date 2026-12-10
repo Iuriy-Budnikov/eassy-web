@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { screen as realScreen } from '$lib/i18n';
 	import { framesShown, prime } from './first-frame';
 	import { build3D, near } from './three-gate';
 	/**
@@ -40,7 +41,9 @@
 		alt: string;
 	} = $props();
 
-	const art = $derived(`/media/${clip}/${clip}-3d`);
+	/** The clip's folder of Real screens, in the current language. */
+	const dir = $derived(realScreen(`/media/${clip}`));
+	const art = $derived(`${dir}/${clip}-3d`);
 	// Readiness loops all three of its screens (centre, left, right) and
 	// Smart Progression its phone and watch; Training Balance plays once.
 	const looping = $derived(clip !== 'balance');
@@ -49,10 +52,10 @@
 	let failed = $state(false);
 	const screen = $derived(
 		clip === 'readiness'
-			? `/media/${clip}/${clip}-loop-center`
+			? `${dir}/${clip}-loop-center`
 			: clip === 'progression'
-				? `/media/${clip}/${clip}-loop-phone`
-				: `/media/${clip}/${clip}-screen`
+				? `${dir}/${clip}-loop-phone`
+				: `${dir}/${clip}-screen`
 	);
 	const codec = $derived(
 		clip === 'readiness' ? 'av01.0.05M.08' : clip === 'progression' ? 'av01.0.08M.08' : 'av01.0.05M.08'
@@ -192,19 +195,19 @@
 {#if clip === 'progression'}
 	<!-- The watch's screen: the same workout, the tick landing with the phone's. -->
 	<video bind:this={watchVideo} muted playsinline preload="auto" loop aria-hidden="true" hidden>
-		<source src="/media/{clip}/{clip}-loop-watch.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
-		<source src="/media/{clip}/{clip}-loop-watch.mp4" type="video/mp4" />
+		<source src="{dir}/{clip}-loop-watch.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
+		<source src="{dir}/{clip}-loop-watch.mp4" type="video/mp4" />
 	</video>
 {/if}
 {#if clip === 'readiness'}
 	<!-- The side phones' screens: Training Balance and Trends, looping. -->
 	<video bind:this={left} muted playsinline preload="auto" loop aria-hidden="true" hidden>
-		<source src="/media/{clip}/{clip}-loop-left.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
-		<source src="/media/{clip}/{clip}-loop-left.mp4" type="video/mp4" />
+		<source src="{dir}/{clip}-loop-left.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
+		<source src="{dir}/{clip}-loop-left.mp4" type="video/mp4" />
 	</video>
 	<video bind:this={right} muted playsinline preload="auto" loop aria-hidden="true" hidden>
-		<source src="/media/{clip}/{clip}-loop-right.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
-		<source src="/media/{clip}/{clip}-loop-right.mp4" type="video/mp4" />
+		<source src="{dir}/{clip}-loop-right.av1.mp4" type="video/mp4; codecs=av01.0.04M.08" />
+		<source src="{dir}/{clip}-loop-right.mp4" type="video/mp4" />
 	</video>
 {/if}
 

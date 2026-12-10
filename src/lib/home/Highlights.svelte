@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { m, screen } from '$lib/i18n';
+	import type { Messages } from '$lib/i18n/messages';
 	import TilePhone from './TilePhone.svelte';
 	import TileWatches from './TileWatches.svelte';
 
@@ -45,74 +47,30 @@
 	 * screen fitted to the watch, 2/7 a phone alone, 3 three watches
 	 * (Readiness), 5 a watch beside a phone (Health Age), 6 two watches (Siri).
 	 *
-	 * `lead` + `accent` (in the accent colour) + `tail` read as one sentence;
-	 * `art` names /media/highlights/<art>-{large,small}.webp.
+	 * Each card's copy is under its `art` in the messages (home.highlights),
+	 * its caption one sentence with `{accent}` in the accent colour; `art`
+	 * names /media/highlights/<art>-{large,small}.webp.
 	 */
-	const cards: { name: string; lead: string; accent: string; tail: string; pins: Pins; art: string; alt: string }[] = [
-		{
-			name: 'Log from your wrist',
-			lead: 'Log every set from your wrist. Weight, reps and rest on Apple Watch, with ',
-			accent: 'your heart rate live',
-			tail: '.',
-			pins: { large: 'center-left', small: 'bottom-center' },
-			art: 'wrist',
-			alt: 'A lifter mid kettlebell swing in a black-and-white gym, an Apple Watch Ultra with a red loop band on his wrist.'
-		},
-		{
-			name: 'Training Readiness',
-			lead: '',
-			accent: 'Training Readiness',
-			tail: ' turns sleep, HRV, resting heart rate and recent load into one daily score.',
-			pins: { large: 'top-center' },
-			art: 'readiness',
-			alt: 'iPhone showing eassy’s Today screen at 83% High Readiness, with Hydration and Training Balance below.'
-		},
-		{
-			name: 'A whole workout on the wrist',
-			lead: 'Pick a template, log every set, see the summary. ',
-			accent: 'The whole workout runs on Apple Watch',
-			tail: '.',
-			pins: { large: 'top-center' },
-			art: 'workout',
-			alt: 'Three Apple Watch Ultra screens from one eassy workout: the template list, the next set of Barbell Bench Press, and the finished workout summary.'
-		},
-		{
-			name: 'Next set',
-			lead: 'Your next set waits on your wrist, weight and reps ready. ',
-			accent: 'One tap logs it',
-			tail: '.',
-			pins: { large: 'top-left', medium: 'top-center' },
-			art: 'next-set',
-			alt: 'A lifter resting his forearm on a barbell between sets, an Apple Watch Ultra on his wrist showing the next set of Barbell Bench Press in eassy.'
-		},
-		{
-			name: 'Smart Progression',
-			lead: '',
-			accent: 'Smart Progression',
-			tail: ' suggests small, sensible increases in weight or reps when you’ve earned them.',
-			pins: { large: 'top-left', medium: 'top-center' },
-			art: 'progression',
-			alt: 'iPhone showing a Smart Progression suggestion of +5 lb on Barbell Bent Over Row, 8 reps at 140 lb. The first set is ticked on iPhone and, at the same moment, logged on Apple Watch Ultra beside it, where the rest timer starts.'
-		},
-		{
-			name: 'Effort',
-			lead: 'Rate how hard it felt when you finish. ',
-			accent: 'Your effort is saved to Apple Health',
-			tail: ' with the workout.',
-			pins: { large: 'top-center' },
-			art: 'effort',
-			alt: 'Two Apple Watch Ultras after a workout, angled toward each other: the Add Effort picker stepping from 5, Somewhat Hard, up to 7 and down to 3, and the workout summary with its Add Effort button.'
-		},
-		{
-			name: 'Training Balance',
-			lead: '',
-			accent: 'Training Balance',
-			tail: ' shows when you’re in the productive range — or pushing too hard.',
-			pins: { large: 'top-center' },
-			art: 'balance',
-			alt: 'iPhone showing Training Balance at 0.88, in the sweet spot, with a seven-day chart inside the optimal band.'
-		},
+	type Art = keyof Messages['home']['highlights']['cards'];
+	const layout: { art: Art; pins: Pins }[] = [
+		{ art: 'wrist', pins: { large: 'center-left', small: 'bottom-center' } },
+		{ art: 'readiness', pins: { large: 'top-center' } },
+		{ art: 'workout', pins: { large: 'top-center' } },
+		{ art: 'next-set', pins: { large: 'top-left', medium: 'top-center' } },
+		{ art: 'progression', pins: { large: 'top-left', medium: 'top-center' } },
+		{ art: 'effort', pins: { large: 'top-center' } },
+		{ art: 'balance', pins: { large: 'top-center' } }
 	];
+
+	const t = $derived(m().home.highlights);
+	const cards = $derived(
+		layout.map(({ art, pins }) => {
+			const { name, caption, accent, alt } = t.cards[art];
+			const [lead, tail] = caption.split('{accent}');
+			return { name, lead, accent, tail: tail ?? '', pins, art, alt };
+		})
+	);
+	const highlights = $derived(screen('/media/highlights'));
 
 	let gallery: HTMLElement;
 	let track: HTMLUListElement;
@@ -258,13 +216,13 @@
 	}
 
 	const buttonLabel = $derived(
-		finished ? 'Replay Highlights gallery' : playing ? 'Pause Highlights gallery' : 'Play Highlights gallery'
+		finished ? t.replay : playing ? t.pause : t.play
 	);
 </script>
 
 <section class="highlights" id="highlights" aria-labelledby="highlights-title">
 	<header class="section-header">
-		<h2 class="section-header-headline" id="highlights-title">Get the highlights.</h2>
+		<h2 class="section-header-headline" id="highlights-title">{t.title}</h2>
 	</header>
 
 	<div class="gallery" bind:this={gallery}>
@@ -274,7 +232,7 @@
 			bind:this={track}
 			onscroll={onScroll}
 			onscrollend={settle}
-			aria-label="Highlights"
+			aria-label={t.label}
 		>
 			{#each cards as c, i (c.name)}
 				<!-- A click on a card peeking in moves to it, as on Apple's; the dots
@@ -322,12 +280,12 @@
 							/>
 						{:else}
 							<picture>
-								<source media="(max-width: 734px)" srcset="/media/highlights/{c.art}-small.webp" />
+								<source media="(max-width: 734px)" srcset="{highlights}/{c.art}-small.webp" />
 								<img
 									class="card-art"
 									class:anchor-right={c.pins.large === 'center-left'}
-									src="/media/highlights/{c.art}-large-1x.webp"
-									srcset="/media/highlights/{c.art}-large-1x.webp 1x, /media/highlights/{c.art}-large.webp 2x"
+									src="{highlights}/{c.art}-large-1x.webp"
+									srcset="{highlights}/{c.art}-large-1x.webp 1x, {highlights}/{c.art}-large.webp 2x"
 									alt={c.alt}
 									loading={i < 2 ? 'eager' : 'lazy'}
 									width="2520"
@@ -342,7 +300,7 @@
 
 		<div class="controls" class:activated>
 			<div class="pill dotnav">
-				<ul role="tablist" aria-label="Highlights tablist">
+				<ul role="tablist" aria-label={t.tablist}>
 					{#each cards as c, i (c.name)}
 						<li role="presentation">
 							<button

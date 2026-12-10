@@ -1,10 +1,12 @@
 <script lang="ts">
+	import { m } from '$lib/i18n';
+
 	/**
 	 * A Search page's questions and answers, in the homepage FAQ's style:
 	 * native disclosure rows in one column under a centred headline.
 	 */
 	let {
-		title = 'Questions? Answers.',
+		title = m().common.questions,
 		items
 	}: {
 		title?: string;

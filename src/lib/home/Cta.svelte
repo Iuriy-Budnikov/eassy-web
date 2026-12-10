@@ -1,5 +1,6 @@
 <script lang="ts">
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
+	import { m } from '$lib/i18n';
 
 	/**
 	 * The close, after the buy block that ends Apple's product pages: the app
@@ -11,6 +12,7 @@
 	 * close comes into view, then now and again — sometimes twice — while it
 	 * stays there. Readers who ask for less motion get the still icon.
 	 */
+	const t = $derived(m().home.cta);
 	let eyes = $state<SVGGElement>();
 
 	$effect(() => {
@@ -65,10 +67,10 @@
 			</g>
 		</g>
 	</svg>
-	<h2 class="h-xl" id="cta-title">Less app.<br />More training.</h2>
-	<p class="lead">Free on the App Store for iPhone and Apple Watch.</p>
+	<h2 class="h-xl" id="cta-title">{t.title[0]}<br />{t.title[1]}</h2>
+	<p class="lead">{t.lead}</p>
 	<AppStoreBadge placement="cta" />
-	<p class="meta">No account. Your data stays on your iPhone.</p>
+	<p class="meta">{t.meta}</p>
 </section>
 
 <style>

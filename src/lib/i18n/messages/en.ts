@@ -1,0 +1,372 @@
+import home from './parts/en-home';
+
+/**
+ * The site's copy in English, the source every other Site language is
+ * translated from (docs/translation.md). The other languages' files have the
+ * same shape, checked by the `Messages` type.
+ *
+ * A few strings carry `<strong>` or `<a>`: they are rendered as HTML, and the
+ * markup must survive translation unchanged.
+ */
+/** A word's forms by Intl.PluralRules category; a language fills the ones it has. */
+export type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };
+
+const en = {
+	home,
+	common: {
+		download: 'Download',
+		home: 'Home',
+		footer: {
+			label: 'Footer',
+			tools: 'Tools',
+			privacy: 'Privacy',
+			terms: 'Terms',
+			support: 'Support',
+			cookies: 'Cookies'
+		},
+		switcher: {
+			label: 'Language',
+			current: 'English'
+		},
+		cookie: {
+			text: 'We use analytics cookies to understand how the site is used. Nothing is collected until you accept. See our <a href="{privacy}">Privacy Policy</a>.',
+			decline: 'Decline',
+			accept: 'Accept'
+		},
+		badge: { kicker: 'Download on the', wordmark: 'App Store' },
+		breadcrumb: 'Breadcrumb',
+		close: {
+			title: 'Log every set on your wrist.',
+			lead: 'eassy is a free strength tracker for iPhone and Apple Watch.',
+			meta: 'No account. Your data stays on your iPhone.'
+		},
+		units: 'Units',
+		questions: 'Questions? Answers.'
+	},
+
+	tools: {
+		crumb: 'Tools',
+		title: 'Free strength training calculators — eassy',
+		description:
+			'Free calculators for lifters: estimate your one rep max, plan your training weights and work out the plates to load. No sign-up.',
+		heading: 'Tools for lifters.',
+		intro: 'Free calculators for planning your training. No sign-up, nothing to install.',
+		byLift: '{tool} by lift',
+		oneRepMax: {
+			name: 'One rep max calculator',
+			summary: 'Estimate your 1RM from any set of 1 to 12 reps.'
+		},
+		plates: {
+			name: 'Plate calculator',
+			summary: 'See which plates to load on each side of the bar, in kg or lb.'
+		}
+	},
+
+	oneRepMax: {
+		title: 'One Rep Max Calculator (1RM) — Free, kg & lb — eassy',
+		description:
+			'Estimate your one rep max from any set of 1 to 12 reps. Uses the Epley formula and compares it with Brzycki and Lombardi. Works in kg and lb.',
+		ldDescription:
+			'Estimate your one rep max (1RM) from the weight and reps of any set, with the Epley, Brzycki and Lombardi formulas.',
+		name: 'One rep max calculator',
+		claim: ['Know your max.', 'Skip the test.'],
+		lead: 'Enter one hard set. Get the <strong>most you could lift for a single rep</strong> — no spotter, no max-out day.',
+		percent: {
+			title: ['Every percentage.', 'One table.'],
+			intro:
+				'Most programs prescribe weights as a percentage of your one rep max. Here is each one from yours, rounded to what you can load on the bar.'
+		},
+		formulas: {
+			title: 'One set. Three formulas.',
+			intro:
+				'Each formula turns a set into an estimate a little differently. A single rep returns the weight itself; the gap between them grows with every rep after that.',
+			used: 'Used above',
+			compare: 'For comparison',
+			epley: {
+				expression: 'weight × (1 + reps ÷ 30)',
+				note: 'The most widely used, and the one eassy uses in the app.'
+			},
+			brzycki: {
+				expression: 'weight × 36 ÷ (37 − reps)',
+				note: 'Reads lower than Epley below 10 reps and meets it at 10.'
+			},
+			lombardi: {
+				expression: 'weight × reps^0.10',
+				note: 'A power curve that rises fast over the first few reps, then flattens.'
+			}
+		},
+		questions: [
+			{
+				q: 'How accurate is an estimated one rep max?',
+				a: 'From a hard set of 2–6 reps, the estimate is usually within a few percent of what you could actually lift. It gets less reliable as reps rise, and it assumes the set was close to failure — a set with plenty left in the tank will read low.'
+			},
+			{
+				q: 'Why only up to {max} reps?',
+				a: 'The formulas are fitted to heavy, low-rep sets. Past about 10–12 reps, muscular endurance matters more than strength and the formulas drift apart quickly, so {max} is where this calculator stops.'
+			},
+			{
+				q: 'Which formula should I use?',
+				a: 'Pick one and stick with it — a consistent estimate tracks your progress better than switching between them. Epley is the most common, and it is the one eassy uses in the app.'
+			},
+			{
+				q: 'How do I use my 1RM to choose working weights?',
+				a: 'Most programs prescribe weights as a percentage of your one rep max: around 85% for sets of 5, around 75% for sets of 8, and around 65% for sets of 12. The table above works out each weight from your max.'
+			},
+			{
+				q: 'Should I test a true one rep max instead?',
+				a: 'You can, with a spotter and a proper warm-up, but it is slow to recover from and carries more risk of injury. For most lifters, re-estimating from a hard set every few weeks is enough.'
+			}
+		],
+		app: {
+			title: ['Your max, kept current.', 'Every set you log.'],
+			text: '<strong>eassy works out an estimated max for every exercise</strong> from your best logged set, with the same Epley formula, on iPhone and Apple Watch. Smart Progression then suggests the next weight to try.'
+		},
+		calc: {
+			yourSet: 'Your set',
+			weight: 'Weight',
+			less: 'Less weight',
+			more: 'More weight',
+			reps: 'Reps',
+			estimated: 'Estimated one rep max',
+			from: 'From {weight} × {reps}, with the Epley formula.',
+			enter: 'Enter the weight you lifted.'
+		},
+		repsWord: { one: 'rep', other: 'reps' } as PluralForms,
+		table: {
+			caption: 'Training weights by percentage of your one rep max',
+			percent: '% of 1RM',
+			weight: 'Weight',
+			reps: 'Reps, roughly'
+		},
+		toPlates:
+			'Load any of these with the <a href="{href}">plate calculator</a>: it shows the plates for each side of the bar.',
+		byLift: 'By lift',
+		allLifts: 'All lifts',
+		variant: {
+			more: 'How the estimate is worked out, and how it compares across formulas, is on the <a href="{href}">one rep max calculator</a>.'
+		}
+	},
+
+	lifts: {
+		bench: {
+			name: 'Bench press',
+			short: 'Bench',
+			title: 'Bench Press 1RM Calculator — Free, kg & lb — eassy',
+			description:
+				'Estimate your bench press one rep max from any set of 1 to 12 reps, then see your training weights from 50% to 100% of it. Works in kg and lb.',
+			calculator: 'Bench press 1RM calculator',
+			claim: ['Your bench max.', 'No spotter needed.'],
+			lead: 'Enter one hard set of bench press. Get your estimated one rep max, and the weight for every percentage you train at.',
+			percent: {
+				title: ['Your bench press weights.', 'Every percentage.'],
+				intro:
+					'Most programs prescribe weights as a percentage of your one rep max. Here is each one from your bench press max, rounded to what you can load on the bar.'
+			},
+			testing: {
+				title: 'Testing a true bench max.',
+				intro: 'If you do want to max out, set it up so a missed rep costs nothing.',
+				steps: [
+					'Bench with a spotter, or with the safety arms set just below your chest at the bottom.',
+					'Warm up in four or five sets, cutting the reps as the weight climbs: around 50%, 70%, 80% and 90% of the max you expect.',
+					'Touch your chest on every rep and press without a bounce. A bounced rep reads high.',
+					'Rest 3–5 minutes between heavy singles, and stop the day a rep slows to a grind.'
+				]
+			},
+			questions: [
+				{
+					q: 'Is my bench press 1RM good?',
+					a: 'It depends on your bodyweight, sex and how long you’ve trained, so no single number can say. Compare your bench max with your own from a few months ago instead: a steady climb is the sign your training is working.'
+				},
+				{
+					q: 'What percentage of my 1RM should I bench for 5×5?',
+					a: 'Around 75–80% for most lifters; the table above shows the weight. If the last set is a grind, take off 5% next time.'
+				},
+				{
+					q: 'Do paused reps change the estimate?',
+					a: 'A little: paused reps read lower than touch-and-go. Estimate from reps done the way you usually train them, and do them the same way each time.'
+				},
+				{
+					q: 'How often should I re-estimate my bench max?',
+					a: 'Every four to six weeks, or at the end of a training block. Use a hard set of 3–5 reps with clean form, not one that broke down.'
+				}
+			]
+		},
+		squat: {
+			name: 'Squat',
+			short: 'Squat',
+			title: 'Squat 1RM Calculator — Free, kg & lb — eassy',
+			description:
+				'Estimate your squat one rep max from any set of 1 to 12 reps, then see your training weights from 50% to 100% of it. Works in kg and lb.',
+			calculator: 'Squat 1RM calculator',
+			claim: ['Your squat max.', 'Without the grind.'],
+			lead: 'Enter one hard set of squats. Get your estimated one rep max, and the weight for every percentage you train at.',
+			percent: {
+				title: ['Your squat weights.', 'Every percentage.'],
+				intro:
+					'Most programs prescribe weights as a percentage of your one rep max. Here is each one from your squat max, rounded to what you can load on the bar.'
+			},
+			testing: {
+				title: 'Testing a true squat max.',
+				intro: 'If you do want to max out, set it up so a missed rep costs nothing.',
+				steps: [
+					'Squat inside a rack with the safety pins set just below the bottom of your squat.',
+					'Warm up in four or five sets, cutting the reps as the weight climbs: around 50%, 70%, 80% and 90% of the max you expect.',
+					'Hit the same depth on every rep, warm-ups included. A rep that cuts depth isn’t a max.',
+					'Rest 3–5 minutes between heavy singles, and stop the day a rep slows to a grind.'
+				]
+			},
+			questions: [
+				{
+					q: 'Is my squat 1RM good?',
+					a: 'It depends on your bodyweight, sex and how long you’ve trained, so no single number can say. Compare your squat max with your own from a few months ago instead: a steady climb is the sign your training is working.'
+				},
+				{
+					q: 'Does squat depth change my estimate?',
+					a: 'Yes. A half squat moves more weight than a full one, so estimate from sets at the depth you normally train, or the number won’t match your working weights.'
+				},
+				{
+					q: 'High bar or low bar?',
+					a: 'Most lifters squat a little more low bar. If you train both, keep a separate estimate for each.'
+				},
+				{
+					q: 'How often should I re-estimate my squat max?',
+					a: 'Every four to six weeks, or at the end of a training block. Use a hard set of 3–5 reps at full depth.'
+				}
+			]
+		},
+		deadlift: {
+			name: 'Deadlift',
+			short: 'Deadlift',
+			title: 'Deadlift 1RM Calculator — Free, kg & lb — eassy',
+			description:
+				'Estimate your deadlift one rep max from any set of 1 to 12 reps, then see your training weights from 50% to 100% of it. Works in kg and lb.',
+			calculator: 'Deadlift 1RM calculator',
+			claim: ['Your deadlift max.', 'Without the max-out.'],
+			lead: 'Enter one hard set of deadlifts. Get your estimated one rep max, and the weight for every percentage you train at.',
+			percent: {
+				title: ['Your deadlift weights.', 'Every percentage.'],
+				intro:
+					'Most programs prescribe weights as a percentage of your one rep max. Here is each one from your deadlift max, rounded to what you can load on the bar.'
+			},
+			testing: {
+				title: 'Testing a true deadlift max.',
+				intro: 'If you do want to max out, keep every rep one you could repeat.',
+				steps: [
+					'Pull from the floor with full-size plates, so the bar starts at its standard height.',
+					'Warm up in four or five sets, cutting the reps as the weight climbs: around 50%, 70%, 80% and 90% of the max you expect.',
+					'Reset at the bottom of every rep. Touch-and-go reps bounce off the floor and read high.',
+					'End the attempt the moment your back rounds. A max that changes shape isn’t one to train from.'
+				]
+			},
+			questions: [
+				{
+					q: 'Is my deadlift 1RM good?',
+					a: 'It depends on your bodyweight, sex and how long you’ve trained, so no single number can say. Compare your deadlift max with your own from a few months ago instead: a steady climb is the sign your training is working.'
+				},
+				{
+					q: 'How many reps should I estimate from?',
+					a: 'Three to five. Grip and lower back tire quickly in the deadlift, so a set of 10 usually reads lower than your strength.'
+				},
+				{
+					q: 'Do straps change my max?',
+					a: 'They can: straps take grip out of it, so a strapped max often reads higher. Estimate from the sets you’d test with.'
+				},
+				{
+					q: 'Sumo or conventional?',
+					a: 'Most lifters are stronger in one than the other. If you train both, keep a separate estimate for each.'
+				}
+			]
+		}
+	},
+
+	plates: {
+		title: 'Plate Calculator — Barbell Plates per Side, kg & lb — eassy',
+		description:
+			'Enter a target weight and see which plates to load on each side of the bar. Choose your bar and the plates your gym has. Works in kg and lb.',
+		ldDescription:
+			'Work out which plates to load on each side of a barbell for any target weight, in kg or lb, for your bar and the plates you have.',
+		eyebrow: 'Plate calculator',
+		claim: ['Any weight.', 'Loaded right.'],
+		lead: 'Enter the weight you want on the bar. See the <strong>plates to load on each side</strong>, for your bar and the plates your gym has.',
+		toOneRepMax:
+			'Know your max? The <a href="{href}">one rep max calculator</a> gives your weight at every percentage.',
+		loading: {
+			title: ['Load it right.', 'Every time.'],
+			intro:
+				'A few habits keep the bar level, the plates put, and the number on it the one you meant to lift.',
+			steps: [
+				{
+					title: 'Heaviest on first.',
+					text: 'Slide the big plates on against the inner collar, then the smaller ones outside them. The calculator lists them in that order.'
+				},
+				{
+					title: 'Same on both sides.',
+					text: 'Load one side, then mirror it on the other before you lift. An uneven bar tips and twists, even by a small plate.'
+				},
+				{
+					title: 'Collar every set.',
+					text: 'Clip the plates in place so they can’t creep along the sleeve. Spring clips weigh next to nothing; competition collars weigh 2.5 kg each.'
+				}
+			]
+		},
+		questions: [
+			{
+				q: 'Does the target weight include the bar?',
+				a: 'Yes. Enter the total you want to lift, bar included, and the calculator takes the bar off before working out the plates for each side.'
+			},
+			{
+				q: 'How much does a barbell weigh?',
+				a: 'A standard Olympic barbell weighs 20 kg, sold as 45 lb in the US (it is really 44 lb). A women’s Olympic bar weighs 15 kg, or 35 lb. If yours is stamped with something else, choose Custom and type it in.'
+			},
+			{
+				q: 'How much does an EZ bar weigh?',
+				a: 'It depends on the make: anything from about 7 to 13 kg, or 15 to 30 lb. The calculator assumes 10 kg or 25 lb; check the stamp on yours and use Custom if it differs.'
+			},
+			{
+				q: 'Why can’t it load my exact weight?',
+				a: 'Plates go on in pairs, so the smallest jump is twice your smallest plate: 5 lb with 2.5 lb plates, 2.5 kg with 1.25 kg plates. When the target falls between, the calculator loads the closest weight under it and tells you the next one up.'
+			},
+			{
+				q: 'Can I mix kg and lb plates?',
+				a: 'You can, but the totals stop being round: a 20 kg plate is 44.1 lb, and a 45 lb plate is 20.4 kg. The calculator works in one unit at a time, so pick the one your plates are marked in.'
+			},
+			{
+				q: 'Do collars count toward the weight?',
+				a: 'Spring clips are light enough to ignore. Competition collars weigh 2.5 kg each, so add 5 kg to the bar with Custom if you use them.'
+			}
+		],
+		app: {
+			title: ['The next weight.', 'Suggested every set.'],
+			text: '<strong>Smart Progression suggests the next weight to try</strong> for every exercise, from the sets you log on iPhone and Apple Watch. Load it, lift it, log it.'
+		},
+		calc: {
+			label: 'Plate calculator',
+			yourBar: 'Your bar',
+			target: 'Target weight',
+			less: 'Less weight',
+			more: 'More weight',
+			bar: 'Bar',
+			bars: { barbell: 'Barbell', womens: 'Women’s', ez: 'EZ bar', custom: 'Custom' },
+			barWeight: 'Bar weight',
+			plates: 'Plates you have',
+			plateLabel: '{weight} {unit} plates',
+			eachSide: 'Each side',
+			noPlates: 'No plates',
+			tooHeavy: 'That’s past any lift on record. Enter up to {max} {unit}.',
+			empty: 'Enter the weight you want on the bar.',
+			barOnly: '{target} is no more than the bar itself: {bar} on its own.',
+			exact: '<strong>{total}</strong>: the {bar} bar and {side} on each side.',
+			short: '<strong>{short} short of {target}.</strong> {total} is the closest you can load with these plates.',
+			next: 'Next up: {next}.'
+		}
+	},
+
+	appClose: {
+		eyebrow: 'eassy',
+		alt: 'eassy on Apple Watch and iPhone: Smart Progression suggests adding 5 lb to a barbell bent over row because the target was hit last time.'
+	}
+};
+
+export type Messages = typeof en;
+
+export default en;

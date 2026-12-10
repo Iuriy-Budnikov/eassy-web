@@ -6,30 +6,32 @@
 	 * what eassy does with the same numbers, shown with the Smart Progression
 	 * render.
 	 */
-	let { title, children }: { title: [string, string]; children: Snippet } = $props();
+	import { m, screen } from '$lib/i18n';
+
+	let { title, children }: { title: string[]; children: Snippet } = $props();
 </script>
 
 <section class="app" aria-labelledby="app-title">
 	<div class="copy">
-		<span class="eyebrow">eassy</span>
+		<span class="eyebrow">{m().appClose.eyebrow}</span>
 		<h2 class="h-section" id="app-title">{title[0]}<br />{title[1]}</h2>
 		<p class="intro">{@render children()}</p>
 	</div>
 	<picture>
 		<source
 			media="(max-width: 52rem)"
-			srcset="/media/progression/progression-3d-small-end.webp"
+			srcset={screen('/media/progression/progression-3d-small-end.webp')}
 			width="839"
 			height="960"
 		/>
 		<img
 			class="shot"
-			src="/media/progression/progression-3d-large-end-1x.webp"
-			srcset="/media/progression/progression-3d-large-end-1x.webp 1260w, /media/progression/progression-3d-large-end.webp 2520w"
+			src={screen('/media/progression/progression-3d-large-end-1x.webp')}
+			srcset={`${screen('/media/progression/progression-3d-large-end-1x.webp')} 1260w, ${screen('/media/progression/progression-3d-large-end.webp')} 2520w`}
 			sizes="(max-width: 80rem) 100vw, 80rem"
 			width="1260"
 			height="612"
-			alt="eassy on Apple Watch and iPhone: Smart Progression suggests adding 5 lb to a barbell bent over row because the target was hit last time."
+			alt={m().appClose.alt}
 			loading="lazy"
 			decoding="async"
 		/>

@@ -3,24 +3,23 @@ import { PLATE_CALCULATOR_PATH } from './plates';
 
 /** A Tool (GLOSSARY.md) as the /tools hub lists it. */
 export type ToolEntry = {
+	/** Its English path; `href` gives the current language's. */
 	path: string;
-	name: string;
-	summary: string;
+	/** Its name and summary in `m().tools`. */
+	id: 'oneRepMax' | 'plates';
 	/** Its Lift variants, linked under the Tool rather than listed as Tools. */
-	variants?: { path: string; name: string }[];
+	variants?: { path: string; slug: string }[];
 };
 
 /** The Tools that exist, in the order the hub shows them. */
 export const TOOLS: ToolEntry[] = [
 	{
 		path: ONE_REP_MAX_PATH,
-		name: 'One rep max calculator',
-		summary: 'Estimate your 1RM from any set of 1 to 12 reps.',
-		variants: LIFTS.map((l) => ({ path: l.path, name: l.short }))
+		id: 'oneRepMax',
+		variants: LIFTS.map((l) => ({ path: l.path, slug: l.slug }))
 	},
 	{
 		path: PLATE_CALCULATOR_PATH,
-		name: 'Plate calculator',
-		summary: 'See which plates to load on each side of the bar, in kg or lb.'
+		id: 'plates'
 	}
 ];

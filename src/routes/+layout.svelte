@@ -2,6 +2,9 @@
 	import '../app.css';
 	import favicon from '$lib/assets/eassy-favicon.svg';
 	import { afterNavigate } from '$app/navigation';
+	import { page } from '$app/state';
+	import { LANGUAGES, alternates, lookup } from '$lib/i18n';
+	import { absolute } from '$lib/search/site';
 	import CookieBanner from '$lib/CookieBanner.svelte';
 	import { capturePageview } from '$lib/analytics';
 
@@ -15,12 +18,25 @@
 	afterNavigate(() => {
 		void capturePageview();
 	});
+
+	// Every Language version names the others, English as the default
+	// (docs/adr/0003-language-url-scheme.md).
+	const current = $derived(lookup(page.url.pathname));
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	{#if current}
+		<meta property="og:locale" content={LANGUAGES[current.lang].ogLocale} />
+		{#each alternates(current.key) as alt (alt.lang)}
+			<link rel="alternate" hreflang={LANGUAGES[alt.lang].tag} href={absolute(alt.path)} />
+		{/each}
+		<link rel="alternate" hreflang="x-default" href={absolute(current.key)} />
+	{/if}
 </svelte:head>
 
 {@render children()}
 
-<CookieBanner />
+{#if page.data.m}
+	<CookieBanner />
+{/if}

@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { formatPlate, plateSize, PLATE_SIZES } from './plates';
+	import { num } from '$lib/i18n';
+	import { plateSize, PLATE_SIZES } from './plates';
 	import type { Unit } from './units.svelte';
 
 	/**
@@ -35,7 +36,7 @@
 				ink: shade < 4 ? '#1d1d1f' : '#f5f5f7',
 				// Between the rim and the sleeve, where the plate is clear to read.
 				ly: (MID - size.diameter / 2 + MID - 25) / 2,
-				label: size.thickness >= 14 ? formatPlate(weight) : ''
+				label: size.thickness >= 14 ? num(weight) : ''
 			};
 			x += size.thickness + GAP;
 			return plate;

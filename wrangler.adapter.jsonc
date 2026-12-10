@@ -1,0 +1,15 @@
+// Read only by @sveltejs/adapter-cloudflare (vite.config.ts), which writes its
+// Worker to this `main`. wrangler.jsonc, which deploys, points `main` at
+// worker/index.ts instead: the Worker in front that imports this one. Keep
+// the assets and compatibility settings in step with wrangler.jsonc.
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "eassy-web",
+	"main": ".svelte-kit/cloudflare/_worker.js",
+	"compatibility_date": "2026-08-12",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".svelte-kit/cloudflare"
+	}
+}

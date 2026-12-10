@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { m, screen } from '$lib/i18n';
 	import { build3D } from './three-gate';
 	import { framesShown } from './first-frame';
 	/**
@@ -23,49 +24,20 @@
 	 * motion (who never load three.js). Re-render them when POSES or the
 	 * framing in closer-watch.ts change.
 	 */
-	const stops = [
-		{
-			id: 'start',
-			label: 'Start',
-			title: 'Pick today’s workout.',
-			body: 'Your templates sync from iPhone, favourites first. Tap one and you’re training, with your phone still in your bag.',
-			screen: '/media/workout/workout-loop-left',
-			alt: 'The template list on Apple Watch Ultra scrolling: Back & Biceps and Chest & Triceps Strength under Favourites.'
-		},
-		{
-			id: 'set',
-			label: 'Set',
-			title: 'Every set, one tap.',
-			body: 'The next set waits with its weight and reps. Adjust either on the wrist, then mark it done.',
-			screen: '/media/closer/closer-loop-set',
-			alt: 'A set on Apple Watch Ultra: Dumbbell Incline Bench Press, set 2 at 10 reps and 60 lb, started and confirmed.'
-		},
-		{
-			id: 'rest',
-			label: 'Rest',
-			title: 'Rest, timed.',
-			body: 'The rest timer starts the moment a set is logged, beside your heart rate.',
-			screen: '/media/closer/closer-loop-rest',
-			alt: 'On Apple Watch Ultra the set is ticked off and the rest timer starts counting, beside a heart rate of 134.'
-		},
-		{
-			id: 'effort',
-			label: 'Effort',
-			title: 'Rate how hard it felt.',
-			body: 'Add an effort score after the workout. It’s saved to Apple Health alongside the workout itself.',
-			screen: '/media/effort/effort-loop-picker',
-			alt: 'The Add Effort picker on Apple Watch Ultra stepping from 5, Somewhat Hard, up to 7 and down to 3.'
-		},
-		{
-			id: 'summary',
-			label: 'Done',
-			title: 'See what you did.',
-			body: 'Time, energy, exercises, sets and volume the moment you finish — and the workout is already on its way to your iPhone.',
-			screen: '/media/workout/workout-loop-right',
-			alt: 'The post-workout summary on Apple Watch Ultra scrolling through time, energy, exercises, sets and volume.'
-		}
-	];
-	const N = stops.length;
+	/** Each stop's recording; its copy is under its id in home.closer. */
+	const STOPS = [
+		{ id: 'start', screen: '/media/workout/workout-loop-left' },
+		{ id: 'set', screen: '/media/closer/closer-loop-set' },
+		{ id: 'rest', screen: '/media/closer/closer-loop-rest' },
+		{ id: 'effort', screen: '/media/effort/effort-loop-picker' },
+		{ id: 'summary', screen: '/media/workout/workout-loop-right' }
+	] as const;
+	const t = $derived(m().home.closer);
+	const stops = $derived(
+		STOPS.map((s) => ({ ...s, ...t.stops[s.id], screen: screen(s.screen) }))
+	);
+	const closer = $derived(screen('/media/closer'));
+	const N = STOPS.length;
 	const wide = '(min-width: 48.0625rem)';
 	const still = '(prefers-reduced-motion: reduce)';
 
@@ -134,7 +106,7 @@
 	// ── Pills: sized from their measured closed and open content ─────────────
 
 	let listWidth = $state(0);
-	const sizes = $state(stops.map(() => ({ lw: 0, lh: 0, ch: 0 })));
+	const sizes = $state(STOPS.map(() => ({ lw: 0, lh: 0, ch: 0 })));
 	const sized = $derived(listWidth > 0 && sizes.every((s) => s.lw > 0 && s.lh > 0 && s.ch > 0));
 
 	// ── The watch ────────────────────────────────────────────────────────────
@@ -277,7 +249,7 @@
 
 <section class="section" id="closer-look" aria-labelledby="closer-look-title" bind:this={section}>
 	<div class="section-inner">
-		<h2 class="h-section" id="closer-look-title">Take a closer look.</h2>
+		<h2 class="h-section" id="closer-look-title">{t.title}</h2>
 
 		<div class="track" bind:this={track} style:--stops={N}>
 			<div class="pin" bind:this={pin}>
@@ -286,7 +258,7 @@
 						class="stops"
 						class:sized
 						role="tablist"
-						aria-label="Moments of a workout"
+						aria-label={t.label}
 						aria-orientation="vertical"
 						bind:clientWidth={listWidth}
 						style:--open-w={listWidth ? `${listWidth}px` : undefined}
@@ -333,7 +305,7 @@
 						<div class="art" role="img" aria-label={stops[active].alt}>
 							<img
 								class:behind={drawn}
-								src="/media/closer/closer-3d-{stops[active].id}.webp"
+								src="{closer}/closer-3d-{stops[active].id}.webp"
 								alt=""
 								width="1200"
 								height="1200"

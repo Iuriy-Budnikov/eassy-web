@@ -42,15 +42,38 @@ reactive `$:` statements will not work in this project's own components.
 ### Cloudflare Workers
 
 `@sveltejs/adapter-cloudflare` builds to `.svelte-kit/cloudflare/`, producing
-`_worker.js` plus static assets. `wrangler.jsonc` points `main` and the `ASSETS`
-binding at that directory, so **`wrangler deploy` only works after a build** —
-a deploy against a clean checkout with no build step uploads nothing.
+`_worker.js` plus static assets. The deployed Worker is `worker/index.ts`, a
+thin front that imports `_worker.js` and handles one thing itself: redirecting
+`/` by browser language (`run_worker_first: ["/"]`). The adapter writes its
+Worker to the `main` of the config it reads, so it reads
+`wrangler.adapter.jsonc` (main `_worker.js`), while `wrangler.jsonc` (main
+`worker/index.ts`) is what deploys. **`wrangler deploy` only works after a
+build** — `worker/index.ts` imports the built `_worker.js`.
 
-`nodejs_compat` is enabled and `compatibility_date` is pinned; changing either
-means rerunning `npm run cf-typegen`, which rewrites the generated
+`nodejs_compat` is enabled and `compatibility_date` is pinned in both configs;
+changing either means rerunning `npm run cf-typegen`, which rewrites the generated
 `worker-configuration.d.ts` (committed). `src/app.d.ts` wires that generated
 `Env` into `App.Platform`, so `event.platform.env` is typed inside load
 functions and endpoints.
+
+### Languages
+
+The site is in the app's six languages (`GLOSSARY.md`: Site language,
+Language version). English is at the root; the others under `/uk/ /de/ /es/
+/fr/ /pt/` with translated slugs (`docs/adr/0003-language-url-scheme.md`).
+
+- Routes live under `src/routes/[[lang=lang]]/` with English paths.
+  `src/lib/i18n/pages.ts` maps each page's English path to its path in every
+  language; `reroute` in `src/hooks.ts` turns a translated URL into the
+  internal route. **Add every new page there** — it drives prerendering,
+  `hreflang`, the Language switcher and `sitemap.xml`.
+- Copy lives in `src/lib/i18n/messages/<lang>.ts` (typed by `en.ts`); components
+  read it with `m()`, link with `href(englishPath)`, and format numbers with
+  `num()`/`pct()`. Long-form pages (support, privacy, terms) are whole
+  components per language in `src/lib/content/<page>/<lang>.svelte`.
+- Real screens go through `screen(path)`, which serves `/media/<lang>/…` for
+  the languages listed in `CAPTURED`.
+- Translations follow `docs/translation.md`: no AI slop, the app's own terms.
 
 ### Homepage and media
 
