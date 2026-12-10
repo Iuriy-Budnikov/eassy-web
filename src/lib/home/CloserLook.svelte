@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { framesShown } from './first-frame';
 	/**
 	 * Closer look, after Apple's "Take a closer look" viewer: the Hero device
 	 * one Closer look stop at a time, stepping through the moments of a
@@ -243,6 +244,7 @@
 		const m = mod;
 		if (!w || !m || !inView) return;
 		void active; // restart the loop when the stop changes
+		const ready = framesShown(videos.filter((v, i) => v && i === active));
 		if (started && brightness >= 1 && shown === active) play(shown);
 		let raf = 0;
 		let last = performance.now();
@@ -261,7 +263,7 @@
 				}
 			} else brightness = Math.min(1, brightness + dt / m.FADE_SECONDS);
 			draw();
-			drawn = true;
+			if (ready()) drawn = true;
 			raf = requestAnimationFrame(loop);
 		};
 		loop();

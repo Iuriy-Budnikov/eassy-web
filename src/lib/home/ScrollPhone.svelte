@@ -3,12 +3,15 @@
 </script>
 
 <script lang="ts">
+	import { framesShown } from './first-frame';
+
 	/**
 	 * The phone in Readiness and in each Progress row (GLOSSARY.md;
 	 * docs/adr/0002): a 3D iPhone playing a seamless loop of the app that
 	 * turns about its upright axis as the reader scrolls past: a phone left of
-	 * its copy turns left to right, one right of it right to left — square to
-	 * the reader mid-screen. The loop plays while the phone is on screen.
+	 * its copy turns left to right, one right of it right to left, up to ±24°
+	 * (±14° on a phone). It stays nearly square to the reader mid-screen and
+	 * turns most coming in and going out. The loop plays while it's on screen.
 	 *
 	 * - readiness-info: Today, ⓘ opens Training Readiness Levels, closes
 	 * - progression-note: a Smart Progression workout, its explainer opening
@@ -99,27 +102,41 @@
 			v.pause();
 			return;
 		}
+		const shown = framesShown([v]);
 		void v.play().catch(() => {});
 		const el = box;
 		// Positive turns the screen to face right.
 		const sign = side === 'left' ? 1 : -1;
 		let amp = 0;
 		const turns = () => {
-			const a = window.matchMedia(narrow).matches ? 8 : 15;
+			const a = window.matchMedia(narrow).matches ? 14 : 24;
 			if (a === amp) return;
 			amp = a;
 			p.setTurns({ ry: -sign * a, rx: 0 }, { ry: sign * a, rx: 0 });
 		};
 		let raf = 0;
-		const loop = () => {
-			turns();
+		/** Where the phone is on its way through the viewport: 0 as its top
+		 * comes up past the bottom edge, 1 as its bottom leaves the top. */
+		const place = () => {
 			const r = el.getBoundingClientRect();
 			const vh = window.innerHeight;
-			// 0 as its top comes up past the bottom edge, 1 as its bottom
-			// leaves the top; ½ centred.
-			const t = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
-			p.render(t);
-			drawn = true;
+			return Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+		};
+		// The angle follows the scroll with a little weight, so a flick or a
+		// jump eases in rather than snapping, and the turn is cubic about the
+		// middle: square to the reader while the copy beside it is read, turning
+		// most as it comes in and goes out.
+		let t = place();
+		let last = performance.now();
+		const loop = () => {
+			turns();
+			const now = performance.now();
+			const k = 1 - Math.exp(-((now - last) / 1000) * 7);
+			last = now;
+			t += (place() - t) * k;
+			const x = 2 * t - 1;
+			p.render(0.5 + 0.5 * x * x * x);
+			if (shown()) drawn = true;
 			raf = requestAnimationFrame(loop);
 		};
 		loop();
@@ -131,7 +148,7 @@
 </script>
 
 <div class="scroll-phone" bind:this={box}>
-	<img class="art" class:behind={drawn} src="{base}-3d.webp" {alt} width="882" height="1620" loading="lazy" />
+	<img class="art" class:behind={drawn} src="{base}-3d.webp" {alt} width="1040" height="1910" loading="lazy" />
 	<canvas bind:this={canvas} class="art" class:drawn aria-hidden="true"></canvas>
 	{#if near}
 		<!-- The screen texture; never shown itself. -->

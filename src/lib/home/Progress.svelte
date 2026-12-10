@@ -100,7 +100,7 @@
 
 	.row .phone {
 		justify-self: center;
-		width: min(100%, 20rem);
+		width: min(100%, 27rem, 42svh);
 	}
 
 	.row.flip .phone {
@@ -128,7 +128,7 @@
 		}
 
 		.row .phone {
-			width: min(75%, 18rem);
+			width: min(100%, 23rem, 44svh);
 		}
 	}
 </style>

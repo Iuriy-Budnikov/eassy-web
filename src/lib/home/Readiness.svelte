@@ -88,7 +88,7 @@
 
 	.phone {
 		justify-self: end;
-		width: min(100%, 22rem);
+		width: min(100%, 27rem, 42svh);
 	}
 
 	.side {
@@ -142,7 +142,7 @@
 
 		.phone {
 			justify-self: center;
-			width: min(80%, 20rem);
+			width: min(100%, 23rem, 44svh);
 		}
 	}
 </style>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { framesShown } from './first-frame';
 	/**
 	 * A watch tile's art: a row of 3D Apple Watch Ultras (the Hero's model)
 	 * that turn in to face the reader each time the tile becomes current and
@@ -72,6 +73,7 @@
 		if (!s || !turnSeconds) return;
 		const span = turnSeconds;
 		const forward = active;
+		const shown = framesShown(forward ? videos : []);
 		for (const v of videos) {
 			if (forward) {
 				v.currentTime = 0;
@@ -85,7 +87,7 @@
 			turn = Math.min(span, Math.max(0, turn + ((forward ? 1 : -1) * (now - last)) / 1000));
 			last = now;
 			s.render(turn);
-			if (forward) drawn = true;
+			if (forward && shown()) drawn = true;
 			if (forward || turn > 0) raf = requestAnimationFrame(loop);
 		};
 		loop();

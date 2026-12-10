@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { framesShown } from './first-frame';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 
@@ -57,8 +58,11 @@
 			// The turn runs once, on its own clock from the first frame played;
 			// the clip loops under it.
 			let started = 0;
-			const draw = () =>
+			const shown = framesShown([clip]);
+			const draw = () => {
 				watch.render(progressAt(started ? (performance.now() - started) / 1000 : 0));
+				if (shown()) drawn = true;
+			};
 			// Draw every frame while the clip plays; paused, only a resize redraws.
 			const loop = () => {
 				draw();
@@ -73,7 +77,6 @@
 				started ||= performance.now();
 				cancelAnimationFrame(raf);
 				loop();
-				drawn = true;
 			});
 			cleanup = () => {
 				resize.disconnect();

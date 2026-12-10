@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { framesShown } from './first-frame';
 	/**
 	 * A phone tile's art (Readiness, Training Balance, Smart Progression): a
 	 * 3D iPhone that turns in to face the reader each time the tile becomes
@@ -114,6 +115,7 @@
 		const all = [clip, left, right, watchVideo].filter((v): v is HTMLVideoElement => !!v);
 		const follower = watchVideo;
 		let lastTime = 0;
+		const shown = framesShown(forward ? all : []);
 		if (forward) {
 			for (const v of all) {
 				v.currentTime = 0;
@@ -136,7 +138,7 @@
 				lastTime = clip.currentTime;
 			}
 			p.render(at(turn));
-			if (forward) drawn = true;
+			if (forward && shown()) drawn = true;
 			const turning = forward ? turn < span : turn > 0;
 			if (turning || (forward && !clip.ended && !clip.paused)) raf = requestAnimationFrame(loop);
 		};
