@@ -30,20 +30,13 @@
 	const t = $derived(m().home);
 	const url = $derived(absolute(href('/')));
 
-	// The app, and the publisher behind it, which search and AI engines use to
-	// name the site. The logo is the app icon (static/logo.png, from sentiff).
+	let { data } = $props();
+
+	// The publisher, which search and AI engines use to name the site (the
+	// logo is the app icon, static/logo.png, from sentiff), and the app itself
+	// once the App Store has ratings for it: Google rejects SoftwareApplication
+	// without one, and a rating is never made up (+page.ts).
 	const jsonLd = $derived([
-		{
-			'@context': 'https://schema.org',
-			'@type': 'SoftwareApplication',
-			name: 'eassy',
-			applicationCategory: 'HealthApplication',
-			operatingSystem: 'iOS',
-			description: t.meta.ldDescription,
-			url,
-			downloadUrl: APP_STORE_URL,
-			offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }
-		},
 		{
 			'@context': 'https://schema.org',
 			'@type': 'Organization',
@@ -52,7 +45,27 @@
 			logo: absolute('/logo.png'),
 			email: 'info@eassy.app',
 			sameAs: [APP_STORE_URL]
-		}
+		},
+		...(data.rating
+			? [
+					{
+						'@context': 'https://schema.org',
+						'@type': 'SoftwareApplication',
+						name: 'eassy',
+						applicationCategory: 'HealthApplication',
+						operatingSystem: 'iOS',
+						description: t.meta.ldDescription,
+						url,
+						downloadUrl: APP_STORE_URL,
+						offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+						aggregateRating: {
+							'@type': 'AggregateRating',
+							ratingValue: data.rating.value,
+							ratingCount: data.rating.count
+						}
+					}
+				]
+			: [])
 	]);
 </script>
 
