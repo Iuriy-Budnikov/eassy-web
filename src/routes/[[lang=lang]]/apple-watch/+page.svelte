@@ -11,6 +11,7 @@
 	import AtmosphereBreak from '$lib/home/AtmosphereBreak.svelte';
 	import Cta from '$lib/home/Cta.svelte';
 	import Wrist from '$lib/watch/Wrist.svelte';
+	import { ART, END, NARROW, RECORDING, START } from '$lib/watch/hero-scene';
 
 	/*
 	 * The Apple Watch Feature landing (GLOSSARY.md): a shorter homepage built
@@ -68,7 +69,11 @@
 <SiteHeader />
 
 <main>
-	<Hero title={t.hero} placement="watch-hero" />
+	<Hero
+		title={t.hero}
+		placement="watch-hero"
+		scene={{ art: ART, recording: RECORDING, start: START, end: END, narrow: NARROW, alt: t.heroAlt }}
+	/>
 	<CloserLook more={false} />
 	<Wrist />
 	<div class="section">

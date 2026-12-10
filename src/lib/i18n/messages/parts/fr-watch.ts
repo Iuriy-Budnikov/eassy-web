@@ -12,6 +12,8 @@ export default {
 	},
 	crumb: 'Apple Watch',
 	hero: ['La musculation,', 'sur Apple Watch.'],
+	heroAlt:
+		'eassy sur Apple Watch Ultra : la première série de rowing barre buste penché, 8 répétitions à 140 lb, est enregistrée et le minuteur de repos démarre, à côté d’une fréquence cardiaque de 112.',
 	wrist: {
 		title: 'Pensée pour le poignet.',
 		points: [

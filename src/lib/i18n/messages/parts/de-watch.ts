@@ -12,6 +12,8 @@ export default {
 	},
 	crumb: 'Apple Watch',
 	hero: ['Krafttraining.', 'An der Apple Watch.'],
+	heroAlt:
+		'eassy auf der Apple Watch Ultra: Der erste Satz vorgebeugtes Langhantelrudern, 8 Wiederholungen mit 140 lb, wird erfasst, und der Pausen-Timer startet neben einer Herzfrequenz von 112.',
 	wrist: {
 		title: 'Fürs Handgelenk gemacht.',
 		points: [

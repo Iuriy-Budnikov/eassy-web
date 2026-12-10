@@ -15,6 +15,9 @@ export default {
 	crumb: 'Apple Watch',
 	/** The Hero's headline, in two lines. */
 	hero: ['Weightlifting.', 'On Apple Watch.'],
+	/** The Hero watch's recording, described. */
+	heroAlt:
+		'eassy on Apple Watch Ultra: the first set of Barbell Bent Over Row, 8 reps at 140 lb, is logged and the rest timer starts beside a heart rate of 112.',
 	wrist: {
 		title: 'Made for the wrist.',
 		points: [

@@ -12,6 +12,8 @@ export default {
 	},
 	crumb: 'Apple Watch',
 	hero: ['Силові тренування.', 'На Apple Watch.'],
+	heroAlt:
+		'eassy на Apple Watch Ultra: перший підхід тяги штанги в нахилі, 8 повторень зі 140 lb, записано, і таймер відпочинку стартує поруч із пульсом 112.',
 	wrist: {
 		title: 'Створено для зап’ястя.',
 		points: [

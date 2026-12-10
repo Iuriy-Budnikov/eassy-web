@@ -4,6 +4,7 @@
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 	import { m, screen } from '$lib/i18n';
+	import type { Pose } from './hero-watch';
 
 	/**
 	 * The Hero, built to Apple's Watch Ultra 4 media hero
@@ -36,14 +37,36 @@
  * the poses in hero-watch.ts change.
  */
 
-	/** The headline's two lines and the analytics placement of its button; the
-	 *  homepage's by default. The Apple Watch Feature landing sets its own. */
-	let { title, placement = 'hero' }: { title?: string[]; placement?: string } = $props();
+	/**
+	 * The homepage's Hero by default. The Apple Watch Feature landing sets its
+	 * own headline, button placement and `scene`: another recording on the
+	 * screen, another turn, and the stills rendered at its poses.
+	 */
+	let {
+		title,
+		placement = 'hero',
+		scene
+	}: {
+		title?: string[];
+		placement?: string;
+		scene?: {
+			/** Path prefix of the stills: `<art>-wide-start.webp` and the rest. */
+			art: string;
+			/** The recording, without its `.mp4` / `.av1.mp4` ending. */
+			recording: string;
+			start: Pose;
+			end: Pose;
+			/** Poses for the square frame on phones. */
+			narrow: { start: Pose; end: Pose };
+			alt: string;
+		};
+	} = $props();
 
 	const t = $derived(m().home.hero);
 	const headline = $derived(title ?? t.title);
-	const art = $derived(screen('/media/hero/hero-3d'));
-	const recording = $derived(screen('/media/hero/hero-screen'));
+	const art = $derived(screen(scene?.art ?? '/media/hero/hero-3d'));
+	const recording = $derived(screen(scene?.recording ?? '/media/hero/hero-screen'));
+	const alt = $derived(scene?.alt ?? t.alt);
 	const small = '(max-width: 734px)';
 	const still = '(prefers-reduced-motion: reduce)';
 
@@ -62,7 +85,12 @@
 		(async () => {
 			const { watch, progressAt } = await build3D(async () => {
 				const m = await import('./hero-watch');
-				const watch = await m.createHeroWatch(canvas!, clip, { model: '/models/hero-watch.glb' });
+				const watch = await m.createHeroWatch(canvas!, clip, {
+					model: '/models/hero-watch.glb',
+					start: scene?.start,
+					end: scene?.end,
+					narrow: scene?.narrow
+				});
 				return { watch, progressAt: m.progressAt };
 			});
 			if (disposed) return watch.dispose();
@@ -114,7 +142,7 @@
 		<h1 class="headline" id="hero-title">{headline[0]}<br />{headline[1]}</h1>
 	</div>
 
-	<div class="media" bind:this={media}>
+	<div class="media" class:standing={scene} bind:this={media}>
 		<picture class:behind={drawn}>
 			<source media="{still} and {small}" srcset="{art}-square-end.webp" />
 			<source media={still} srcset="{art}-wide-end-1x.webp 1x, {art}-wide-end.webp 2x" />
@@ -122,7 +150,7 @@
 			<img
 				src="{art}-wide-start-1x.webp"
 				srcset="{art}-wide-start-1x.webp 1x, {art}-wide-start.webp 2x"
-				alt={t.alt}
+				{alt}
 				width="3360"
 				height="1188"
 				fetchpriority="high"
@@ -257,6 +285,13 @@
 		height: 100%;
 		object-fit: cover;
 		mask-image: linear-gradient(to bottom, #000 80%, transparent);
+	}
+
+	/* A standing watch's band runs past the top of the frame: fade it out
+	   there too, rather than cut it on a straight line. */
+	.media.standing img,
+	.media.standing canvas {
+		mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 80%, transparent);
 	}
 
 	/* Over the still, shown once it has drawn so a slow start never

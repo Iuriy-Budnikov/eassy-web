@@ -12,6 +12,8 @@ export default {
 	},
 	crumb: 'Apple Watch',
 	hero: ['O ginásio,', 'no teu Apple Watch.'],
+	heroAlt:
+		'A eassy no Apple Watch Ultra: a primeira série de remada curvada com barra, 8 repetições a 140 lb, fica registada e o temporizador de descanso arranca, ao lado de uma frequência cardíaca de 112.',
 	wrist: {
 		title: 'Feita para o pulso.',
 		points: [

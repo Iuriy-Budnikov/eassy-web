@@ -174,10 +174,17 @@ export function dressWatch(
 export async function createHeroWatch(
 	canvas: HTMLCanvasElement,
 	video: HTMLVideoElement,
-	opts: { model: string; start?: Pose; end?: Pose }
+	opts: {
+		model: string;
+		start?: Pose;
+		end?: Pose;
+		/** Poses for narrow frames (phones), if not the same ones stepped back. */
+		narrow?: { start: Pose; end: Pose };
+	}
 ): Promise<HeroWatch> {
 	let start = opts.start ?? START;
 	let end = opts.end ?? END;
+	const wide = { start, end };
 
 	const renderer = new THREE.WebGLRenderer({
 		canvas,
@@ -247,6 +254,8 @@ export async function createHeroWatch(
 		renderer.setSize(w, h, false);
 		camera.aspect = w / h;
 		camera.updateProjectionMatrix();
+		const poses = opts.narrow && camera.aspect < 1.3 ? opts.narrow : wide;
+		if (poses.start !== start || poses.end !== end) setPoses(poses.start, poses.end);
 	}
 	resize();
 
@@ -254,8 +263,9 @@ export async function createHeroWatch(
 		pivot.quaternion.slerpQuaternions(qa, qb, p);
 		const lerp = THREE.MathUtils.lerp;
 		pivot.position.set(lerp(start.x, end.x, p), lerp(start.y, end.y, p), 0);
-		// Narrow frames (phones) step back so the watch keeps its width.
-		const fit = Math.max(1, 1.3 / camera.aspect);
+		// Narrow frames (phones) step back so the watch keeps its width,
+		// unless they have poses of their own.
+		const fit = opts.narrow ? 1 : Math.max(1, 1.3 / camera.aspect);
 		camera.position.set(0, 0, lerp(start.distance, end.distance, p) * fit);
 		camera.lookAt(0, 0, 0);
 		const light = lerp(start.light, end.light, p);

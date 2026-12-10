@@ -12,6 +12,8 @@ export default {
 	},
 	crumb: 'Apple Watch',
 	hero: ['El gimnasio,', 'en tu Apple Watch.'],
+	heroAlt:
+		'eassy en el Apple Watch Ultra: se registra la primera serie de remo con barra, 8 repeticiones con 140 lb, y el temporizador de descanso arranca junto a una frecuencia cardíaca de 112.',
 	wrist: {
 		title: 'Hecha para la muñeca.',
 		points: [
