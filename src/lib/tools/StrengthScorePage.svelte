@@ -149,8 +149,8 @@
 					<thead>
 						<tr>
 							<th scope="col">{c.event}</th>
-							<th scope="col">{c.equipment}</th>
-							<th scope="col">{c.sex}</th>
+							<th scope="col" class="text">{c.equipment}</th>
+							<th scope="col" class="text">{c.sex}</th>
 							<th scope="col">A</th>
 							<th scope="col">B</th>
 							<th scope="col">C</th>
@@ -307,7 +307,7 @@
 	}
 
 	th:first-child,
-	td.text {
+	.text {
 		text-align: left;
 	}
 
