@@ -12,6 +12,8 @@ export type Formula = {
 	name: string;
 	/** The formula as printed on the page. */
 	expression: string;
+	/** One line on how it behaves, for the page. */
+	note: string;
 	estimate: (weight: number, reps: number) => number;
 };
 
@@ -19,6 +21,7 @@ export const EPLEY: Formula = {
 	id: 'epley',
 	name: 'Epley',
 	expression: 'weight × (1 + reps ÷ 30)',
+	note: 'The most widely used, and the one eassy uses in the app.',
 	estimate: (w, r) => (r === 1 ? w : w * (1 + r / 30))
 };
 
@@ -26,6 +29,7 @@ export const BRZYCKI: Formula = {
 	id: 'brzycki',
 	name: 'Brzycki',
 	expression: 'weight × 36 ÷ (37 − reps)',
+	note: 'Reads lower than Epley below 10 reps and meets it at 10.',
 	estimate: (w, r) => (w * 36) / (37 - r)
 };
 
@@ -33,6 +37,7 @@ export const LOMBARDI: Formula = {
 	id: 'lombardi',
 	name: 'Lombardi',
 	expression: 'weight × reps^0.10',
+	note: 'A power curve that rises fast over the first few reps, then flattens.',
 	estimate: (w, r) => w * r ** 0.1
 };
 

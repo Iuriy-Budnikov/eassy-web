@@ -106,8 +106,9 @@
 <Footer />
 
 <style>
+	/* As wide as the homepage's sections; each page sets its own measure. */
 	.page {
-		max-width: var(--width-copy);
+		max-width: var(--width-page);
 		margin-inline: auto;
 		padding: var(--space-24) var(--gutter) 0;
 	}

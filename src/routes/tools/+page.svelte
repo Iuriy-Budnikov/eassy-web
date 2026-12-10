@@ -43,7 +43,15 @@
 </SearchPage>
 
 <style>
+	h1,
+	.intro {
+		max-width: var(--width-copy);
+		margin-inline: auto;
+		text-align: center;
+	}
+
 	h1 {
+		margin-top: clamp(var(--space-32), 6vw, var(--space-80));
 		margin-bottom: var(--space-16);
 	}
 
@@ -51,7 +59,8 @@
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
 		gap: var(--space-16);
-		margin: var(--space-48) 0 0;
+		max-width: 68rem;
+		margin: var(--space-48) auto 0;
 		padding: 0;
 		list-style: none;
 	}
