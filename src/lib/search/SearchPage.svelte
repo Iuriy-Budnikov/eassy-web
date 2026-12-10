@@ -1,0 +1,165 @@
+<script lang="ts">
+	import type { Snippet } from 'svelte';
+
+	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
+	import Footer from '$lib/Footer.svelte';
+	import SiteHeader from '$lib/SiteHeader.svelte';
+	import { absolute, type Crumb } from '$lib/search/site';
+
+	/**
+	 * The shell every Search page (GLOSSARY.md) sits in: the site header,
+	 * breadcrumbs, the page, a closing call to download, and the footer, with
+	 * the head tags a Search page needs (title, description, canonical, Open
+	 * Graph, and JSON-LD — the page's own plus a BreadcrumbList built from
+	 * `crumbs`). Black like the rest of the site (ADR 0001).
+	 *
+	 * `crumbs` runs from the homepage to this page; the last one is this page.
+	 */
+	let {
+		title,
+		description,
+		crumbs,
+		jsonLd = [],
+		placement,
+		children
+	}: {
+		title: string;
+		description: string;
+		crumbs: Crumb[];
+		/** Structured data for the page itself (e.g. WebApplication). */
+		jsonLd?: object[];
+		/** App Store click placement for analytics, e.g. "tool-1rm". */
+		placement: string;
+		children: Snippet;
+	} = $props();
+
+	const path = $derived(crumbs[crumbs.length - 1].path);
+	const url = $derived(absolute(path));
+
+	const structured = $derived([
+		...jsonLd,
+		{
+			'@context': 'https://schema.org',
+			'@type': 'BreadcrumbList',
+			itemListElement: crumbs.map((c, i) => ({
+				'@type': 'ListItem',
+				position: i + 1,
+				name: c.name,
+				item: absolute(c.path)
+			}))
+		}
+	]);
+
+	// `</` can't appear inside the script element, so escape it in the JSON.
+	const ldJson = $derived(JSON.stringify(structured).replace(/</g, '\\u003c'));
+</script>
+
+<svelte:head>
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<link rel="canonical" href={url} />
+	<meta name="robots" content="index, follow" />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content={url} />
+	<meta property="og:image" content="https://eassy.app/og.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content={title} />
+	<meta name="twitter:description" content={description} />
+	<meta name="twitter:image" content="https://eassy.app/og.jpg" />
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html `<script type="application/ld+json">${ldJson}<\/script>`}
+</svelte:head>
+
+<SiteHeader />
+
+<div class="page">
+	<nav class="crumbs" aria-label="Breadcrumb">
+		<ol>
+			{#each crumbs as crumb, i (crumb.path)}
+				<li>
+					{#if i < crumbs.length - 1}
+						<a href={crumb.path}>{crumb.name}</a>
+					{:else}
+						<span aria-current="page">{crumb.name}</span>
+					{/if}
+				</li>
+			{/each}
+		</ol>
+	</nav>
+
+	<main>
+		{@render children()}
+	</main>
+
+	<section class="close" aria-labelledby="close-title">
+		<h2 class="h-section" id="close-title">Log every set on your wrist.</h2>
+		<p class="lead">eassy is a free strength tracker for iPhone and Apple Watch.</p>
+		<AppStoreBadge {placement} />
+		<p class="meta">No account. Your data stays on your iPhone.</p>
+	</section>
+</div>
+
+<Footer />
+
+<style>
+	.page {
+		max-width: var(--width-copy);
+		margin-inline: auto;
+		padding: var(--space-24) var(--gutter) 0;
+	}
+
+	.crumbs ol {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-8);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: var(--font-size-100);
+		color: var(--fg-muted);
+	}
+
+	.crumbs li + li::before {
+		content: '›';
+		margin-inline-end: var(--space-8);
+		color: var(--fg-3);
+	}
+
+	.crumbs a {
+		color: var(--fg-muted);
+		text-decoration: none;
+	}
+
+	.crumbs a:hover {
+		color: var(--fg);
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+
+	main {
+		padding-block: var(--space-40) 0;
+	}
+
+	.close {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: var(--space-24);
+		padding: var(--section-gap) 0;
+		text-align: center;
+	}
+
+	.close .lead {
+		max-width: 32ch;
+	}
+
+	.meta {
+		margin: 0;
+		font-size: var(--font-size-100);
+		color: var(--fg-muted);
+	}
+</style>

@@ -137,3 +137,16 @@ export async function setConsent(choice: ConsentChoice): Promise<void> {
 
 	client?.opt_out_capturing();
 }
+
+/** Tools already reported in this page view, so a Tool counts once per visit. */
+const toolsUsed = new Set<string>();
+
+/**
+ * The first calculation a visitor makes with a Tool on this visit. Carries
+ * only which Tool it was — never the numbers entered.
+ */
+export function captureToolUsed(tool: string): void {
+	if (!client || toolsUsed.has(tool)) return;
+	toolsUsed.add(tool);
+	client.capture('tool_used', { tool });
+}

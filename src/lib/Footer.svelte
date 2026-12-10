@@ -11,6 +11,8 @@
 		</a>
 
 		<nav aria-label="Footer">
+			<a href="/tools">Tools</a>
+			<span aria-hidden="true">·</span>
 			<a href="/privacy-policy">Privacy</a>
 			<span aria-hidden="true">·</span>
 			<a href="/terms-and-conditions">Terms</a>
