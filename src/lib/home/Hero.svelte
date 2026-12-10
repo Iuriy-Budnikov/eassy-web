@@ -22,7 +22,8 @@
 	 *
  * The media is the Hero watch (GLOSSARY.md, docs/adr/0002): a 3D Apple Watch
  * Ultra rendered live, the Hero clip looping on its screen (its end
- * cross-faded into its start). Like Apple's, the watch turns once on load:
+ * cross-faded into its start). Like Apple's, the watch turns once, from the
+ * reader's first move (three-gate.ts):
  * three-quarters toward the reader with the case in shadow, it lies back and
  * turns its crown to the reader as the light comes up, and stays. A render of its first pose sits
  * under the canvas until the canvas has drawn, and stays if WebGL or the

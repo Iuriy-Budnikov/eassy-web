@@ -2,9 +2,13 @@
  * Keeps the 3D devices off the main thread's critical path. Each scene costs
  * a WebGL context, an environment map, a model to decode and a set of
  * shaders to compile; built all at once on load they blocked the page for
- * over a second (PageSpeed's Total Blocking Time). Here they are built one
- * at a time, after the page has loaded and while the main thread is idle,
- * and each build yields between its steps so no task runs long.
+ * over a second (PageSpeed's Total Blocking Time). Built one at a time after
+ * load, yielding between steps, they still blocked it for over half a
+ * second, mostly in WebGL work no yield can split. So nothing 3D starts
+ * until the reader first does something (moves the pointer, touches,
+ * scrolls or presses a key); until then each device shows its still. Then
+ * the scenes build one at a time on an idle main thread, each yielding
+ * between its steps (docs/adr/0002).
  *
  * Browser-only: call these from effects, never at module scope in a
  * component.
@@ -25,22 +29,27 @@ function idle(): Promise<void> {
 	});
 }
 
-function loaded(): Promise<void> {
+const FIRST_INPUT = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'scroll', 'keydown'];
+
+function interacted(): Promise<void> {
 	return new Promise((r) => {
-		if (document.readyState === 'complete') r();
-		else addEventListener('load', () => r(), { once: true });
+		const go = () => {
+			for (const t of FIRST_INPUT) removeEventListener(t, go, true);
+			r();
+		};
+		for (const t of FIRST_INPUT) addEventListener(t, go, { capture: true, passive: true });
 	});
 }
 
 let queue: Promise<unknown> | undefined;
 
 /**
- * Runs `make` once the page has loaded and every build queued before it has
- * finished, on an idle main thread. Builds queue in the order effects ask,
+ * Runs `make` once the reader has interacted and every build queued before
+ * it has finished, on an idle main thread. Builds queue in the order effects ask,
  * so the Hero, which mounts first, builds first.
  */
 export function build3D<T>(make: () => Promise<T>): Promise<T> {
-	const run = (queue ??= loaded()).then(idle).then(make);
+	const run = (queue ??= interacted()).then(idle).then(make);
 	queue = run.catch(() => {});
 	return run;
 }

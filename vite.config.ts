@@ -13,7 +13,11 @@ export default defineConfig({
 
 			// Deploys to Cloudflare Workers with static assets.
 			// See https://svelte.dev/docs/kit/adapter-cloudflare
-			adapter: adapter()
+			adapter: adapter(),
+
+			// Inline the page's small stylesheets (under 10 KB each) into the
+			// HTML, so first paint doesn't wait on a round trip for each.
+			inlineStyleThreshold: 10240
 		})
 	]
 });
