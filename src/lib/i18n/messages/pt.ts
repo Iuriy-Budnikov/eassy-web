@@ -3,6 +3,7 @@ import home from './parts/pt-home';
 import watch from './parts/pt-watch';
 import features from './parts/pt-features';
 import free from './parts/pt-free';
+import compare from './parts/pt-compare';
 
 /** The site's copy in European Portuguese (pt-PT), translated from en.ts (docs/translation.md). */
 const pt: Messages = {
@@ -10,6 +11,7 @@ const pt: Messages = {
 	watch,
 	features,
 	free,
+	compare,
 	common: {
 		download: 'Descarregar',
 		home: 'Início',

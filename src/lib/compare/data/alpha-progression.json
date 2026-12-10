@@ -1,0 +1,102 @@
+{
+  "id": "alpha-progression",
+  "name": "Alpha Progression",
+  "website": "https://alphaprogression.com/en",
+  "appStoreUrl": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+  "facts": {
+    "price": {
+      "value": "Pro: $12.99/month or $79.99/year (website and US App Store IAP list); yearly has a 14-day free trial for eligible new users",
+      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "Free forever: own plans, unlimited logging, 795 exercises, rest timer, PRs, CSV export. No plan generator, progression tips or charts",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone (iOS 15.6+, App Store lists it as iPhone only, also Vision Pro) and Android. No iPad-specific listing, web app, or watch app",
+      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "No Apple Watch app; live workout info is shown through iOS Live Activities on the phone instead",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "No: there is no Apple Watch app, so workouts cannot be logged on the watch at all",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Syncs with Apple Health (Health Connect on Android); the listing does not say which data is read or written",
+      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "CSV export, included in the free version",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Not required: a guest account keeps data on the device; a free account syncs it to the cloud across devices",
+      "source": "https://alphaprogression.com/en/support",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "Account data in vendor cloud, guest data on device. Label: tracks Purchases, Identifiers; linked: Fitness, Purchases, Email, Identifiers, Usage",
+      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "No ads in the free version",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Android app, with training data and Pro status syncing between iOS and Android through one account",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Pro generates a personalised plan from goal, experience, equipment, frequency and session length",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-workout-plan-generator",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Pro adds periodisation and deloads, RIR targets, multiple gym profiles, and warm-up and plate calculators",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Library of 795 built-in exercises with videos and instructions, free",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "No Apple Watch app: sets can't be logged from the wrist",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Charts and progression recommendations are Pro-only, at $12.99/month or $79.99/year",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "App Store privacy label lists Purchases and Identifiers as data used to track you",
+      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "No web app and no import of workout history from other apps",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
+      "checked": "2026-12-11"
+    }
+  ]
+}

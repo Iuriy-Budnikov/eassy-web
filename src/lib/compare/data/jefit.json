@@ -1,0 +1,102 @@
+{
+  "id": "jefit",
+  "name": "Jefit",
+  "website": "https://www.jefit.com",
+  "appStoreUrl": "https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000",
+  "facts": {
+    "price": {
+      "value": "Elite costs $12.99/month or $69.99/year on jefit.com; no lifetime plan is listed. The App Store also shows legacy $6.99 and $39.99 tiers.",
+      "source": "https://www.jefit.com/elite",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "Free tier: 2 saved plans, 7 custom exercises, 14 days of progress stats, 10 Instant Workouts, 3 Apple Watch sessions. Logging is not capped.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone, Android, Apple Watch, Wear OS and the web at jefit.com, all synced to one account.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "Watch app logs weight, reps and sets and runs rest and interval timers. Heart rate and calories need Elite; free tier gets 3 sessions.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "No. FAQ: the watch app needs the phone nearby and syncs with the phone app in real time. The homepage says 'no phone needed'.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Syncs workouts, calories, heart rate and body weight with Apple Health. Included in every account.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "Full workout history exports to CSV from the Progress tab calendar. The FAQ says export is available in every account (free).",
+      "source": "https://www.jefit.com/features/log-track",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "App Store label: Data Used to Track You is Usage Data. No Data Linked to You. Device ID is collected for third-party advertising (not linked).",
+      "source": "https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Runs on Android, Wear OS and the web as well as iPhone and Apple Watch, with one synced history.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Library of 1,400+ exercises with demo videos, plus 400+ pro-made plans with Elite.",
+      "source": "https://www.jefit.com/elite",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Community: a Discover tab where members share workouts, progress photos and Q&A, and like and comment on posts.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Two-way Strava sync, included in every account.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "Free tier keeps only 2 plans and 7 custom exercises; unlimited needs Elite at $12.99/month or $69.99/year.",
+      "source": "https://www.jefit.com/elite",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Free Apple Watch use is limited to 3 sessions in total; watch heart rate and calories need Elite.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Watch app does not work without the phone nearby.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Free tier shows only the last 14 days of progress stats; 1 month and longer need Elite.",
+      "source": "https://www.jefit.com/support/faq",
+      "checked": "2026-12-11"
+    }
+  ]
+}

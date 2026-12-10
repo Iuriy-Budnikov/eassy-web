@@ -1,0 +1,102 @@
+{
+  "id": "fitbod",
+  "name": "Fitbod",
+  "website": "https://fitbod.me",
+  "appStoreUrl": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
+  "facts": {
+    "price": {
+      "value": "$15.99/month or $95.99/year, as listed on fitbod.me for web purchases. No standing lifetime plan",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "No free tier: a 7-day trial needs a plan chosen up front; after it, logging new workouts requires a paid subscription",
+      "source": "https://help.fitbod.me/hc/en-us/articles/30542136101527-How-the-Trial-Works",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone and Android apps, Apple Watch and Wear OS companion apps; web is for onboarding only. App Store also lists Mac and Vision Pro",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "Watch app logs sets, edits reps and weight, shows rest timer and live heart rate; starting, swapping exercises and saving need the iPhone",
+      "source": "https://help.fitbod.me/hc/en-us/articles/360006499194-Apple-Watch",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "No: a companion app; workouts start on the iPhone, and the iPhone is needed to save them",
+      "source": "https://help.fitbod.me/hc/en-us/articles/360006499194-Apple-Watch",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Writes workouts, calories and heart rate; reads cardio workouts, heart rate and body measurements like weight and body fat",
+      "source": "https://help.fitbod.me/hc/en-us/articles/360047357794-Apple-Health",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Yes: sign-up with email, Apple, Google or Facebook is part of onboarding before the first workout",
+      "source": "https://help.fitbod.me/hc/en-us/articles/15932124434199-How-to-Sign-Up-Log-in",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "Account and workout data stored by Fitbod. Linked: health & fitness, contact info, IDs, usage, diagnostics, user content. Tracking: usage data",
+      "source": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Generates each workout from goals, equipment, muscle recovery and past performance, with progressive overload built in",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Android app and a Wear OS companion app, as well as iPhone and Apple Watch",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Library of over 1,000 exercises, each with a video demo and written form cues",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Integrates with Strava and Health Connect, as well as Apple Health",
+      "source": "https://fitbod.me/faqs/",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "No free plan: after the 7-day trial, logging new workouts requires a $15.99/month or $95.99/year subscription",
+      "source": "https://help.fitbod.me/hc/en-us/articles/30542136101527-How-the-Trial-Works",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Apple Watch app can't start or save a workout without the iPhone",
+      "source": "https://help.fitbod.me/hc/en-us/articles/360006499194-Apple-Watch",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "App Store privacy label lists usage data as used to track you, and health, contact and identifier data as linked to you",
+      "source": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Watch app doesn't support Always On display; the rest timer pauses when the screen dims",
+      "source": "https://help.fitbod.me/hc/en-us/articles/360006499194-Apple-Watch",
+      "checked": "2026-12-11"
+    }
+  ]
+}

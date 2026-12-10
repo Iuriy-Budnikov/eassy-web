@@ -1,3 +1,4 @@
+import { COMPARED } from '../compare/ids';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -147,6 +148,22 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		pt: '/termos'
 	}
 };
+
+// The /compare/ hub and one Comparison page per competitor compared so far.
+// The competitor's name is the slug in every language.
+const COMPARE: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/porivniannia',
+	de: '/vergleich',
+	es: '/comparativa',
+	fr: '/comparatif',
+	pt: '/comparacao'
+};
+SLUGS['/compare'] = COMPARE;
+for (const id of COMPARED) {
+	SLUGS[`/compare/${id}`] = Object.fromEntries(
+		Object.entries(COMPARE).map(([lang, prefix]) => [lang, `${prefix}/${id}`])
+	) as Record<Exclude<Lang, 'en'>, string>;
+}
 
 /** Every page, by its English path. */
 export const PAGE_KEYS = Object.keys(SLUGS);

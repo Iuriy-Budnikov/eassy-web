@@ -112,6 +112,10 @@ _Avoid_: Preset page, sub-calculator
 eassy set against one named competitor, side by side.
 _Avoid_: Review, versus post
 
+**Competitor fact**:
+One thing a competitor's app does or costs, as its own website, help pages or App Store listing state it, kept with that page and the date it was read. Comparison pages, Alternatives pages and Roundups show only these.
+_Avoid_: Claim, spec, feature matrix
+
 **Alternatives page**:
 A page for people looking to replace one named competitor, with eassy as one of the options.
 _Avoid_: Comparison page (that one is a single head-to-head)

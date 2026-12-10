@@ -1,0 +1,102 @@
+{
+  "id": "hevy",
+  "name": "Hevy",
+  "website": "https://www.hevyapp.com",
+  "appStoreUrl": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+  "facts": {
+    "price": {
+      "value": "Hevy Pro: $2.99/month, $23.99/year, $74.99 lifetime (site FAQ and US App Store); App Store also lists a second $3.99 monthly item",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "Free tier: up to 4 routines, 7 custom exercises, 3 months of workout and stats history; Trainer, Warm-Up Calculator, extra body measurements are Pro",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone, iPad, Android, web browser, Apple Watch and Wear OS; the App Store also lists Apple Vision compatibility",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "Yes: log sets, start rest timers, finish workouts, heart rate during the workout, watch face complications; free and Pro",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "Vendor says you can leave the phone in the locker room and track the workout fully on the watch; it saves when the watch reconnects",
+      "source": "https://www.hevyapp.com/",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Yes: writes workouts, active energy and body measurements; reads active energy, body measurements, heart rate, date of birth and sex",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/45666678112663-How-to-Use-Hevy-Limiting-the-Health-Data-I-Share",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "CSV export of workouts or measurements in the app (Profile > Settings); not listed as Pro. A separate data API is Pro-only",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "Data stored on Hevy's servers. Label: Linked to You: Purchases, Contact Info, Contacts, Usage Data; no Data Used to Track You",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "No ads: the App Store listing says the app is free with no ads",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Runs on Android and Wear OS as well as iPhone and Apple Watch, with one account across them",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Web app at hevy.com for viewing routines, exercise progress and friends' workouts on a desktop",
+      "source": "https://www.hevyapp.com/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Social feed: follow other lifters, like and comment on workouts, exercise leaderboards, Strava sync",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Hevy Trainer (Pro) builds a program from goal, experience and equipment and suggests weights and reps",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "Free version caps routines at 4 and custom exercises at 7; more needs Pro",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/35119778922263-Hevy-Pro-Subscription-How-to-get-Pro-and-What-Does-It-Include",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Free stats show only the last 30 days or 3 months; 1-year and all-time history need Pro",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/38279350428695-What-will-happen-to-my-account-if-I-switch-from-Pro-to-the-free-version",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Workout data is stored on Hevy's servers under your profile; only unsaved workouts stay on the device",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/38223672272791-What-will-happen-to-my-information-if-I-uninstall-and-reinstall-the-Hevy-app",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Free version logs only body weight and waist; other body measurements need Pro",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/38279350428695-What-will-happen-to-my-account-if-I-switch-from-Pro-to-the-free-version",
+      "checked": "2026-12-11"
+    }
+  ]
+}

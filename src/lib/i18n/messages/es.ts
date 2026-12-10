@@ -3,6 +3,7 @@ import home from './parts/es-home';
 import watch from './parts/es-watch';
 import features from './parts/es-features';
 import free from './parts/es-free';
+import compare from './parts/es-compare';
 
 /** The site's copy in Spanish (Spain), translated from en.ts (docs/translation.md). */
 const es: Messages = {
@@ -10,6 +11,7 @@ const es: Messages = {
 	watch,
 	features,
 	free,
+	compare,
 	common: {
 		download: 'Descargar',
 		home: 'Inicio',

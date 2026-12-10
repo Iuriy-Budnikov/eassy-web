@@ -1,0 +1,97 @@
+{
+  "id": "stronglifts",
+  "name": "StrongLifts",
+  "website": "https://stronglifts.com",
+  "appStoreUrl": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
+  "facts": {
+    "price": {
+      "value": "App Store In-App Purchases: Pro $4.99/week, $11.99/month, $29.99/quarter, $59.99/year, Pro 5 Years $239.99",
+      "source": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "No free tier since 2025: Pro only, a subscription is needed. Yearly plan has a 7-day trial; monthly has none",
+      "source": "https://support.stronglifts.com/article/188-power-pack",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone, iPad, Apple Watch and Apple silicon Macs on iOS; Android phones and tablets",
+      "source": "https://stronglifts.com/app/",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "Yes: log sets with a tap, rest timer alerts, warmup and plate calculators, heart rate and workout duration",
+      "source": "https://stronglifts.com/app/",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "Partly: start, log and finish on the watch away from the iPhone, but the iPhone must be near once per workout to send the next one",
+      "source": "https://support.stronglifts.com/article/198-apple-watch-without-iphone",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Writes workouts (Traditional Strength Training), active and resting energy, and body weight; reads body weight",
+      "source": "https://support.stronglifts.com/article/32-apple-health",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "CSV export from Settings > Export Data; users stuck on the paywall can get it by emailing support from the app",
+      "source": "https://support.stronglifts.com/article/131-export",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Optional: without logging in, workouts stay on the device; logging in creates an account that saves them to the server",
+      "source": "https://support.stronglifts.com/article/141-recover-workouts",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "On device, or StrongLifts server once logged in. Label: no Data Linked to You or Used to Track You; Not Linked: purchases, device ID, usage, diagnostics",
+      "source": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Android app for phones and tablets, with workouts syncing between iOS and Android",
+      "source": "https://stronglifts.com/app/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Set programs (5x5, 5x5 Plus, Madcow 5x5 and others) that plan workouts, weights, sets and reps, with free spreadsheets for each",
+      "source": "https://stronglifts.com/",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Runs on iPad and Apple silicon Macs as well as iPhone and Apple Watch",
+      "source": "https://stronglifts.com/app/",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "No free tier since 2025; every user needs a Pro subscription",
+      "source": "https://support.stronglifts.com/article/188-power-pack",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Pro costs $11.99/month or $59.99/year, and the monthly plan has no free trial",
+      "source": "https://support.stronglifts.com/article/98-buy-pro",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Watch needs the iPhone nearby once after each workout to get the next one",
+      "source": "https://support.stronglifts.com/article/198-apple-watch-without-iphone",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Workouts logged without an account stay on the device and can't be recovered after switching devices",
+      "source": "https://support.stronglifts.com/article/141-recover-workouts",
+      "checked": "2026-12-11"
+    }
+  ]
+}

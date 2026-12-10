@@ -38,6 +38,8 @@
 				<a href={href('/free-workout-tracker')}>{m().free.name}</a>
 				<span aria-hidden="true">·</span>
 				<a href={href('/tools')}>{t.tools}</a>
+				<span aria-hidden="true">·</span>
+				<a href={href('/compare')}>{m().compare.hub.crumb}</a>
 			</div>
 			<div class="row">
 				<a href={href('/privacy-policy')}>{t.privacy}</a>

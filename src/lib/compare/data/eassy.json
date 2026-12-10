@@ -1,0 +1,24 @@
+{
+	"id": "eassy",
+	"name": "eassy",
+	"website": "https://eassy.app",
+	"appStoreUrl": "https://apps.apple.com/app/id6768224115",
+	"facts": {
+		"price": { "value": "Free. There is no paid plan.", "source": "https://eassy.app/free-workout-tracker", "checked": "2026-12-11" },
+		"freePlan": { "value": "Every feature is free, with no subscription, in-app purchases or locked features.", "source": "https://eassy.app/free-workout-tracker", "checked": "2026-12-11" },
+		"platforms": { "value": "iPhone and Apple Watch (iOS and watchOS 26.4 or later). No Android or web app.", "source": "https://eassy.app/apple-watch", "checked": "2026-12-11" },
+		"appleWatch": { "value": "Full watch app: start a template, log sets, rest timer, live heart rate, rate your effort.", "source": "https://eassy.app/apple-watch", "checked": "2026-12-11" },
+		"watchStandalone": { "value": "Yes. The watch records sets, rest and heart rate and passes them to the iPhone once it’s back in range.", "source": "https://eassy.app/apple-watch", "checked": "2026-12-11" },
+		"appleHealth": { "value": "Saves workouts with heart rate, calories and effort; reads sleep, HRV and heart rate with permission.", "source": "https://eassy.app/privacy-policy", "checked": "2026-12-11" },
+		"export": { "value": "No file export. Workouts are saved to Apple Health; summaries and templates share through the iOS share sheet.", "source": "https://eassy.app/privacy-policy", "checked": "2026-12-11" },
+		"account": { "value": "No account or sign-up.", "source": "https://eassy.app/privacy-policy", "checked": "2026-12-11" },
+		"privacy": { "value": "Workout data stays on the iPhone, with no eassy cloud. Anonymous usage analytics can be switched off.", "source": "https://eassy.app/privacy-policy", "checked": "2026-12-11" },
+		"ads": { "value": "No ads.", "source": "https://eassy.app/free-workout-tracker", "checked": "2026-12-11" }
+	},
+	"strengths": [
+		{ "value": "Training Readiness: a daily recovery score from sleep, HRV, resting heart rate and training load.", "source": "https://eassy.app/features/training-readiness", "checked": "2026-12-11" },
+		{ "value": "Training Balance: the acute:chronic workload ratio of your training.", "source": "https://eassy.app/features/training-balance", "checked": "2026-12-11" },
+		{ "value": "Smart Progression sets the next weights and reps from what you lifted, and holds on low-readiness days.", "source": "https://eassy.app/features/smart-progression", "checked": "2026-12-11" }
+	],
+	"painPoints": []
+}

@@ -1,0 +1,102 @@
+{
+  "id": "strong",
+  "name": "Strong",
+  "website": "https://www.strong.app",
+  "appStoreUrl": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+  "facts": {
+    "price": {
+      "value": "Strong PRO: $4.99/month, $29.99/year, $99.99 lifetime (Strong PRO Forever), per the US App Store In-App Purchases list",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    "freePlan": {
+      "value": "Free version saves unlimited workouts but is limited to 3 custom routines; PRO adds unlimited routines and extra features",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    "platforms": {
+      "value": "iPhone, Android and Apple Watch",
+      "source": "https://www.strong.app",
+      "checked": "2026-12-11"
+    },
+    "appleWatch": {
+      "value": "Yes; edit weight and reps per set, warm-up sets, rest timers, and live heart rate and calories during a workout",
+      "source": "https://help.strongapp.io/article/222-strong-for-apple-watch",
+      "checked": "2026-12-11"
+    },
+    "watchStandalone": {
+      "value": "Yes per the App Store listing: Apple Watch app logs workouts \"with or without your iPhone\"",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    "appleHealth": {
+      "value": "Yes; workouts appear in Apple Health (incl. Activity Rings), body weight/body fat and nutrition sync; direction per type not stated",
+      "source": "https://help.strongapp.io/article/147-sync-with-apple-health",
+      "checked": "2026-12-11"
+    },
+    "export": {
+      "value": "CSV export from in-app Settings on iOS and Android; the help article does not say whether it needs PRO",
+      "source": "https://help.strongapp.io/article/235-export-workout-data",
+      "checked": "2026-12-11"
+    },
+    "account": {
+      "value": "Required: all users are prompted to sign up for a Strong account before using the app",
+      "source": "https://help.strongapp.io/article/143-strong-account",
+      "checked": "2026-12-11"
+    },
+    "privacy": {
+      "value": "Data backed up to vendor's Cloud Sync; label Data Linked to You: Health & Fitness, Purchases, Contact Info, Identifiers, Diagnostics, Other; no tracking section",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    "ads": {
+      "value": "Unknown",
+      "source": "",
+      "checked": "2026-12-11"
+    }
+  },
+  "strengths": [
+    {
+      "value": "Has an Android app as well as iPhone and Apple Watch",
+      "source": "https://www.strong.app",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Android app supports Health Connect (Strong 6.0 for Android, public beta per the help article)",
+      "source": "https://help.strongapp.io/article/254-google-fit-health-connect-integration",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Offers a one-time lifetime purchase (Strong PRO Forever, $99.99) besides subscriptions",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Syncs workouts across devices through Strong Cloud, kept tied to the account",
+      "source": "https://help.strongapp.io/article/143-strong-account",
+      "checked": "2026-12-11"
+    }
+  ],
+  "painPoints": [
+    {
+      "value": "Free version is limited to 3 custom routines",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "Body measurements, full charts, plate and warm-up calculators require Strong PRO",
+      "source": "https://help.strongapp.io/article/132-strong-pro",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "An account sign-up is required before the app can be used",
+      "source": "https://help.strongapp.io/article/143-strong-account",
+      "checked": "2026-12-11"
+    },
+    {
+      "value": "PRO costs $4.99/month or $29.99/year on the US App Store",
+      "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
+      "checked": "2026-12-11"
+    }
+  ]
+}
