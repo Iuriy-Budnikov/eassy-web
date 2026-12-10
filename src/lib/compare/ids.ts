@@ -10,3 +10,16 @@ export type CompetitorId = (typeof COMPETITOR_IDS)[number];
 
 /** Those with a Comparison page so far: `/compare/<id>`. */
 export const COMPARED: readonly CompetitorId[] = COMPETITOR_IDS;
+
+/**
+ * Those with an Alternatives page, `/alternatives/<id>`, and the three other
+ * apps each one offers beside eassy, picked for what people leaving that app
+ * tend to want: a similar logger, a planner, a cheaper option.
+ */
+export const ALTERNATIVES: Partial<Record<CompetitorId, readonly CompetitorId[]>> = {
+	hevy: ['strong', 'fitbod', 'jefit'],
+	strong: ['hevy', 'jefit', 'alpha-progression'],
+	fitbod: ['alpha-progression', 'hevy', 'jefit'],
+	jefit: ['hevy', 'strong', 'fitbod'],
+	stronglifts: ['strong', 'hevy', 'alpha-progression']
+};

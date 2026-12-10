@@ -1,4 +1,4 @@
-import { COMPARED } from '../compare/ids';
+import { ALTERNATIVES, COMPARED } from '../compare/ids';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -162,6 +162,20 @@ SLUGS['/compare'] = COMPARE;
 for (const id of COMPARED) {
 	SLUGS[`/compare/${id}`] = Object.fromEntries(
 		Object.entries(COMPARE).map(([lang, prefix]) => [lang, `${prefix}/${id}`])
+	) as Record<Exclude<Lang, 'en'>, string>;
+}
+
+// One Alternatives page per competitor that has one, named the same way.
+const ALTERNATIVES_PREFIX: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/alternatyvy',
+	de: '/alternativen',
+	es: '/alternativas',
+	fr: '/alternatives',
+	pt: '/alternativas'
+};
+for (const id of Object.keys(ALTERNATIVES)) {
+	SLUGS[`/alternatives/${id}`] = Object.fromEntries(
+		Object.entries(ALTERNATIVES_PREFIX).map(([lang, prefix]) => [lang, `${prefix}/${id}`])
 	) as Record<Exclude<Lang, 'en'>, string>;
 }
 

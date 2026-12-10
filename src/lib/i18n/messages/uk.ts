@@ -4,6 +4,7 @@ import watch from './parts/uk-watch';
 import features from './parts/uk-features';
 import free from './parts/uk-free';
 import compare from './parts/uk-compare';
+import alternatives from './parts/uk-alternatives';
 
 /** The site's copy in Ukrainian, translated from en.ts (docs/translation.md). */
 const uk: Messages = {
@@ -12,6 +13,7 @@ const uk: Messages = {
 	features,
 	free,
 	compare,
+	alternatives,
 	common: {
 		download: 'Завантажити',
 		home: 'Головна',

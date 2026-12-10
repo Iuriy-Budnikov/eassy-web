@@ -3,7 +3,9 @@
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 	import {
+		ALTERNATIVES,
 		app,
+		longDate,
 		factKey,
 		FACT_KEYS,
 		lastChecked,
@@ -26,14 +28,7 @@
 	const us = app('eassy');
 	const path = $derived(href(`/compare/${id}`));
 	const checkedIso = $derived(lastChecked(us, them));
-	const date = $derived(
-		new Date(`${checkedIso}T12:00:00Z`).toLocaleDateString(LANGUAGES[lang()].tag, {
-			day: 'numeric',
-			month: 'long',
-			year: 'numeric',
-			timeZone: 'UTC'
-		})
-	);
+	const date = $derived(longDate(checkedIso, LANGUAGES[lang()].tag));
 	const name = $derived(them.name);
 
 	const rows = $derived(
@@ -138,6 +133,12 @@
 			</ul>
 		</section>
 	</div>
+
+	{#if ALTERNATIVES[id]}
+		<p class="intro alternatives">
+			<a class="link" href={href(`/alternatives/${id}`)}>{fill(t.alternativesLink, { name })}</a>
+		</p>
+	{/if}
 
 	<section class="method" aria-labelledby="method-title">
 		<h2 class="h-section" id="method-title">{t.method.title}</h2>
@@ -250,6 +251,11 @@
 		margin: 0;
 		padding: 0;
 		list-style: none;
+	}
+
+	.alternatives {
+		margin: var(--section-gap) 0 0;
+		text-align: center;
 	}
 
 	.method {

@@ -10,7 +10,10 @@ export default {
 			'A eassy lado a lado com o Hevy e outras apps de registo de treino: preço, versão grátis, registo no Apple Watch, Apple Health, exportação de dados e privacidade, a partir das páginas de cada app.',
 		heading: 'A eassy, comparada.',
 		intro: 'Como a eassy se compara com outras apps de registo de treino, a partir das páginas de cada app. Cada dado tem a ligação para onde é afirmado.',
-		vs: 'eassy vs {name}'
+		vs: 'eassy vs {name}',
+		/** The second list on the hub, of Alternatives pages. */
+		alternatives: 'Queres mudar de app?',
+		alternativesTo: 'Alternativas ao {name}'
 	},
 	meta: {
 		title: 'eassy vs {name}: comparação e alternativa ao {name} — eassy',
@@ -39,6 +42,8 @@ export default {
 	unknown: 'Não indicado por {name}',
 	stronger: 'Onde {name} se destaca.',
 	different: 'Onde a eassy é diferente.',
+	/** Under the lists, to the competitor's Alternatives page. */
+	alternativesLink: 'Procuras uma alternativa ao {name}?',
 	method: {
 		title: 'Como comparámos.',
 		body: 'Cada dado vem do site da própria app, das páginas de ajuda ou da ficha na App Store, com a ligação ao lado, e foi verificado na data indicada. As apps mudam. Se alguma coisa estiver desatualizada, diz-nos em <a href="mailto:info@eassy.app">info@eassy.app</a>.'

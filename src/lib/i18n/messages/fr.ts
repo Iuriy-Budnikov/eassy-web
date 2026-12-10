@@ -4,6 +4,7 @@ import watch from './parts/fr-watch';
 import features from './parts/fr-features';
 import free from './parts/fr-free';
 import compare from './parts/fr-compare';
+import alternatives from './parts/fr-alternatives';
 
 /** The site's copy in French (France), translated from en.ts (docs/translation.md). */
 const fr: Messages = {
@@ -12,6 +13,7 @@ const fr: Messages = {
 	features,
 	free,
 	compare,
+	alternatives,
 	common: {
 		download: 'Télécharger',
 		home: 'Accueil',

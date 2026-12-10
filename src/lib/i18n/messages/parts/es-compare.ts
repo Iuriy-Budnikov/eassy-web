@@ -10,7 +10,10 @@ export default {
 			'eassy frente a Hevy y otras apps para registrar entrenamientos: precio, versión gratuita, registro en el Apple Watch, Apple Health, exportación de datos y privacidad, según las páginas de cada app.',
 		heading: 'eassy, frente a frente.',
 		intro: 'Cómo se compara eassy con otras apps para registrar entrenamientos, según las páginas de cada una. Cada dato enlaza a donde se publica.',
-		vs: 'eassy vs {name}'
+		vs: 'eassy vs {name}',
+		/** The second list on the hub, of Alternatives pages. */
+		alternatives: '¿Quieres cambiar de app?',
+		alternativesTo: 'Alternativas a {name}'
 	},
 	meta: {
 		title: 'eassy vs {name}: comparativa y alternativa a {name} — eassy',
@@ -39,6 +42,8 @@ export default {
 	unknown: '{name} no lo indica',
 	stronger: 'Dónde destaca {name}.',
 	different: 'En qué se diferencia eassy.',
+	/** Under the lists, to the competitor's Alternatives page. */
+	alternativesLink: '¿Buscas una alternativa a {name}?',
 	method: {
 		title: 'Cómo hemos comparado.',
 		body: 'Cada dato sale de la web de la app, de sus páginas de ayuda o de su ficha en el App Store, enlazada al lado, y se revisó en la fecha indicada. Las apps cambian. Si algo ya no está al día, escríbenos a <a href="mailto:info@eassy.app">info@eassy.app</a>.'

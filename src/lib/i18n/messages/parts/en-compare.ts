@@ -12,7 +12,10 @@ export default {
 			'eassy side by side with Hevy and other workout trackers: price, free plan, Apple Watch logging, Apple Health, data export and privacy, from each app’s own pages.',
 		heading: 'eassy, compared.',
 		intro: 'How eassy stacks up against other workout trackers, from each app’s own pages. Every fact links to where it’s stated.',
-		vs: 'eassy vs {name}'
+		vs: 'eassy vs {name}',
+		/** The second list on the hub, of Alternatives pages. */
+		alternatives: 'Looking to switch?',
+		alternativesTo: '{name} alternatives'
 	},
 	meta: {
 		title: 'eassy vs {name}: workout tracker comparison — eassy',
@@ -41,6 +44,8 @@ export default {
 	unknown: 'Not stated by {name}',
 	stronger: 'Where {name} is stronger.',
 	different: 'Where eassy is different.',
+	/** Under the lists, to the competitor's Alternatives page. */
+	alternativesLink: 'Looking for a {name} alternative?',
 	method: {
 		title: 'How we compared.',
 		body: 'Every fact comes from the app’s own website, help pages or App Store listing, linked beside it, and was checked on the date shown. Apps change. If something here is out of date, tell us at <a href="mailto:info@eassy.app">info@eassy.app</a>.'

@@ -3,7 +3,7 @@ import type { Lang } from '$lib/i18n';
 import type { CompetitorId } from './ids';
 import type { App, Fact, FactKey } from './types';
 
-export { COMPARED, COMPETITOR_IDS, type CompetitorId } from './ids';
+export { ALTERNATIVES, COMPARED, COMPETITOR_IDS, type CompetitorId } from './ids';
 export { FACT_KEYS, type App, type Fact, type FactKey } from './types';
 
 /**
@@ -53,4 +53,14 @@ export function lastChecked(...apps: App[]): string {
 		.map((f) => f.checked)
 		.sort()
 		.at(-1)!;
+}
+
+/** A date as the language writes it in full: "11 December 2026". */
+export function longDate(iso: string, tag: string): string {
+	return new Date(`${iso}T12:00:00Z`).toLocaleDateString(tag, {
+		day: 'numeric',
+		month: 'long',
+		year: 'numeric',
+		timeZone: 'UTC'
+	});
 }

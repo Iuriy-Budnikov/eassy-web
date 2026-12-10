@@ -1,18 +1,25 @@
 <script lang="ts">
-	import { app, COMPARED } from '$lib/compare';
+	import { ALTERNATIVES, app, COMPARED, type CompetitorId } from '$lib/compare';
 	import { fill, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
 	/*
 	 * The /compare/ hub: every Comparison page that exists, as tiles, in the
-	 * order of the competitor dataset.
+	 * order of the competitor dataset, then the Alternatives pages.
 	 */
 	const t = $derived(m().compare);
 	const items = $derived(
 		COMPARED.map((id) => ({
 			path: href(`/compare/${id}`),
 			title: fill(t.hub.vs, { name: app(id).name })
+		}))
+	);
+
+	const switching = $derived(
+		(Object.keys(ALTERNATIVES) as CompetitorId[]).map((id) => ({
+			path: href(`/alternatives/${id}`),
+			title: fill(t.hub.alternativesTo, { name: app(id).name })
 		}))
 	);
 
@@ -52,6 +59,15 @@
 			</li>
 		{/each}
 	</ul>
+
+	<h2 class="h-section switch">{t.hub.alternatives}</h2>
+	<ul class="tiles">
+		{#each switching as item (item.path)}
+			<li class="tile">
+				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
+			</li>
+		{/each}
+	</ul>
 </SearchPage>
 
 <style>
@@ -67,6 +83,11 @@
 
 	.lead {
 		max-width: 40rem;
+	}
+
+	.switch {
+		margin: var(--section-gap) 0 clamp(2rem, 4vw, 3rem);
+		text-align: center;
 	}
 
 	.tiles {

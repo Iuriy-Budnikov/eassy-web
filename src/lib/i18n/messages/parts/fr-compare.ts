@@ -9,7 +9,10 @@ export default {
 			'eassy face à Hevy et aux autres applications de suivi de musculation : prix, version gratuite, suivi sur Apple Watch, Apple Santé, export des données et confidentialité, d’après les pages de chaque app.',
 		heading: 'eassy face aux autres.',
 		intro: 'Comment eassy se situe face aux autres applications de suivi de musculation, d’après les pages de chaque app. Chaque information renvoie à l’endroit où elle est publiée.',
-		vs: 'eassy vs {name}'
+		vs: 'eassy vs {name}',
+		/** The second list on the hub, of Alternatives pages. */
+		alternatives: 'Envie de changer ?',
+		alternativesTo: 'Alternatives à {name}'
 	},
 	meta: {
 		title: 'eassy vs {name} : comparatif et alternative à {name} — eassy',
@@ -38,6 +41,8 @@ export default {
 	unknown: 'Non précisé par {name}',
 	stronger: 'Là où {name} a l’avantage.',
 	different: 'Là où eassy se distingue.',
+	/** Under the lists, to the competitor's Alternatives page. */
+	alternativesLink: 'Tu cherches une alternative à {name} ?',
 	method: {
 		title: 'Notre méthode.',
 		body: 'Chaque information provient du site, des pages d’aide ou de la fiche App Store de l’app, en lien à côté, et a été vérifiée à la date indiquée. Les apps évoluent. Si quelque chose n’est plus à jour, écris-nous à <a href="mailto:info@eassy.app">info@eassy.app</a>.'

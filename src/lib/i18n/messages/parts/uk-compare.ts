@@ -10,7 +10,10 @@ export default {
 			'eassy поруч із Hevy та іншими щоденниками тренувань: ціна, безкоштовний план, запис на Apple Watch, Apple Health, експорт даних і конфіденційність, за сторінками самих застосунків.',
 		heading: 'eassy у порівнянні.',
 		intro: 'Чим eassy відрізняється від інших щоденників тренувань, за сторінками самих застосунків. Кожен факт має посилання на джерело.',
-		vs: 'eassy vs {name}'
+		vs: 'eassy vs {name}',
+		/** The second list on the hub, of Alternatives pages. */
+		alternatives: 'Думаєте змінити застосунок?',
+		alternativesTo: 'Альтернативи {name}'
 	},
 	meta: {
 		title: 'eassy vs {name}: порівняння й альтернатива {name} — eassy',
@@ -39,6 +42,8 @@ export default {
 	unknown: '{name} цього не вказує',
 	stronger: 'У чому {name} сильніший.',
 	different: 'Чим відрізняється eassy.',
+	/** Under the lists, to the competitor's Alternatives page. */
+	alternativesLink: 'Шукаєте альтернативу {name}?',
 	method: {
 		title: 'Як ми порівнювали.',
 		body: 'Кожен факт узято з вебсайту застосунку, його довідки або сторінки в App Store, посилання на джерело стоїть поруч, а перевірено його в зазначену дату. Застосунки змінюються. Якщо щось тут застаріло, напишіть нам на <a href="mailto:info@eassy.app">info@eassy.app</a>.'
