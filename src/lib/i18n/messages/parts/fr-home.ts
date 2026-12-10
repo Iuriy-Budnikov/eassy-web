@@ -77,6 +77,7 @@ export default {
 
 	closer: {
 		title: 'Regarde de plus près.',
+		more: 'En savoir plus sur eassy pour Apple Watch',
 		label: 'Les moments d’une séance',
 		stops: {
 			start: {

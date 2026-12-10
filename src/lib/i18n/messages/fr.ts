@@ -1,14 +1,17 @@
 import type { Messages } from './en';
 import home from './parts/fr-home';
+import watch from './parts/fr-watch';
 
 /** The site's copy in French (France), translated from en.ts (docs/translation.md). */
 const fr: Messages = {
 	home,
+	watch,
 	common: {
 		download: 'Télécharger',
 		home: 'Accueil',
 		footer: {
 			label: 'Pied de page',
+			watch: 'Apple Watch',
 			tools: 'Calculateurs',
 			privacy: 'Confidentialité',
 			terms: 'Conditions',

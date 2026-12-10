@@ -82,6 +82,8 @@ export default {
 
 	closer: {
 		title: 'Take a closer look.',
+		/** The line under the viewer linking to the Apple Watch Feature landing. */
+		more: 'More about eassy on Apple Watch',
 		label: 'Moments of a workout',
 		/** By stop; `label` is the closed pill, `title` and `body` the open one. */
 		stops: {

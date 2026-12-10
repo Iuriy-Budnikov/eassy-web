@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { APP_STORE_URL } from '$lib';
 	import { href, m } from '$lib/i18n';
+	import { softwareApplication } from '$lib/rating';
 	import { absolute } from '$lib/search/site';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
@@ -35,7 +36,7 @@
 	// The publisher, which search and AI engines use to name the site (the
 	// logo is the app icon, static/logo.png, from sentiff), and the app itself
 	// once the App Store has ratings for it: Google rejects SoftwareApplication
-	// without one, and a rating is never made up (+page.ts).
+	// without one, and a rating is never made up ($lib/rating).
 	const jsonLd = $derived([
 		{
 			'@context': 'https://schema.org',
@@ -47,24 +48,7 @@
 			sameAs: [APP_STORE_URL]
 		},
 		...(data.rating
-			? [
-					{
-						'@context': 'https://schema.org',
-						'@type': 'SoftwareApplication',
-						name: 'eassy',
-						applicationCategory: 'HealthApplication',
-						operatingSystem: 'iOS',
-						description: t.meta.ldDescription,
-						url,
-						downloadUrl: APP_STORE_URL,
-						offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
-						aggregateRating: {
-							'@type': 'AggregateRating',
-							ratingValue: data.rating.value,
-							ratingCount: data.rating.count
-						}
-					}
-				]
+			? [softwareApplication(data.rating, url, t.meta.ldDescription, APP_STORE_URL)]
 			: [])
 	]);
 </script>

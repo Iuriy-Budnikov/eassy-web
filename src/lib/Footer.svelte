@@ -26,6 +26,8 @@
 		</a>
 
 		<nav aria-label={t.label}>
+			<a href={href('/apple-watch')}>{t.watch}</a>
+			<span aria-hidden="true">·</span>
 			<a href={href('/tools')}>{t.tools}</a>
 			<span aria-hidden="true">·</span>
 			<a href={href('/privacy-policy')}>{t.privacy}</a>

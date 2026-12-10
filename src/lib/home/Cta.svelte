@@ -12,6 +12,9 @@
 	 * close comes into view, then now and again — sometimes twice — while it
 	 * stays there. Readers who ask for less motion get the still icon.
 	 */
+	/** Where the download was clicked, for analytics: the homepage's by default. */
+	let { placement = 'cta' }: { placement?: string } = $props();
+
 	const t = $derived(m().home.cta);
 	let eyes = $state<SVGGElement>();
 
@@ -69,7 +72,7 @@
 	</svg>
 	<h2 class="h-xl" id="cta-title">{t.title[0]}<br />{t.title[1]}</h2>
 	<p class="lead">{t.lead}</p>
-	<AppStoreBadge placement="cta" />
+	<AppStoreBadge {placement} />
 	<p class="meta">{t.meta}</p>
 </section>
 

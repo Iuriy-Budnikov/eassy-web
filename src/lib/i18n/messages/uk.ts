@@ -1,14 +1,17 @@
 import type { Messages } from './en';
 import home from './parts/uk-home';
+import watch from './parts/uk-watch';
 
 /** The site's copy in Ukrainian, translated from en.ts (docs/translation.md). */
 const uk: Messages = {
 	home,
+	watch,
 	common: {
 		download: 'Завантажити',
 		home: 'Головна',
 		footer: {
 			label: 'Підвал сайту',
+			watch: 'Apple Watch',
 			tools: 'Калькулятори',
 			privacy: 'Конфіденційність',
 			terms: 'Умови користування',

@@ -13,6 +13,13 @@ import { LANGS, PREFIXED, type Lang } from './languages';
  */
 const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 	'/': { uk: '', de: '', es: '', fr: '', pt: '' },
+	'/apple-watch': {
+		uk: '/dodatok-dlia-trenuvan-apple-watch',
+		de: '/krafttraining-app-apple-watch',
+		es: '/app-gimnasio-apple-watch',
+		fr: '/application-musculation-apple-watch',
+		pt: '/app-ginasio-apple-watch'
+	},
 	'/tools': {
 		uk: '/kalkuliatory',
 		de: '/rechner',

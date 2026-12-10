@@ -77,6 +77,7 @@ export default {
 
 	closer: {
 		title: 'Погляньте ближче.',
+		more: 'Більше про eassy на Apple Watch',
 		label: 'Моменти тренування',
 		stops: {
 			start: {

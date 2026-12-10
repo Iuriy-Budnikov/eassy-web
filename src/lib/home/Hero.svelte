@@ -36,7 +36,12 @@
  * the poses in hero-watch.ts change.
  */
 
+	/** The headline's two lines and the analytics placement of its button; the
+	 *  homepage's by default. The Apple Watch Feature landing sets its own. */
+	let { title, placement = 'hero' }: { title?: string[]; placement?: string } = $props();
+
 	const t = $derived(m().home.hero);
+	const headline = $derived(title ?? t.title);
 	const art = $derived(screen('/media/hero/hero-3d'));
 	const recording = $derived(screen('/media/hero/hero-screen'));
 	const small = '(max-width: 734px)';
@@ -106,7 +111,7 @@
 
 <section class="hero" aria-labelledby="hero-title">
 	<div class="header">
-		<h1 class="headline" id="hero-title">{t.title[0]}<br />{t.title[1]}</h1>
+		<h1 class="headline" id="hero-title">{headline[0]}<br />{headline[1]}</h1>
 	</div>
 
 	<div class="media" bind:this={media}>
@@ -135,7 +140,7 @@
 		<a
 			class="button"
 			href={APP_STORE_URL}
-			onclick={() => captureAppStoreClick('hero')}>{m().common.download}</a
+			onclick={() => captureAppStoreClick(placement)}>{m().common.download}</a
 		>
 		<ul class="pricing">
 			{#each t.pricing as line (line)}

@@ -1,4 +1,5 @@
 import home from './parts/en-home';
+import watch from './parts/en-watch';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -13,11 +14,13 @@ export type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other
 
 const en = {
 	home,
+	watch,
 	common: {
 		download: 'Download',
 		home: 'Home',
 		footer: {
 			label: 'Footer',
+			watch: 'Apple Watch',
 			tools: 'Tools',
 			privacy: 'Privacy',
 			terms: 'Terms',

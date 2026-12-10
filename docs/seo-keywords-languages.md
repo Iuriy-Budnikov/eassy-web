@@ -40,3 +40,17 @@ weight, which the page's questions answer:
 | FR | application musculation 350, appli musculation 80 |
 | PT | app ginasio 10, app treino 10 |
 | UA | щоденник тренувань 50, дневник тренировок 50 (ru) |
+
+## Apple Watch Feature landing
+
+English targets "apple watch weightlifting app". The other slugs are built on
+each language's homepage term above plus "apple watch", and were picked
+without a fresh Ahrefs pull: check them before the page is promoted.
+
+| Language | Slug | Built on |
+|---|---|---|
+| de | /krafttraining-app-apple-watch | krafttraining app |
+| es | /app-gimnasio-apple-watch | app gimnasio |
+| fr | /application-musculation-apple-watch | application musculation |
+| pt | /app-ginasio-apple-watch | app ginasio |
+| uk | /dodatok-dlia-trenuvan-apple-watch | додаток для тренувань |

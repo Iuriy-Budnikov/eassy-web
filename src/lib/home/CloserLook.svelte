@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { m, screen } from '$lib/i18n';
+	import { href, m, screen } from '$lib/i18n';
 	import { build3D } from './three-gate';
 	import { framesShown } from './first-frame';
 	/**
@@ -32,6 +32,10 @@
 		{ id: 'effort', screen: '/media/effort/effort-loop-picker' },
 		{ id: 'summary', screen: '/media/workout/workout-loop-right' }
 	] as const;
+	/** The line linking to the Apple Watch Feature landing, which the
+	 *  landing itself, showing this same section, leaves out. */
+	let { more = true }: { more?: boolean } = $props();
+
 	const t = $derived(m().home.closer);
 	const stops = $derived(
 		STOPS.map((s) => ({ ...s, ...t.stops[s.id], screen: screen(s.screen) }))
@@ -319,6 +323,9 @@
 				</div>
 			</div>
 		</div>
+		{#if more}
+			<p class="more"><a class="link" href={href('/apple-watch')}>{t.more}</a></p>
+		{/if}
 	</div>
 
 	{#if motion && near}
@@ -335,6 +342,11 @@
 <style>
 	.h-section {
 		margin-bottom: clamp(2rem, 4vw, 3rem);
+	}
+
+	.more {
+		margin: var(--space-40) 0 0;
+		text-align: center;
 	}
 
 	.viewer {
