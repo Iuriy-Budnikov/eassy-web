@@ -9,4 +9,4 @@ export const COMPETITOR_IDS = ['hevy', 'strong', 'fitbod', 'jefit', 'stronglifts
 export type CompetitorId = (typeof COMPETITOR_IDS)[number];
 
 /** Those with a Comparison page so far: `/compare/<id>`. */
-export const COMPARED: readonly CompetitorId[] = ['hevy'];
+export const COMPARED: readonly CompetitorId[] = COMPETITOR_IDS;
