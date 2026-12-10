@@ -1,20 +1,19 @@
 <script lang="ts">
+	import type { Snippet } from 'svelte';
+
 	/**
-	 * The app, closing a One rep max calculator page: eassy keeps an
-	 * estimated max for every exercise, shown with the Smart Progression
+	 * The app, closing a Tool page: a two-line claim and a paragraph about
+	 * what eassy does with the same numbers, shown with the Smart Progression
 	 * render.
 	 */
+	let { title, children }: { title: [string, string]; children: Snippet } = $props();
 </script>
 
 <section class="app" aria-labelledby="app-title">
 	<div class="copy">
 		<span class="eyebrow">eassy</span>
-		<h2 class="h-section" id="app-title">Your max, kept current.<br />Every set you log.</h2>
-		<p class="intro">
-			<strong>eassy works out an estimated max for every exercise</strong> from your best logged set,
-			with the same Epley formula, on iPhone and Apple Watch. Smart Progression then suggests the
-			next weight to try.
-		</p>
+		<h2 class="h-section" id="app-title">{title[0]}<br />{title[1]}</h2>
+		<p class="intro">{@render children()}</p>
 	</div>
 	<picture>
 		<source

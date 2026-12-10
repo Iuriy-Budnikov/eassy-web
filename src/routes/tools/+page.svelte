@@ -19,7 +19,7 @@
 
 <SearchPage
 	title="Free strength training calculators — eassy"
-	description="Free calculators for lifters: estimate your one rep max and plan your training weights. No sign-up."
+	description="Free calculators for lifters: estimate your one rep max, plan your training weights and work out the plates to load. No sign-up."
 	crumbs={[
 		{ name: 'Home', path: '/' },
 		{ name: 'Tools', path: '/tools' }

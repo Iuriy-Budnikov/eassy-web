@@ -7,7 +7,7 @@
 	import LiftPills from '$lib/tools/LiftPills.svelte';
 	import { LiftSet } from '$lib/tools/lift-set.svelte';
 	import { MAIN_PRESET, ONE_REP_MAX_PATH } from '$lib/tools/lifts';
-	import MaxInApp from '$lib/tools/MaxInApp.svelte';
+	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 	import { FORMULAS, MAX_REPS } from '$lib/tools/one-rep-max';
 	import OneRepMaxCalculator from '$lib/tools/OneRepMaxCalculator.svelte';
 	import PercentTable from '$lib/tools/PercentTable.svelte';
@@ -125,7 +125,11 @@
 		<Questions items={questions} />
 	</section>
 
-	<MaxInApp />
+	<ToolInApp title={['Your max, kept current.', 'Every set you log.']}>
+		<strong>eassy works out an estimated max for every exercise</strong> from your best logged set,
+		with the same Epley formula, on iPhone and Apple Watch. Smart Progression then suggests the next
+		weight to try.
+	</ToolInApp>
 </SearchPage>
 
 <style>

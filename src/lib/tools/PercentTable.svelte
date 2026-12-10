@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { MAX_REPS } from './one-rep-max';
+	import { PLATE_CALCULATOR_PATH } from './plates';
 	import { formatWeight, roundToPlates, units } from './units.svelte';
 
 	/**
@@ -57,6 +58,10 @@
 		</tbody>
 	</table>
 </div>
+<p class="intro next">
+	Load any of these with the <a href={PLATE_CALCULATOR_PATH}>plate calculator</a>: it shows the
+	plates for each side of the bar.
+</p>
 
 <style>
 	.table-tile {
@@ -110,6 +115,13 @@
 		font-size: var(--font-size-150);
 		font-weight: var(--weight-regular);
 		color: var(--fg-muted);
+	}
+
+	.next {
+		max-width: 44rem;
+		margin: var(--space-24) auto 0;
+		color: var(--fg-muted);
+		text-align: center;
 	}
 
 	.max td:nth-child(2),
