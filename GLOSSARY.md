@@ -50,6 +50,56 @@ _Avoid_: Feature card, slide, block
 The two-by-two block of big numbers with a label under each.
 _Avoid_: Counters, metrics, KPIs
 
+### Search pages
+
+**Feature landing**:
+A page about one thing eassy does (Apple Watch, a headline feature, or being a free tracker), written for people already searching for that thing.
+_Avoid_: Product page, feature page (for the homepage's sections)
+
+**Exercise page**:
+One exercise from the app's library: what it works, how to do it, coaching tips, and similar exercises.
+_Avoid_: Exercise guide, exercise article
+
+**Muscle hub**:
+The list of exercises whose main target is one muscle.
+_Avoid_: Muscle page, body part page
+
+**Equipment hub**:
+The list of exercises that use one group of equipment.
+_Avoid_: Gear page
+
+**Program page**:
+One classic training split or program (such as PPL or 5x5) laid out week by week.
+_Avoid_: Routine, template (the app's word for a saved program), workout plan
+
+**Guide**:
+A long article: either a list of the best exercises for a muscle, or one training concept explained.
+_Avoid_: Blog post, article
+
+**Term page**:
+A short definition of one training term that points to the Guide covering it in depth.
+_Avoid_: Glossary entry (`GLOSSARY.md` is this file), wiki page
+
+**Tool**:
+A calculator or chart people use on the page itself, such as the 1RM or plate calculator.
+_Avoid_: Widget, app
+
+**Comparison page**:
+eassy set against one named competitor, side by side.
+_Avoid_: Review, versus post
+
+**Alternatives page**:
+A page for people looking to replace one named competitor, with eassy as one of the options.
+_Avoid_: Comparison page (that one is a single head-to-head)
+
+**Exercise swaps**:
+The exercises that can replace one exercise, for people searching "<exercise> alternative".
+_Avoid_: Alternatives page (that one is about competitors), substitutes
+
+**Roundup**:
+A ranked list of apps for one need, eassy included.
+_Avoid_: Listicle, best-of post
+
 ### Assets
 
 **Real screen**:
