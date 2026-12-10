@@ -30,17 +30,30 @@
 	const t = $derived(m().home);
 	const url = $derived(absolute(href('/')));
 
-	const jsonLd = $derived({
-		'@context': 'https://schema.org',
-		'@type': 'SoftwareApplication',
-		name: 'eassy',
-		applicationCategory: 'HealthApplication',
-		operatingSystem: 'iOS',
-		description: t.meta.ldDescription,
-		url,
-		downloadUrl: APP_STORE_URL,
-		offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }
-	});
+	// The app, and the publisher behind it, which search and AI engines use to
+	// name the site. The logo is the app icon (static/logo.png, from sentiff).
+	const jsonLd = $derived([
+		{
+			'@context': 'https://schema.org',
+			'@type': 'SoftwareApplication',
+			name: 'eassy',
+			applicationCategory: 'HealthApplication',
+			operatingSystem: 'iOS',
+			description: t.meta.ldDescription,
+			url,
+			downloadUrl: APP_STORE_URL,
+			offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Organization',
+			name: 'eassy',
+			url: absolute('/'),
+			logo: absolute('/logo.png'),
+			email: 'info@eassy.app',
+			sameAs: [APP_STORE_URL]
+		}
+	]);
 </script>
 
 <svelte:head>

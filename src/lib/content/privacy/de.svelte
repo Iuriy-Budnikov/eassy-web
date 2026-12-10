@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Datenschutzerklärung — eassy",
 		description:
-			"Wie eassy Trainings-, Gesundheits- und Fitnessdaten, Apple Health, Apple Watch, Mitteilungen und Teilen behandelt: Die Daten bleiben vorrangig auf deinem Gerät.",
+			"Wie eassy Trainings- und Gesundheitsdaten, Apple Health, Apple Watch, Mitteilungen und Teilen behandelt: Die Daten bleiben vorrangig auf deinem Gerät.",
 		ogDescription:
 			"Wie eassy mit Trainings- und Gesundheitsdaten, Berechtigungen für Apple Health, KI auf dem Gerät, Daten der Apple Watch, Mitteilungen und selbst ausgelöstem Teilen umgeht."
 	};

@@ -56,7 +56,7 @@ const es: Messages = {
 	oneRepMax: {
 		title: 'Calculadora RM (1RM) gratis, en kg y lb — eassy',
 		description:
-			'Calcula tu RM (repetición máxima) a partir de cualquier serie de 1 a 12 repeticiones. Con la fórmula de Epley, comparada con Brzycki y Lombardi. En kg y lb.',
+			'Calcula tu RM (repetición máxima) con cualquier serie de 1 a 12 repeticiones. Con la fórmula de Epley, comparada con Brzycki y Lombardi. En kg y lb.',
 		ldDescription:
 			'Estima tu repetición máxima (1RM) a partir del peso y las repeticiones de cualquier serie, con las fórmulas de Epley, Brzycki y Lombardi.',
 		name: 'Calculadora RM',

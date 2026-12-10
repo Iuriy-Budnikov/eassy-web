@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Nutzungsbedingungen — eassy",
 		description:
-			"Die Bedingungen für die Nutzung der Fitness-App eassy, der Apple-Watch-App, der Website, der Trainingsempfehlungen, der Gesundheitsanbindungen und zugehöriger Funktionen.",
+			"Die Bedingungen für die Nutzung der Fitness-App eassy, ihrer Apple-Watch-App, der Website, der Trainingsempfehlungen und der Gesundheitsanbindungen.",
 		ogDescription:
 			"Bedingungen für die Nutzung von eassy: Trainingsaufzeichnung, Anbindung an Apple Health und Apple Watch, Trainingsempfehlungen, Teilen und Dienste Dritter."
 	};

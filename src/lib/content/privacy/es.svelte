@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Política de privacidad — eassy",
 		description:
-			"Cómo trata eassy tus datos de entrenamiento y salud (Apple Health, Apple Watch, notificaciones y lo que compartes), con un enfoque que prioriza el dispositivo.",
+			"Cómo trata eassy tus datos de entrenamiento y salud (Apple Health, Apple Watch, notificaciones y lo que compartes), guardados ante todo en tu dispositivo.",
 		ogDescription:
 			"Cómo trata eassy los datos de entrenamiento y salud, los permisos de Apple Health, la IA en el dispositivo, los datos del Apple Watch, las notificaciones y lo que compartes por iniciativa propia."
 	};

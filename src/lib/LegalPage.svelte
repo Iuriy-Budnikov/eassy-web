@@ -22,7 +22,13 @@
 	<meta property="og:description" content={meta.ogDescription} />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content={url} />
-	<meta name="twitter:card" content="summary" />
+	<meta property="og:image" content="https://eassy.app/og.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content={meta.title} />
+	<meta name="twitter:description" content={meta.ogDescription} />
+	<meta name="twitter:image" content="https://eassy.app/og.jpg" />
 </svelte:head>
 
 <div class="page">

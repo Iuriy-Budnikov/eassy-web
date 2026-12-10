@@ -39,7 +39,7 @@ const fr: Messages = {
 		crumb: 'Calculateurs',
 		title: 'Calculateurs de musculation gratuits — eassy',
 		description:
-			'Calculateurs gratuits pour la musculation : estime ton 1RM, planifie tes charges d’entraînement et calcule les disques à mettre sur la barre. Sans inscription.',
+			'Calculateurs de musculation gratuits : estime ton 1RM, planifie tes charges et calcule les disques à mettre sur la barre. Sans inscription.',
 		heading: 'Des calculateurs pour la muscu.',
 		intro: 'Des calculateurs gratuits pour planifier tes entraînements. Sans inscription, rien à installer.',
 		byLift: '{tool} par mouvement',
@@ -56,7 +56,7 @@ const fr: Messages = {
 	oneRepMax: {
 		title: 'Calcul 1RM : calculateur de RM gratuit, kg et lb — eassy',
 		description:
-			'Calcul du 1RM en musculation à partir de n’importe quelle série de 1 à 12 répétitions. Formule d’Epley, comparée à celles de Brzycki et de Lombardi. En kg et en lb.',
+			'Calcul du 1RM en musculation à partir d’une série de 1 à 12 répétitions. Formule d’Epley, comparée à celles de Brzycki et de Lombardi. En kg et en lb.',
 		ldDescription:
 			'Estime ta charge maximale sur une répétition (1RM) à partir du poids et des répétitions d’une série, avec les formules d’Epley, de Brzycki et de Lombardi.',
 		name: 'Calculateur de 1RM',
@@ -273,7 +273,7 @@ const fr: Messages = {
 	plates: {
 		title: 'Calculateur de disques : charge par côté, kg et lb — eassy',
 		description:
-			'Entre une charge cible : le calculateur indique les disques à mettre de chaque côté. Choisis tes disques et le poids de la barre, barre olympique ou autre. En kg et en lb.',
+			'Entre une charge cible : le calculateur indique les disques à mettre de chaque côté, selon tes disques et le poids de ta barre. En kg et en lb.',
 		ldDescription:
 			'Calcule quels disques mettre de chaque côté d’une barre pour n’importe quelle charge cible, en kg ou en lb, selon ta barre et tes disques.',
 		eyebrow: 'Calculateur de disques',

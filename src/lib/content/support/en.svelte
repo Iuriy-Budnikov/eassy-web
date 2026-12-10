@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Support — eassy",
 		description:
-			"Get help with eassy: Apple Health syncing, Apple Watch, Live Activities, Training Readiness, Training Balance, Smart Progression, and where your workout data is stored.",
+			"Help with eassy: Apple Health syncing, Apple Watch, Live Activities, Training Readiness, Training Balance, Smart Progression, and where your data lives.",
 		ogDescription:
 			"Answers to common eassy questions and how to reach us — Apple Health, Apple Watch, Live Activities, training metrics, and your data."
 	};

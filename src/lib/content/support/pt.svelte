@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Suporte — eassy",
 		description:
-			"Ajuda com a eassy: sincronização com o Apple Health, Apple Watch, Atividades em direto, prontidão de treino, equilíbrio de treino, Progressão Inteligente e onde ficam os teus dados.",
+			"Ajuda com a eassy: Apple Health, Apple Watch, Atividades em direto, prontidão e equilíbrio de treino, Progressão Inteligente e onde ficam os teus dados.",
 		ogDescription:
 			"Respostas às dúvidas mais comuns sobre a eassy e como nos contactar: Apple Health, Apple Watch, Atividades em direto, métricas de treino e os teus dados."
 	};

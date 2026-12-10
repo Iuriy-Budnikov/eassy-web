@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Підтримка — eassy",
 		description:
-			"Допомога з eassy: синхронізація з Apple Health, Apple Watch, Live Activities, готовність до тренувань, баланс навантаження, Розумна прогресія та де зберігаються ваші дані.",
+			"Допомога з eassy: Apple Health, Apple Watch, Live Activities, готовність до тренувань, баланс навантаження, Розумна прогресія і де зберігаються ваші дані.",
 		ogDescription:
 			"Відповіді на часті запитання про eassy і як із нами зв’язатися: Apple Health, Apple Watch, Live Activities, тренувальні показники та ваші дані."
 	};

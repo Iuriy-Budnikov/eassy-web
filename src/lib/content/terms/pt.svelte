@@ -3,7 +3,7 @@
 	export const meta = {
 		title: "Termos e Condições — eassy",
 		description:
-			"Lê os termos que regem a utilização da app de treino eassy, da app para Apple Watch, do website, das recomendações de treino, das integrações de saúde e das funcionalidades relacionadas.",
+			"Os termos que regem a utilização da app de treino eassy, da app para Apple Watch, do website, das recomendações de treino e das integrações de saúde.",
 		ogDescription:
 			"Termos que regem a utilização da eassy, incluindo registo de treinos, integrações com o Apple Health e o Apple Watch, recomendações de treino, partilha e serviços de terceiros."
 	};
