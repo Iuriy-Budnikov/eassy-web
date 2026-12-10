@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { framesShown } from './first-frame';
+	import { build3D } from './three-gate';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 
@@ -50,8 +51,11 @@
 		let cleanup = () => {};
 
 		(async () => {
-			const { createHeroWatch, progressAt } = await import('./hero-watch');
-			const watch = await createHeroWatch(canvas!, clip, { model: '/models/hero-watch.glb' });
+			const { watch, progressAt } = await build3D(async () => {
+				const m = await import('./hero-watch');
+				const watch = await m.createHeroWatch(canvas!, clip, { model: '/models/hero-watch.glb' });
+				return { watch, progressAt: m.progressAt };
+			});
 			if (disposed) return watch.dispose();
 			if (import.meta.env.DEV) (window as any).heroWatch = { watch, clip };
 
@@ -104,10 +108,11 @@
 	<div class="media" bind:this={media}>
 		<picture class:behind={drawn}>
 			<source media="{still} and {small}" srcset="{art}-square-end.webp" />
-			<source media={still} srcset="{art}-wide-end.webp" />
+			<source media={still} srcset="{art}-wide-end-1x.webp 1x, {art}-wide-end.webp 2x" />
 			<source media={small} srcset="{art}-square-start.webp" />
 			<img
-				src="{art}-wide-start.webp"
+				src="{art}-wide-start-1x.webp"
+				srcset="{art}-wide-start-1x.webp 1x, {art}-wide-start.webp 2x"
 				alt="eassy on Apple Watch Ultra mid-workout: set 2 of Dumbbell Incline Bench Press is started, finished, logged at 10 reps of 60 lb, and the rest timer starts."
 				width="3360"
 				height="1188"

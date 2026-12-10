@@ -132,7 +132,7 @@
 
 	.note {
 		font-size: var(--font-size-150);
-		color: var(--fg-3);
+		color: var(--fg-muted);
 	}
 
 	@media (max-width: 48rem) {

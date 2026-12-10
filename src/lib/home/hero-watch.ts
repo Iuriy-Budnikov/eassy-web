@@ -20,6 +20,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { breathe, warm } from './three-gate';
 
 export interface Pose {
 	/** Degrees, applied X then Y then Z to the upright watch. */
@@ -190,11 +191,14 @@ export async function createHeroWatch(
 	renderer.toneMappingExposure = 1;
 	renderer.outputColorSpace = THREE.SRGBColorSpace;
 
+	await breathe();
+
 	const scene = new THREE.Scene();
 	const pmrem = new THREE.PMREMGenerator(renderer);
 	const env = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 	scene.environment = env;
 	pmrem.dispose();
+	await breathe();
 
 	// A soft key from top left, a rim from behind right: titanium reads by
 	// its edges on black.
@@ -208,6 +212,7 @@ export async function createHeroWatch(
 
 	const loader = new GLTFLoader();
 	loader.setMeshoptDecoder(MeshoptDecoder);
+	MeshoptDecoder.useWorkers?.(2);
 	const gltf = await loader.loadAsync(opts.model);
 	const watch = gltf.scene;
 
@@ -261,6 +266,8 @@ export async function createHeroWatch(
 		grainSpace.value.copy(pivot.matrixWorld).invert();
 		renderer.render(scene, camera);
 	}
+
+	await warm(renderer, scene, camera);
 
 	return {
 		render,

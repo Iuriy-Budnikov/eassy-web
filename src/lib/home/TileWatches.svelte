@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { framesShown, prime } from './first-frame';
+	import { build3D, near } from './three-gate';
 	/**
 	 * A watch tile's art: a row of 3D Apple Watch Ultras (the Hero's model)
 	 * that turn in to face the reader each time the tile becomes current and
@@ -53,10 +54,15 @@
 		let disposed = false;
 		let resize: ResizeObserver | undefined;
 		(async () => {
-			const mod = await import('./tile-watches');
-			const s = await mod.createTileWatches(canvas!, videos.slice(0, count), {
-				model: '/models/hero-watch.glb',
-				row: mod.ROWS[clip]
+			await near(canvas!);
+			if (disposed) return;
+			const { mod, s } = await build3D(async () => {
+				const mod = await import('./tile-watches');
+				const s = await mod.createTileWatches(canvas!, videos.slice(0, count), {
+					model: '/models/hero-watch.glb',
+					row: mod.ROWS[clip]
+				});
+				return { mod, s };
 			});
 			if (disposed) return s.dispose();
 			turnSeconds = mod.spanOf(mod.ROWS[clip]);
@@ -113,9 +119,17 @@
 
 <picture class:behind={drawn}>
 	<source media="{still} and {small}" srcset="{art}-small-end.webp" />
-	<source media={still} srcset="{art}-large-end.webp" />
+	<source media={still} srcset="{art}-large-end-1x.webp 1x, {art}-large-end.webp 2x" />
 	<source media={small} srcset="{art}-small-start.webp" />
-	<img class="art" src="{art}-large-start.webp" {alt} width="2520" height="1224" loading="lazy" />
+	<img
+		class="art"
+		src="{art}-large-start-1x.webp"
+		srcset="{art}-large-start-1x.webp 1x, {art}-large-start.webp 2x"
+		{alt}
+		width="2520"
+		height="1224"
+		loading="lazy"
+	/>
 </picture>
 <canvas bind:this={canvas} class="art" class:drawn aria-hidden="true"></canvas>
 <!-- The screens; never shown themselves. -->

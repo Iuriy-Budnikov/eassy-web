@@ -19,6 +19,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { breathe, warm } from './three-gate';
 import { dressWatch } from './hero-watch';
 import { progressAt, TURN_SECONDS } from './tile-phone';
 
@@ -98,6 +99,8 @@ export async function createTileWatches(
 	renderer.toneMapping = THREE.ACESFilmicToneMapping;
 	renderer.outputColorSpace = THREE.SRGBColorSpace;
 
+	await breathe();
+
 	const scene = new THREE.Scene();
 	const pmrem = new THREE.PMREMGenerator(renderer);
 	const env = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
@@ -106,6 +109,7 @@ export async function createTileWatches(
 	// as glare on the tile.
 	scene.environmentIntensity = 0.7;
 	pmrem.dispose();
+	await breathe();
 	const key = new THREE.DirectionalLight(0xffffff, 1.1);
 	key.position.set(-6, 10, 8);
 	const rim = new THREE.DirectionalLight(0xffffff, 1.6);
@@ -116,6 +120,7 @@ export async function createTileWatches(
 
 	const loader = new GLTFLoader();
 	loader.setMeshoptDecoder(MeshoptDecoder);
+	MeshoptDecoder.useWorkers?.(2);
 	const source = (await loader.loadAsync(opts.model)).scene;
 
 	// Copies first, while every mesh still carries the model's own named
@@ -170,6 +175,8 @@ export async function createTileWatches(
 		});
 		renderer.render(scene, camera);
 	}
+
+	await warm(renderer, scene, camera);
 
 	return {
 		render,

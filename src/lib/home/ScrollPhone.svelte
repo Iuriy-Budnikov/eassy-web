@@ -3,6 +3,7 @@
 </script>
 
 <script lang="ts">
+	import { build3D } from './three-gate';
 	import { framesShown } from './first-frame';
 
 	/**
@@ -75,7 +76,9 @@
 		let resize: ResizeObserver | undefined;
 		(async () => {
 			const mod = await import('./tile-phone');
-			p = await mod.createTilePhone(canvas!, video!, { model: '/models/tile-phone.glb', fill: FILL });
+			p = await build3D(() =>
+				mod.createTilePhone(canvas!, video!, { model: '/models/tile-phone.glb', fill: FILL })
+			);
 			if (disposed) return p.dispose();
 			phone = p;
 			resize = new ResizeObserver(() => p!.resize());

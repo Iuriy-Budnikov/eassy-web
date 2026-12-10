@@ -1,0 +1,10 @@
+# Cloudflare static-asset headers. adapter-cloudflare copies this file from
+# the project root (not static/) and appends its own rules for /_app/.
+#
+# Media and models keep their names when re-encoded, so they are cached for
+# a week rather than marked immutable: a new encode reaches every visitor
+# within seven days without renaming the file.
+/media/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/models/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400

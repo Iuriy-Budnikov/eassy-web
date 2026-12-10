@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { build3D } from './three-gate';
 	import { framesShown } from './first-frame';
 	/**
 	 * Closer look, after Apple's "Take a closer look" viewer: the Hero device
@@ -176,9 +177,9 @@
 		let w: import('./closer-watch').CloserWatch | undefined;
 		(async () => {
 			const m = await import('./closer-watch');
-			w = await m.createCloserWatch(canvas!, videos.slice(0, N), {
-				model: '/models/hero-watch.glb'
-			});
+			w = await build3D(() =>
+				m.createCloserWatch(canvas!, videos.slice(0, N), { model: '/models/hero-watch.glb' })
+			);
 			if (disposed) return w.dispose();
 			mod = m;
 			watch = w;

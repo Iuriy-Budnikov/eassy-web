@@ -326,7 +326,8 @@
 								<img
 									class="card-art"
 									class:anchor-right={c.pins.large === 'center-left'}
-									src="/media/highlights/{c.art}-large.webp"
+									src="/media/highlights/{c.art}-large-1x.webp"
+									srcset="/media/highlights/{c.art}-large-1x.webp 1x, /media/highlights/{c.art}-large.webp 2x"
 									alt={c.alt}
 									loading={i < 2 ? 'eager' : 'lazy'}
 									width="2520"

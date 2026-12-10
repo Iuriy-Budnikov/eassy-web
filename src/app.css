@@ -289,13 +289,17 @@ body {
 	font-weight: inherit;
 }
 
+/* Underlined at rest, not only on hover: colour alone doesn't set a link
+   apart from the grey around it (WCAG 1.4.1, Lighthouse link-in-text-block). */
 .intro a {
 	color: var(--lime-ink);
-	text-decoration: none;
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
 }
 
 .intro a:hover {
-	text-decoration: underline;
+	text-decoration-thickness: 2px;
 }
 
 .tag {

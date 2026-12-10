@@ -21,6 +21,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { breathe, warm } from './three-gate';
 import { addGrain, dressWatch } from './hero-watch';
 
 /** Degrees about Y (turn) and X (tilt), applied Y then X. */
@@ -280,11 +281,14 @@ export async function createTilePhone(
 	renderer.toneMapping = THREE.ACESFilmicToneMapping;
 	renderer.outputColorSpace = THREE.SRGBColorSpace;
 
+	await breathe();
+
 	const scene = new THREE.Scene();
 	const pmrem = new THREE.PMREMGenerator(renderer);
 	const env = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 	scene.environment = env;
 	pmrem.dispose();
+	await breathe();
 	const key = new THREE.DirectionalLight(0xffffff, 1.6);
 	key.position.set(-6, 10, 8);
 	const rim = new THREE.DirectionalLight(0xffffff, 2.4);
@@ -296,6 +300,7 @@ export async function createTilePhone(
 
 	const loader = new GLTFLoader();
 	loader.setMeshoptDecoder(MeshoptDecoder);
+	MeshoptDecoder.useWorkers?.(2);
 	const phone = (await loader.loadAsync(opts.model)).scene;
 
 	const screenTexture = new THREE.VideoTexture(video);
@@ -473,6 +478,8 @@ export async function createTilePhone(
 		}
 		renderer.render(scene, camera);
 	}
+
+	await warm(renderer, scene, camera);
 
 	return {
 		render,

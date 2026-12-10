@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { framesShown, prime } from './first-frame';
+	import { build3D, near } from './three-gate';
 	/**
 	 * A phone tile's art (Readiness, Training Balance, Smart Progression): a
 	 * 3D iPhone that turns in to face the reader each time the tile becomes
@@ -74,17 +75,22 @@
 		let disposed = false;
 		let resize: ResizeObserver | undefined;
 		(async () => {
-			const mod = await import('./tile-phone');
-			const p = await mod.createTilePhone(canvas!, video!, {
-				model: '/models/tile-phone.glb',
-				// Readiness: two more phones fan out behind it (Training Balance
-				// and Trends), after Apple's Siri AI tile.
-				fan: clip === 'readiness' && left && right ? { left, right } : undefined,
-				watch:
-					clip === 'progression' && watchVideo
-						? { model: '/models/hero-watch.glb', screen: watchVideo }
-						: undefined,
-				rise
+			await near(canvas!);
+			if (disposed) return;
+			const { mod, p } = await build3D(async () => {
+				const mod = await import('./tile-phone');
+				const p = await mod.createTilePhone(canvas!, video!, {
+					model: '/models/tile-phone.glb',
+					// Readiness: two more phones fan out behind it (Training Balance
+					// and Trends), after Apple's Siri AI tile.
+					fan: clip === 'readiness' && left && right ? { left, right } : undefined,
+					watch:
+						clip === 'progression' && watchVideo
+							? { model: '/models/hero-watch.glb', screen: watchVideo }
+							: undefined,
+					rise
+				});
+				return { mod, p };
 			});
 			if (disposed) return p.dispose();
 			const at = rise ? mod.riseProgressAt : mod.progressAt;
@@ -165,9 +171,17 @@
 
 <picture class:behind={drawn} class:pending={rise && !failed}>
 	<source media="{still} and {small}" srcset="{art}-small-end.webp" />
-	<source media={still} srcset="{art}-large-end.webp" />
+	<source media={still} srcset="{art}-large-end-1x.webp 1x, {art}-large-end.webp 2x" />
 	<source media={small} srcset="{art}-small-{first}.webp" />
-	<img class="art" src="{art}-large-{first}.webp" {alt} width="2520" height="1224" loading="lazy" />
+	<img
+		class="art"
+		src="{art}-large-{first}-1x.webp"
+		srcset="{art}-large-{first}-1x.webp 1x, {art}-large-{first}.webp 2x"
+		{alt}
+		width="2520"
+		height="1224"
+		loading="lazy"
+	/>
 </picture>
 <canvas bind:this={canvas} class="art" class:drawn aria-hidden="true"></canvas>
 <!-- The screen texture; never shown itself. -->
