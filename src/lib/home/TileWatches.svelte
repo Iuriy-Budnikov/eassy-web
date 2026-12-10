@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { framesShown } from './first-frame';
+	import { framesShown, prime } from './first-frame';
 	/**
 	 * A watch tile's art: a row of 3D Apple Watch Ultras (the Hero's model)
 	 * that turn in to face the reader each time the tile becomes current and
@@ -18,7 +18,18 @@
 	 * video fails; readers who ask for less motion get the last pose and never
 	 * load three.js.
 	 */
-	let { clip, active, alt }: { clip: 'workout' | 'effort'; active: boolean; alt: string } = $props();
+	let {
+		clip,
+		active,
+		warm = false,
+		alt
+	}: {
+		clip: 'workout' | 'effort';
+		active: boolean;
+		/** Next to the current card: load the recordings now. */
+		warm?: boolean;
+		alt: string;
+	} = $props();
 
 	const SCREENS = {
 		workout: ['/media/workout/workout-loop-left', '/media/workout/workout-loop-center', '/media/workout/workout-loop-right'],
@@ -64,6 +75,11 @@
 			resize?.disconnect();
 			stage?.dispose();
 		};
+	});
+
+	$effect(() => {
+		if (!warm || window.matchMedia(still).matches) return;
+		prime(videos.filter(Boolean), () => active);
 	});
 
 	// Forward while current, backward once left, on the turn's own clock;

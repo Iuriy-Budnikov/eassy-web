@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { framesShown } from './first-frame';
+	import { framesShown, prime } from './first-frame';
 	/**
 	 * A phone tile's art (Readiness, Training Balance, Smart Progression): a
 	 * 3D iPhone that turns in to face the reader each time the tile becomes
@@ -26,7 +26,18 @@
 	 * Training Balance starts below the edge, so nothing sits under its
 	 * canvas: it shows the last pose only if the canvas fails.
 	 */
-	let { clip, active, alt }: { clip: 'readiness' | 'balance' | 'progression'; active: boolean; alt: string } = $props();
+	let {
+		clip,
+		active,
+		warm = false,
+		alt
+	}: {
+		clip: 'readiness' | 'balance' | 'progression';
+		active: boolean;
+		/** Next to the current card: load the recordings now. */
+		warm?: boolean;
+		alt: string;
+	} = $props();
 
 	const art = $derived(`/media/${clip}/${clip}-3d`);
 	// Readiness loops all three of its screens (centre, left, right) and
@@ -95,6 +106,11 @@
 			resize?.disconnect();
 			phone?.dispose();
 		};
+	});
+
+	$effect(() => {
+		if (!warm || window.matchMedia(still).matches) return;
+		prime([video, left, right, watchVideo].filter((v): v is HTMLVideoElement => !!v), () => active);
 	});
 
 	// The turn runs on its own clock, `turn` seconds into it: forward while

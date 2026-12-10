@@ -303,17 +303,21 @@
 						{#if c.art === 'readiness' || c.art === 'balance' || c.art === 'progression'}
 							<!-- Plays once the tile has slid most of the way in (within 0.4
 								     of a step), not from the click: the turn would be over
-								     before it arrived. Waiting for the row to come fully to rest
-								     felt late. -->
+								     before it arrived. A swipe makes it current only once the
+								     row is at rest, which felt late, so a tile the row is
+								     settling onto (within 0.15) plays already. Its neighbours
+								     load their recordings ahead (`warm`). -->
 							<TilePhone
 								clip={c.art}
-								active={current === i && inView && Math.abs(progress - i) < 0.4}
+								active={inView && Math.abs(progress - i) < (current === i ? 0.4 : 0.15)}
+								warm={activated && Math.abs(progress - i) < 1.5}
 								alt={c.alt}
 							/>
 						{:else if c.art === 'workout' || c.art === 'effort'}
 							<TileWatches
 								clip={c.art}
-								active={current === i && inView && Math.abs(progress - i) < 0.4}
+								active={inView && Math.abs(progress - i) < (current === i ? 0.4 : 0.15)}
+								warm={activated && Math.abs(progress - i) < 1.5}
 								alt={c.alt}
 							/>
 						{:else}
