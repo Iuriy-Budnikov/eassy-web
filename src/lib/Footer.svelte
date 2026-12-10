@@ -35,6 +35,8 @@
 					<a href={href(f.path)}>{m().features[f.id].name}</a>
 				{/each}
 				<span aria-hidden="true">·</span>
+				<a href={href('/free-workout-tracker')}>{m().free.name}</a>
+				<span aria-hidden="true">·</span>
 				<a href={href('/tools')}>{t.tools}</a>
 			</div>
 			<div class="row">

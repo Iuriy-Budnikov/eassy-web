@@ -4,7 +4,8 @@
 
 	/**
 	 * The other Feature landings, as tiles at the foot of each one: Apple
-	 * Watch and the three headline features, less the page it sits on.
+	 * Watch, the three headline features and the free tracker, less the page
+	 * it sits on — four tiles, two by two.
 	 */
 	let { current }: { current: string } = $props();
 
@@ -15,7 +16,8 @@
 				path: f.path,
 				name: m().features[f.id].name,
 				summary: m().features[f.id].summary
-			}))
+			})),
+			{ path: '/free-workout-tracker', name: m().free.name, summary: m().free.summary }
 		].filter((i) => i.path !== current)
 	);
 </script>
@@ -45,9 +47,10 @@
 
 	ul {
 		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
+		grid-template-columns: repeat(2, minmax(0, 1fr));
 		gap: var(--space-20);
-		margin: 0;
+		max-width: 52rem;
+		margin: 0 auto;
 		padding: 0;
 		list-style: none;
 	}

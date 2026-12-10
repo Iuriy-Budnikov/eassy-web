@@ -64,3 +64,12 @@ acute:chronic workload ratio, not a balance of volume between muscles, so it
 does not target "muscle volume balance". Slugs in the other languages are a
 translated `/features` plus the feature's name as the site already writes it
 (de-home.ts and the rest), picked without an Ahrefs pull.
+
+## Free workout tracker
+
+English targets "free workout tracker" and "gym log app". The other slugs
+were picked without an Ahrefs pull: de /kostenloser-trainingstracker, es
+/registro-de-entrenamiento-gratis, fr /carnet-entrainement-gratuit, pt
+/registo-de-treino-gratis, uk /bezkoshtovnyi-shchodennyk-trenuvan. The page
+states only today's facts on price (no subscription, in-app purchases, ads or
+account), never a promise that it stays free.

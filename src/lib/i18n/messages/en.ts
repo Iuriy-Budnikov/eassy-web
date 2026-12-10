@@ -1,6 +1,7 @@
 import home from './parts/en-home';
 import watch from './parts/en-watch';
 import features from './parts/en-features';
+import free from './parts/en-free';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -17,6 +18,7 @@ const en = {
 	home,
 	watch,
 	features,
+	free,
 	common: {
 		download: 'Download',
 		home: 'Home',

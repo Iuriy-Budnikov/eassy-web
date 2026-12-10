@@ -1,6 +1,10 @@
 <script lang="ts">
 	import { href, m } from '$lib/i18n';
 
+	/** The line linking to the Free workout tracker landing, which the
+	 *  landing itself, showing this same section, leaves out. */
+	let { more = true }: { more?: boolean } = $props();
+
 	const t = $derived(m().home.privacy);
 </script>
 
@@ -16,6 +20,9 @@
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 		<p class="lead">{@html t.lead}</p>
 		<a class="link" href={href('/privacy-policy')}>{t.link}</a>
+		{#if more}
+			<a class="link" href={href('/free-workout-tracker')}>{m().free.link}</a>
+		{/if}
 	</div>
 </section>
 

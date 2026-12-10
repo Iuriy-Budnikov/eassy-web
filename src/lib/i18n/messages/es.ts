@@ -2,12 +2,14 @@ import type { Messages } from './en';
 import home from './parts/es-home';
 import watch from './parts/es-watch';
 import features from './parts/es-features';
+import free from './parts/es-free';
 
 /** The site's copy in Spanish (Spain), translated from en.ts (docs/translation.md). */
 const es: Messages = {
 	home,
 	watch,
 	features,
+	free,
 	common: {
 		download: 'Descargar',
 		home: 'Inicio',

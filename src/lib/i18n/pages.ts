@@ -20,6 +20,13 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		fr: '/application-musculation-apple-watch',
 		pt: '/app-ginasio-apple-watch'
 	},
+	'/free-workout-tracker': {
+		uk: '/bezkoshtovnyi-shchodennyk-trenuvan',
+		de: '/kostenloser-trainingstracker',
+		es: '/registro-de-entrenamiento-gratis',
+		fr: '/carnet-entrainement-gratuit',
+		pt: '/registo-de-treino-gratis'
+	},
 	'/features/training-readiness': {
 		uk: '/mozhlyvosti/hotovnist-do-trenuvan',
 		de: '/funktionen/trainingsbereitschaft',
