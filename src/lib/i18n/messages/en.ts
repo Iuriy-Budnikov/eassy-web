@@ -69,6 +69,18 @@ const en = {
 			name: 'RPE chart',
 			summary:
 				'See the % of your 1RM for 1 to 12 reps at RPE 6 to 10, or the weights from your own max.'
+		},
+		dots: {
+			name: 'DOTS calculator',
+			summary: 'Score your powerlifting total against lifters of any bodyweight.'
+		},
+		wilks: {
+			name: 'Wilks calculator',
+			summary: 'Your Wilks and Wilks2 score from bodyweight and total.'
+		},
+		ipfGl: {
+			name: 'IPF GL calculator',
+			summary: 'IPF GL points for classic or equipped powerlifting and bench press.'
 		}
 	},
 
@@ -154,6 +166,8 @@ const en = {
 			'The <a href="{href}">warm-up calculator</a> works out the sets that lead up to your working weight.',
 		toRpe:
 			'Training by RPE? The <a href="{href}">RPE chart</a> turns your max into a weight for any reps and RPE.',
+		toScore:
+			'Powerlifter? Add up your squat, bench and deadlift and the <a href="{href}">DOTS calculator</a> scores the total against lifters of any bodyweight.',
 		byLift: 'By lift',
 		allLifts: 'All lifts',
 		variant: {
@@ -541,6 +555,235 @@ const en = {
 			rir: 'RIR',
 			openPlates: 'Plates for {weight} in the plate calculator',
 			foot: 'The <a href="{href}">plate calculator</a> shows the plates for any of these weights.'
+		}
+	},
+
+	strength: {
+		names: { wilks: 'Wilks', wilks2: 'Wilks2', dots: 'DOTS', ipfGl: 'IPF GL' },
+		calc: {
+			sex: 'Sex',
+			men: 'Men',
+			women: 'Women',
+			equipment: 'Equipment',
+			classic: 'Classic',
+			equipped: 'Equipped',
+			event: 'Event',
+			powerlifting: 'Powerlifting',
+			benchOnly: 'Bench only',
+			bodyweight: 'Bodyweight',
+			total: 'Total',
+			bench: 'Bench press',
+			singleLift:
+				'Made for the total of squat, bench and deadlift. Enter a single lift instead and you get that lift’s score.',
+			benchNote: 'For a bench press meet, switch to Bench only and enter your best bench.',
+			bodyweightTooHeavy: 'Enter a bodyweight up to {max} {unit}.',
+			totalTooHeavy: 'That’s past any total on record. Enter up to {max} {unit}.',
+			others: 'The same total in the other scores',
+			ipfGlDefault: 'Classic powerlifting'
+		},
+		table: {
+			coefficient: 'Coefficient'
+		},
+		app: {
+			title: ['Track every lift.', 'Watch the total climb.'],
+			text: '<strong>eassy keeps an estimated 1RM and your best weight for every exercise</strong>, squat, bench and deadlift included, and marks each set that beats your record. It doesn’t score your total; this page does that, from the numbers eassy tracks.'
+		},
+		wilks: {
+			name: 'Wilks calculator',
+			title: 'Wilks Calculator — Wilks & Wilks2 Score, kg & lb — eassy',
+			description:
+				'Work out your Wilks score from sex, bodyweight and total, with the 2020 Wilks2 score beside it. Published coefficients, kg and lb, no sign-up.',
+			ldDescription:
+				'A Wilks calculator that scores a powerlifting total by sex and bodyweight with the original Wilks formula and with Wilks2 (2020).',
+			eyebrow: 'Wilks calculator',
+			claim: ['Heavier isn’t stronger.', 'Wilks shows who is.'],
+			lead: 'Enter your bodyweight and total. Wilks <strong>scores the total against lifters of every bodyweight</strong>, so a 60 kg lifter and a 120 kg lifter can be ranked on one list.',
+			scale: {
+				title: ['One number,', 'every weight class.'],
+				intro:
+					'Bigger lifters lift more, but not in proportion to their size. Wilks multiplies your total by a coefficient that shrinks as bodyweight grows, so the score reflects strength for your size.',
+				steps: [
+					{
+						tag: 'Wilks',
+						title: 'The classic, from 1995.',
+						text: 'Robert Wilks’ formula was the IPF’s best-lifter score until the end of 2018, and most federations, records and forum posts still quote it.'
+					},
+					{
+						tag: 'Wilks2',
+						title: 'The 2020 update.',
+						text: 'Wilks rebalanced his coefficients in 2020 so that men and women, and the lightest and heaviest classes, line up better with the middle ones. It runs on a higher scale, so compare Wilks2 only with Wilks2.'
+					},
+					{
+						tag: 'Reading it',
+						title: 'For comparing, not grading.',
+						text: 'A score only means something next to other scores from the same formula: your last meet, a training partner, a ranking. It says nothing about your lifts on their own.'
+					}
+				]
+			},
+			source: {
+				title: 'Where the numbers come from.',
+				intro:
+					'Both versions divide a fixed number by a polynomial in your bodyweight, x, in kg, and multiply the result by your total in kg. Pounds are converted first.',
+				expressions: [
+					'Wilks = total × 500 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)',
+					'Wilks2 = total × 600 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)'
+				],
+				caveat:
+					'The polynomials go wrong at the extremes, so bodyweight is held within range: 40 to 201.9 kg for men and 26.51 to 154.53 kg for women in Wilks, 40 to 200.95 kg and 40 to 150.95 kg in Wilks2. Outside it, you get the score at the nearest edge.',
+				refs: [
+					'Wilks R. <em>Wilks formula.</em> Adopted by the International Powerlifting Federation and used until the end of 2018.',
+					'Wilks R. <em>Wilks Formula 2 released.</em> Powerlifting Australia; 28 February 2020.',
+					'Vanderburgh PM, Batterham AM. <em>Validation of the Wilks powerlifting formula.</em> Medicine &amp; Science in Sports &amp; Exercise. 1999;31(12):1869–1875.'
+				]
+			},
+			questions: [
+				{
+					q: 'What is a Wilks score?',
+					a: 'A powerlifting total adjusted for bodyweight and sex, so lifters of different sizes can be compared. Your total is multiplied by a coefficient from the Wilks formula that gets smaller as bodyweight goes up.'
+				},
+				{
+					q: 'How do I calculate my Wilks score?',
+					a: 'Add your best squat, bench press and deadlift, then enter that total with your bodyweight and sex. The calculator works out your coefficient and multiplies it by the total, in kg or lb.'
+				},
+				{
+					q: 'What is the difference between Wilks and Wilks2?',
+					a: 'Wilks2 is Robert Wilks’ 2020 revision. It has new coefficients that bring men and women, and the lightest and heaviest lifters, closer into line, and it uses 600 in place of 500, so its scores run higher. The two scales can’t be mixed.'
+				},
+				{
+					q: 'Does the IPF still use Wilks?',
+					a: 'No. The IPF used Wilks until the end of 2018, then IPF Points for 2019, and has scored best lifters with IPF GL since 2020. Many other federations still use Wilks or DOTS.'
+				},
+				{
+					q: 'Can I use Wilks for one lift?',
+					a: 'The formula was made for the three-lift total, but the maths works the same on a single lift, so you can enter your bench or deadlift to compare that lift. Compare it only with other single-lift scores.'
+				}
+			]
+		},
+		dots: {
+			name: 'DOTS calculator',
+			title: 'DOTS Calculator — Powerlifting DOTS Score, kg & lb — eassy',
+			description:
+				'Work out your DOTS score from sex, bodyweight and total, with Wilks and IPF GL beside it. Published coefficients, kg and lb, no sign-up.',
+			ldDescription:
+				'A DOTS calculator that scores a powerlifting total by sex and bodyweight with the published DOTS coefficients.',
+			eyebrow: 'DOTS calculator',
+			claim: ['Your total,', 'at any bodyweight.'],
+			lead: 'Enter your bodyweight and total. DOTS <strong>scores the total so lifters of every size can be compared</strong>, the number powerlifting rankings put beside each result.',
+			scale: {
+				title: ['Strength for your size.', 'Not just strength.'],
+				intro:
+					'A heavier lifter moves more weight, but less per kilo of bodyweight. DOTS multiplies your total by a coefficient that falls as bodyweight rises, so the score reflects strength for your size.',
+				steps: [
+					{
+						tag: 'DOTS',
+						title: 'Made to replace Wilks.',
+						text: 'The German federation BVDK introduced DOTS after the IPF moved away from Wilks. It is fitted to recent results and is now the score OpenPowerlifting shows beside every meet.'
+					},
+					{
+						tag: 'Scale',
+						title: 'Close to Wilks.',
+						text: 'DOTS uses the same 500-point scale as the original Wilks, so the two numbers sit near each other, though never quite the same.'
+					},
+					{
+						tag: 'Reading it',
+						title: 'For comparing, not grading.',
+						text: 'A score only means something next to other DOTS scores: your last meet, a training partner, a ranking. It says nothing about your lifts on their own.'
+					}
+				]
+			},
+			source: {
+				title: 'Where the numbers come from.',
+				intro:
+					'DOTS divides 500 by a polynomial in your bodyweight, x, in kg, and multiplies the result by your total in kg. Pounds are converted first.',
+				expressions: ['DOTS = total × 500 ÷ (a + bx + cx² + dx³ + ex⁴)'],
+				caveat:
+					'Bodyweight is held within the formula’s range: 40 to 210 kg for men and 40 to 150 kg for women. Outside it, you get the score at the nearest edge.',
+				refs: [
+					'Konertz T. <em>DOTS formula.</em> Bundesverband Deutscher Kraftdreikämpfer (BVDK).',
+					'OpenPowerlifting. <em>Coefficients: DOTS.</em> openpowerlifting.org, the open archive of powerlifting meet results.'
+				]
+			},
+			questions: [
+				{
+					q: 'What is a DOTS score?',
+					a: 'A powerlifting total adjusted for bodyweight and sex, so lifters of different sizes can be compared. Your total is multiplied by a coefficient from the DOTS formula that gets smaller as bodyweight goes up.'
+				},
+				{
+					q: 'What does DOTS stand for?',
+					a: 'Dynamic Objective Team Scoring. Its author, Tim Konertz, has said the name came first and the words were found to fit it.'
+				},
+				{
+					q: 'Is DOTS better than Wilks?',
+					a: 'DOTS was fitted to more recent results, and it treats the lightest and heaviest lifters more evenly than the original Wilks. Neither is exact; use the one your federation or ranking uses.'
+				},
+				{
+					q: 'Can I use DOTS for one lift?',
+					a: 'The formula was made for the three-lift total, but the maths works the same on a single lift, so you can enter your bench or deadlift to compare that lift. Compare it only with other single-lift scores.'
+				}
+			]
+		},
+		ipfGl: {
+			name: 'IPF GL calculator',
+			title: 'IPF GL Calculator — IPF GL Points, Classic & Equipped — eassy',
+			description:
+				'Work out your IPF GL points for classic or equipped powerlifting and bench press, from sex, bodyweight and total. Published IPF coefficients, kg and lb.',
+			ldDescription:
+				'An IPF GL calculator that scores a powerlifting or bench press result by sex, bodyweight and equipment with the IPF’s published coefficients.',
+			eyebrow: 'IPF GL calculator',
+			claim: ['The IPF’s own score.', 'For your total.'],
+			lead: 'Enter your bodyweight and total, and pick classic or equipped. IPF GL is <strong>the formula the IPF ranks its best lifters by</strong>, for the full meet or bench press alone.',
+			scale: {
+				title: ['Four formulas', 'in one name.'],
+				intro:
+					'IPF GL has separate coefficients for men and women, classic and equipped, and the full meet or bench press only, so each result is compared with lifters who competed the same way.',
+				steps: [
+					{
+						tag: 'Classic or equipped',
+						title: 'Match how you lifted.',
+						text: 'Classic is raw: knee sleeves, a belt and wrist wraps. Equipped means supportive suits and bench shirts, which add weight to the bar, so they have their own coefficients.'
+					},
+					{
+						tag: 'Scale',
+						title: 'Around 100 at the top.',
+						text: 'Points are on a scale of about 100. The best results at IPF world championships land near 100 or a little above it.'
+					},
+					{
+						tag: 'History',
+						title: 'In use since 2020.',
+						text: 'The IPF dropped Wilks after 2018, used IPF Points for a year, and has scored best lifters with IPF GL since 2020.'
+					}
+				]
+			},
+			source: {
+				title: 'Where the numbers come from.',
+				intro:
+					'IPF GL divides 100 by a curve in your bodyweight, x, in kg, and multiplies the result by your total in kg. Pounds are converted first. A, B and C depend on sex, equipment and event.',
+				expressions: ['IPF GL = total × 100 ÷ (A − B × e^(−C × x))'],
+				caveat:
+					'The IPF doesn’t score lifters under 35 kg, so the calculator gives 0 there. There is no upper limit.',
+				refs: [
+					'International Powerlifting Federation. <em>IPF GL Coefficients.</em> 2020.',
+					'OpenPowerlifting. <em>Coefficients: IPF GL (Goodlift).</em> openpowerlifting.org, checked against results from the 2019 IPF world championships.'
+				]
+			},
+			questions: [
+				{
+					q: 'What are IPF GL points?',
+					a: 'The IPF’s formula for comparing lifters across bodyweights, used to pick best lifters since 2020. Your total is scaled by coefficients for your sex, equipment and event, onto a scale where world-class results land near 100.'
+				},
+				{
+					q: 'What does GL stand for?',
+					a: 'Goodlift. The IPF publishes the formula as IPF GL, and you will also see it called Goodlift points or GL points.'
+				},
+				{
+					q: 'Should I pick classic or equipped?',
+					a: 'Classic if you lifted raw, with at most knee sleeves, a belt and wrist wraps. Equipped if you wore a squat suit, deadlift suit or bench shirt.'
+				},
+				{
+					q: 'Why is my IPF GL score so much lower than my Wilks?',
+					a: 'They are on different scales. Wilks and DOTS run to around 500 and beyond, IPF GL to around 100. Compare IPF GL only with other IPF GL scores.'
+				}
+			]
 		}
 	},
 

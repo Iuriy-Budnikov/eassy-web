@@ -3,6 +3,7 @@
 	import { MAX_REPS } from './one-rep-max';
 	import { PLATE_CALCULATOR_PATH } from './plates';
 	import { RPE_CHART_PATH, rpeLink } from './rpe';
+	import { DOTS_PATH } from './strength-score';
 	import { formatWeight, roundToPlates, roundWeight, units } from './units.svelte';
 	import { WARM_UP_PATH } from './warm-up';
 
@@ -73,6 +74,7 @@
 	{@html m().oneRepMax.toPlates.replace('{href}', href(PLATE_CALCULATOR_PATH))}
 	{@html m().oneRepMax.toWarmUp.replace('{href}', href(WARM_UP_PATH))}
 	{@html m().oneRepMax.toRpe.replace('{href}', rpeHref)}
+	{@html m().oneRepMax.toScore.replace('{href}', href(DOTS_PATH))}
 </p>
 
 <style>

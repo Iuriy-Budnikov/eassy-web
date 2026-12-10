@@ -60,6 +60,18 @@ const es: Messages = {
 			name: 'Tabla RPE',
 			summary:
 				'El porcentaje de tu 1RM para 1 a 12 repeticiones a RPE 6–10, o directamente los pesos.'
+		},
+		dots: {
+			name: 'Calculadora DOTS',
+			summary: 'Compara tu total de powerlifting con el de levantadores de cualquier peso.'
+		},
+		wilks: {
+			name: 'Calculadora Wilks',
+			summary: 'Tu puntuación Wilks y Wilks2 a partir de tu peso corporal y tu total.'
+		},
+		ipfGl: {
+			name: 'Calculadora IPF GL',
+			summary: 'Puntos IPF GL en powerlifting y press de banca, clásico o equipado.'
 		}
 	},
 
@@ -145,6 +157,8 @@ const es: Messages = {
 			'Las series de aproximación hasta tu peso de trabajo te las da la <a href="{href}">calculadora de calentamiento</a>.',
 		toRpe:
 			'¿Entrenas por RPE? La <a href="{href}">tabla RPE</a> convierte tu 1RM en un peso para cualquier número de repeticiones y RPE.',
+		toScore:
+			'¿Haces powerlifting? Suma tu sentadilla, tu press de banca y tu peso muerto, y la <a href="{href}">calculadora DOTS</a> compara ese total con el de levantadores de cualquier peso corporal.',
 		byLift: 'Por ejercicio',
 		allLifts: 'Todos los ejercicios',
 		variant: {
@@ -532,6 +546,235 @@ const es: Messages = {
 			rir: 'RIR',
 			openPlates: 'Discos para {weight} en la calculadora de discos',
 			foot: 'La <a href="{href}">calculadora de discos</a> te dice qué discos poner para cualquiera de estos pesos.'
+		}
+	},
+
+	strength: {
+		names: { wilks: 'Wilks', wilks2: 'Wilks2', dots: 'DOTS', ipfGl: 'IPF GL' },
+		calc: {
+			sex: 'Sexo',
+			men: 'Hombres',
+			women: 'Mujeres',
+			equipment: 'Equipamiento',
+			classic: 'Clásico',
+			equipped: 'Equipado',
+			event: 'Modalidad',
+			powerlifting: 'Powerlifting',
+			benchOnly: 'Solo press de banca',
+			bodyweight: 'Peso corporal',
+			total: 'Total',
+			bench: 'Press de banca',
+			singleLift:
+				'Pensada para el total de sentadilla, press de banca y peso muerto. Con un solo levantamiento, la puntuación es solo de ese.',
+			benchNote: 'Si compites solo en press de banca, elige «Solo press de banca» e introduce tu mejor marca en banca.',
+			bodyweightTooHeavy: 'Introduce un peso corporal de hasta {max} {unit}.',
+			totalTooHeavy: 'Eso supera cualquier total de la historia. Introduce hasta {max} {unit}.',
+			others: 'El mismo total en las otras puntuaciones',
+			ipfGlDefault: 'Powerlifting clásico'
+		},
+		table: {
+			coefficient: 'Coeficiente'
+		},
+		app: {
+			title: ['Registra cada levantamiento.', 'Mira cómo sube tu total.'],
+			text: '<strong>eassy guarda un 1RM estimado y tu mejor peso en cada ejercicio</strong>, sentadilla, press de banca y peso muerto incluidos, y marca cada serie que bate tu récord. No puntúa tu total: eso lo hace esta página, con los números que registra eassy.'
+		},
+		wilks: {
+			name: 'Calculadora Wilks',
+			title: 'Calculadora Wilks: puntuación Wilks y Wilks2, en kg y lb — eassy',
+			description:
+				'Calcula tu puntuación Wilks a partir de tu sexo, tu peso corporal y tu total, con la de Wilks2 (2020) al lado. Coeficientes publicados, en kg y lb, sin registro.',
+			ldDescription:
+				'Una calculadora Wilks que puntúa un total de powerlifting según el sexo y el peso corporal, con la fórmula Wilks original y con Wilks2 (2020).',
+			eyebrow: 'Calculadora Wilks',
+			claim: ['Pesar más no es ser más fuerte.', 'Wilks dice quién lo es.'],
+			lead: 'Introduce tu peso corporal y tu total. Wilks <strong>compara el total con el de levantadores de cualquier peso corporal</strong>, así que alguien de 60 kg y alguien de 120 kg pueden ir en la misma clasificación.',
+			scale: {
+				title: ['Un solo número', 'para todas las categorías.'],
+				intro:
+					'Quien pesa más levanta más, pero no en proporción a su tamaño. Wilks multiplica tu total por un coeficiente que baja a medida que sube el peso corporal, así que la puntuación refleja la fuerza para tu tamaño.',
+				steps: [
+					{
+						tag: 'Wilks',
+						title: 'El clásico, de 1995.',
+						text: 'La fórmula de Robert Wilks fue la que usó la IPF para elegir al mejor levantador hasta finales de 2018, y la mayoría de las federaciones, los récords y los foros la siguen citando.'
+					},
+					{
+						tag: 'Wilks2',
+						title: 'La revisión de 2020.',
+						text: 'En 2020, Wilks reajustó sus coeficientes para que hombres y mujeres, y las categorías más ligeras y más pesadas, cuadren mejor con las intermedias. Va en una escala más alta, así que compara Wilks2 solo con Wilks2.'
+					},
+					{
+						tag: 'Cómo leerla',
+						title: 'Para comparar, no para calificar.',
+						text: 'Una puntuación solo tiene sentido al lado de otras de la misma fórmula: tu última competición, un compañero de entrenamiento, una clasificación. Por sí sola no dice nada de tus levantamientos.'
+					}
+				]
+			},
+			source: {
+				title: 'De dónde salen los números.',
+				intro:
+					'Las dos versiones dividen un número fijo entre un polinomio de tu peso corporal, x, en kg, y multiplican el resultado por tu total en kg. Las libras se pasan antes a kilos.',
+				expressions: [
+					'Wilks = total × 500 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)',
+					'Wilks2 = total × 600 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)'
+				],
+				caveat:
+					'En los extremos, los polinomios se disparan, así que el peso corporal se limita a un rango: de 40 a 201,9 kg en hombres y de 26,51 a 154,53 kg en mujeres en Wilks, y de 40 a 200,95 kg y de 40 a 150,95 kg en Wilks2. Fuera de él, obtienes la puntuación del límite más cercano.',
+				refs: [
+					'Wilks R. <em>Wilks formula.</em> Adoptada por la International Powerlifting Federation y usada hasta finales de 2018.',
+					'Wilks R. <em>Wilks Formula 2 released.</em> Powerlifting Australia; 28 de febrero de 2020.',
+					'Vanderburgh PM, Batterham AM. <em>Validation of the Wilks powerlifting formula.</em> Medicine &amp; Science in Sports &amp; Exercise. 1999;31(12):1869–1875.'
+				]
+			},
+			questions: [
+				{
+					q: '¿Qué es la puntuación Wilks?',
+					a: 'Un total de powerlifting ajustado según el peso corporal y el sexo, para poder comparar a levantadores de distinto tamaño. Tu total se multiplica por un coeficiente de la fórmula Wilks que baja a medida que sube el peso corporal.'
+				},
+				{
+					q: '¿Cómo calculo mi puntuación Wilks?',
+					a: 'Suma tus mejores marcas en sentadilla, press de banca y peso muerto, e introduce ese total con tu peso corporal y tu sexo. La calculadora obtiene tu coeficiente y lo multiplica por el total, en kg o lb.'
+				},
+				{
+					q: '¿Qué diferencia hay entre Wilks y Wilks2?',
+					a: 'Wilks2 es la revisión que Robert Wilks publicó en 2020. Sus coeficientes nuevos acercan a hombres y mujeres, y a los levantadores más ligeros y más pesados, y usa 600 en lugar de 500, así que sus puntuaciones salen más altas. Las dos escalas no se pueden mezclar.'
+				},
+				{
+					q: '¿La IPF sigue usando Wilks?',
+					a: 'No. La IPF usó Wilks hasta finales de 2018, los IPF Points en 2019 y, desde 2020, elige a sus mejores levantadores con IPF GL. Muchas otras federaciones siguen usando Wilks o DOTS.'
+				},
+				{
+					q: '¿Puedo usar Wilks para un solo levantamiento?',
+					a: 'La fórmula se pensó para el total de los tres levantamientos, pero el cálculo funciona igual con uno solo, así que puedes introducir tu press de banca o tu peso muerto para comparar ese levantamiento. Compáralo solo con otras puntuaciones de un solo levantamiento.'
+				}
+			]
+		},
+		dots: {
+			name: 'Calculadora DOTS',
+			title: 'Calculadora DOTS: puntuación DOTS de powerlifting, en kg y lb — eassy',
+			description:
+				'Calcula tu puntuación DOTS a partir de tu sexo, tu peso corporal y tu total, con Wilks e IPF GL al lado. Coeficientes publicados, en kg y lb, sin registro.',
+			ldDescription:
+				'Una calculadora DOTS que puntúa un total de powerlifting según el sexo y el peso corporal, con los coeficientes DOTS publicados.',
+			eyebrow: 'Calculadora DOTS',
+			claim: ['Tu total,', 'pese lo que pese.'],
+			lead: 'Introduce tu peso corporal y tu total. DOTS <strong>puntúa el total para poder comparar a levantadores de cualquier tamaño</strong>: es el número que las clasificaciones de powerlifting ponen junto a cada resultado.',
+			scale: {
+				title: ['Fuerza para tu tamaño.', 'No solo fuerza.'],
+				intro:
+					'Quien pesa más mueve más kilos, pero menos por cada kilo que pesa. DOTS multiplica tu total por un coeficiente que baja a medida que sube el peso corporal, así que la puntuación refleja la fuerza para tu tamaño.',
+				steps: [
+					{
+						tag: 'DOTS',
+						title: 'Pensada para sustituir a Wilks.',
+						text: 'La federación alemana BVDK creó DOTS después de que la IPF abandonara Wilks. Está ajustada a resultados recientes y hoy es la puntuación que OpenPowerlifting muestra junto a cada competición.'
+					},
+					{
+						tag: 'Escala',
+						title: 'Cerca de Wilks.',
+						text: 'DOTS usa la misma escala de 500 puntos que el Wilks original, así que los dos números quedan cerca, aunque nunca son idénticos.'
+					},
+					{
+						tag: 'Cómo leerla',
+						title: 'Para comparar, no para calificar.',
+						text: 'Una puntuación solo tiene sentido al lado de otras puntuaciones DOTS: tu última competición, un compañero de entrenamiento, una clasificación. Por sí sola no dice nada de tus levantamientos.'
+					}
+				]
+			},
+			source: {
+				title: 'De dónde salen los números.',
+				intro:
+					'DOTS divide 500 entre un polinomio de tu peso corporal, x, en kg, y multiplica el resultado por tu total en kg. Las libras se pasan antes a kilos.',
+				expressions: ['DOTS = total × 500 ÷ (a + bx + cx² + dx³ + ex⁴)'],
+				caveat:
+					'El peso corporal se limita al rango de la fórmula: de 40 a 210 kg en hombres y de 40 a 150 kg en mujeres. Fuera de él, obtienes la puntuación del límite más cercano.',
+				refs: [
+					'Konertz T. <em>DOTS formula.</em> Bundesverband Deutscher Kraftdreikämpfer (BVDK).',
+					'OpenPowerlifting. <em>Coefficients: DOTS.</em> openpowerlifting.org, el archivo abierto de resultados de competiciones de powerlifting.'
+				]
+			},
+			questions: [
+				{
+					q: '¿Qué es la puntuación DOTS?',
+					a: 'Un total de powerlifting ajustado según el peso corporal y el sexo, para poder comparar a levantadores de distinto tamaño. Tu total se multiplica por un coeficiente de la fórmula DOTS que baja a medida que sube el peso corporal.'
+				},
+				{
+					q: '¿Qué significa DOTS?',
+					a: 'Dynamic Objective Team Scoring. Su autor, Tim Konertz, ha contado que primero tuvo el nombre y después buscó las palabras que encajaran.'
+				},
+				{
+					q: '¿Es DOTS mejor que Wilks?',
+					a: 'DOTS se ajustó a resultados más recientes y trata a los levantadores más ligeros y más pesados de forma más equilibrada que el Wilks original. Ninguna es exacta: usa la de tu federación o tu clasificación.'
+				},
+				{
+					q: '¿Puedo usar DOTS para un solo levantamiento?',
+					a: 'La fórmula se pensó para el total de los tres levantamientos, pero el cálculo funciona igual con uno solo, así que puedes introducir tu press de banca o tu peso muerto para comparar ese levantamiento. Compáralo solo con otras puntuaciones de un solo levantamiento.'
+				}
+			]
+		},
+		ipfGl: {
+			name: 'Calculadora IPF GL',
+			title: 'Calculadora IPF GL: puntos IPF GL, clásico y equipado — eassy',
+			description:
+				'Calcula tus puntos IPF GL en powerlifting y press de banca, clásico o equipado, a partir de tu sexo, tu peso corporal y tu total. Coeficientes de la IPF, en kg y lb.',
+			ldDescription:
+				'Una calculadora IPF GL que puntúa un resultado de powerlifting o de press de banca según el sexo, el peso corporal y el equipamiento, con los coeficientes publicados por la IPF.',
+			eyebrow: 'Calculadora IPF GL',
+			claim: ['La puntuación de la IPF.', 'Para tu total.'],
+			lead: 'Introduce tu peso corporal y tu total, y elige clásico o equipado. IPF GL es <strong>la fórmula con la que la IPF elige a sus mejores levantadores</strong>, en la competición completa o solo en press de banca.',
+			scale: {
+				title: ['Cuatro fórmulas', 'con un solo nombre.'],
+				intro:
+					'IPF GL tiene coeficientes distintos para hombres y mujeres, para clásico y equipado, y para competición completa o solo press de banca, así que cada resultado se compara con el de quienes compiten en las mismas condiciones.',
+				steps: [
+					{
+						tag: 'Clásico o equipado',
+						title: 'Según cómo compitas.',
+						text: 'En clásico no hay equipo de soporte: solo rodilleras, cinturón y muñequeras. En equipado se compite con monos y camisetas de press de banca, que añaden kilos a la barra, y por eso tiene sus propios coeficientes.'
+					},
+					{
+						tag: 'Escala',
+						title: 'Unos 100 puntos en la élite.',
+						text: 'La escala ronda los 100 puntos. Los mejores resultados de los mundiales de la IPF quedan cerca de 100 o algo por encima.'
+					},
+					{
+						tag: 'Historia',
+						title: 'En uso desde 2020.',
+						text: 'La IPF dejó Wilks después de 2018, usó los IPF Points durante un año y, desde 2020, elige a sus mejores levantadores con IPF GL.'
+					}
+				]
+			},
+			source: {
+				title: 'De dónde salen los números.',
+				intro:
+					'IPF GL divide 100 entre una curva de tu peso corporal, x, en kg, y multiplica el resultado por tu total en kg. Las libras se pasan antes a kilos. A, B y C dependen del sexo, el equipamiento y la modalidad.',
+				expressions: ['IPF GL = total × 100 ÷ (A − B × e^(−C × x))'],
+				caveat:
+					'La IPF no puntúa a levantadores de menos de 35 kg, así que ahí la calculadora da 0. No hay límite superior.',
+				refs: [
+					'International Powerlifting Federation. <em>IPF GL Coefficients.</em> 2020.',
+					'OpenPowerlifting. <em>Coefficients: IPF GL (Goodlift).</em> openpowerlifting.org, contrastado con los resultados de los mundiales de la IPF de 2019.'
+				]
+			},
+			questions: [
+				{
+					q: '¿Qué son los puntos IPF GL?',
+					a: 'La fórmula de la IPF para comparar a levantadores de distinto peso corporal, con la que elige a sus mejores levantadores desde 2020. Tu total se ajusta con coeficientes según tu sexo, tu equipamiento y la modalidad, en una escala en la que los resultados de nivel mundial quedan cerca de 100.'
+				},
+				{
+					q: '¿Qué significa GL?',
+					a: 'Goodlift. La IPF publica la fórmula como IPF GL, y también la verás como puntos Goodlift o puntos GL.'
+				},
+				{
+					q: '¿Elijo clásico o equipado?',
+					a: 'Clásico si has competido sin equipo de soporte, como mucho con rodilleras, cinturón y muñequeras. Equipado si has llevado mono de sentadilla, mono de peso muerto o camiseta de press de banca.'
+				},
+				{
+					q: '¿Por qué mi puntuación IPF GL es mucho más baja que mi Wilks?',
+					a: 'Van en escalas distintas. Wilks y DOTS llegan a unos 500 o más; IPF GL, a unos 100. Compara IPF GL solo con otras puntuaciones IPF GL.'
+				}
+			]
 		}
 	},
 

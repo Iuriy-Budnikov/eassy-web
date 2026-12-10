@@ -60,6 +60,18 @@ const de: Messages = {
 			name: 'RPE-Tabelle',
 			summary:
 				'Der Anteil an deinem 1RM für 1 bis 12 Wiederholungen bei RPE 6 bis 10, oder gleich die Gewichte.'
+		},
+		dots: {
+			name: 'DOTS-Rechner',
+			summary: 'Bewerte dein Total im Kraftdreikampf, unabhängig vom Körpergewicht.'
+		},
+		wilks: {
+			name: 'Wilks-Rechner',
+			summary: 'Deine Wilks- und Wilks2-Punkte aus Körpergewicht und Total.'
+		},
+		ipfGl: {
+			name: 'IPF-GL-Rechner',
+			summary: 'IPF-GL-Punkte für Kraftdreikampf und Bankdrücken, Classic oder Equipped.'
 		}
 	},
 
@@ -145,6 +157,8 @@ const de: Messages = {
 			'Die Aufwärmsätze bis zu deinem Arbeitsgewicht plant der <a href="{href}">Aufwärm-Rechner</a>.',
 		toRpe:
 			'Du trainierst nach RPE? Die <a href="{href}">RPE-Tabelle</a> macht aus deinem 1RM ein Gewicht für jede Wiederholungszahl und jedes RPE.',
+		toScore:
+			'Du machst Kraftdreikampf? Zähl Kniebeuge, Bankdrücken und Kreuzheben zusammen, und der <a href="{href}">DOTS-Rechner</a> bewertet dein Total unabhängig vom Körpergewicht.',
 		byLift: 'Nach Übung',
 		allLifts: 'Alle Übungen',
 		variant: {
@@ -532,6 +546,236 @@ const de: Messages = {
 			rir: 'RIR',
 			openPlates: 'Scheiben für {weight} im Hantelscheiben-Rechner',
 			foot: 'Die Scheiben für jedes dieser Gewichte zeigt dir der <a href="{href}">Hantelscheiben-Rechner</a>.'
+		}
+	},
+
+	strength: {
+		names: { wilks: 'Wilks', wilks2: 'Wilks2', dots: 'DOTS', ipfGl: 'IPF GL' },
+		calc: {
+			sex: 'Geschlecht',
+			men: 'Männer',
+			women: 'Frauen',
+			equipment: 'Ausrüstung',
+			classic: 'Classic',
+			equipped: 'Equipped',
+			event: 'Disziplin',
+			powerlifting: 'Kraftdreikampf',
+			benchOnly: 'Nur Bankdrücken',
+			bodyweight: 'Körpergewicht',
+			total: 'Total',
+			bench: 'Bankdrücken',
+			singleLift:
+				'Gedacht für das Total aus Kniebeuge, Bankdrücken und Kreuzheben. Gibst du nur eine einzelne Übung ein, bekommst du die Punkte für diese Übung.',
+			benchNote:
+				'Für einen Wettkampf im Bankdrücken wähl „Nur Bankdrücken“ und gib dein bestes Bankdrücken ein.',
+			bodyweightTooHeavy: 'Gib ein Körpergewicht bis {max} {unit} ein.',
+			totalTooHeavy: 'Ein solches Total hat noch niemand geschafft. Gib höchstens {max} {unit} ein.',
+			others: 'Dasselbe Total in den anderen Wertungen',
+			ipfGlDefault: 'Kraftdreikampf Classic'
+		},
+		table: {
+			coefficient: 'Koeffizient'
+		},
+		app: {
+			title: ['Jede Übung erfassen.', 'Zusehen, wie das Total steigt.'],
+			text: '<strong>eassy führt für jede Übung ein geschätztes 1RM und dein bestes Gewicht</strong>, auch für Kniebeuge, Bankdrücken und Kreuzheben, und markiert jeden Satz, der deinen Rekord bricht. Punkte für dein Total vergibt eassy nicht; das übernimmt diese Seite, mit den Zahlen aus eassy.'
+		},
+		wilks: {
+			name: 'Wilks-Rechner',
+			title: 'Wilks-Rechner: Wilks- & Wilks2-Punkte berechnen, kg & lb — eassy',
+			description:
+				'Berechne deine Wilks-Punkte aus Geschlecht, Körpergewicht und Total, daneben die Wilks2-Punkte von 2020. Veröffentlichte Koeffizienten, kg und lb, ohne Anmeldung.',
+			ldDescription:
+				'Ein Wilks-Rechner, der ein Total im Kraftdreikampf nach Geschlecht und Körpergewicht bewertet, mit der ursprünglichen Wilks-Formel und mit Wilks2 (2020).',
+			eyebrow: 'Wilks-Rechner',
+			claim: ['Schwerer heißt nicht stärker.', 'Wilks zeigt, wer es ist.'],
+			lead: 'Gib dein Körpergewicht und dein Total ein. Wilks <strong>bewertet das Total im Vergleich mit Athleten jeder Gewichtsklasse</strong>, so stehen Athleten mit 60 kg und mit 120 kg in einer Rangliste.',
+			scale: {
+				title: ['Eine Zahl', 'für jede Gewichtsklasse.'],
+				intro:
+					'Schwerere Athleten heben mehr, aber nicht im Verhältnis zu ihrem Gewicht. Wilks multipliziert dein Total mit einem Koeffizienten, der mit steigendem Körpergewicht kleiner wird. So zeigen die Punkte, wie stark du für dein Gewicht bist.',
+				steps: [
+					{
+						tag: 'Wilks',
+						title: 'Der Klassiker von 1995.',
+						text: 'Die Formel von Robert Wilks war bis Ende 2018 die Best-Lifter-Wertung der IPF, und die meisten Verbände, Rekordlisten und Forenbeiträge nennen sie bis heute.'
+					},
+					{
+						tag: 'Wilks2',
+						title: 'Die Überarbeitung von 2020.',
+						text: 'Wilks hat seine Koeffizienten 2020 neu abgestimmt, damit Männer und Frauen und die leichtesten und schwersten Klassen besser zu den mittleren passen. Die Skala liegt höher, vergleiche Wilks2 also nur mit Wilks2.'
+					},
+					{
+						tag: 'So liest du sie',
+						title: 'Zum Vergleichen, nicht zum Benoten.',
+						text: 'Punkte sagen nur neben anderen Punkten aus derselben Formel etwas aus: deinem letzten Wettkampf, einem Trainingspartner, einer Rangliste. Über deine Leistung an sich sagen sie nichts.'
+					}
+				]
+			},
+			source: {
+				title: 'Woher die Zahlen kommen.',
+				intro:
+					'Beide Versionen teilen eine feste Zahl durch ein Polynom deines Körpergewichts x in kg und multiplizieren das Ergebnis mit deinem Total in kg. Pfund werden vorher umgerechnet.',
+				expressions: [
+					'Wilks = Total × 500 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)',
+					'Wilks2 = Total × 600 ÷ (a + bx + cx² + dx³ + ex⁴ + fx⁵)'
+				],
+				caveat:
+					'An den Rändern liefern die Polynome unbrauchbare Werte, deshalb ist das Körpergewicht begrenzt: bei Wilks auf 40 bis 201,9 kg für Männer und 26,51 bis 154,53 kg für Frauen, bei Wilks2 auf 40 bis 200,95 kg und 40 bis 150,95 kg. Außerhalb davon bekommst du die Punkte am nächstgelegenen Grenzwert.',
+				refs: [
+					'Wilks R. <em>Wilks formula.</em> Von der International Powerlifting Federation übernommen und bis Ende 2018 verwendet.',
+					'Wilks R. <em>Wilks Formula 2 released.</em> Powerlifting Australia; 28. Februar 2020.',
+					'Vanderburgh PM, Batterham AM. <em>Validation of the Wilks powerlifting formula.</em> Medicine &amp; Science in Sports &amp; Exercise. 1999;31(12):1869–1875.'
+				]
+			},
+			questions: [
+				{
+					q: 'Was sind Wilks-Punkte?',
+					a: 'Ein Total im Kraftdreikampf, umgerechnet nach Körpergewicht und Geschlecht, damit sich Athleten unterschiedlicher Größe vergleichen lassen. Dein Total wird mit einem Koeffizienten aus der Wilks-Formel multipliziert, der mit steigendem Körpergewicht kleiner wird.'
+				},
+				{
+					q: 'Wie berechne ich meine Wilks-Punkte?',
+					a: 'Zähl deine Bestleistungen in Kniebeuge, Bankdrücken und Kreuzheben zusammen und gib dieses Total mit Körpergewicht und Geschlecht ein. Der Rechner ermittelt deinen Koeffizienten und multipliziert ihn mit dem Total, in kg oder lb.'
+				},
+				{
+					q: 'Was ist der Unterschied zwischen Wilks und Wilks2?',
+					a: 'Wilks2 ist die Überarbeitung von Robert Wilks aus dem Jahr 2020. Neue Koeffizienten bringen Männer und Frauen und die leichtesten und schwersten Athleten besser in Einklang, und statt 500 steht 600 in der Formel, die Punkte fallen also höher aus. Die beiden Skalen lassen sich nicht mischen.'
+				},
+				{
+					q: 'Nutzt die IPF noch Wilks?',
+					a: 'Nein. Die IPF hat Wilks bis Ende 2018 verwendet, 2019 die IPF Points und ermittelt ihre Best Lifter seit 2020 mit IPF GL. Viele andere Verbände nutzen weiterhin Wilks oder DOTS.'
+				},
+				{
+					q: 'Kann ich Wilks für eine einzelne Übung nutzen?',
+					a: 'Die Formel ist für das Total aus drei Übungen gedacht, rechnet bei einer einzelnen aber genauso. Du kannst also dein Bankdrücken oder Kreuzheben eingeben und diese Übung vergleichen, allerdings nur mit anderen Punkten für eine einzelne Übung.'
+				}
+			]
+		},
+		dots: {
+			name: 'DOTS-Rechner',
+			title: 'DOTS-Rechner: DOTS-Punkte im Kraftdreikampf berechnen, kg & lb — eassy',
+			description:
+				'Berechne deine DOTS-Punkte aus Geschlecht, Körpergewicht und Total, daneben Wilks und IPF GL. Veröffentlichte Koeffizienten, kg und lb, ohne Anmeldung.',
+			ldDescription:
+				'Ein DOTS-Rechner, der ein Total im Kraftdreikampf nach Geschlecht und Körpergewicht mit den veröffentlichten DOTS-Koeffizienten bewertet.',
+			eyebrow: 'DOTS-Rechner',
+			claim: ['Dein Total,', 'egal bei welchem Gewicht.'],
+			lead: 'Gib dein Körpergewicht und dein Total ein. DOTS <strong>macht Totals über alle Gewichtsklassen hinweg vergleichbar</strong>. Diese Zahl steht in Ranglisten im Kraftdreikampf neben jedem Ergebnis.',
+			scale: {
+				title: ['Stark für dein Gewicht.', 'Nicht nur stark.'],
+				intro:
+					'Ein schwererer Athlet bewegt mehr Gewicht, aber weniger pro Kilo Körpergewicht. DOTS multipliziert dein Total mit einem Koeffizienten, der mit steigendem Körpergewicht sinkt. So zeigen die Punkte, wie stark du für dein Gewicht bist.',
+				steps: [
+					{
+						tag: 'DOTS',
+						title: 'Als Nachfolger von Wilks gedacht.',
+						text: 'Der Bundesverband Deutscher Kraftdreikämpfer (BVDK) hat DOTS eingeführt, nachdem sich die IPF von Wilks verabschiedet hatte. Die Formel beruht auf aktuellen Ergebnissen, und OpenPowerlifting zeigt sie heute neben jedem Wettkampf.'
+					},
+					{
+						tag: 'Skala',
+						title: 'Nah an Wilks.',
+						text: 'DOTS nutzt dieselbe 500-Punkte-Skala wie das ursprüngliche Wilks. Deshalb liegen beide Werte nah beieinander, sind aber nie ganz gleich.'
+					},
+					{
+						tag: 'So liest du sie',
+						title: 'Zum Vergleichen, nicht zum Benoten.',
+						text: 'Punkte sagen nur neben anderen DOTS-Punkten etwas aus: deinem letzten Wettkampf, einem Trainingspartner, einer Rangliste. Über deine Leistung an sich sagen sie nichts.'
+					}
+				]
+			},
+			source: {
+				title: 'Woher die Zahlen kommen.',
+				intro:
+					'DOTS teilt 500 durch ein Polynom deines Körpergewichts x in kg und multipliziert das Ergebnis mit deinem Total in kg. Pfund werden vorher umgerechnet.',
+				expressions: ['DOTS = Total × 500 ÷ (a + bx + cx² + dx³ + ex⁴)'],
+				caveat:
+					'Das Körpergewicht bleibt im Bereich der Formel: 40 bis 210 kg für Männer und 40 bis 150 kg für Frauen. Außerhalb davon bekommst du die Punkte am nächstgelegenen Grenzwert.',
+				refs: [
+					'Konertz T. <em>DOTS formula.</em> Bundesverband Deutscher Kraftdreikämpfer (BVDK).',
+					'OpenPowerlifting. <em>Coefficients: DOTS.</em> openpowerlifting.org, das offene Archiv für Wettkampfergebnisse im Kraftdreikampf.'
+				]
+			},
+			questions: [
+				{
+					q: 'Was sind DOTS-Punkte?',
+					a: 'Ein Total im Kraftdreikampf, umgerechnet nach Körpergewicht und Geschlecht, damit sich Athleten unterschiedlicher Größe vergleichen lassen. Dein Total wird mit einem Koeffizienten aus der DOTS-Formel multipliziert, der mit steigendem Körpergewicht kleiner wird.'
+				},
+				{
+					q: 'Wofür steht DOTS?',
+					a: 'Für Dynamic Objective Team Scoring. Laut ihrem Erfinder Tim Konertz stand der Name zuerst fest, die passenden Wörter kamen danach.'
+				},
+				{
+					q: 'Ist DOTS besser als Wilks?',
+					a: 'DOTS beruht auf neueren Ergebnissen und behandelt die leichtesten und schwersten Athleten ausgewogener als das ursprüngliche Wilks. Exakt ist keine der beiden Formeln; nimm die, die dein Verband oder deine Rangliste verwendet.'
+				},
+				{
+					q: 'Kann ich DOTS für eine einzelne Übung nutzen?',
+					a: 'Die Formel ist für das Total aus drei Übungen gedacht, rechnet bei einer einzelnen aber genauso. Du kannst also dein Bankdrücken oder Kreuzheben eingeben und diese Übung vergleichen, allerdings nur mit anderen Punkten für eine einzelne Übung.'
+				}
+			]
+		},
+		ipfGl: {
+			name: 'IPF-GL-Rechner',
+			title: 'IPF-GL-Rechner: IPF-GL-Punkte für Classic & Equipped — eassy',
+			description:
+				'Berechne deine IPF-GL-Punkte für Kraftdreikampf und Bankdrücken, Classic oder Equipped, aus Geschlecht, Körpergewicht und Total. Veröffentlichte IPF-Koeffizienten, kg und lb.',
+			ldDescription:
+				'Ein IPF-GL-Rechner, der ein Ergebnis im Kraftdreikampf oder Bankdrücken nach Geschlecht, Körpergewicht und Ausrüstung mit den veröffentlichten Koeffizienten der IPF bewertet.',
+			eyebrow: 'IPF-GL-Rechner',
+			claim: ['Die Wertung der IPF.', 'Für dein Total.'],
+			lead: 'Gib dein Körpergewicht und dein Total ein und wähl Classic oder Equipped. Mit IPF GL <strong>ermittelt die IPF ihre Best Lifter</strong>, im Kraftdreikampf wie im Bankdrücken.',
+			scale: {
+				title: ['Vier Formeln', 'unter einem Namen.'],
+				intro:
+					'IPF GL hat eigene Koeffizienten für Männer und Frauen, Classic und Equipped, Kraftdreikampf und Bankdrücken. So wird jedes Ergebnis mit Athleten verglichen, die unter denselben Bedingungen angetreten sind.',
+				steps: [
+					{
+						tag: 'Classic oder Equipped',
+						title: 'Wähl, wie du gehoben hast.',
+						text: 'Classic ist raw: mit Kniebandagen, Gürtel und Handgelenkbandagen. Equipped heißt mit stützenden Anzügen und Bankdrückshirts, die mehr Gewicht auf die Stange bringen. Deshalb gibt es dafür eigene Koeffizienten.'
+					},
+					{
+						tag: 'Skala',
+						title: 'Um 100 an der Spitze.',
+						text: 'Die Punkte liegen auf einer Skala um 100. Die besten Ergebnisse bei IPF-Weltmeisterschaften landen bei 100 oder knapp darüber.'
+					},
+					{
+						tag: 'Geschichte',
+						title: 'Seit 2020 im Einsatz.',
+						text: 'Die IPF hat Wilks nach 2018 abgelöst, ein Jahr lang die IPF Points verwendet und ermittelt ihre Best Lifter seit 2020 mit IPF GL.'
+					}
+				]
+			},
+			source: {
+				title: 'Woher die Zahlen kommen.',
+				intro:
+					'IPF GL teilt 100 durch eine Kurve deines Körpergewichts x in kg und multipliziert das Ergebnis mit deinem Total in kg. Pfund werden vorher umgerechnet. A, B und C hängen von Geschlecht, Ausrüstung und Disziplin ab.',
+				expressions: ['IPF GL = Total × 100 ÷ (A − B × e^(−C × x))'],
+				caveat:
+					'Unter 35 kg Körpergewicht vergibt die IPF keine Punkte, dort zeigt der Rechner 0. Eine Obergrenze gibt es nicht.',
+				refs: [
+					'International Powerlifting Federation. <em>IPF GL Coefficients.</em> 2020.',
+					'OpenPowerlifting. <em>Coefficients: IPF GL (Goodlift).</em> openpowerlifting.org, abgeglichen mit den Ergebnissen der IPF-Weltmeisterschaften 2019.'
+				]
+			},
+			questions: [
+				{
+					q: 'Was sind IPF-GL-Punkte?',
+					a: 'Die Formel, mit der die IPF Athleten aller Gewichtsklassen vergleicht und seit 2020 ihre Best Lifter ermittelt. Dein Total wird mit Koeffizienten für Geschlecht, Ausrüstung und Disziplin auf eine Skala umgerechnet, auf der Weltklasse-Ergebnisse bei etwa 100 liegen.'
+				},
+				{
+					q: 'Wofür steht GL?',
+					a: 'Für Goodlift. Die IPF veröffentlicht die Formel als IPF GL, du liest aber auch Goodlift-Punkte oder GL-Punkte.'
+				},
+				{
+					q: 'Soll ich Classic oder Equipped wählen?',
+					a: 'Classic, wenn du raw gehoben hast, also höchstens mit Kniebandagen, Gürtel und Handgelenkbandagen. Equipped, wenn du einen Kniebeugenanzug, Kreuzhebeanzug oder ein Bankdrückshirt getragen hast.'
+				},
+				{
+					q: 'Warum sind meine IPF-GL-Punkte so viel niedriger als meine Wilks-Punkte?',
+					a: 'Die Skalen sind verschieden. Wilks und DOTS reichen bis etwa 500 und darüber, IPF GL bis etwa 100. Vergleiche IPF GL nur mit IPF GL.'
+				}
+			]
 		}
 	},
 

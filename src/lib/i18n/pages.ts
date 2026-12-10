@@ -69,6 +69,27 @@ const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
 		fr: '/calculateurs/tableau-rpe',
 		pt: '/calculadoras/tabela-rpe'
 	},
+	'/tools/wilks-calculator': {
+		uk: '/kalkuliatory/kalkuliator-wilksa',
+		de: '/rechner/wilks-rechner',
+		es: '/calculadoras/calculadora-wilks',
+		fr: '/calculateurs/calcul-wilks',
+		pt: '/calculadoras/calculadora-wilks'
+	},
+	'/tools/dots-calculator': {
+		uk: '/kalkuliatory/kalkuliator-dots',
+		de: '/rechner/dots-rechner',
+		es: '/calculadoras/calculadora-dots',
+		fr: '/calculateurs/calcul-dots',
+		pt: '/calculadoras/calculadora-dots'
+	},
+	'/tools/ipf-gl-calculator': {
+		uk: '/kalkuliatory/kalkuliator-ipf-gl',
+		de: '/rechner/ipf-gl-rechner',
+		es: '/calculadoras/calculadora-ipf-gl',
+		fr: '/calculateurs/calcul-ipf-gl',
+		pt: '/calculadoras/calculadora-ipf-gl'
+	},
 	'/support': {
 		uk: '/pidtrymka',
 		de: '/support',

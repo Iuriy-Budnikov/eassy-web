@@ -100,6 +100,10 @@ _Avoid_: Reps left, buffer
 How hard a whole workout felt, rated once after it on Apple's 0–10 Perceived Exertion scale. It is what eassy records, and it is not RPE: the app never asks how hard a single set was.
 _Avoid_: RPE (for this), workout RPE, set RPE
 
+**Strength score**:
+A number that lets lifters of different bodyweights and sexes compare their totals, worked out with a published formula: Wilks, DOTS or IPF GL.
+_Avoid_: Points, coefficient, relative strength
+
 **Lift variant**:
 A Tool set up for one lift (bench, squat or deadlift) and written for that lift's own search. It is the same Tool, not a new one.
 _Avoid_: Preset page, sub-calculator
