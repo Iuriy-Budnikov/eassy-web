@@ -202,8 +202,8 @@
 
 	.columns {
 		display: grid;
-		grid-template-columns: repeat(5, minmax(0, 1fr));
-		gap: var(--space-24) var(--space-16);
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+		gap: var(--space-24) var(--space-8);
 		padding: var(--space-32) var(--space-12) var(--space-24);
 	}
 
@@ -226,10 +226,10 @@
 		align-items: center;
 		justify-content: space-between;
 		gap: var(--space-8);
-		padding: var(--space-8) var(--space-12);
-		border-radius: 1rem;
+		padding: 0.375rem var(--space-12);
+		border-radius: 0.875rem;
 		color: var(--fg);
-		font-size: var(--font-size-300);
+		font-size: var(--font-size-200);
 		font-weight: var(--weight-semibold);
 		letter-spacing: -0.01em;
 		line-height: 1.25;

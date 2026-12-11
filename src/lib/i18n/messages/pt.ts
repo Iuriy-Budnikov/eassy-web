@@ -154,10 +154,6 @@ const pt: Messages = {
 				a: 'Podes, com alguém a ajudar e um bom aquecimento, mas custa a recuperar e o risco de lesão é maior. Para a maioria, basta voltar a estimá-lo a partir de uma série dura a cada poucas semanas.'
 			}
 		],
-		app: {
-			title: ['O teu máximo, sempre atual.', 'A cada série que registas.'],
-			text: '<strong>A eassy calcula um máximo estimado para cada exercício</strong> a partir da tua melhor série registada, com a mesma fórmula de Epley, no iPhone e no Apple Watch. Depois, a Progressão Inteligente sugere o próximo peso a tentar.'
-		},
 		calc: {
 			yourSet: 'A tua série',
 			weight: 'Peso',
@@ -380,10 +376,6 @@ const pt: Messages = {
 				a: 'As de mola são tão leves que podes ignorá-las. As de competição pesam 2,5 kg cada, por isso, se as usares, soma 5 kg à barra em Personalizada.'
 			}
 		],
-		app: {
-			title: ['O próximo peso.', 'Sugerido a cada série.'],
-			text: '<strong>A Progressão Inteligente sugere o próximo peso a tentar</strong> em cada exercício, a partir das séries que registas no iPhone e no Apple Watch. Carrega, levanta, regista.'
-		},
 		calc: {
 			label: 'Calculadora de discos',
 			yourBar: 'A tua barra',
@@ -458,10 +450,6 @@ const pt: Messages = {
 				a: 'Então a barra é o teu aquecimento. Faz uma ou duas séries com ela e começa.'
 			}
 		],
-		app: {
-			title: ['Regista o aquecimento.', 'Só contam as séries de trabalho.'],
-			text: '<strong>Marca uma série como aquecimento na eassy</strong>, no iPhone ou no Apple Watch, e essa série não entra nas contas do teu volume de treino nem da tua recuperação.'
-		},
 		calc: {
 			label: 'Calculadora de aquecimento',
 			yourLift: 'O teu exercício',
@@ -552,10 +540,6 @@ const pt: Messages = {
 				a: 'Quando pousas a barra, pergunta a ti próprio quantas repetições limpas ainda conseguias fazer. No início é comum subestimar o que sobra, por isso convém filmar algumas séries ou levar uma até à falha de vez em quando para afinar.'
 			}
 		],
-		app: {
-			title: ['Avalia o treino.', 'A eassy escolhe a carga seguinte.'],
-			text: '<strong>No fim de cada treino na eassy, indica quanto te custou</strong> na escala de esforço da Apple, de 0 a 10. É uma só nota para o treino inteiro, não para cada série, e a Progressão Inteligente tem-na em conta: depois de um dia no limite mantém a carga, depois de um fácil sobe um pouco.'
-		},
 		calc: {
 			label: 'Tabela RPE',
 			yourMax: 'O teu 1RM',
@@ -598,10 +582,6 @@ const pt: Messages = {
 		},
 		table: {
 			coefficient: 'Coeficiente'
-		},
-		app: {
-			title: ['Regista cada exercício.', 'Vê o total a subir.'],
-			text: '<strong>A eassy guarda um 1RM estimado e o teu melhor peso em cada exercício</strong>, agachamento, supino e peso morto incluídos, e assinala cada série que bate o teu recorde. Não calcula a pontuação do teu total: é esta página que o faz, com os números que a eassy regista.'
 		},
 		wilks: {
 			name: 'Calculadora Wilks',
@@ -800,11 +780,6 @@ const pt: Messages = {
 				}
 			]
 		}
-	},
-
-	appClose: {
-		eyebrow: 'eassy',
-		alt: 'A eassy no Apple Watch e no iPhone: a Progressão Inteligente sugere acrescentar 5 lb à remada curvada com barra porque o objetivo foi atingido da última vez.'
 	}
 };
 

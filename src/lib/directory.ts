@@ -45,9 +45,12 @@ export function directory(): DirectoryColumn[] {
 				...COMPARED.map((id) => ({
 					name: fill(c.compare.hub.vs, { name: COMPETITOR_NAMES[id] }),
 					path: href(`/compare/${id}`)
-				})),
-				...ROUNDUP_IDS.map((id) => ({ name: c.roundups.items[id].crumb, path: href(`/best/${id}`) }))
+				}))
 			]
+		},
+		{
+			heading: c.roundups.hub,
+			links: ROUNDUP_IDS.map((id) => ({ name: c.roundups.items[id].crumb, path: href(`/best/${id}`) }))
 		},
 		{
 			heading: t.support,

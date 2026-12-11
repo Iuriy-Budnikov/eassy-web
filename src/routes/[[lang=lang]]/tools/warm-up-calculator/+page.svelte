@@ -4,7 +4,6 @@
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
-	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 	import WarmUpCalculator from '$lib/tools/WarmUpCalculator.svelte';
 	import { WARM_UP_PATH } from '$lib/tools/warm-up';
 
@@ -79,7 +78,6 @@
 		<Questions items={t.questions} />
 	</section>
 
-	<ToolInApp title={t.app.title}>{@html t.app.text}</ToolInApp>
 </SearchPage>
 
 <style>

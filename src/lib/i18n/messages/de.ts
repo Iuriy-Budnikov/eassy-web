@@ -154,10 +154,6 @@ const de: Messages = {
 				a: 'Kannst du, mit Sicherungspartner und gründlichem Aufwärmen. Davon erholst du dich aber langsam, und das Verletzungsrisiko ist höher. Für die meisten reicht es, das Maximum alle paar Wochen aus einem harten Satz neu zu schätzen.'
 			}
 		],
-		app: {
-			title: ['Dein Maximum, immer aktuell.', 'Mit jedem erfassten Satz.'],
-			text: '<strong>eassy berechnet für jede Übung ein geschätztes Maximum</strong> aus deinem besten erfassten Satz, mit derselben Epley-Formel, auf iPhone und Apple Watch. Smart Progression schlägt dann das nächste Gewicht vor.'
-		},
 		calc: {
 			yourSet: 'Dein Satz',
 			weight: 'Gewicht',
@@ -380,10 +376,6 @@ const de: Messages = {
 				a: 'Federverschlüsse sind so leicht, dass du sie ignorieren kannst. Wettkampfverschlüsse wiegen 2,5 kg pro Stück; wenn du sie nutzt, wähl „Eigene“ und rechne 5 kg zum Gewicht der Stange dazu.'
 			}
 		],
-		app: {
-			title: ['Das nächste Gewicht.', 'Bei jedem Satz vorgeschlagen.'],
-			text: '<strong>Smart Progression schlägt dir für jede Übung das nächste Gewicht vor</strong>, ausgehend von den Sätzen, die du auf iPhone und Apple Watch erfasst. Laden, heben, eintragen.'
-		},
 		calc: {
 			label: 'Hantelscheiben-Rechner',
 			yourBar: 'Deine Stange',
@@ -458,10 +450,6 @@ const de: Messages = {
 				a: 'Dann ist die Stange dein Aufwärmen. Mach einen oder zwei Sätze damit und leg los.'
 			}
 		],
-		app: {
-			title: ['Aufwärmsätze erfassen.', 'Nur Arbeitssätze zählen.'],
-			text: '<strong>Markiere einen Satz in eassy als Aufwärmsatz</strong>, auf iPhone oder Apple Watch, und er fließt weder in dein Trainingsvolumen noch in deine Erholung ein.'
-		},
 		calc: {
 			label: 'Aufwärm-Rechner',
 			yourLift: 'Deine Übung',
@@ -552,10 +540,6 @@ const de: Messages = {
 				a: 'Wenn du die Hantel ablegst, frag dich, wie viele saubere Wiederholungen noch gegangen wären. Am Anfang unterschätzt man meist, wie viel noch drin ist. Filme ein paar Sätze oder geh ab und zu bis zum Versagen, um dein Gefühl zu eichen.'
 			}
 		],
-		app: {
-			title: ['Training bewerten.', 'eassy plant das nächste Gewicht.'],
-			text: '<strong>Trag nach jedem Training in eassy ein, wie anstrengend es war</strong>, auf Apples Skala von 0 bis 10. Das ist eine Bewertung für die ganze Einheit, nicht für einzelne Sätze, und Smart Progression rechnet damit: Nach einem Tag am Limit bleibt dein Gewicht gleich, nach einem leichten kommt etwas drauf.'
-		},
 		calc: {
 			label: 'RPE-Tabelle',
 			yourMax: 'Dein 1RM',
@@ -599,10 +583,6 @@ const de: Messages = {
 		},
 		table: {
 			coefficient: 'Koeffizient'
-		},
-		app: {
-			title: ['Jede Übung erfassen.', 'Zusehen, wie das Total steigt.'],
-			text: '<strong>eassy führt für jede Übung ein geschätztes 1RM und dein bestes Gewicht</strong>, auch für Kniebeuge, Bankdrücken und Kreuzheben, und markiert jeden Satz, der deinen Rekord bricht. Punkte für dein Total vergibt eassy nicht; das übernimmt diese Seite, mit den Zahlen aus eassy.'
 		},
 		wilks: {
 			name: 'Wilks-Rechner',
@@ -801,11 +781,6 @@ const de: Messages = {
 				}
 			]
 		}
-	},
-
-	appClose: {
-		eyebrow: 'eassy',
-		alt: 'eassy auf Apple Watch und iPhone: Smart Progression schlägt beim vorgebeugten Langhantelrudern 5 lb mehr vor, weil das Ziel beim letzten Mal erreicht wurde.'
 	}
 };
 

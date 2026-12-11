@@ -163,10 +163,6 @@ const en = {
 				a: 'You can, with a spotter and a proper warm-up, but it is slow to recover from and carries more risk of injury. For most lifters, re-estimating from a hard set every few weeks is enough.'
 			}
 		],
-		app: {
-			title: ['Your max, kept current.', 'Every set you log.'],
-			text: '<strong>eassy works out an estimated max for every exercise</strong> from your best logged set, with the same Epley formula, on iPhone and Apple Watch. Smart Progression then suggests the next weight to try.'
-		},
 		calc: {
 			yourSet: 'Your set',
 			weight: 'Weight',
@@ -389,10 +385,6 @@ const en = {
 				a: 'Spring clips are light enough to ignore. Competition collars weigh 2.5 kg each, so add 5 kg to the bar with Custom if you use them.'
 			}
 		],
-		app: {
-			title: ['The next weight.', 'Suggested every set.'],
-			text: '<strong>Smart Progression suggests the next weight to try</strong> for every exercise, from the sets you log on iPhone and Apple Watch. Load it, lift it, log it.'
-		},
 		calc: {
 			label: 'Plate calculator',
 			yourBar: 'Your bar',
@@ -467,10 +459,6 @@ const en = {
 				a: 'Then the bar is your warm-up. Do a set or two with it, then your work sets.'
 			}
 		],
-		app: {
-			title: ['Log your warm-ups.', 'Only work sets count.'],
-			text: '<strong>Mark a set as a warm-up in eassy</strong>, on iPhone or Apple Watch, and it’s kept out of your training volume and recovery.'
-		},
 		calc: {
 			label: 'Warm-up calculator',
 			yourLift: 'Your lift',
@@ -561,10 +549,6 @@ const en = {
 				a: 'When you rack the bar, ask how many more clean reps you could have done. Lifters new to it tend to underestimate what they had left, so film a few sets or take one to failure now and then to calibrate.'
 			}
 		],
-		app: {
-			title: ['Rate the workout.', 'eassy sets the next weight.'],
-			text: '<strong>After each workout in eassy, rate how hard it felt</strong> on Apple’s 0–10 effort scale. It’s one rating for the whole session, not for each set, and Smart Progression uses it: after a maximal day it holds your weight, after an easy one it adds a little more.'
-		},
 		calc: {
 			label: 'RPE chart',
 			yourMax: 'Your one rep max',
@@ -607,10 +591,6 @@ const en = {
 		},
 		table: {
 			coefficient: 'Coefficient'
-		},
-		app: {
-			title: ['Track every lift.', 'Watch the total climb.'],
-			text: '<strong>eassy keeps an estimated 1RM and your best weight for every exercise</strong>, squat, bench and deadlift included, and marks each set that beats your record. It doesn’t score your total; this page does that, from the numbers eassy tracks.'
 		},
 		wilks: {
 			name: 'Wilks calculator',
@@ -809,11 +789,6 @@ const en = {
 				}
 			]
 		}
-	},
-
-	appClose: {
-		eyebrow: 'eassy',
-		alt: 'eassy on Apple Watch and iPhone: Smart Progression suggests adding 5 lb to a barbell bent over row because the target was hit last time.'
 	}
 };
 

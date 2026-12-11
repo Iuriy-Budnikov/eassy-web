@@ -106,7 +106,7 @@
 		box-sizing: border-box;
 		max-width: var(--width-page);
 		margin-inline: auto;
-		padding: clamp(4rem, 8vw, 7rem) var(--gutter) var(--section-gap);
+		padding: clamp(4rem, 8vw, 7rem) var(--gutter);
 	}
 
 	.big {

@@ -154,10 +154,6 @@ const es: Messages = {
 				a: 'Puedes, con alguien que te asista y un buen calentamiento, pero cuesta más recuperarse y el riesgo de lesión es mayor. A la mayoría le basta con volver a estimarlo con una serie dura cada pocas semanas.'
 			}
 		],
-		app: {
-			title: ['Tu máximo, siempre al día.', 'Con cada serie que registras.'],
-			text: '<strong>eassy calcula un máximo estimado para cada ejercicio</strong> a partir de tu mejor serie registrada, con la misma fórmula de Epley, en iPhone y Apple Watch. Después, Smart Progression te sugiere el siguiente peso que probar.'
-		},
 		calc: {
 			yourSet: 'Tu serie',
 			weight: 'Peso',
@@ -380,10 +376,6 @@ const es: Messages = {
 				a: 'Los cierres de muelle pesan tan poco que puedes ignorarlos. Los de competición pesan 2,5 kg cada uno, así que, si los usas, suma 5 kg a la barra con «Personalizada».'
 			}
 		],
-		app: {
-			title: ['El siguiente peso.', 'Sugerido en cada serie.'],
-			text: '<strong>Smart Progression te sugiere el siguiente peso que probar</strong> en cada ejercicio, a partir de las series que registras en el iPhone y el Apple Watch. Cárgalo, levántalo, regístralo.'
-		},
 		calc: {
 			label: 'Calculadora de discos',
 			yourBar: 'Tu barra',
@@ -458,10 +450,6 @@ const es: Messages = {
 				a: 'Entonces la barra es tu calentamiento. Haz una o dos series con ella y empieza.'
 			}
 		],
-		app: {
-			title: ['Registra tu calentamiento.', 'Solo cuentan las series de trabajo.'],
-			text: '<strong>Marca una serie como calentamiento en eassy</strong>, en el iPhone o el Apple Watch, y no contará ni en tu volumen de entrenamiento ni en tu recuperación.'
-		},
 		calc: {
 			label: 'Calculadora de calentamiento',
 			yourLift: 'Tu ejercicio',
@@ -552,10 +540,6 @@ const es: Messages = {
 				a: 'Al dejar la barra, pregúntate cuántas repeticiones limpias más podrías haber hecho. Al principio se suele subestimar lo que queda, así que conviene grabar alguna serie o llevar alguna al fallo de vez en cuando para afinar.'
 			}
 		],
-		app: {
-			title: ['Valora el entrenamiento.', 'eassy decide el siguiente peso.'],
-			text: '<strong>Al terminar cada entrenamiento en eassy, valora lo duro que ha sido</strong> en la escala de esfuerzo de Apple, del 0 al 10. Es una sola nota para toda la sesión, no para cada serie, y Smart Progression la tiene en cuenta: tras un día al límite mantiene tu peso y tras uno fácil lo sube un poco.'
-		},
 		calc: {
 			label: 'Tabla RPE',
 			yourMax: 'Tu 1RM',
@@ -598,10 +582,6 @@ const es: Messages = {
 		},
 		table: {
 			coefficient: 'Coeficiente'
-		},
-		app: {
-			title: ['Registra cada levantamiento.', 'Mira cómo sube tu total.'],
-			text: '<strong>eassy guarda un 1RM estimado y tu mejor peso en cada ejercicio</strong>, sentadilla, press de banca y peso muerto incluidos, y marca cada serie que bate tu récord. No puntúa tu total: eso lo hace esta página, con los números que registra eassy.'
 		},
 		wilks: {
 			name: 'Calculadora Wilks',
@@ -800,11 +780,6 @@ const es: Messages = {
 				}
 			]
 		}
-	},
-
-	appClose: {
-		eyebrow: 'eassy',
-		alt: 'eassy en el Apple Watch y el iPhone: Smart Progression sugiere añadir 5 lb al remo con barra porque la última vez se alcanzó el objetivo.'
 	}
 };
 

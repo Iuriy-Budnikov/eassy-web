@@ -154,10 +154,6 @@ const fr: Messages = {
 				a: 'Tu peux, avec un pareur et un bon échauffement, mais la récupération est longue et le risque de blessure plus élevé. Pour la plupart des pratiquants, réestimer son max de temps en temps à partir d’une série difficile suffit.'
 			}
 		],
-		app: {
-			title: ['Ton max, toujours à jour.', 'À chaque série enregistrée.'],
-			text: '<strong>eassy calcule un max estimé pour chaque exercice</strong> à partir de ta meilleure série enregistrée, avec la même formule d’Epley, sur iPhone et Apple Watch. La progression intelligente propose ensuite la prochaine charge à tenter.'
-		},
 		calc: {
 			yourSet: 'Ta série',
 			weight: 'Poids',
@@ -380,10 +376,6 @@ const fr: Messages = {
 				a: 'Les colliers à ressort sont assez légers pour être ignorés. Les colliers de compétition pèsent 2,5 kg chacun : si tu les utilises, ajoute 5 kg au poids de la barre avec Personnalisée.'
 			}
 		],
-		app: {
-			title: ['La charge suivante.', 'Proposée à chaque série.'],
-			text: '<strong>La progression intelligente propose la prochaine charge à tenter</strong> pour chaque exercice, d’après les séries que tu enregistres sur iPhone et Apple Watch. Tu charges, tu soulèves, tu enregistres.'
-		},
 		calc: {
 			label: 'Calculateur de disques',
 			yourBar: 'Ta barre',
@@ -458,10 +450,6 @@ const fr: Messages = {
 				a: 'Alors la barre est ton échauffement. Fais une ou deux séries avec, puis commence.'
 			}
 		],
-		app: {
-			title: ['Enregistre ton échauffement.', 'Seul le travail compte.'],
-			text: '<strong>Marque une série comme échauffement dans eassy</strong>, sur iPhone ou Apple Watch : elle n’entre ni dans ton volume d’entraînement ni dans le calcul de ta récupération.'
-		},
 		calc: {
 			label: 'Calculateur d’échauffement',
 			yourLift: 'Ton mouvement',
@@ -552,10 +540,6 @@ const fr: Messages = {
 				a: 'En reposant la barre, demande-toi combien de répétitions propres tu aurais encore pu faire. Au début, on sous-estime souvent ce qui reste : filme quelques séries ou va jusqu’à l’échec de temps en temps pour te calibrer.'
 			}
 		],
-		app: {
-			title: ['Note ta séance.', 'eassy choisit la charge suivante.'],
-			text: '<strong>Après chaque séance dans eassy, note la difficulté ressentie</strong> sur l’échelle d’effort d’Apple, de 0 à 10. C’est une seule note pour toute la séance, pas pour chaque série, et la Progression intelligente s’en sert : après une journée au maximum, elle garde ta charge ; après une séance facile, elle ajoute un peu.'
-		},
 		calc: {
 			label: 'Tableau RPE',
 			yourMax: 'Ton 1RM',
@@ -598,10 +582,6 @@ const fr: Messages = {
 		},
 		table: {
 			coefficient: 'Coefficient'
-		},
-		app: {
-			title: ['Chaque mouvement suivi.', 'Ton total qui monte.'],
-			text: '<strong>eassy garde un 1RM estimé et ta meilleure charge pour chaque exercice</strong>, squat, développé couché et soulevé de terre compris, et signale chaque série qui bat ton record. L’app ne calcule pas de score pour ton total : cette page s’en charge, à partir des chiffres que suit eassy.'
 		},
 		wilks: {
 			name: 'Calculateur Wilks',
@@ -800,11 +780,6 @@ const fr: Messages = {
 				}
 			]
 		}
-	},
-
-	appClose: {
-		eyebrow: 'eassy',
-		alt: 'eassy sur Apple Watch et iPhone : la progression intelligente propose d’ajouter 5 lb au rowing barre buste penché, car l’objectif a été atteint la dernière fois.'
 	}
 };
 

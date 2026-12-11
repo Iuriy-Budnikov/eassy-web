@@ -15,7 +15,6 @@
 		type Sex
 	} from './strength-score';
 	import StrengthScoreCalculator from './StrengthScoreCalculator.svelte';
-	import ToolInApp from './ToolInApp.svelte';
 	import TermLinks from '$lib/glossary/TermLinks.svelte';
 
 	/*
@@ -186,7 +185,6 @@
 		<Questions items={t.questions} />
 	</section>
 
-	<ToolInApp title={m().strength.app.title}>{@html m().strength.app.text}</ToolInApp>
 	<TermLinks
 		terms={[
 			{ id: 'wilks-score', label: 'Wilks' },

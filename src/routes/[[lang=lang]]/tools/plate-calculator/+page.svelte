@@ -6,7 +6,6 @@
 	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
 	import PlateCalculator from '$lib/tools/PlateCalculator.svelte';
 	import { PLATE_CALCULATOR_PATH } from '$lib/tools/plates';
-	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 	import { WARM_UP_PATH } from '$lib/tools/warm-up';
 
 	/*
@@ -82,7 +81,6 @@
 		<Questions items={t.questions} />
 	</section>
 
-	<ToolInApp title={t.app.title}>{@html t.app.text}</ToolInApp>
 </SearchPage>
 
 <style>

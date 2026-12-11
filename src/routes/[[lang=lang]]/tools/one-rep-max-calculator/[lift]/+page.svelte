@@ -9,7 +9,6 @@
 	import LiftPills from '$lib/tools/LiftPills.svelte';
 	import { LiftSet } from '$lib/tools/lift-set.svelte';
 	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
-	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 	import OneRepMaxCalculator from '$lib/tools/OneRepMaxCalculator.svelte';
 	import PercentTable from '$lib/tools/PercentTable.svelte';
 	import { units } from '$lib/tools/units.svelte';
@@ -94,7 +93,6 @@
 		<Questions items={t.questions} />
 	</section>
 
-	<ToolInApp title={m().oneRepMax.app.title}>{@html m().oneRepMax.app.text}</ToolInApp>
 </SearchPage>
 
 <style>

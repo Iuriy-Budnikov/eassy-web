@@ -109,7 +109,7 @@
 	</section>
 </div>
 
-<Footer {crumbs} />
+<Footer />
 
 {#if nav}
 	<!-- Room under the footer for the Section nav floating over it. -->

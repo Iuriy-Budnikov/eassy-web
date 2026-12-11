@@ -1,29 +1,21 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { captureAppStoreClick } from '$lib/analytics';
-	import mark from '$lib/assets/eassy-mark.svg';
 	import { reopenConsent } from '$lib/consent.svelte';
-	import { chooseLanguage, directory, languageHref, trail } from '$lib/directory';
+	import { chooseLanguage, directory, languageHref } from '$lib/directory';
 	import { LANGS, LANGUAGES, href, lang, m } from '$lib/i18n';
-	import type { Crumb } from '$lib/search/site';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { highlight } from '$lib/ui/highlight';
 
 	/**
-	 * The footer, after Apple's: the page's breadcrumbs from the logo, the
-	 * Footer directory (GLOSSARY.md), then the small print with the Language
-	 * switcher: the current language, opening onto the same page in each of
-	 * the others. The directory's columns fold into rows on a narrow screen.
-	 *
-	 * `crumbs` runs from the homepage to this page, as SearchPage has them;
-	 * the other pages one level down are named by `trail` (directory.ts).
+	 * The footer: the Footer directory (GLOSSARY.md), its links lighting up
+	 * as in the Site menu, then the small print with the Language switcher:
+	 * the current language, opening onto the same page in each of the others.
+	 * The directory's columns fold into rows on a narrow screen. The page's
+	 * breadcrumbs are in the header.
 	 */
-	let { crumbs }: { crumbs?: Crumb[] } = $props();
-
 	const t = $derived(m().common.footer);
-	const crumbTrail = $derived(trail(page.url.pathname, crumbs));
-
 	const columns = $derived(directory());
 
 	/** Which columns are open, on a narrow screen. */
@@ -32,26 +24,6 @@
 
 <footer>
 	<div class="inner">
-		<nav class="crumbs" aria-label={m().common.breadcrumb}>
-			<ol>
-				<li>
-					<a class="logo" href={href('/')} aria-label={m().common.home}>
-						<img src={mark} alt="" width="54" height="11" />
-						<span>eassy</span>
-					</a>
-				</li>
-				{#each crumbTrail as crumb, i (crumb.path)}
-					<li>
-						{#if i < crumbTrail.length - 1}
-							<a href={crumb.path}>{crumb.name}</a>
-						{:else}
-							<span aria-current="page">{crumb.name}</span>
-						{/if}
-					</li>
-				{/each}
-			</ol>
-		</nav>
-
 		<nav class="directory" aria-label={t.label}>
 			{#each columns as col, i (col.heading)}
 				<div class="column">
@@ -133,9 +105,8 @@
 		color: var(--fg-muted);
 	}
 
-	/* Dotted rules between the crumbs, the directory and the small print. */
+	/* Dotted rules over the directory and the small print. */
 	footer::before,
-	.crumbs::after,
 	.legal::before {
 		content: '';
 		display: block;
@@ -189,61 +160,16 @@
 		outline-offset: 3px;
 	}
 
-	ul,
-	ol {
+	ul {
 		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 
-	/* The breadcrumbs, from the logo, as on Apple's footer. */
-	.crumbs ol {
-		padding-bottom: var(--space-24);
-		display: flex;
-		flex-wrap: wrap;
-		align-items: baseline;
-		gap: var(--space-8);
-	}
-
-	/* Flatstudio's slash path: eassy / Exercises / Squat. */
-	.crumbs ol {
-		font-size: var(--font-size-300);
-		font-weight: var(--weight-semibold);
-		letter-spacing: -0.01em;
-	}
-
-	.crumbs li + li::before {
-		content: '/';
-		margin-inline-end: var(--space-8);
-		color: var(--fg-3);
-	}
-
-	.crumbs [aria-current] {
-		color: var(--fg);
-	}
-
-	/* On the baseline, as in SiteHeader: centres the eyes on the lowercase. */
-	.logo {
-		display: inline-flex;
-		align-items: baseline;
-		gap: var(--space-8);
-		font-size: var(--font-size-350);
-		font-weight: var(--weight-bold);
-		letter-spacing: -0.02em;
-		color: var(--fg);
-		text-decoration: none;
-	}
-
-	/* The eyes from the app icon, without its square (see SiteHeader). */
-	.logo img {
-		width: auto;
-		height: 11px;
-	}
-
 	/* The Footer directory: a column per part of the site. */
 	.directory {
 		display: grid;
-		grid-template-columns: repeat(5, minmax(0, 1fr));
+		grid-template-columns: repeat(6, minmax(0, 1fr));
 		gap: var(--space-24);
 		padding-block: var(--space-40) var(--space-48);
 	}

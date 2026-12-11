@@ -7,7 +7,6 @@
 	import { RPE_CHART_PATH } from '$lib/tools/rpe';
 	import RpeChart from '$lib/tools/RpeChart.svelte';
 	import TermLinks from '$lib/glossary/TermLinks.svelte';
-	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 
 	/*
 	 * After the Warm-up calculator's page: a centred claim, the one rep max
@@ -97,7 +96,6 @@
 		<Questions items={t.questions} />
 	</section>
 
-	<ToolInApp title={t.app.title}>{@html t.app.text}</ToolInApp>
 	<TermLinks
 		terms={[
 			{ id: 'rpe', label: 'RPE' },
