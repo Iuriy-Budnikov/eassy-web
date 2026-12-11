@@ -270,7 +270,7 @@
 		}
 
 		.crumbs-row span {
-			color: var(--fg-3);
+			color: var(--fg-muted);
 		}
 
 		.crumbs-row a:focus-visible {

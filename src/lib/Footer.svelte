@@ -187,7 +187,7 @@
 		align-items: center;
 		justify-content: space-between;
 		width: 100%;
-		color: var(--fg-3);
+		color: var(--fg-muted);
 		text-align: start;
 		text-decoration: none;
 		cursor: default;
