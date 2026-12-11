@@ -16,8 +16,14 @@
 	 */
 	let {
 		exercise: e,
-		similar
-	}: { exercise: Exercise; similar: { slug: string; name: string }[] } = $props();
+		similar,
+		alternatives = false
+	}: {
+		exercise: Exercise;
+		similar: { slug: string; name: string }[];
+		/** Whether it has an alternatives page. */
+		alternatives?: boolean;
+	} = $props();
 
 	const t = $derived(m().exercises);
 	const path = $derived(href(`/exercises/${e.slug}`));
@@ -253,6 +259,13 @@
 	{#if similar.length}
 		<section class="block" aria-labelledby="similar-title">
 			<h2 class="h-section" id="similar-title">{t.similar}</h2>
+			{#if alternatives}
+				<p class="swap-link">
+					<a class="link" href={href(`/exercises/${e.slug}/alternatives`)}
+						>{fill(t.swaps.link, { name: e.name })}</a
+					>
+				</p>
+			{/if}
 			<ul class="similar">
 				{#each similar as s (s.slug)}
 					<li>
@@ -445,6 +458,10 @@
 	.faq {
 		max-width: 44rem;
 		margin: clamp(3.5rem, 7vw, 5.5rem) auto 0;
+	}
+
+	.swap-link {
+		margin: calc(-1 * var(--space-8)) 0 var(--space-24);
 	}
 
 	.similar {

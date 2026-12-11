@@ -1,5 +1,7 @@
 import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/ids';
 import EXERCISE_SLUGS from '../exercises/data/slugs.json';
+import ALTERNATIVE_PAGES from '../exercises/data/alternatives.json';
+import COMBOS from '../exercises/data/combos.json';
 import { EQUIPMENT_PREFIX, GROUPS, GROUP_SLUGS } from '../exercises/equipment';
 import { GLOSSARY } from '../glossary';
 import GLOSSARY_SLUGS from '../glossary/slugs.json';
@@ -240,6 +242,25 @@ for (const en of EXERCISE_SLUGS.english) {
 	NOINDEX.add(`/exercises/${en}`);
 }
 
+// An alternatives page under each Exercise page that people search swaps for.
+const ALTERNATIVES_SUFFIX: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/alternatyvy',
+	de: '/alternativen',
+	es: '/alternativas',
+	fr: '/alternatives',
+	pt: '/alternativas'
+};
+for (const en of Object.keys(ALTERNATIVE_PAGES.pages)) {
+	const exercise = SLUGS[`/exercises/${en}`];
+	if (!exercise?.uk) throw new Error(`Alternatives for ${en}, which isn't indexed`);
+	SLUGS[`/exercises/${en}/alternatives`] = Object.fromEntries(
+		(Object.keys(ALTERNATIVES_SUFFIX) as Exclude<Lang, 'en'>[]).map((lang) => [
+			lang,
+			`${exercise[lang]}${ALTERNATIVES_SUFFIX[lang]}`
+		])
+	);
+}
+
 // A Muscle hub per muscle, under the same prefix, slugged from the app's name
 // for the muscle in each language.
 const MUSCLE: Record<Exclude<Lang, 'en'>, string> = {
@@ -254,6 +275,20 @@ for (const [en, ...slugs] of Object.values(EXERCISE_SLUGS.muscles)) {
 		EXERCISE_SLUGS.languages.map((lang, i) => [
 			lang,
 			`${EXERCISES[lang as Exclude<Lang, 'en'>]}${MUSCLE[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
+		])
+	);
+}
+
+// A muscle × equipment hub under its Muscle hub, for the combinations
+// people search (data/combos.json).
+for (const combo of COMBOS) {
+	const [muscle, group] = combo.split('/') as [keyof typeof EXERCISE_SLUGS.muscles, (typeof GROUPS)[number]];
+	const [en] = EXERCISE_SLUGS.muscles[muscle];
+	const hub = SLUGS[`/exercises/muscle/${en}`];
+	SLUGS[`/exercises/muscle/${en}/${group}`] = Object.fromEntries(
+		(Object.keys(GROUP_SLUGS[group]) as Exclude<Lang, 'en'>[]).map((lang) => [
+			lang,
+			`${hub[lang]}/${GROUP_SLUGS[group][lang]}`
 		])
 	);
 }

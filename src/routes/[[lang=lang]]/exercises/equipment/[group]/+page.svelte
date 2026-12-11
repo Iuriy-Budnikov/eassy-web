@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ListHub from '$lib/exercises/ListHub.svelte';
+	import { combosFor } from '$lib/exercises/combo';
 	import { groupPath } from '$lib/exercises/equipment';
 	import { m } from '$lib/i18n';
 
@@ -18,5 +19,6 @@
 		placement="exercises-equipment"
 		items={data.items}
 		english={data.english}
+		links={[{ heading: t.muscle.by, items: combosFor({ group: data.group }) }]}
 	/>
 {/key}

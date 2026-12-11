@@ -1,0 +1,296 @@
+{
+	"source": "Ahrefs Keywords Explorer, United States, monthly search volume of \"<equipment> <muscle> exercises\"",
+	"checked": "2026-12-11",
+	"threshold": 100,
+	"minimum": 4,
+	"searches": {
+		"Triceps/dumbbell": {
+			"keyword": "dumbbell tricep exercises",
+			"volume": 8900
+		},
+		"Shoulders/dumbbell": {
+			"keyword": "dumbbell shoulder exercises",
+			"volume": 7100
+		},
+		"Chest/dumbbell": {
+			"keyword": "dumbbell chest exercises",
+			"volume": 5300
+		},
+		"Lats/dumbbell": {
+			"keyword": "dumbbell lat exercises",
+			"volume": 2300
+		},
+		"Shoulders/cable": {
+			"keyword": "cable shoulder exercises",
+			"volume": 1800
+		},
+		"Chest/cable": {
+			"keyword": "cable chest exercises",
+			"volume": 1800
+		},
+		"Glutes/dumbbell": {
+			"keyword": "dumbbell glute exercises",
+			"volume": 1800
+		},
+		"Hamstrings/dumbbell": {
+			"keyword": "dumbbell hamstring exercises",
+			"volume": 1600
+		},
+		"Shoulders/bodyweight": {
+			"keyword": "bodyweight shoulder exercises",
+			"volume": 1600
+		},
+		"Hamstrings/bodyweight": {
+			"keyword": "bodyweight hamstring exercises",
+			"volume": 1500
+		},
+		"Biceps/dumbbell": {
+			"keyword": "dumbbell bicep exercises",
+			"volume": 1400
+		},
+		"Chest/bands": {
+			"keyword": "resistance band chest exercises",
+			"volume": 1300
+		},
+		"Forearms/dumbbell": {
+			"keyword": "dumbbell forearm exercises",
+			"volume": 1300
+		},
+		"Quads/dumbbell": {
+			"keyword": "dumbbell quad exercises",
+			"volume": 1300
+		},
+		"Biceps/bodyweight": {
+			"keyword": "bodyweight bicep exercises",
+			"volume": 1100
+		},
+		"Shoulders/bands": {
+			"keyword": "resistance band shoulder exercises",
+			"volume": 1100
+		},
+		"Glutes/bodyweight": {
+			"keyword": "bodyweight glute exercises",
+			"volume": 1000
+		},
+		"Triceps/cable": {
+			"keyword": "cable tricep exercises",
+			"volume": 1000
+		},
+		"Abs/kettlebell": {
+			"keyword": "kettlebell ab exercises",
+			"volume": 800
+		},
+		"Abs/dumbbell": {
+			"keyword": "dumbbell ab exercises",
+			"volume": 700
+		},
+		"Chest/kettlebell": {
+			"keyword": "kettlebell chest exercises",
+			"volume": 600
+		},
+		"Triceps/bodyweight": {
+			"keyword": "bodyweight tricep exercises",
+			"volume": 600
+		},
+		"Chest/bodyweight": {
+			"keyword": "bodyweight chest exercises",
+			"volume": 600
+		},
+		"Abs/cable": {
+			"keyword": "cable ab exercises",
+			"volume": 600
+		},
+		"Biceps/cable": {
+			"keyword": "cable bicep exercises",
+			"volume": 500
+		},
+		"Shoulders/suspension-trainer": {
+			"keyword": "trx shoulder exercises",
+			"volume": 500
+		},
+		"Shoulders/kettlebell": {
+			"keyword": "kettlebell shoulder exercises",
+			"volume": 500
+		},
+		"Glutes/cable": {
+			"keyword": "cable glute exercises",
+			"volume": 450
+		},
+		"Traps/dumbbell": {
+			"keyword": "dumbbell trap exercises",
+			"volume": 450
+		},
+		"Abs/bodyweight": {
+			"keyword": "bodyweight ab exercises",
+			"volume": 400
+		},
+		"Chest/barbell": {
+			"keyword": "barbell chest exercises",
+			"volume": 400
+		},
+		"Quads/bodyweight": {
+			"keyword": "bodyweight quad exercises",
+			"volume": 400
+		},
+		"Lower Back/dumbbell": {
+			"keyword": "dumbbell lower back exercises",
+			"volume": 400
+		},
+		"Lats/cable": {
+			"keyword": "cable lat exercises",
+			"volume": 350
+		},
+		"Triceps/kettlebell": {
+			"keyword": "kettlebell tricep exercises",
+			"volume": 350
+		},
+		"Shoulders/barbell": {
+			"keyword": "barbell shoulder exercises",
+			"volume": 350
+		},
+		"Triceps/barbell": {
+			"keyword": "barbell tricep exercises",
+			"volume": 300
+		},
+		"Glutes/bands": {
+			"keyword": "resistance band glute exercises",
+			"volume": 300
+		},
+		"Chest/suspension-trainer": {
+			"keyword": "trx chest exercises",
+			"volume": 300
+		},
+		"Traps/cable": {
+			"keyword": "cable trap exercises",
+			"volume": 300
+		},
+		"Obliques/dumbbell": {
+			"keyword": "dumbbell oblique exercises",
+			"volume": 300
+		},
+		"Obliques/cable": {
+			"keyword": "cable oblique exercises",
+			"volume": 250
+		},
+		"Hamstrings/barbell": {
+			"keyword": "barbell hamstring exercises",
+			"volume": 250
+		},
+		"Triceps/suspension-trainer": {
+			"keyword": "trx tricep exercises",
+			"volume": 250
+		},
+		"Obliques/kettlebell": {
+			"keyword": "kettlebell oblique exercises",
+			"volume": 250
+		},
+		"Calves/dumbbell": {
+			"keyword": "dumbbell calf exercises",
+			"volume": 250
+		},
+		"Glutes/barbell": {
+			"keyword": "barbell glute exercises",
+			"volume": 250
+		},
+		"Hamstrings/kettlebell": {
+			"keyword": "kettlebell hamstring exercises",
+			"volume": 250
+		},
+		"Lats/bodyweight": {
+			"keyword": "bodyweight lat exercises",
+			"volume": 200
+		},
+		"Glutes/kettlebell": {
+			"keyword": "kettlebell glute exercises",
+			"volume": 200
+		},
+		"Forearms/bodyweight": {
+			"keyword": "bodyweight forearm exercises",
+			"volume": 200
+		},
+		"Quads/bands": {
+			"keyword": "resistance band quad exercises",
+			"volume": 200
+		},
+		"Forearms/cable": {
+			"keyword": "cable forearm exercises",
+			"volume": 200
+		},
+		"Abs/suspension-trainer": {
+			"keyword": "trx ab exercises",
+			"volume": 200
+		},
+		"Quads/cable": {
+			"keyword": "cable quad exercises",
+			"volume": 150
+		},
+		"Quads/kettlebell": {
+			"keyword": "kettlebell quad exercises",
+			"volume": 150
+		},
+		"Glutes/smith-machine": {
+			"keyword": "smith machine glute exercises",
+			"volume": 150
+		},
+		"Abs/bands": {
+			"keyword": "resistance band ab exercises",
+			"volume": 150
+		},
+		"Lower Back/kettlebell": {
+			"keyword": "kettlebell lower back exercises",
+			"volume": 150
+		},
+		"Lower Back/cable": {
+			"keyword": "cable lower back exercises",
+			"volume": 150
+		},
+		"Lats/barbell": {
+			"keyword": "barbell lat exercises",
+			"volume": 150
+		},
+		"Lower Back/bodyweight": {
+			"keyword": "bodyweight lower back exercises",
+			"volume": 150
+		},
+		"Hamstrings/cable": {
+			"keyword": "cable hamstring exercises",
+			"volume": 150
+		},
+		"Triceps/bands": {
+			"keyword": "resistance band tricep exercises",
+			"volume": 150
+		},
+		"Calves/bodyweight": {
+			"keyword": "bodyweight calf exercises",
+			"volume": 150
+		},
+		"Biceps/kettlebell": {
+			"keyword": "kettlebell bicep exercises",
+			"volume": 150
+		},
+		"Lats/kettlebell": {
+			"keyword": "kettlebell lat exercises",
+			"volume": 150
+		},
+		"Abs/stability-ball": {
+			"keyword": "stability ball ab exercises",
+			"volume": 100
+		},
+		"Hamstrings/smith-machine": {
+			"keyword": "smith machine hamstring exercises",
+			"volume": 100
+		},
+		"Glutes/suspension-trainer": {
+			"keyword": "trx glute exercises",
+			"volume": 100
+		},
+		"Hamstrings/bands": {
+			"keyword": "resistance band hamstring exercises",
+			"volume": 100
+		},
+		"Traps/bodyweight": {
+			"keyword": "bodyweight trap exercises",
+			"volume": 100
+		}
+	}
+}

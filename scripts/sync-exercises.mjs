@@ -27,6 +27,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { groupsOf } from '../src/lib/exercises/equipment.ts';
+
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SENTIFF = resolve(process.argv[2] ?? join(ROOT, '..', 'sentiff'));
 const LANGS = ['uk', 'de', 'es', 'fr', 'pt'];
@@ -34,10 +36,14 @@ const SIZES = [480, 960];
 
 /**
  * Every exercise in the app gets an Exercise page. Those with popularityScore
- * ≥ 7 are indexed and come in every Site language; the rest are English
- * only and `noindex` (docs/seo-sitemap.md).
+ * ≥ 7, or whose name has search volume, are indexed and come in every Site
+ * language; the rest are English only and `noindex` (docs/seo-sitemap.md).
  */
 const INDEXED = 7;
+
+// …or when its name has search volume: an Ahrefs check of the English-only
+// exercises' names (data/search-volume.json, by English slug).
+const VOLUME = JSON.parse(readFileSync(join(ROOT, 'src/lib/exercises/data/search-volume.json'), 'utf8'));
 
 const all = JSON.parse(readFileSync(join(SENTIFF, 'scripts/exercises.json'), 'utf8'));
 const strings = JSON.parse(readFileSync(join(SENTIFF, 'eassy/Localizable.xcstrings'), 'utf8')).strings;
@@ -154,14 +160,16 @@ const muscles = new Set();
 const equipment = new Set();
 
 const exercises = chosen.map((e) => {
-	const indexed = e.popularityScore >= INDEXED;
+	const kept = previous.get(e.id);
+	const english = kept?.en ?? slugFor(e.name, 'en');
+	const indexed =
+		e.popularityScore >= INDEXED || (VOLUME.volumes[english] ?? 0) >= VOLUME.threshold;
 	// The site writes the typographic apostrophe in every language but English.
 	const local = Object.fromEntries(
 		Object.entries(indexed ? e.localizedNames : {}).map(([l, n]) => [l, n.replace(/'/g, '’')])
 	);
 	const name = { en: e.name, ...local };
-	const kept = previous.get(e.id);
-	const slug = { en: kept?.en ?? unique(slugFor(e.name, 'en'), 'en') };
+	const slug = { en: kept?.en ?? unique(english, 'en') };
 	if (indexed) {
 		for (const lang of LANGS) {
 			const own = renamed[lang][slug.en] ?? name[lang] ?? e.name;
@@ -226,6 +234,18 @@ writeFileSync(
 		)
 	}) + '\n'
 );
+
+// The muscle × equipment hubs worth a page: searched (data/combo-searches.json)
+// and with enough indexed exercises to list.
+const COMBOS = JSON.parse(readFileSync(join(dataDir, 'combo-searches.json'), 'utf8'));
+const combos = Object.keys(COMBOS.searches).filter((key) => {
+	const [muscle, group] = key.split('/');
+	const count = exercises.filter(
+		(e) => e.indexed && e.muscles[0]?.muscle === muscle && groupsOf(e.equipment).includes(group)
+	).length;
+	return count >= COMBOS.minimum;
+});
+writeFileSync(join(dataDir, 'combos.json'), JSON.stringify(combos, null, '\t') + '\n');
 
 // ---- Images ---------------------------------------------------------------
 

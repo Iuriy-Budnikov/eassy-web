@@ -45,8 +45,15 @@ Machine and cable exercises rank well for every competitor.
 - An Exercise page is indexed if its popularityScore is ≥ 7 **or** its name or
   an alias has search volume in Ahrefs Keywords Explorer (one-off export). Every
   other Exercise page is `noindex` and left out of `sitemap.xml`, and is in
-  English only: only indexed exercises are translated (the Ahrefs rule is still
-  to come).
+  English only: only indexed exercises are translated. The Ahrefs rule uses the
+  US monthly volume of each exercise's English name, 100 or more
+  (`src/lib/exercises/data/search-volume.json`, checked 2026-12-11).
+- Phase 4 pages are built from the app's data with templated copy, so they need
+  no per-page translation. Alternatives pages exist for exercises whose
+  "<exercise> alternative" search has 100+ US monthly searches
+  (`data/alternatives.json`); muscle × equipment hubs for combinations with
+  100+ searches and at least four indexed exercises (`data/combo-searches.json`,
+  filtered into `data/combos.json` by the sync).
 - Where the app gives two exercises the same name in a language, the site's
   translation names each one itself, and the slug follows that name. A
   published exercise slug never changes (scripts/sync-exercises.mjs keeps them).

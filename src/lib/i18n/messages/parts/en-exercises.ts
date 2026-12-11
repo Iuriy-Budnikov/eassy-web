@@ -70,7 +70,8 @@ export default {
 			Adductors: 'Adductor exercises',
 			Abductors: 'Abductor exercises',
 			'Hip Flexors': 'Hip flexor exercises',
-			Calves: 'Calf exercises'
+			Calves: 'Calf exercises',
+			'Tibialis Anterior': 'Tibialis exercises'
 		}
 	},
 	equipment: {
@@ -121,6 +122,52 @@ export default {
 			Intermediate: 'It’s rated intermediate. If you’re new, learn the movement with a light weight first.',
 			Advanced: 'It’s rated advanced. Build a base with simpler variations before you load it heavily.',
 			Expert: 'It’s rated expert, for lifters with solid technique.'
+		}
+	},
+	/**
+	 * The alternatives pages: `{name}` is the exercise, `{muscle}` its main
+	 * muscle, `{first}`, `{rest}` and `{list}` swaps, each wrapped in `quote`.
+	 */
+	swaps: {
+		quote: ['', ''],
+		heading: 'Alternatives to the {name}',
+		metaTitle: '{name} alternatives: exercises that work the same muscles — eassy',
+		metaDesc: 'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment, from eassy’s exercise library.',
+		lead: 'Machine taken, a sore joint or just after variety? These exercises from eassy’s library work the same main muscle as the {name} ({muscle}) and most of the muscles around it, the closest match first.',
+		match: '{n}% muscle match',
+		how: 'How they’re picked: how much of the muscles and effort each one shares with the {name} in eassy’s library, with no more than three of any kind of equipment.',
+		back: 'How to do the {name}',
+		link: 'Alternatives to the {name}',
+		bestQ: 'What is the best alternative to the {name}?',
+		bestA: 'The closest match in eassy’s library is the {first}, then the {rest}.',
+		homeQ: 'What can I do instead of the {name} without equipment?',
+		homeA: 'Try the {list}: they need no equipment, or just a resistance band.',
+		dbQ: 'Is there a dumbbell alternative to the {name}?',
+		dbA: 'Yes: the {list}.',
+	},
+	/**
+	 * The muscle × equipment hubs: `title` puts a Muscle hub title
+	 * (`{muscle}`) with a piece of equipment (`{equipment}`, from `with`).
+	 */
+	combo: {
+		title: '{equipment} {muscle}',
+		lead: 'The exercises in eassy’s library for this muscle with this equipment, most popular first. Each one shows how to do it, the muscles it works and the mistakes to avoid.',
+		/** On a Muscle hub, its list of combinations. */
+		by: 'By equipment',
+		with: {
+			dumbbell: 'Dumbbell',
+			barbell: 'Barbell',
+			kettlebell: 'Kettlebell',
+			cable: 'Cable',
+			machine: 'Machine',
+			'smith-machine': 'Smith machine',
+			bands: 'Resistance band',
+			bodyweight: 'Bodyweight',
+			'suspension-trainer': 'Suspension trainer',
+			'ez-bar': 'EZ bar',
+			'stability-ball': 'Stability ball',
+			'medicine-ball': 'Medicine ball',
+			plates: 'Weight plate'
 		}
 	},
 	all: 'All exercises'

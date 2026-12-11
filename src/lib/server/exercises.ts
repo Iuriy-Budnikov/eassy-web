@@ -240,3 +240,74 @@ export function musclePicks(
 		difficulty: e.difficulty
 	}));
 }
+
+/** How alike two exercises' muscle breakdowns are, from 0 to 1 (cosine similarity). */
+function likeness(a: Raw, b: Raw): number {
+	const va = new Map(a.muscles.map((m) => [m.muscle, m.activation]));
+	const vb = new Map(b.muscles.map((m) => [m.muscle, m.activation]));
+	let dot = 0;
+	for (const [k, v] of va) dot += v * (vb.get(k) ?? 0);
+	const norm = (v: Map<string, number>) => Math.sqrt([...v.values()].reduce((s, x) => s + x * x, 0));
+	return dot / (norm(va) * norm(vb) || 1);
+}
+
+/** A swap on an alternatives page, with what it was picked on. */
+export interface Swap {
+	slug: string;
+	name: string;
+	/** How alike the muscles it works are, as a percentage. */
+	match: number;
+	group: string;
+	equipment: string[];
+	difficulty: string | null;
+}
+
+/**
+ * Swaps for an exercise: indexed exercises with the same main muscle whose
+ * muscle breakdown is most alike, strength and muscle-building ones only when
+ * the exercise is one, no more than three with any one kind of equipment.
+ */
+export function swaps(slug: string, lang: Lang, count = 10): Swap[] {
+	const e = EXERCISES.find((x) => x.slug.en === slug);
+	if (!e?.muscles[0]) return [];
+	const trains = (x: Raw) => x.goals.includes('Strength') || x.goals.includes('Hypertrophy');
+	const strict = trains(e);
+	const ranked = EXERCISES.filter(
+		(x) =>
+			x !== e &&
+			x.indexed &&
+			x.muscles[0]?.muscle === e.muscles[0].muscle &&
+			own(x, lang) !== own(e, lang) &&
+			(!strict || trains(x))
+	)
+		.map((x) => ({ x, like: likeness(e, x) }))
+		.sort((a, b) => b.like - a.like || b.x.popularity - a.x.popularity);
+	const perGroup = new Map<string, number>();
+	const out: Swap[] = [];
+	for (const { x, like } of ranked) {
+		const group = groupsOf(x.equipment)[0];
+		if ((perGroup.get(group) ?? 0) >= 3) continue;
+		perGroup.set(group, (perGroup.get(group) ?? 0) + 1);
+		out.push({
+			slug: x.slug.en,
+			name: own(x, lang),
+			match: Math.round(like * 100),
+			group,
+			equipment: x.equipment.map((q) => term('equipment', q, lang)),
+			difficulty: x.difficulty
+		});
+		if (out.length === count) break;
+	}
+	return out;
+}
+
+/** A muscle × equipment hub: the exercises led by that muscle using that equipment. */
+export function comboHub(muscle: string, group: Group, lang: Lang): { indexed: Exercise[]; english: Exercise[] } {
+	const mine = EXERCISES.filter(
+		(e) => e.muscles[0]?.muscle === muscle && groupsOf(e.equipment).includes(group)
+	).sort((a, b) => b.popularity - a.popularity);
+	return {
+		indexed: mine.filter((e) => e.indexed).map((e) => view(e, lang)),
+		english: lang === 'en' ? mine.filter((e) => !e.indexed).map((e) => view(e, 'en')) : []
+	};
+}

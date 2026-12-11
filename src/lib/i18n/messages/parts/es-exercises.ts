@@ -68,7 +68,8 @@ export default {
 			Adductors: 'Ejercicios de aductores',
 			Abductors: 'Ejercicios de abductores',
 			'Hip Flexors': 'Ejercicios de flexores de cadera',
-			Calves: 'Ejercicios de gemelos'
+			Calves: 'Ejercicios de gemelos',
+			'Tibialis Anterior': 'Ejercicios de tibial anterior'
 		}
 	},
 	equipment: {
@@ -119,6 +120,52 @@ export default {
 			Intermediate: 'Es de nivel intermedio. Si estás empezando, aprende el movimiento con poco peso antes de cargarlo.',
 			Advanced: 'Es de nivel avanzado. Coge base con variantes más sencillas antes de cargarlo con mucho peso.',
 			Expert: 'Es de nivel experto, para quienes ya tienen una técnica sólida.'
+		}
+	},
+	/**
+	 * The alternatives pages: `{name}` is the exercise, `{muscle}` its main
+	 * muscle, `{first}`, `{rest}` and `{list}` swaps, each wrapped in `quote`.
+	 */
+	swaps: {
+		quote: ['«', '»'],
+		heading: 'Alternativas a «{name}»',
+		metaTitle: 'Alternativas a «{name}»: ejercicios para los mismos músculos — eassy',
+		metaDesc: 'Alternativas a «{name}» que trabajan los mismos músculos, primero las más parecidas: con mancuernas, en polea, en máquina o sin material, de la biblioteca de ejercicios de eassy.',
+		lead: '¿La máquina está ocupada, te molesta una articulación o solo quieres variar? Estos ejercicios de la biblioteca de eassy trabajan el mismo músculo principal que «{name}» ({muscle}) y casi todos los de alrededor, primero los más parecidos.',
+		match: '{n} % de coincidencia muscular',
+		how: 'Cómo los elegimos: por cuánto coinciden los músculos y la carga con «{name}» en la biblioteca de eassy, con un máximo de tres por tipo de material.',
+		back: 'Cómo hacer «{name}»',
+		link: 'Alternativas a «{name}»',
+		bestQ: '¿Cuál es la mejor alternativa a «{name}»?',
+		bestA: 'El más parecido en la biblioteca de eassy es {first}, seguido de {rest}.',
+		homeQ: '¿Qué puedo hacer en lugar de «{name}» sin material?',
+		homeA: 'Prueba {list}: no necesitas material o te basta una banda elástica.',
+		dbQ: '¿Hay una alternativa con mancuernas a «{name}»?',
+		dbA: 'Sí: {list}.',
+	},
+	/**
+	 * The muscle × equipment hubs: `title` puts a Muscle hub title
+	 * (`{muscle}`) with a piece of equipment (`{equipment}`, from `with`).
+	 */
+	combo: {
+		title: '{muscle} {equipment}',
+		lead: 'Los ejercicios de la biblioteca de eassy para este músculo con este material, los más populares primero. Cada uno con su técnica, los músculos que trabaja y los errores que evitar.',
+		/** On a Muscle hub, its list of combinations. */
+		by: 'Por material',
+		with: {
+			dumbbell: 'con mancuernas',
+			barbell: 'con barra',
+			kettlebell: 'con kettlebell',
+			cable: 'en polea',
+			machine: 'en máquina',
+			'smith-machine': 'en máquina Smith',
+			bands: 'con bandas elásticas',
+			bodyweight: 'con tu peso corporal',
+			'suspension-trainer': 'en suspensión',
+			'ez-bar': 'con barra EZ',
+			'stability-ball': 'con fitball',
+			'medicine-ball': 'con balón medicinal',
+			plates: 'con discos'
 		}
 	},
 	all: 'Todos los ejercicios'

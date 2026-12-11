@@ -68,7 +68,8 @@ export default {
 			Adductors: 'Exercícios para os adutores',
 			Abductors: 'Exercícios para os abdutores',
 			'Hip Flexors': 'Exercícios para os flexores da anca',
-			Calves: 'Exercícios para os gémeos'
+			Calves: 'Exercícios para os gémeos',
+			'Tibialis Anterior': 'Exercícios para o tibial anterior'
 		}
 	},
 	equipment: {
@@ -119,6 +120,52 @@ export default {
 			Intermediate: 'É de nível intermédio. Se estás a começar, aprende primeiro o movimento com pouco peso.',
 			Advanced: 'É de nível avançado. Ganha base com variantes mais simples antes de pôr muito peso.',
 			Expert: 'É de nível especialista, para quem já tem uma técnica sólida.'
+		}
+	},
+	/**
+	 * The alternatives pages: `{name}` is the exercise, `{muscle}` its main
+	 * muscle, `{first}`, `{rest}` and `{list}` swaps, each wrapped in `quote`.
+	 */
+	swaps: {
+		quote: ['«', '»'],
+		heading: 'Alternativas a «{name}»',
+		metaTitle: 'Alternativas a «{name}»: exercícios para os mesmos músculos — eassy',
+		metaDesc: 'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento, da biblioteca de exercícios da eassy.',
+		lead: 'Máquina ocupada, uma articulação a queixar-se ou só queres variar? Estes exercícios da biblioteca da eassy trabalham o mesmo músculo principal que «{name}» ({muscle}) e quase todos à volta, os mais parecidos primeiro.',
+		match: '{n} % de músculos em comum',
+		how: 'Como os escolhemos: pela parte de músculos e de esforço em comum com «{name}» na biblioteca da eassy, com no máximo três por tipo de equipamento.',
+		back: 'Como fazer «{name}»',
+		link: 'Alternativas a «{name}»',
+		bestQ: 'Qual é a melhor alternativa a «{name}»?',
+		bestA: 'O mais parecido na biblioteca da eassy é {first}, seguido de {rest}.',
+		homeQ: 'O que posso fazer em vez de «{name}» sem equipamento?',
+		homeA: 'Experimenta {list}: não precisas de equipamento ou basta uma banda elástica.',
+		dbQ: 'Há uma alternativa com halteres a «{name}»?',
+		dbA: 'Sim: {list}.',
+	},
+	/**
+	 * The muscle × equipment hubs: `title` puts a Muscle hub title
+	 * (`{muscle}`) with a piece of equipment (`{equipment}`, from `with`).
+	 */
+	combo: {
+		title: '{muscle} {equipment}',
+		lead: 'Os exercícios da biblioteca da eassy para este músculo com este equipamento, os mais populares primeiro. Cada um com a execução, os músculos que trabalha e os erros a evitar.',
+		/** On a Muscle hub, its list of combinations. */
+		by: 'Por equipamento',
+		with: {
+			dumbbell: 'com halteres',
+			barbell: 'com barra',
+			kettlebell: 'com kettlebell',
+			cable: 'na polia',
+			machine: 'em máquina',
+			'smith-machine': 'na máquina de Smith',
+			bands: 'com bandas elásticas',
+			bodyweight: 'com o peso do corpo',
+			'suspension-trainer': 'com fitas de suspensão',
+			'ez-bar': 'com barra EZ',
+			'stability-ball': 'com bola de estabilidade',
+			'medicine-ball': 'com bola medicinal',
+			plates: 'com discos'
 		}
 	},
 	all: 'Todos os exercícios'

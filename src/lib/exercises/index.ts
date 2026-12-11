@@ -1,3 +1,4 @@
+import COMBOS from './data/combos.json';
 import SLUGS from './data/slugs.json';
 
 /**
@@ -24,7 +25,8 @@ export const MUSCLES = [
 	'Adductors',
 	'Abductors',
 	'Hip Flexors',
-	'Calves'
+	'Calves',
+	'Tibialis Anterior'
 ].filter((m) => m in SLUGS.muscles) as Muscle[];
 
 export type Muscle = keyof typeof SLUGS.muscles;
@@ -76,3 +78,9 @@ export const LIFT_EXERCISES = {
 	squat: 'barbell-back-squat',
 	deadlift: 'barbell-deadlift'
 } as const;
+
+/** The muscle × equipment hubs, as "Muscle/group". */
+export const COMBO_KEYS = COMBOS as string[];
+
+/** A muscle × equipment hub's English path. */
+export const comboPath = (muscle: Muscle, group: string) => `${musclePath(muscle)}/${group}`;

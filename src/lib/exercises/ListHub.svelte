@@ -18,7 +18,9 @@
 		placement,
 		items: exercises,
 		english,
-		guide
+		guide,
+		parent,
+		links = []
 	}: {
 		title: string;
 		lead: string;
@@ -30,6 +32,10 @@
 		english: { slug: string; name: string }[];
 		/** The "best <muscle> exercises" Guide, on a Muscle hub. */
 		guide?: { slug: string; title: string };
+		/** The hub above this one, for a muscle × equipment hub. */
+		parent?: { name: string; key: string };
+		/** Related hubs to list under a heading, by English path. */
+		links?: { heading: string; items: { key: string; title: string }[] }[];
 	} = $props();
 
 	const t = $derived(m().exercises);
@@ -58,6 +64,7 @@
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: t.hub.crumb, path: href('/exercises') },
+		...(parent ? [{ name: parent.name, path: href(parent.key) }] : []),
 		{ name: title, path }
 	]}
 	{jsonLd}
@@ -71,6 +78,19 @@
 	{#if guide}
 		<p class="guide"><a class="link" href={href(`/guides/${guide.slug}`)}>{guide.title}</a></p>
 	{/if}
+
+	{#each links as group (group.heading)}
+		{#if group.items.length}
+			<nav class="related" aria-label={group.heading}>
+				<h2 class="h-section">{group.heading}</h2>
+				<ul>
+					{#each group.items as l (l.key)}
+						<li><a href={href(l.key)}>{l.title}</a></li>
+					{/each}
+				</ul>
+			</nav>
+		{/if}
+	{/each}
 
 	<ExerciseGrid {items} />
 
@@ -103,6 +123,39 @@
 
 	.lead {
 		max-width: 40rem;
+	}
+
+	.related {
+		max-width: 64rem;
+		margin: 0 auto clamp(2.5rem, 5vw, 3.5rem);
+	}
+
+	.related .h-section {
+		margin: 0 0 var(--space-16);
+		font-size: clamp(1.25rem, 2vw, 1.5rem);
+	}
+
+	.related ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-8);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.related a {
+		display: block;
+		padding: 0.45em 1em;
+		border-radius: var(--radius-round);
+		background: var(--surface);
+		color: var(--fg);
+		text-decoration: none;
+	}
+
+	.related a:hover {
+		background: var(--lime-ink);
+		color: #000;
 	}
 
 	.guide {

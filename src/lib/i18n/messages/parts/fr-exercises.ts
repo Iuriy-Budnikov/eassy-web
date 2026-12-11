@@ -68,7 +68,8 @@ export default {
 			Adductors: 'Exercices pour les adducteurs',
 			Abductors: 'Exercices pour les abducteurs',
 			'Hip Flexors': 'Exercices pour les fléchisseurs de la hanche',
-			Calves: 'Exercices pour les mollets'
+			Calves: 'Exercices pour les mollets',
+			'Tibialis Anterior': 'Exercices pour le tibial antérieur'
 		}
 	},
 	equipment: {
@@ -119,6 +120,52 @@ export default {
 			Intermediate: 'C’est un exercice de niveau intermédiaire. Si tu débutes, apprends d’abord le mouvement avec une charge légère.',
 			Advanced: 'C’est un exercice de niveau avancé. Commence par des variantes plus simples avant de charger lourd.',
 			Expert: 'C’est un exercice de niveau expert, pour les pratiquants à la technique solide.'
+		}
+	},
+	/**
+	 * The alternatives pages: `{name}` is the exercise, `{muscle}` its main
+	 * muscle, `{first}`, `{rest}` and `{list}` swaps, each wrapped in `quote`.
+	 */
+	swaps: {
+		quote: ['« ', ' »'],
+		heading: 'Alternatives à « {name} »',
+		metaTitle: 'Alternatives à « {name} » : exercices pour les mêmes muscles — eassy',
+		metaDesc: 'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel, tirées de la bibliothèque d’exercices d’eassy.',
+		lead: 'Machine occupée, articulation sensible ou envie de varier ? Ces exercices de la bibliothèque d’eassy sollicitent le même muscle principal que « {name} » ({muscle}) et la plupart des muscles autour, les plus proches d’abord.',
+		match: 'Muscles en commun : {n} %',
+		how: 'Comment on les choisit : selon la part de muscles et d’effort en commun avec « {name} » dans la bibliothèque d’eassy, avec au plus trois exercices par type de matériel.',
+		back: 'Comment faire « {name} »',
+		link: 'Alternatives à « {name} »',
+		bestQ: 'Quelle est la meilleure alternative à « {name} » ?',
+		bestA: 'Le plus proche dans la bibliothèque d’eassy est {first}, puis {rest}.',
+		homeQ: 'Que faire à la place de « {name} » sans matériel ?',
+		homeA: 'Essaie {list} : pas besoin de matériel, ou juste d’un élastique.',
+		dbQ: 'Existe-t-il une alternative aux haltères à « {name} » ?',
+		dbA: 'Oui : {list}.',
+	},
+	/**
+	 * The muscle × equipment hubs: `title` puts a Muscle hub title
+	 * (`{muscle}`) with a piece of equipment (`{equipment}`, from `with`).
+	 */
+	combo: {
+		title: '{muscle} {equipment}',
+		lead: 'Les exercices de la bibliothèque d’eassy pour ce muscle avec ce matériel, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
+		/** On a Muscle hub, its list of combinations. */
+		by: 'Par matériel',
+		with: {
+			dumbbell: 'aux haltères',
+			barbell: 'à la barre',
+			kettlebell: 'au kettlebell',
+			cable: 'à la poulie',
+			machine: 'sur machine',
+			'smith-machine': 'à la machine Smith',
+			bands: 'avec élastique',
+			bodyweight: 'au poids du corps',
+			'suspension-trainer': 'avec sangles de suspension',
+			'ez-bar': 'à la barre EZ',
+			'stability-ball': 'avec ballon de stabilité',
+			'medicine-ball': 'au ballon médicinal',
+			plates: 'avec disques'
 		}
 	},
 	all: 'Tous les exercices'

@@ -80983,17 +80983,27 @@
 	{
 		"id": "6837bbdd1e",
 		"slug": {
-			"en": "barbell-forearm-curl"
+			"en": "barbell-forearm-curl",
+			"uk": "zghynannia-zi-shtanhoiu",
+			"de": "langhantel-unterarm-curl",
+			"es": "curl-de-antebrazo-con-barra",
+			"fr": "curl-avant-bras-a-la-barre",
+			"pt": "curl-de-antebraco-com-barra"
 		},
 		"name": {
-			"en": "Barbell Forearm Curl"
+			"en": "Barbell Forearm Curl",
+			"uk": "Згинання зі штангою",
+			"de": "Langhantel-Unterarm-Curl",
+			"fr": "Curl avant-bras à la barre",
+			"es": "Curl de antebrazo con barra",
+			"pt": "Curl de antebraço com barra"
 		},
 		"aliases": [
 			"Barbell Wrist Curl",
 			"Palms Up Barbell Wrist Curl"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Hypertrophy",
@@ -81052,17 +81062,27 @@
 	{
 		"id": "7182cd4468",
 		"slug": {
-			"en": "barbell-hack-squat"
+			"en": "barbell-hack-squat",
+			"uk": "prysidannia-zi-shtanhoiu",
+			"de": "langhantel-hack-kniebeuge",
+			"es": "sentadilla-hack-con-barra",
+			"fr": "hack-squat-a-la-barre",
+			"pt": "agachamento-hack-com-barra"
 		},
 		"name": {
-			"en": "Barbell Hack Squat"
+			"en": "Barbell Hack Squat",
+			"uk": "Присідання зі штангою",
+			"de": "Langhantel-Hack-Kniebeuge",
+			"fr": "Hack squat à la barre",
+			"es": "Sentadilla hack con barra",
+			"pt": "Agachamento Hack com barra"
 		},
 		"aliases": [
 			"Hack Squat",
 			"Reverse Deadlift Squat"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -82187,16 +82207,26 @@
 	{
 		"id": "a881f346b2",
 		"slug": {
-			"en": "barbell-push-jerk"
+			"en": "barbell-push-jerk",
+			"uk": "poshtovkh-zi-shtanhoiu",
+			"de": "langhantel-push-jerk",
+			"es": "push-jerk-con-barra",
+			"fr": "push-jerk-a-la-barre",
+			"pt": "push-jerk-com-barra"
 		},
 		"name": {
-			"en": "Barbell Push Jerk"
+			"en": "Barbell Push Jerk",
+			"uk": "Поштовх зі штангою",
+			"de": "Langhantel Push Jerk",
+			"fr": "Push jerk à la barre",
+			"es": "Push jerk con barra",
+			"pt": "Push jerk com barra"
 		},
 		"aliases": [
 			"Power Jerk"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Expert",
 		"goals": [
 			"Power",
@@ -83250,17 +83280,27 @@
 	{
 		"id": "1b601205ed",
 		"slug": {
-			"en": "barbell-zercher-squat"
+			"en": "barbell-zercher-squat",
+			"uk": "prysidannia-zerkhera-zi-shtanhoiu",
+			"de": "langhantel-zercher-kniebeuge",
+			"es": "sentadilla-zercher-con-barra",
+			"fr": "squat-zercher-a-la-barre",
+			"pt": "agachamento-zercher-com-barra"
 		},
 		"name": {
-			"en": "Barbell Zercher Squat"
+			"en": "Barbell Zercher Squat",
+			"uk": "Присідання Зерхера зі штангою",
+			"de": "Langhantel Zercher-Kniebeuge",
+			"fr": "Squat Zercher à la barre",
+			"es": "Sentadilla Zercher con barra",
+			"pt": "Agachamento Zercher com barra"
 		},
 		"aliases": [
 			"Zercher Squat",
 			"Zercher Barbell Squat"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -83433,10 +83473,20 @@
 	{
 		"id": "4f799ee921",
 		"slug": {
-			"en": "bayesian-cable-curl"
+			"en": "bayesian-cable-curl",
+			"uk": "baiesivske-zghynannia-na-blotsi",
+			"de": "bayesian-kabel-curl",
+			"es": "curl-bayesian-en-polea",
+			"fr": "curl-a-la-poulie-bayesian",
+			"pt": "curl-bayesian-na-polia"
 		},
 		"name": {
-			"en": "Bayesian Cable Curl"
+			"en": "Bayesian Cable Curl",
+			"uk": "Згинання",
+			"de": "Bayesian Kabel-Curl",
+			"fr": "Curl à la poulie Bayesian",
+			"es": "Curl Bayesian en polea",
+			"pt": "Curl Bayesian na polia"
 		},
 		"aliases": [
 			"Standing Dual Cable Curl",
@@ -83444,7 +83494,7 @@
 			"Bilateral Bayesian Curl"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Hypertrophy"
@@ -83503,10 +83553,20 @@
 	{
 		"id": "4a54418896",
 		"slug": {
-			"en": "bear-plank"
+			"en": "bear-plank",
+			"uk": "planka",
+			"de": "baerplank",
+			"es": "plancha-de-oso",
+			"fr": "planche-ours",
+			"pt": "prancha-de-urso"
 		},
 		"name": {
-			"en": "Bear Plank"
+			"en": "Bear Plank",
+			"uk": "Планка",
+			"de": "Bärplank",
+			"fr": "Planche ours",
+			"es": "Plancha de oso",
+			"pt": "Prancha de urso"
 		},
 		"aliases": [
 			"Bear Plank",
@@ -83514,7 +83574,7 @@
 			"Hover Plank"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -83889,10 +83949,20 @@
 	{
 		"id": "ceaf81f482",
 		"slug": {
-			"en": "bodyweight-good-morning"
+			"en": "bodyweight-good-morning",
+			"uk": "hudmoninh-z-vlasnoiu-vahoiu",
+			"de": "eigengewicht-good-morning",
+			"es": "buen-dia-con-peso-corporal",
+			"fr": "good-morning",
+			"pt": "bom-dia-com-peso-corporal"
 		},
 		"name": {
-			"en": "Bodyweight Good Morning"
+			"en": "Bodyweight Good Morning",
+			"uk": "Гудмонінг з власною вагою",
+			"de": "Eigengewicht-Good Morning",
+			"fr": "Good morning",
+			"es": "Buen día con peso corporal",
+			"pt": "Bom dia com peso corporal"
 		},
 		"aliases": [
 			"BW Good Morning",
@@ -83900,7 +83970,7 @@
 			"Hands Behind Head Good Morning"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -84224,17 +84294,27 @@
 	{
 		"id": "74c7535332",
 		"slug": {
-			"en": "cable-hip-abduction"
+			"en": "cable-hip-abduction",
+			"uk": "vidvedennia-stehna-na-blotsi",
+			"de": "kabel-hueft-abduktion",
+			"es": "abduccion-de-cadera-con-polea",
+			"fr": "abduction-des-hanches-a-la-poulie",
+			"pt": "abducao-de-anca-na-polia"
 		},
 		"name": {
-			"en": "Cable Hip Abduction"
+			"en": "Cable Hip Abduction",
+			"uk": "Відведення стегна на блоці",
+			"de": "Kabel-Hüft-Abduktion",
+			"fr": "Abduction des hanches à la poulie",
+			"es": "Abducción de cadera con polea",
+			"pt": "Abdução de anca na polia"
 		},
 		"aliases": [
 			"Standing Cable Side Raise",
 			"Cable Lateral Leg Lift"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -84305,17 +84385,27 @@
 	{
 		"id": "c363970dd3",
 		"slug": {
-			"en": "cable-hip-adduction"
+			"en": "cable-hip-adduction",
+			"uk": "zvedennia-stehna-na-blotsi",
+			"de": "kabel-hueft-adduktion",
+			"es": "aduccion-de-cadera-con-polea",
+			"fr": "adduction-des-hanches-a-la-poulie",
+			"pt": "aducao-de-anca-na-polia"
 		},
 		"name": {
-			"en": "Cable Hip Adduction"
+			"en": "Cable Hip Adduction",
+			"uk": "Зведення стегна на блоці",
+			"de": "Kabel-Hüft-Adduktion",
+			"fr": "Adduction des hanches à la poulie",
+			"es": "Aducción de cadera con polea",
+			"pt": "Adução de anca na polia"
 		},
 		"aliases": [
 			"Standing Cable Inner Thigh Pull",
 			"Cable Adductor Kick"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -84878,17 +84968,27 @@
 	{
 		"id": "81e97bb2f1",
 		"slug": {
-			"en": "cossack-squat"
+			"en": "cossack-squat",
+			"uk": "kozatski-prysidannia",
+			"de": "cosack-kniebeuge",
+			"es": "sentadilla-cossack",
+			"fr": "squat-cossack",
+			"pt": "agachamento-cossaco"
 		},
 		"name": {
-			"en": "Cossack Squat"
+			"en": "Cossack Squat",
+			"uk": "Присідання",
+			"de": "Cosack-Kniebeuge",
+			"fr": "Squat Cossack",
+			"es": "Sentadilla Cossack",
+			"pt": "Agachamento Cossaco"
 		},
 		"aliases": [
 			"Side-to-Side Squat",
 			"Cossack Lunge"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -85140,17 +85240,27 @@
 	{
 		"id": "9b159cc9f9",
 		"slug": {
-			"en": "crunch-kicks"
+			"en": "crunch-kicks",
+			"uk": "skruchuvannia-z-udarom-nohamy",
+			"de": "crunch-kicks",
+			"es": "crunch-con-patadas",
+			"fr": "crunch-kicks",
+			"pt": "crunch-com-chutes"
 		},
 		"name": {
-			"en": "Crunch Kicks"
+			"en": "Crunch Kicks",
+			"uk": "Скручування з ударом ногами",
+			"de": "Crunch-Kicks",
+			"fr": "Crunch kicks",
+			"es": "Crunch con patadas",
+			"pt": "Crunch com chutes"
 		},
 		"aliases": [
 			"Lying Crunch Kicks",
 			"Bicycle Crunch Kicks"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -85277,17 +85387,27 @@
 	{
 		"id": "c4a6cb9fed",
 		"slug": {
-			"en": "duck-walk"
+			"en": "duck-walk",
+			"uk": "kachyna-khoda",
+			"de": "entenlauf",
+			"es": "caminar-en-pato",
+			"fr": "marche-du-canard",
+			"pt": "marcha-do-pato"
 		},
 		"name": {
-			"en": "Duck Walk"
+			"en": "Duck Walk",
+			"uk": "Хода",
+			"de": "Entenlauf",
+			"fr": "Marche du canard",
+			"es": "Caminar en pato",
+			"pt": "Marcha do pato"
 		},
 		"aliases": [
 			"Walking Squat",
 			"Duck Waddle"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Endurance",
@@ -86407,10 +86527,20 @@
 	{
 		"id": "f3660caf78",
 		"slug": {
-			"en": "dumbbell-dead-bug"
+			"en": "dumbbell-dead-bug",
+			"uk": "dead-bug-iz-hanteliamy",
+			"de": "kurzhantel-dead-bug",
+			"es": "dead-bug-con-mancuernas",
+			"fr": "dead-bug-aux-halteres",
+			"pt": "dead-bug-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Dead Bug"
+			"en": "Dumbbell Dead Bug",
+			"uk": "Dead Bug із гантелями",
+			"de": "Kurzhantel Dead Bug",
+			"fr": "Dead bug aux haltères",
+			"es": "Dead bug con mancuernas",
+			"pt": "Dead bug com halteres"
 		},
 		"aliases": [
 			"DB Dead Bug",
@@ -86418,7 +86548,7 @@
 			"Dumbbell Anti-Extension Dead Bug"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -87048,17 +87178,27 @@
 	{
 		"id": "a3353b8568",
 		"slug": {
-			"en": "dumbbell-forearm-curl"
+			"en": "dumbbell-forearm-curl",
+			"uk": "zghynannia-zapiastkiv-z-hanteliamy",
+			"de": "kurzhantel-unterarm-curl",
+			"es": "curl-de-antebrazo-con-mancuernas",
+			"fr": "curl-avant-bras-aux-halteres",
+			"pt": "curl-de-antebraco-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Forearm Curl"
+			"en": "Dumbbell Forearm Curl",
+			"uk": "Згинання з гантеллю",
+			"de": "Kurzhantel-Unterarm-Curl",
+			"fr": "Curl avant-bras aux haltères",
+			"es": "Curl de antebrazo con mancuernas",
+			"pt": "Curl de antebraço com halteres"
 		},
 		"aliases": [
 			"Dumbbell Wrist Curl",
 			"Seated Dumbbell Forearm Curl"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -88852,10 +88992,20 @@
 	{
 		"id": "fbb6d50486",
 		"slug": {
-			"en": "dumbbell-leg-curl"
+			"en": "dumbbell-leg-curl",
+			"uk": "zghynannia-nih-z-hantelliu-lezhachy",
+			"de": "kurzhantel-beincurl",
+			"es": "curl-de-pierna-con-mancuernas",
+			"fr": "curl-des-jambes-aux-halteres",
+			"pt": "curl-de-perna-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Leg Curl"
+			"en": "Dumbbell Leg Curl",
+			"uk": "Згинання з гантеллю",
+			"de": "Kurzhantel Beincurl",
+			"fr": "Curl des jambes aux haltères",
+			"es": "Curl de pierna con mancuernas",
+			"pt": "Curl de perna com halteres"
 		},
 		"aliases": [
 			"Lying Dumbbell Leg Curl",
@@ -88863,7 +89013,7 @@
 			"Dumbbell Hamstring Curl"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -89497,10 +89647,20 @@
 	{
 		"id": "ccecefadb2",
 		"slug": {
-			"en": "dumbbell-overhead-squat"
+			"en": "dumbbell-overhead-squat",
+			"uk": "prysidannia-z-hanteliamy-nad-holovoiu",
+			"de": "kurzhantel-overhead-kniebeuge",
+			"es": "sentadilla-en-alto-con-mancuerna",
+			"fr": "squat-suspendu-aux-halteres",
+			"pt": "agachamento-com-halteres-sobrecabeca"
 		},
 		"name": {
-			"en": "Dumbbell Overhead Squat"
+			"en": "Dumbbell Overhead Squat",
+			"uk": "Присідання з гантеллю",
+			"de": "Kurzhantel-Overhead-Kniebeuge",
+			"fr": "Squat suspendu aux haltères",
+			"es": "Sentadilla en alto con mancuerna",
+			"pt": "Agachamento com halteres sobrecabeça"
 		},
 		"aliases": [
 			"DB Overhead Squat",
@@ -89508,7 +89668,7 @@
 			"Dumbbell OHS"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -89598,10 +89758,20 @@
 	{
 		"id": "61710b4029",
 		"slug": {
-			"en": "dumbbell-power-snatch"
+			"en": "dumbbell-power-snatch",
+			"uk": "sylovyi-ryvok-z-hantelliu",
+			"de": "kurzhantel-power-snatch",
+			"es": "snatch-de-potencia-con-mancuernas",
+			"fr": "arrache-puissance-aux-halteres",
+			"pt": "power-snatch-com-haltere"
 		},
 		"name": {
-			"en": "Dumbbell Power Snatch"
+			"en": "Dumbbell Power Snatch",
+			"uk": "Силовий ривок з гантеллю",
+			"de": "Kurzhantel-Power-Snatch",
+			"fr": "Arraché puissance aux haltères",
+			"es": "Snatch de potencia con mancuernas",
+			"pt": "Arranco com halteres"
 		},
 		"aliases": [
 			"One-Arm Dumbbell Snatch",
@@ -89609,7 +89779,7 @@
 			"Single Dumbbell Snatch"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Expert",
 		"goals": [
 			"Power",
@@ -89859,17 +90029,27 @@
 	{
 		"id": "f41cde4242",
 		"slug": {
-			"en": "dumbbell-pull-through"
+			"en": "dumbbell-pull-through",
+			"uk": "protiahuvannia-z-hantelliu-mizh-nih",
+			"de": "kurzhantel-pull-through",
+			"es": "jalon-por-debajo-con-mancuernas",
+			"fr": "pull-through-aux-halteres",
+			"pt": "passagem-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Pull Through"
+			"en": "Dumbbell Pull Through",
+			"uk": "Протягування з гантеллю між ніг",
+			"de": "Kurzhantel-Pull-Through",
+			"fr": "Pull Through aux haltères",
+			"es": "Jalón por debajo con mancuernas",
+			"pt": "Passagem com halteres"
 		},
 		"aliases": [
 			"DB Pull Through",
 			"Standing Dumbbell Pull Through"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -89941,10 +90121,20 @@
 	{
 		"id": "38916be0f1",
 		"slug": {
-			"en": "dumbbell-punches"
+			"en": "dumbbell-punches",
+			"uk": "udary-z-hanteliamy",
+			"de": "kurzhantel-punches",
+			"es": "golpes-con-mancuernas",
+			"fr": "coups-de-poing-aux-halteres",
+			"pt": "socos-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Punches"
+			"en": "Dumbbell Punches",
+			"uk": "Удари з гантелями",
+			"de": "Kurzhantel-Punches",
+			"fr": "Coups de poing aux haltères",
+			"es": "Golpes con mancuernas",
+			"pt": "Socos com halteres"
 		},
 		"aliases": [
 			"Boxer Punches",
@@ -89952,7 +90142,7 @@
 			"Shadow Boxing Punches"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Power",
@@ -90945,10 +91135,20 @@
 	{
 		"id": "02e24a632e",
 		"slug": {
-			"en": "dumbbell-side-bend"
+			"en": "dumbbell-side-bend",
+			"uk": "bichnyi-nakhyl-z-hantelliu",
+			"de": "kurzhantel-seitenbeugen",
+			"es": "flexion-lateral-con-mancuernas",
+			"fr": "flexion-laterale-aux-halteres",
+			"pt": "flexao-lateral-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Side Bend"
+			"en": "Dumbbell Side Bend",
+			"uk": "Бічний нахил з гантеллю",
+			"de": "Kurzhantel-Seitenbeugen",
+			"fr": "Flexion latérale aux haltères",
+			"es": "Flexión lateral con mancuernas",
+			"pt": "Flexão lateral com halteres"
 		},
 		"aliases": [
 			"Weighted Side Bend",
@@ -90956,7 +91156,7 @@
 			"Standing Side Bend"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -93190,10 +93390,20 @@
 	{
 		"id": "8edad1ed2c",
 		"slug": {
-			"en": "dumbbell-suitcase-squat"
+			"en": "dumbbell-suitcase-squat",
+			"uk": "prysidannia-z-hanteliamy-v-opushchenykh-rukakh",
+			"de": "kurzhantel-koffer-kniebeuge",
+			"es": "sentadilla-a-un-lado-con-mancuernas",
+			"fr": "squat-porte-valise-aux-halteres",
+			"pt": "agachamento-tipo-mala-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Suitcase Squat"
+			"en": "Dumbbell Suitcase Squat",
+			"uk": "Присідання з гантеллю",
+			"de": "Kurzhantel-Koffer-Kniebeuge",
+			"fr": "Squat porte-valise aux haltères",
+			"es": "Sentadilla a un lado con mancuernas",
+			"pt": "Agachamento tipo mala com halteres"
 		},
 		"aliases": [
 			"Suitcase Squat",
@@ -93201,7 +93411,7 @@
 			"Side-Hold Squat"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -94314,10 +94524,20 @@
 	{
 		"id": "5d95738a25",
 		"slug": {
-			"en": "gorilla-row"
+			"en": "gorilla-row",
+			"uk": "tiaha-horyla-z-hyriamy",
+			"de": "gorilla-rudern",
+			"es": "remo-gorila",
+			"fr": "tirage-gorille",
+			"pt": "remada-gorila"
 		},
 		"name": {
-			"en": "Gorilla Row"
+			"en": "Gorilla Row",
+			"uk": "Тяга",
+			"de": "Gorilla-Rudern",
+			"fr": "Tirage gorille",
+			"es": "Remo gorila",
+			"pt": "Remada gorila"
 		},
 		"aliases": [
 			"Kettlebell Gorilla Row",
@@ -94326,7 +94546,7 @@
 			"KB Gorilla Row"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -94482,10 +94702,20 @@
 	{
 		"id": "db22a0f752",
 		"slug": {
-			"en": "heel-walk"
+			"en": "heel-walk",
+			"uk": "khoda-na-piatakh",
+			"de": "fersen-gehen",
+			"es": "caminata-sobre-talones",
+			"fr": "marche-sur-les-talons",
+			"pt": "marcha-nos-calcanhares"
 		},
 		"name": {
-			"en": "Heel Walk"
+			"en": "Heel Walk",
+			"uk": "Хода",
+			"de": "Fersen-Gehen",
+			"fr": "Marche sur les talons",
+			"es": "Caminata sobre talones",
+			"pt": "Marcha nos calcanhares"
 		},
 		"aliases": [
 			"Toe Up Walk",
@@ -94493,7 +94723,7 @@
 			"Shin Walk"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -94550,10 +94780,20 @@
 	{
 		"id": "24506a4380",
 		"slug": {
-			"en": "hollow-rock"
+			"en": "hollow-rock",
+			"uk": "hoidalka-chovnyk",
+			"de": "hollow-rock",
+			"es": "hollow-rock",
+			"fr": "rock-creux",
+			"pt": "balanco-em-posicao-vazia"
 		},
 		"name": {
-			"en": "Hollow Rock"
+			"en": "Hollow Rock",
+			"uk": "Гойдалка «човник»",
+			"de": "Hollow Rock",
+			"fr": "Rock creux",
+			"es": "Hollow rock",
+			"pt": "Balanço em posição vazia"
 		},
 		"aliases": [
 			"Hollow Body Rock",
@@ -94561,7 +94801,7 @@
 			"Gymnastic Rock"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -95237,10 +95477,20 @@
 	{
 		"id": "badeb1dc7c",
 		"slug": {
-			"en": "kettlebell-dead-bug"
+			"en": "kettlebell-dead-bug",
+			"uk": "dead-bug-z-hyreiu",
+			"de": "kettlebell-dead-bug",
+			"es": "dead-bug-con-kettlebell",
+			"fr": "dead-bug-a-la-kettlebell",
+			"pt": "inseto-morto-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Dead Bug"
+			"en": "Kettlebell Dead Bug",
+			"uk": "Dead Bug з гирею",
+			"de": "Kettlebell-Dead Bug",
+			"fr": "Dead bug à la kettlebell",
+			"es": "Dead bug con kettlebell",
+			"pt": "Inseto morto com kettlebell"
 		},
 		"aliases": [
 			"KB Dead Bug",
@@ -95248,7 +95498,7 @@
 			"Kettlebell Anti-Extension Dead Bug"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -95861,17 +96111,27 @@
 	{
 		"id": "f8374d53aa",
 		"slug": {
-			"en": "kettlebell-good-morning"
+			"en": "kettlebell-good-morning",
+			"uk": "hudmoninh-z-hyreiu",
+			"de": "kettlebell-good-morning",
+			"es": "buenos-dias-con-kettlebell",
+			"fr": "good-morning-a-la-kettlebell",
+			"pt": "good-morning-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Good Morning"
+			"en": "Kettlebell Good Morning",
+			"uk": "Гудмонінг з гирею",
+			"de": "Kettlebell-Good Morning",
+			"fr": "Good morning à la kettlebell",
+			"es": "Buenos días con kettlebell",
+			"pt": "Good morning com kettlebell"
 		},
 		"aliases": [
 			"KB Good Morning",
 			"Kettlebell Hip Hinge"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -96128,17 +96388,27 @@
 	{
 		"id": "26140b0e7f",
 		"slug": {
-			"en": "kettlebell-halo"
+			"en": "kettlebell-halo",
+			"uk": "nimb-z-hyreiu-navkolo-holovy",
+			"de": "kettlebell-halo",
+			"es": "halo-con-kettlebell",
+			"fr": "halo-a-la-kettlebell",
+			"pt": "halo-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Halo"
+			"en": "Kettlebell Halo",
+			"uk": "«Німб» з гирею навколо голови",
+			"de": "Kettlebell-Halo",
+			"fr": "Halo à la kettlebell",
+			"es": "Halo con kettlebell",
+			"pt": "Halo com kettlebell"
 		},
 		"aliases": [
 			"KB Halo",
 			"Kettlebell Circle"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -96409,17 +96679,27 @@
 	{
 		"id": "8fb217699b",
 		"slug": {
-			"en": "kettlebell-lateral-lunge"
+			"en": "kettlebell-lateral-lunge",
+			"uk": "vypad-u-storony-z-hyreiu",
+			"de": "kettlebell-seitausfallschritt",
+			"es": "zancada-lateral-con-kettlebell",
+			"fr": "fente-laterale-a-la-kettlebell",
+			"pt": "afundo-lateral-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Lateral Lunge"
+			"en": "Kettlebell Lateral Lunge",
+			"uk": "Випад у сторони з гирею",
+			"de": "Kettlebell Seitausfallschritt",
+			"fr": "Fente latérale à la kettlebell",
+			"es": "Zancada lateral con kettlebell",
+			"pt": "Afundo lateral com kettlebell"
 		},
 		"aliases": [
 			"Kettlebell Side Lunge",
 			"Goblet Lateral Lunge"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -96590,10 +96870,20 @@
 	{
 		"id": "f8bc80192c",
 		"slug": {
-			"en": "kettlebell-lateral-swing"
+			"en": "kettlebell-lateral-swing",
+			"uk": "bichni-makhy-hyreiu",
+			"de": "kettlebell-seitenschwung",
+			"es": "swing-lateral-con-kettlebell",
+			"fr": "swing-lateral-a-la-kettlebell",
+			"pt": "swing-lateral-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Lateral Swing"
+			"en": "Kettlebell Lateral Swing",
+			"uk": "Бічні махи гирею",
+			"de": "Kettlebell Seitenschwung",
+			"fr": "Swing latéral à la kettlebell",
+			"es": "Swing lateral con kettlebell",
+			"pt": "Swing lateral com kettlebell"
 		},
 		"aliases": [
 			"Lateral KB Swing",
@@ -96601,7 +96891,7 @@
 			"Rotational Kettlebell Swing"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Power",
@@ -97070,17 +97360,27 @@
 	{
 		"id": "9e8d4c03ee",
 		"slug": {
-			"en": "kettlebell-overhead-carry"
+			"en": "kettlebell-overhead-carry",
+			"uk": "khoda-z-hyreiu-nad-holovoiu",
+			"de": "kettlebell-overhead-tragen",
+			"es": "acarreo-por-encima-de-la-cabeza-con-kettlebell",
+			"fr": "portage-au-dessus-de-la-tete-a-la-kettlebell",
+			"pt": "transporte-em-sobrecabeca-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Overhead Carry"
+			"en": "Kettlebell Overhead Carry",
+			"uk": "Прогулянка фермера з гирею",
+			"de": "Kettlebell Overhead Tragen",
+			"fr": "Portage au-dessus de la tête à la kettlebell",
+			"es": "Acarreo por encima de la cabeza con kettlebell",
+			"pt": "Transporte em sobrecabeça com kettlebell"
 		},
 		"aliases": [
 			"Overhead Kettlebell Walk",
 			"Kettlebell Waiter's Carry"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -97167,10 +97467,20 @@
 	{
 		"id": "9b5e967f4e",
 		"slug": {
-			"en": "kettlebell-overhead-march"
+			"en": "kettlebell-overhead-march",
+			"uk": "marsh-na-mistsi-z-hyreiu-nad-holovoiu",
+			"de": "kettlebell-overhead-marsch",
+			"es": "marcha-por-encima-de-la-cabeza-con-kettlebell",
+			"fr": "marche-au-dessus-de-la-tete-a-la-kettlebell",
+			"pt": "marcha-em-sobrecabeca-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Overhead March"
+			"en": "Kettlebell Overhead March",
+			"uk": "Марш на місці з гирею над головою",
+			"de": "Kettlebell Overhead Marsch",
+			"fr": "Marche au-dessus de la tête à la kettlebell",
+			"es": "Marcha por encima de la cabeza con kettlebell",
+			"pt": "Marcha em sobrecabeça com kettlebell"
 		},
 		"aliases": [
 			"KB Overhead March",
@@ -97178,7 +97488,7 @@
 			"Single Arm Overhead March"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -97444,17 +97754,27 @@
 	{
 		"id": "4c115b2663",
 		"slug": {
-			"en": "kettlebell-pullover"
+			"en": "kettlebell-pullover",
+			"uk": "pulover-z-hyreiu",
+			"de": "kettlebell-pullover",
+			"es": "pullover-con-kettlebell",
+			"fr": "pullover-a-la-kettlebell",
+			"pt": "pullover-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Pullover"
+			"en": "Kettlebell Pullover",
+			"uk": "Пуловер з гирею",
+			"de": "Kettlebell Pullover",
+			"fr": "Pullover à la kettlebell",
+			"es": "Pullover con kettlebell",
+			"pt": "Pullover com kettlebell"
 		},
 		"aliases": [
 			"KB Pullover",
 			"Kettlebell Floor Pullover"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -97996,10 +98316,20 @@
 	{
 		"id": "c47079e57f",
 		"slug": {
-			"en": "kettlebell-side-bend"
+			"en": "kettlebell-side-bend",
+			"uk": "bichnyi-nakhyl-z-hyreiu",
+			"de": "kettlebell-seitenbeugen",
+			"es": "flexion-lateral-con-kettlebell",
+			"fr": "flexion-laterale-a-la-kettlebell",
+			"pt": "flexao-lateral-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Side Bend"
+			"en": "Kettlebell Side Bend",
+			"uk": "Бічний нахил з гирею",
+			"de": "Kettlebell-Seitenbeugen",
+			"fr": "Flexion latérale à la kettlebell",
+			"es": "Flexión lateral con kettlebell",
+			"pt": "Flexão lateral com kettlebell"
 		},
 		"aliases": [
 			"Weighted Side Bend",
@@ -98008,7 +98338,7 @@
 			"Oblique Side Bend"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -98805,10 +99135,20 @@
 	{
 		"id": "00c2c84824",
 		"slug": {
-			"en": "kettlebell-snatch"
+			"en": "kettlebell-snatch",
+			"uk": "ryvok-z-hyreiu",
+			"de": "kettlebell-snatch",
+			"es": "snatch-con-kettlebell",
+			"fr": "snatch-a-la-kettlebell",
+			"pt": "arranco-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Snatch"
+			"en": "Kettlebell Snatch",
+			"uk": "Ривок з гирею",
+			"de": "Kettlebell-Snatch",
+			"fr": "Snatch à la kettlebell",
+			"es": "Snatch con kettlebell",
+			"pt": "Arranco com kettlebell"
 		},
 		"aliases": [
 			"KB Snatch",
@@ -98816,7 +99156,7 @@
 			"Single Kettlebell Snatch"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Power",
@@ -98985,10 +99325,20 @@
 	{
 		"id": "f7edf0aadc",
 		"slug": {
-			"en": "kettlebell-suitcase-carry"
+			"en": "kettlebell-suitcase-carry",
+			"uk": "odnobichna-prohulianka-fermera-z-hyreiu",
+			"de": "kettlebell-koffer-tragen",
+			"es": "transporte-de-un-lado-con-kettlebell",
+			"fr": "marche-porte-valise-a-la-kettlebell",
+			"pt": "transporte-de-mala-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Suitcase Carry"
+			"en": "Kettlebell Suitcase Carry",
+			"uk": "Прогулянка фермера з гирею",
+			"de": "Kettlebell-Koffer-Tragen",
+			"fr": "Porte-valise à la kettlebell",
+			"es": "Transporte de un lado con kettlebell",
+			"pt": "Transporte de mala com kettlebell"
 		},
 		"aliases": [
 			"Single-Arm Farmers Walk",
@@ -98997,7 +99347,7 @@
 			"Suitcase Walk"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -99085,10 +99435,20 @@
 	{
 		"id": "7c505de5d9",
 		"slug": {
-			"en": "kettlebell-suitcase-hold"
+			"en": "kettlebell-suitcase-hold",
+			"uk": "utrymannia-z-hyreiu",
+			"de": "kettlebell-koffer-halten",
+			"es": "sostenimiento-de-un-lado-con-kettlebell",
+			"fr": "maintien-porte-valise-a-la-kettlebell",
+			"pt": "segura-tipo-mala-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Suitcase Hold"
+			"en": "Kettlebell Suitcase Hold",
+			"uk": "Утримання з гирею",
+			"de": "Kettlebell-Koffer-Halten",
+			"fr": "Porte-valise à la kettlebell",
+			"es": "Sostenimiento de un lado con kettlebell",
+			"pt": "Segura tipo mala com kettlebell"
 		},
 		"aliases": [
 			"Suitcase Hold",
@@ -99096,7 +99456,7 @@
 			"Kettlebell Side Hold"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -99353,17 +99713,27 @@
 	{
 		"id": "3c5a7bd423",
 		"slug": {
-			"en": "l-sit"
+			"en": "l-sit",
+			"uk": "l-sid",
+			"de": "l-sit",
+			"es": "l-sit",
+			"fr": "appui-en-l",
+			"pt": "l-sit"
 		},
 		"name": {
-			"en": "L-Sit"
+			"en": "L-Sit",
+			"uk": "L-сід",
+			"de": "L-Sit",
+			"fr": "Appui en L",
+			"es": "L-Sit",
+			"pt": "L-Sit"
 		},
 		"aliases": [
 			"Floor L-Sit",
 			"L Sit Hold"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -100128,10 +100498,20 @@
 	{
 		"id": "d15a3f33b5",
 		"slug": {
-			"en": "machine-glute-kickback"
+			"en": "machine-glute-kickback",
+			"uk": "makhy-nohoiu-nazad-v-trenazheri",
+			"de": "maschine-glute-kickback",
+			"es": "extension-de-gluteos-en-maquina",
+			"fr": "coup-de-pied-arriere-a-la-machine",
+			"pt": "extensao-de-gluteos-na-maquina"
 		},
 		"name": {
-			"en": "Machine Glute Kickback"
+			"en": "Machine Glute Kickback",
+			"uk": "Махи ногою назад в тренажері",
+			"de": "Maschine Glute Kickback",
+			"fr": "Coup de pied arrière à la machine",
+			"es": "Extensión de glúteos en máquina",
+			"pt": "Extensão de glúteos na máquina"
 		},
 		"aliases": [
 			"Standing Glute Kickback",
@@ -100139,7 +100519,7 @@
 			"Lever Glute Kickback"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Hypertrophy",
@@ -102782,17 +103162,27 @@
 	{
 		"id": "303f80454e",
 		"slug": {
-			"en": "plate-front-raise"
+			"en": "plate-front-raise",
+			"uk": "pidiom-pered-soboiu-z-dyskom",
+			"de": "scheiben-frontheben",
+			"es": "elevaciones-frontales-con-disco",
+			"fr": "elevation-frontale-avec-disque",
+			"pt": "elevacoes-frontais-com-disco"
 		},
 		"name": {
-			"en": "Plate Front Raise"
+			"en": "Plate Front Raise",
+			"uk": "Підйом перед собою з диском",
+			"de": "Scheiben-Frontheben",
+			"fr": "Élévation frontale avec disque",
+			"es": "Elevaciones frontales con disco",
+			"pt": "Elevações frontais com disco"
 		},
 		"aliases": [
 			"Front Plate Raise",
 			"Weight Plate Raise"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -103742,10 +104132,20 @@
 	{
 		"id": "a0462abbc5",
 		"slug": {
-			"en": "prone-t-raise"
+			"en": "prone-t-raise",
+			"uk": "t-pidiom-ruk-lezhachy-na-zhyvoti",
+			"de": "liegend-t-heben",
+			"es": "elevacion-t-en-prono",
+			"fr": "elevation-en-t-allonge",
+			"pt": "elevacao-t-em-pronacao"
 		},
 		"name": {
-			"en": "Prone T Raise"
+			"en": "Prone T Raise",
+			"uk": "Підйом лежачи на животі",
+			"de": "Liegend T-Heben",
+			"fr": "Élévation en T allongé",
+			"es": "Elevación T en prono",
+			"pt": "Elevação T em pronação"
 		},
 		"aliases": [
 			"Prone T-Raise",
@@ -103753,7 +104153,7 @@
 			"Supine T Raise"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -104224,10 +104624,20 @@
 	{
 		"id": "b9ab7439d7",
 		"slug": {
-			"en": "resistance-band-deadlift"
+			"en": "resistance-band-deadlift",
+			"uk": "klasychna-stanova-tiaha-z-elastychnoiu-strichkoiu",
+			"de": "widerstandsband-kreuzheben",
+			"es": "peso-muerto-con-banda-elastica",
+			"fr": "souleve-de-terre-a-l-elastique",
+			"pt": "peso-morto-com-banda-elastica"
 		},
 		"name": {
-			"en": "Resistance Band Deadlift"
+			"en": "Resistance Band Deadlift",
+			"uk": "Станова тяга з еластичною стрічкою",
+			"de": "Widerstandsband Kreuzheben",
+			"fr": "Soulevé de terre à l’élastique",
+			"es": "Peso muerto con banda elástica",
+			"pt": "Peso morto com banda elástica"
 		},
 		"aliases": [
 			"Banded Deadlift",
@@ -104235,7 +104645,7 @@
 			"Resistance Deadlift"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -107249,17 +107659,27 @@
 	{
 		"id": "1b086a6af9",
 		"slug": {
-			"en": "reverse-bear-crawl"
+			"en": "reverse-bear-crawl",
+			"uk": "zvorotnii-vedmezhyi-khid",
+			"de": "rueckwaerts-baerenkrabbelgang",
+			"es": "gateo-invertido",
+			"fr": "bear-crawl-inverse",
+			"pt": "caminhada-de-urso-invertida"
 		},
 		"name": {
-			"en": "Reverse Bear Crawl"
+			"en": "Reverse Bear Crawl",
+			"uk": "Зворотній «ведмежий» хід",
+			"de": "Rückwärts Bärenkrabbelgang",
+			"fr": "Bear crawl inversé",
+			"es": "Gateo invertido",
+			"pt": "Caminhada de urso invertida"
 		},
 		"aliases": [
 			"Backward Bear Crawl",
 			"Reverse Quadruped Crawl"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Endurance",
@@ -107683,10 +108103,20 @@
 	{
 		"id": "76711351ed",
 		"slug": {
-			"en": "sandbag-lunges"
+			"en": "sandbag-lunges",
+			"uk": "vypad-z-mishkom",
+			"de": "sandsack-ausfallschritte",
+			"es": "zancadas-con-bolsa-de-arena",
+			"fr": "fente-au-sandbag",
+			"pt": "afundos-com-saco-de-areia"
 		},
 		"name": {
-			"en": "Sandbag Lunges"
+			"en": "Sandbag Lunges",
+			"uk": "Випад з мішком",
+			"de": "Sandsack Ausfallschritte",
+			"fr": "Fente au sandbag",
+			"es": "Zancadas con bolsa de arena",
+			"pt": "Afundos com saco de areia"
 		},
 		"aliases": [
 			"Walking Sandbag Lunges",
@@ -107694,7 +108124,7 @@
 			"HYROX Lunges"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -107781,17 +108211,27 @@
 	{
 		"id": "4ed250c40a",
 		"slug": {
-			"en": "scapular-push-up"
+			"en": "scapular-push-up",
+			"uk": "vidzhymannia-lopatkamy",
+			"de": "schulterblatt-liegestuetz",
+			"es": "flexion-escapular",
+			"fr": "pompe-scapulaire",
+			"pt": "flexao-com-movimento-escapular"
 		},
 		"name": {
-			"en": "Scapular Push-Up"
+			"en": "Scapular Push-Up",
+			"uk": "Віджимання",
+			"de": "Schulterblatt-Liegestütz",
+			"fr": "Pompe scapulaire",
+			"es": "Flexión escapular",
+			"pt": "Flexão com movimento escapular"
 		},
 		"aliases": [
 			"Scap Push-Up",
 			"Scapula Push-Up"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -107933,10 +108373,20 @@
 	{
 		"id": "04af4d9572",
 		"slug": {
-			"en": "seated-twist"
+			"en": "seated-twist",
+			"uk": "skruchuvannia-z-povorotom-sydiachy",
+			"de": "sitzende-drehung",
+			"es": "giro-sentado",
+			"fr": "torsion-assis",
+			"pt": "torcao-sentado"
 		},
 		"name": {
-			"en": "Seated Twist"
+			"en": "Seated Twist",
+			"uk": "Скручування з поворотом сидячи",
+			"de": "Sitzende Drehung",
+			"fr": "Torsion assis",
+			"es": "Giro sentado",
+			"pt": "Torção sentado"
 		},
 		"aliases": [
 			"Seated Spinal Twist",
@@ -107944,7 +108394,7 @@
 			"Spinal Twist"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -108003,10 +108453,20 @@
 	{
 		"id": "909f9215ad",
 		"slug": {
-			"en": "shadow-boxing"
+			"en": "shadow-boxing",
+			"uk": "bii-z-tinniu",
+			"de": "schattenboxen",
+			"es": "boxeo-de-sombra",
+			"fr": "shadow-boxing",
+			"pt": "boxe-de-sombra"
 		},
 		"name": {
-			"en": "Shadow Boxing"
+			"en": "Shadow Boxing",
+			"uk": "Бій з тінню",
+			"de": "Schattenboxen",
+			"fr": "Shadow boxing",
+			"es": "Boxeo de sombra",
+			"pt": "Boxe de sombra"
 		},
 		"aliases": [
 			"Air Boxing",
@@ -108014,7 +108474,7 @@
 			"Imaginary Boxing"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Conditioning",
@@ -108201,10 +108661,20 @@
 	{
 		"id": "48a7573bf5",
 		"slug": {
-			"en": "side-plank-with-hip-abduction"
+			"en": "side-plank-with-hip-abduction",
+			"uk": "vidvedennia-stehna-bichnyi",
+			"de": "seitlicher-plank-mit-hueftheben",
+			"es": "plancha-lateral-con-abduccion-de-cadera",
+			"fr": "planche-laterale-avec-abduction-des-hanches",
+			"pt": "prancha-lateral-com-abducao-de-anca"
 		},
 		"name": {
-			"en": "Side Plank with Hip Abduction"
+			"en": "Side Plank with Hip Abduction",
+			"uk": "Відведення стегна бічний",
+			"de": "Seitlicher Plank mit Hüftheben",
+			"fr": "Planche latérale avec abduction des hanches",
+			"es": "Plancha lateral con abducción de cadera",
+			"pt": "Prancha lateral com abdução de anca"
 		},
 		"aliases": [
 			"Side Plank Leg Lift",
@@ -108212,7 +108682,7 @@
 			"Lateral Plank Hip Raise"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -108902,10 +109372,20 @@
 	{
 		"id": "f29601e220",
 		"slug": {
-			"en": "smith-machine-deadlift"
+			"en": "smith-machine-deadlift",
+			"uk": "stanova-tiaha-u-mashyni-smita",
+			"de": "smith-maschinen-kreuzheben",
+			"es": "peso-muerto-en-maquina-smith",
+			"fr": "souleve-de-terre-a-la-smith-machine",
+			"pt": "peso-morto-na-maquina-de-smith"
 		},
 		"name": {
-			"en": "Smith Machine Deadlift"
+			"en": "Smith Machine Deadlift",
+			"uk": "Станова тяга у машині Сміта",
+			"de": "Smith-Maschinen-Kreuzheben",
+			"fr": "Soulevé de terre à la Smith Machine",
+			"es": "Peso muerto en máquina Smith",
+			"pt": "Peso morto na Máquina de Smith"
 		},
 		"aliases": [
 			"Smith Deadlift",
@@ -108913,7 +109393,7 @@
 			"Machine Deadlift"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -110416,10 +110896,20 @@
 	{
 		"id": "80d24647a5",
 		"slug": {
-			"en": "stability-ball-back-extension"
+			"en": "stability-ball-back-extension",
+			"uk": "hiperekstenziia-na-fitboli",
+			"de": "stabilitaetsball-rueckenstreckung",
+			"es": "extension-de-espalda-en-balon-de-estabilidad",
+			"fr": "extension-du-dos-sur-ballon-de-stabilite",
+			"pt": "extensao-de-costas-na-bola-de-estabilidade"
 		},
 		"name": {
-			"en": "Stability Ball Back Extension"
+			"en": "Stability Ball Back Extension",
+			"uk": "Гіперекстензія на фітболі",
+			"de": "Stabilitätsball-Rückenstreckung",
+			"fr": "Extension du dos sur ballon de stabilité",
+			"es": "Extensión de espalda en balón de estabilidad",
+			"pt": "Extensão de costas na bola de estabilidade"
 		},
 		"aliases": [
 			"Swiss Ball Back Extension",
@@ -110428,7 +110918,7 @@
 			"Gym Ball Back Extension"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -111084,10 +111574,20 @@
 	{
 		"id": "35d48cfd00",
 		"slug": {
-			"en": "stability-ball-pike"
+			"en": "stability-ball-pike",
+			"uk": "paik-na-fitboli",
+			"de": "pezziball-pike",
+			"es": "pike-con-pelota-de-estabilidad",
+			"fr": "pike-au-ballon-de-stabilite",
+			"pt": "pike-na-bola-de-estabilidade"
 		},
 		"name": {
-			"en": "Stability Ball Pike"
+			"en": "Stability Ball Pike",
+			"uk": "«Пайк» на фітболі",
+			"de": "Pezziball-Pike",
+			"fr": "Pike au ballon de stabilité",
+			"es": "Pike con pelota de estabilidad",
+			"pt": "Pike na bola de estabilidade"
 		},
 		"aliases": [
 			"Swiss Ball Pike",
@@ -111095,7 +111595,7 @@
 			"Physioball Pike"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -111345,10 +111845,20 @@
 	{
 		"id": "a6d003b3ff",
 		"slug": {
-			"en": "stability-ball-rollout"
+			"en": "stability-ball-rollout",
+			"uk": "vykochuvannia-na-fitboli",
+			"de": "pezziball-rollout",
+			"es": "rollout-con-pelota-de-estabilidad",
+			"fr": "rollout-au-ballon-de-stabilite",
+			"pt": "rollout-na-bola-de-estabilidade"
 		},
 		"name": {
-			"en": "Stability Ball Rollout"
+			"en": "Stability Ball Rollout",
+			"uk": "Викочування на фітболі",
+			"de": "Pezziball-Rollout",
+			"fr": "Rollout au ballon de stabilité",
+			"es": "Rollout con pelota de estabilidad",
+			"pt": "Rollout na bola de estabilidade"
 		},
 		"aliases": [
 			"Swiss Ball Rollout",
@@ -111356,7 +111866,7 @@
 			"Stability Ball Ab Rollout"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -111793,10 +112303,20 @@
 	{
 		"id": "8258a13d2b",
 		"slug": {
-			"en": "stability-ball-stir-the-pot"
+			"en": "stability-ball-stir-the-pot",
+			"uk": "pomishuvannia-kastruli-na-fitboli",
+			"de": "stabilitaetsball-stir-the-pot",
+			"es": "remover-la-olla-en-pelota-de-estabilidad",
+			"fr": "brasser-la-marmite-sur-ballon-de-stabilite",
+			"pt": "mexer-a-panela-na-bola-de-estabilidade"
 		},
 		"name": {
-			"en": "Stability Ball Stir The Pot"
+			"en": "Stability Ball Stir The Pot",
+			"uk": "«Помішування каструлі» на фітболі",
+			"de": "Stabilitätsball Stir The Pot",
+			"fr": "Brasser la marmite sur ballon de stabilité",
+			"es": "Remover la olla en pelota de estabilidad",
+			"pt": "Mexer a panela na bola de estabilidade"
 		},
 		"aliases": [
 			"Stir the Pot",
@@ -111804,7 +112324,7 @@
 			"Exercise Ball Stir the Pot"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -112145,17 +112665,27 @@
 	{
 		"id": "18337772cd",
 		"slug": {
-			"en": "star-jump"
+			"en": "star-jump",
+			"uk": "strybok",
+			"de": "stern-sprung",
+			"es": "salto-estrella",
+			"fr": "saut-en-etoile",
+			"pt": "salto-estrela"
 		},
 		"name": {
-			"en": "Star Jump"
+			"en": "Star Jump",
+			"uk": "Стрибок",
+			"de": "Stern-Sprung",
+			"fr": "Saut en étoile",
+			"es": "Salto estrella",
+			"pt": "Salto estrela"
 		},
 		"aliases": [
 			"Exploding Star Jump",
 			"Star Burst Jump"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Power",
@@ -115289,17 +115819,27 @@
 	{
 		"id": "5a8d4503f7",
 		"slug": {
-			"en": "tiger-pose"
+			"en": "tiger-pose",
+			"uk": "poza-tyhra",
+			"de": "tiger-pose",
+			"es": "postura-de-tigre",
+			"fr": "posture-tigre",
+			"pt": "posicao-de-tigre"
 		},
 		"name": {
-			"en": "Tiger Pose"
+			"en": "Tiger Pose",
+			"uk": "Поза",
+			"de": "Tiger-Pose",
+			"fr": "Posture tigre",
+			"es": "Postura de tigre",
+			"pt": "Posição de tigre"
 		},
 		"aliases": [
 			"Vyaghrasana",
 			"Tiger Stretch"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Mobility",
@@ -115377,10 +115917,20 @@
 	{
 		"id": "ff18f8f494",
 		"slug": {
-			"en": "trunk-rotation"
+			"en": "trunk-rotation",
+			"uk": "obertannia-tuluba-lezhachy",
+			"de": "rumpfrotation",
+			"es": "rotacion-de-tronco",
+			"fr": "rotation-du-tronc",
+			"pt": "rotacao-do-tronco"
 		},
 		"name": {
-			"en": "Trunk Rotation"
+			"en": "Trunk Rotation",
+			"uk": "Обертання",
+			"de": "Rumpfrotation",
+			"fr": "Rotation du tronc",
+			"es": "Rotación de tronco",
+			"pt": "Rotação do tronco"
 		},
 		"aliases": [
 			"Supine Trunk Twist",
@@ -115390,7 +115940,7 @@
 			"Windshield Wipers Regression"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -115453,10 +116003,20 @@
 	{
 		"id": "0dc2ff4c9f",
 		"slug": {
-			"en": "twisted-lizard-pose"
+			"en": "twisted-lizard-pose",
+			"uk": "poza-yashchirky-zi-skruchuvanniam",
+			"de": "twisted-lizard-pose",
+			"es": "posicion-de-lagartija-retorcida",
+			"fr": "posture-du-lezard-tordu",
+			"pt": "pose-de-lagarto-torcido"
 		},
 		"name": {
-			"en": "Twisted Lizard Pose"
+			"en": "Twisted Lizard Pose",
+			"uk": "Поза",
+			"de": "Twisted Lizard Pose",
+			"fr": "Posture du lézard tordu",
+			"es": "Posición de lagartija retorcida",
+			"pt": "Pose de lagarto torcido"
 		},
 		"aliases": [
 			"Parivrtta Utthan Pristhasana",
@@ -115464,7 +116024,7 @@
 			"Revolved Lizard Pose"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Mobility",
@@ -115912,17 +116472,27 @@
 	{
 		"id": "e626ab2b0b",
 		"slug": {
-			"en": "weighted-wall-sit"
+			"en": "weighted-wall-sit",
+			"uk": "stilets-bilia-stiny-z-obtiazhenniam",
+			"de": "gewichteter-wandsitz",
+			"es": "wall-sit-con-peso",
+			"fr": "wall-sit-leste",
+			"pt": "agachamento-na-parede-com-peso"
 		},
 		"name": {
-			"en": "Weighted Wall Sit"
+			"en": "Weighted Wall Sit",
+			"uk": "«Стілець» біля стіни з обтяженням",
+			"de": "Gewichteter Wandsitz",
+			"fr": "Wall sit lesté",
+			"es": "Wall sit con peso",
+			"pt": "Agachamento na parede com peso"
 		},
 		"aliases": [
 			"Weighted Wall Squat",
 			"Isometric Weighted Squat Hold"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -116083,10 +116653,20 @@
 	{
 		"id": "327b45b58d",
 		"slug": {
-			"en": "wrist-extension-stretch"
+			"en": "wrist-extension-stretch",
+			"uk": "roztiazhka-zapiastka-na-rozghynannia",
+			"de": "handgelenkstreckungs-dehnung",
+			"es": "estiramiento-de-extension-de-muneca",
+			"fr": "etirement-extension-des-poignets",
+			"pt": "alongamento-de-extensao-de-pulso"
 		},
 		"name": {
-			"en": "Wrist Extension Stretch"
+			"en": "Wrist Extension Stretch",
+			"uk": "Розтяжка",
+			"de": "Handgelenkstreckungs-Dehnung",
+			"fr": "Étirement extension des poignets",
+			"es": "Estiramiento de extensión de muñeca",
+			"pt": "Alongamento de extensão de pulso"
 		},
 		"aliases": [
 			"Forearm Extensor Stretch",
@@ -116094,7 +116674,7 @@
 			"Posterior Forearm Stretch"
 		],
 		"popularity": 6,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -116151,10 +116731,20 @@
 	{
 		"id": "79d7b97029",
 		"slug": {
-			"en": "ab-coaster"
+			"en": "ab-coaster",
+			"uk": "trenazher-dlia-presu-ab-coaster",
+			"de": "ab-coaster",
+			"es": "ab-coaster",
+			"fr": "ab-coaster",
+			"pt": "ab-coaster"
 		},
 		"name": {
-			"en": "Ab Coaster"
+			"en": "Ab Coaster",
+			"uk": "Тренажер для пресу Ab Coaster",
+			"de": "Ab Coaster",
+			"fr": "Ab Coaster",
+			"es": "Ab Coaster",
+			"pt": "Ab coaster"
 		},
 		"aliases": [
 			"Kneeling Ab Machine",
@@ -116162,7 +116752,7 @@
 			"Plate Loaded Ab Machine"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -116298,10 +116888,20 @@
 	{
 		"id": "ee12e0e989",
 		"slug": {
-			"en": "archer-push-up"
+			"en": "archer-push-up",
+			"uk": "vidzhymannia-luchnyka",
+			"de": "archer-liegestuetz",
+			"es": "flexion-arquero",
+			"fr": "pompe-archer",
+			"pt": "flexao-tipo-arqueiro"
 		},
 		"name": {
-			"en": "Archer Push-Up"
+			"en": "Archer Push-Up",
+			"uk": "Віджимання",
+			"de": "Archer Liegestütz",
+			"fr": "Pompe archer",
+			"es": "Flexión arquero",
+			"pt": "Flexão tipo arqueiro"
 		},
 		"aliases": [
 			"Archer Pushup",
@@ -116309,7 +116909,7 @@
 			"One-Sided Pushup"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -121266,16 +121866,26 @@
 	{
 		"id": "38fe87198d",
 		"slug": {
-			"en": "barbell-jm-press"
+			"en": "barbell-jm-press",
+			"uk": "jm-zhym-zi-shtanhoiu",
+			"de": "langhantel-jm-druecken",
+			"es": "jm-press-con-barra",
+			"fr": "jm-press-a-la-barre",
+			"pt": "press-jm-com-barra"
 		},
 		"name": {
-			"en": "Barbell JM Press"
+			"en": "Barbell JM Press",
+			"uk": "Жим зі штангою",
+			"de": "Langhantel JM Drücken",
+			"fr": "JM Press à la barre",
+			"es": "JM press con barra",
+			"pt": "Press JM com barra"
 		},
 		"aliases": [
 			"JM Press"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -121439,10 +122049,20 @@
 	{
 		"id": "8aae05e725",
 		"slug": {
-			"en": "barbell-jump-squat"
+			"en": "barbell-jump-squat",
+			"uk": "prysidannia-zi-strybkom-zi-shtanhoiu",
+			"de": "langhantel-sprung-kniebeuge",
+			"es": "sentadilla-de-salto-con-barra",
+			"fr": "squat-avec-saut-a-la-barre",
+			"pt": "salto-em-agachamento-com-barra"
 		},
 		"name": {
-			"en": "Barbell Jump Squat"
+			"en": "Barbell Jump Squat",
+			"uk": "Присідання зі стрибком зі штангою",
+			"de": "Langhantel Sprung-Kniebeuge",
+			"fr": "Squat avec saut à la barre",
+			"es": "Sentadilla de salto con barra",
+			"pt": "Salto em agachamento com barra"
 		},
 		"aliases": [
 			"Jump Back Squat",
@@ -121450,7 +122070,7 @@
 			"Barbell Squat Jump"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Power",
@@ -121731,10 +122351,20 @@
 	{
 		"id": "0841a07f65",
 		"slug": {
-			"en": "barbell-overhead-press-military-press-behind-head"
+			"en": "barbell-overhead-press-military-press-behind-head",
+			"uk": "armiiskyi-zhym-shtanhy-z-za-holovy",
+			"de": "langhantel-schulterdruecken-military-press-hinter-dem-kopf",
+			"es": "press-militar-trasero-con-barra",
+			"fr": "developpe-militaire-a-la-barre-derriere-la-tete",
+			"pt": "press-militar-com-barra-atras-da-cabeca"
 		},
 		"name": {
-			"en": "Barbell Overhead Press / Military Press (Behind Head)"
+			"en": "Barbell Overhead Press / Military Press (Behind Head)",
+			"uk": "Армійський жим штанги з-за голови",
+			"de": "Langhantel Schulterdrücken / Military Press (Hinter dem Kopf)",
+			"fr": "Développé militaire à la barre derrière la tête",
+			"es": "Press militar trasero con barra",
+			"pt": "Press militar com barra (atrás da cabeça)"
 		},
 		"aliases": [
 			"Behind The Neck Press",
@@ -121742,7 +122372,7 @@
 			"Rear Military Press"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -123539,10 +124169,20 @@
 	{
 		"id": "1bf9de3e89",
 		"slug": {
-			"en": "barbell-z-press"
+			"en": "barbell-z-press",
+			"uk": "z-zhym-zi-shtanhoiu",
+			"de": "langhantel-z-druecken",
+			"es": "press-z-con-barra",
+			"fr": "z-press-a-la-barre",
+			"pt": "z-press-com-barra"
 		},
 		"name": {
-			"en": "Barbell Z Press"
+			"en": "Barbell Z Press",
+			"uk": "Жим зі штангою",
+			"de": "Langhantel Z Drücken",
+			"fr": "Z Press à la barre",
+			"es": "Press Z con barra",
+			"pt": "Z Press com barra"
 		},
 		"aliases": [
 			"Z Press",
@@ -123550,7 +124190,7 @@
 			"Floor Overhead Press"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -124368,10 +125008,20 @@
 	{
 		"id": "e6f842d378",
 		"slug": {
-			"en": "bodyweight-skull-crusher"
+			"en": "bodyweight-skull-crusher",
+			"uk": "rozghynannia-na-trytseps-lezhachy-z-vlasnoiu-vahoiu",
+			"de": "eigengewicht-stirndruecken",
+			"es": "press-frances",
+			"fr": "barre-au-front-au-poids-du-corps",
+			"pt": "extensao-de-triceps-deitado-com-peso-corporal"
 		},
 		"name": {
-			"en": "Bodyweight Skull Crusher"
+			"en": "Bodyweight Skull Crusher",
+			"uk": "Розгинання на трицепс лежачи з власною вагою",
+			"de": "Eigengewicht Stirndrücken",
+			"fr": "Barre au front au poids du corps",
+			"es": "Press francés",
+			"pt": "Extensão de tríceps deitado com peso corporal"
 		},
 		"aliases": [
 			"Bodyweight Tricep Extension",
@@ -124379,7 +125029,7 @@
 			"Elevated Triceps Dip"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -124693,17 +125343,27 @@
 	{
 		"id": "fc48141076",
 		"slug": {
-			"en": "cable-forearm-curl"
+			"en": "cable-forearm-curl",
+			"uk": "zghynannia-na-blotsi",
+			"de": "kabel-unterarm-curl",
+			"es": "curl-de-antebrazo-en-polea",
+			"fr": "curl-d-avant-bras-a-la-poulie",
+			"pt": "curl-de-antebraco-na-polia"
 		},
 		"name": {
-			"en": "Cable Forearm Curl"
+			"en": "Cable Forearm Curl",
+			"uk": "Згинання на блоці",
+			"de": "Kabel-Unterarm-Curl",
+			"fr": "Curl d’avant-bras à la poulie",
+			"es": "Curl de antebrazo en polea",
+			"pt": "Curl de antebraço na polia"
 		},
 		"aliases": [
 			"Cable Wrist Curl",
 			"Seated Cable Forearm Curl"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Hypertrophy",
@@ -125571,17 +126231,27 @@
 	{
 		"id": "271a4103b1",
 		"slug": {
-			"en": "deck-squat"
+			"en": "deck-squat",
+			"uk": "prysidannia-z-perekatom",
+			"de": "deck-kniebeuge",
+			"es": "sentadilla-deck",
+			"fr": "deck-squat",
+			"pt": "agachamento-tipo-deck"
 		},
 		"name": {
-			"en": "Deck Squat"
+			"en": "Deck Squat",
+			"uk": "Присідання",
+			"de": "Deck-Kniebeuge",
+			"fr": "Deck squat",
+			"es": "Sentadilla Deck",
+			"pt": "Agachamento tipo deck"
 		},
 		"aliases": [
 			"Rolling Squat",
 			"Bodyweight Rolling Squat"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Stability",
@@ -126200,10 +126870,20 @@
 	{
 		"id": "8aff400a29",
 		"slug": {
-			"en": "dumbbell-bird-dog-row"
+			"en": "dumbbell-bird-dog-row",
+			"uk": "tiaha-z-hantelliu",
+			"de": "kurzhantel-bird-dog-rudern",
+			"es": "remo-bird-dog-con-mancuernas",
+			"fr": "tirage-bird-dog-aux-halteres",
+			"pt": "bird-dog-remada-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Bird Dog Row"
+			"en": "Dumbbell Bird Dog Row",
+			"uk": "Тяга з гантеллю",
+			"de": "Kurzhantel-Bird Dog Rudern",
+			"fr": "Tirage Bird Dog aux haltères",
+			"es": "Remo Bird Dog con mancuernas",
+			"pt": "Bird dog remada com halteres"
 		},
 		"aliases": [
 			"Bird Dog Dumbbell Row",
@@ -126211,7 +126891,7 @@
 			"Contralateral Bird Dog Row"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -126783,17 +127463,27 @@
 	{
 		"id": "68fff9212d",
 		"slug": {
-			"en": "dumbbell-cuban-press"
+			"en": "dumbbell-cuban-press",
+			"uk": "kubynskyi-zhym-z-hanteliamy",
+			"de": "kurzhantel-kubanisches-druecken",
+			"es": "press-cubano-con-mancuernas",
+			"fr": "developpe-cubain-aux-halteres",
+			"pt": "press-cubano-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Cuban Press"
+			"en": "Dumbbell Cuban Press",
+			"uk": "Жим з гантеллю",
+			"de": "Kurzhantel-kubanisches Drücken",
+			"fr": "Développé cubain aux haltères",
+			"es": "Press cubano con mancuernas",
+			"pt": "Press cubano com halteres"
 		},
 		"aliases": [
 			"Cuban Press",
 			"Standing Cuban Press"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -127922,10 +128612,20 @@
 	{
 		"id": "d6d112ce91",
 		"slug": {
-			"en": "dumbbell-hang-snatch"
+			"en": "dumbbell-hang-snatch",
+			"uk": "ryvok-z-vysu-z-hantelliu",
+			"de": "kurzhantel-hang-snatch",
+			"es": "hang-snatch-con-mancuernas",
+			"fr": "arrache-suspendu-aux-halteres",
+			"pt": "arranque-suspenso-com-haltere"
 		},
 		"name": {
-			"en": "Dumbbell Hang Snatch"
+			"en": "Dumbbell Hang Snatch",
+			"uk": "Ривок з вису з гантеллю",
+			"de": "Kurzhantel-Hang-Snatch",
+			"fr": "Arraché suspendu aux haltères",
+			"es": "Hang snatch con mancuernas",
+			"pt": "Arranco com halteres"
 		},
 		"aliases": [
 			"DB Hang Snatch",
@@ -127933,7 +128633,7 @@
 			"One-Hand Hang Snatch"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Power",
@@ -128974,17 +129674,27 @@
 	{
 		"id": "103f105c67",
 		"slug": {
-			"en": "dumbbell-leg-extension"
+			"en": "dumbbell-leg-extension",
+			"uk": "rozghynannia-z-hantelliu",
+			"de": "kurzhantel-beinstreckung",
+			"es": "extension-de-piernas-con-mancuernas",
+			"fr": "extension-des-jambes-aux-halteres",
+			"pt": "extensao-de-perna-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Leg Extension"
+			"en": "Dumbbell Leg Extension",
+			"uk": "Розгинання з гантеллю",
+			"de": "Kurzhantel-Beinstreckung",
+			"fr": "Extension des jambes aux haltères",
+			"es": "Extensión de piernas con mancuernas",
+			"pt": "Extensão de perna com halteres"
 		},
 		"aliases": [
 			"Seated Dumbbell Leg Extension",
 			"DB Leg Extension"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Hypertrophy",
@@ -132036,10 +132746,20 @@
 	{
 		"id": "102529e6c0",
 		"slug": {
-			"en": "dumbbell-windmill"
+			"en": "dumbbell-windmill",
+			"uk": "mlynok-z-hantelliu",
+			"de": "kurzhantel-windmill",
+			"es": "molino-con-mancuernas",
+			"fr": "moulin-aux-halteres",
+			"pt": "moinho-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Windmill"
+			"en": "Dumbbell Windmill",
+			"uk": "«Млинок» з гантеллю",
+			"de": "Kurzhantel-Windmill",
+			"fr": "Moulin aux haltères",
+			"es": "Molino con mancuernas",
+			"pt": "Moinho com halteres"
 		},
 		"aliases": [
 			"Single Arm Dumbbell Windmill",
@@ -132047,7 +132767,7 @@
 			"Overhead Dumbbell Windmill"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",
@@ -132225,10 +132945,20 @@
 	{
 		"id": "948e7dce74",
 		"slug": {
-			"en": "dumbbell-z-press"
+			"en": "dumbbell-z-press",
+			"uk": "z-zhym-z-hanteliamy",
+			"de": "kurzhantel-z-druecken",
+			"es": "z-press-con-mancuernas",
+			"fr": "developpe-z-aux-halteres",
+			"pt": "press-z-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Z Press"
+			"en": "Dumbbell Z Press",
+			"uk": "Жим з гантеллю",
+			"de": "Kurzhantel-Z-Drücken",
+			"fr": "Développé Z aux haltères",
+			"es": "Z Press con mancuernas",
+			"pt": "Press Z com halteres"
 		},
 		"aliases": [
 			"Z Press Dumbbells",
@@ -132236,7 +132966,7 @@
 			"Floor Dumbbell Press"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -133164,10 +133894,20 @@
 	{
 		"id": "6dcd810af1",
 		"slug": {
-			"en": "handstand"
+			"en": "handstand",
+			"uk": "stiika-na-rukakh",
+			"de": "handstand",
+			"es": "parada-de-manos",
+			"fr": "appui-mains",
+			"pt": "pino"
 		},
 		"name": {
-			"en": "Handstand"
+			"en": "Handstand",
+			"uk": "Стійка на руках",
+			"de": "Handstand",
+			"fr": "Appui-mains",
+			"es": "Parada de manos",
+			"pt": "Pino"
 		},
 		"aliases": [
 			"Freestanding Handstand",
@@ -133175,7 +133915,7 @@
 			"Inverted Hand Balance"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -133739,10 +134479,20 @@
 	{
 		"id": "79078bb59c",
 		"slug": {
-			"en": "kettlebell-arm-bar"
+			"en": "kettlebell-arm-bar",
+			"uk": "arm-bar-z-hyreiu",
+			"de": "kettlebell-arm-bar",
+			"es": "arm-bar-con-kettlebell",
+			"fr": "kettlebell-arm-bar",
+			"pt": "arm-bar-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Arm Bar"
+			"en": "Kettlebell Arm Bar",
+			"uk": "Arm Bar з гирею",
+			"de": "Kettlebell Arm Bar",
+			"fr": "Kettlebell Arm Bar",
+			"es": "Arm Bar con kettlebell",
+			"pt": "Arm bar com kettlebell"
 		},
 		"aliases": [
 			"KB Arm Bar",
@@ -133750,7 +134500,7 @@
 			"Arm Bar with Kettlebell"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Mobility",
@@ -133841,17 +134591,27 @@
 	{
 		"id": "e44242cadb",
 		"slug": {
-			"en": "kettlebell-around-the-worlds"
+			"en": "kettlebell-around-the-worlds",
+			"uk": "navkolo-svitu-z-hyreiu",
+			"de": "kettlebell-rundum-rotationen",
+			"es": "vuelta-al-mundo-con-kettlebell",
+			"fr": "around-the-worlds-a-la-kettlebell",
+			"pt": "volta-ao-mundo-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Around The Worlds"
+			"en": "Kettlebell Around The Worlds",
+			"uk": "«Навколо світу» з гирею",
+			"de": "Kettlebell Rundum-Rotationen",
+			"fr": "Around the worlds à la kettlebell",
+			"es": "Vuelta al mundo con kettlebell",
+			"pt": "Volta ao mundo com kettlebell"
 		},
 		"aliases": [
 			"Hip Halo",
 			"Kettlebell Hip Circles"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -135978,10 +136738,20 @@
 	{
 		"id": "438eaab9ee",
 		"slug": {
-			"en": "kettlebell-skull-crusher"
+			"en": "kettlebell-skull-crusher",
+			"uk": "rozghynannia-na-trytseps-lezhachy-z-hyreiu",
+			"de": "kettlebell-stirndruecken",
+			"es": "press-frances-con-kettlebell",
+			"fr": "barre-au-front-a-la-kettlebell",
+			"pt": "extensao-de-triceps-deitado-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Skull Crusher"
+			"en": "Kettlebell Skull Crusher",
+			"uk": "Розгинання на трицепс лежачи з гирею",
+			"de": "Kettlebell-Stirndrücken",
+			"fr": "Barre au front à la kettlebell",
+			"es": "Press francés con Kettlebell",
+			"pt": "Extensão de tríceps deitado com kettlebell"
 		},
 		"aliases": [
 			"Kettlebell Lying Triceps Extension",
@@ -135989,7 +136759,7 @@
 			"Kettlebell Triceps Extension"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -136601,10 +137371,20 @@
 	{
 		"id": "fe5e8d371f",
 		"slug": {
-			"en": "kettlebell-tibialis-raise"
+			"en": "kettlebell-tibialis-raise",
+			"uk": "pidiom-z-hyreiu",
+			"de": "kettlebell-schienbeinheben",
+			"es": "elevacion-de-tibial-anterior-con-kettlebell",
+			"fr": "elevation-tibiale-a-la-kettlebell",
+			"pt": "elevacao-de-tibia-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Tibialis Raise"
+			"en": "Kettlebell Tibialis Raise",
+			"uk": "Підйом з гирею",
+			"de": "Kettlebell-Schienbeinheben",
+			"fr": "Élévation tibiale à la kettlebell",
+			"es": "Elevación de tibial anterior con kettlebell",
+			"pt": "Elevação de tíbia com kettlebell"
 		},
 		"aliases": [
 			"Kettlebell Dorsiflexion",
@@ -136612,7 +137392,7 @@
 			"Single Leg Kettlebell Tibialis Raise"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -136828,10 +137608,20 @@
 	{
 		"id": "cf6d4a3337",
 		"slug": {
-			"en": "kettlebell-windmill"
+			"en": "kettlebell-windmill",
+			"uk": "mlynok-z-hyreiu",
+			"de": "kettlebell-windmuehle",
+			"es": "molino-con-kettlebell",
+			"fr": "moulin-a-la-kettlebell",
+			"pt": "moinho-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Windmill"
+			"en": "Kettlebell Windmill",
+			"uk": "«Млинок» з гирею",
+			"de": "Kettlebell-Windmühle",
+			"fr": "Moulin à la kettlebell",
+			"es": "Molino con kettlebell",
+			"pt": "Moinho com kettlebell"
 		},
 		"aliases": [
 			"KB Windmill",
@@ -136839,7 +137629,7 @@
 			"Overhead Windmill"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -137013,10 +137803,20 @@
 	{
 		"id": "f020abe29f",
 		"slug": {
-			"en": "knee-circles"
+			"en": "knee-circles",
+			"uk": "kolovi-oberty-kolinamy",
+			"de": "kniekreise",
+			"es": "circulos-de-rodillas",
+			"fr": "cercles-aux-genoux",
+			"pt": "circulos-de-joelho"
 		},
 		"name": {
-			"en": "Knee Circles"
+			"en": "Knee Circles",
+			"uk": "Колові оберти колінами",
+			"de": "Kniekreise",
+			"fr": "Cercles aux genoux",
+			"es": "Círculos de rodillas",
+			"pt": "Círculos de joelho"
 		},
 		"aliases": [
 			"Standing Knee Rotations",
@@ -137024,7 +137824,7 @@
 			"Double Knee Circles"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -138855,10 +139655,20 @@
 	{
 		"id": "0ef6fb630b",
 		"slug": {
-			"en": "pancake-stretch"
+			"en": "pancake-stretch",
+			"uk": "roztiazhka-mlynets",
+			"de": "pancake-dehnung",
+			"es": "estiramiento-pancake",
+			"fr": "etirement-pancake",
+			"pt": "alongamento-tipo-panqueca"
 		},
 		"name": {
-			"en": "Pancake Stretch"
+			"en": "Pancake Stretch",
+			"uk": "Розтяжка",
+			"de": "Pancake-Dehnung",
+			"fr": "Étirement pancake",
+			"es": "Estiramiento pancake",
+			"pt": "Alongamento tipo panqueca"
 		},
 		"aliases": [
 			"Straddle Forward Fold",
@@ -138866,7 +139676,7 @@
 			"Tortoise Pose"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -139305,10 +140115,20 @@
 	{
 		"id": "d77c5e52a3",
 		"slug": {
-			"en": "plate-push"
+			"en": "plate-push",
+			"uk": "shtovkhannia-dyska",
+			"de": "platte-druecken",
+			"es": "press-con-plato",
+			"fr": "poussee-a-la-plaque",
+			"pt": "push-com-disco"
 		},
 		"name": {
-			"en": "Plate Push"
+			"en": "Plate Push",
+			"uk": "Штовхання диска",
+			"de": "Platte-Drücken",
+			"fr": "Poussée à la plaque",
+			"es": "Press con plato",
+			"pt": "Push com disco"
 		},
 		"aliases": [
 			"Plate Sled Push",
@@ -139316,7 +140136,7 @@
 			"Weighted Plate Push"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -139907,10 +140727,20 @@
 	{
 		"id": "4385a1f964",
 		"slug": {
-			"en": "prone-w-raise"
+			"en": "prone-w-raise",
+			"uk": "w-pidiom-ruk-lezhachy-na-zhyvoti",
+			"de": "liegend-w-heben",
+			"es": "elevacion-w-prono",
+			"fr": "elevation-w-allonge",
+			"pt": "elevacao-w-deitado"
 		},
 		"name": {
-			"en": "Prone W Raise"
+			"en": "Prone W Raise",
+			"uk": "Підйом лежачи на животі",
+			"de": "Liegend-W-Heben",
+			"fr": "Élévation W allongé",
+			"es": "Elevación W prono",
+			"pt": "Elevação W deitado"
 		},
 		"aliases": [
 			"Prone W Lift",
@@ -139918,7 +140748,7 @@
 			"Prone W Extension"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -139979,17 +140809,27 @@
 	{
 		"id": "0d766d49a7",
 		"slug": {
-			"en": "prone-y-raise"
+			"en": "prone-y-raise",
+			"uk": "y-pidiom-ruk-lezhachy-na-zhyvoti",
+			"de": "liegend-y-heben",
+			"es": "elevacion-y-prono",
+			"fr": "elevation-y-allonge",
+			"pt": "elevacao-y-deitado"
 		},
 		"name": {
-			"en": "Prone Y Raise"
+			"en": "Prone Y Raise",
+			"uk": "Підйом лежачи на животі",
+			"de": "Liegend-Y-Heben",
+			"fr": "Élévation Y allongé",
+			"es": "Elevación Y prono",
+			"pt": "Elevação Y deitado"
 		},
 		"aliases": [
 			"Prone Y",
 			"Scapular Y Raise"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Stability",
@@ -143676,17 +144516,27 @@
 	{
 		"id": "1fb082e2dd",
 		"slug": {
-			"en": "scorpion-stretch"
+			"en": "scorpion-stretch",
+			"uk": "roztiazhka-skorpion",
+			"de": "skorpion-dehnung",
+			"es": "estiramiento-escorpion",
+			"fr": "etirement-scorpion",
+			"pt": "alongamento-escorpiao"
 		},
 		"name": {
-			"en": "Scorpion Stretch"
+			"en": "Scorpion Stretch",
+			"uk": "Розтяжка",
+			"de": "Skorpion Dehnung",
+			"fr": "Étirement scorpion",
+			"es": "Estiramiento escorpión",
+			"pt": "Alongamento escorpião"
 		},
 		"aliases": [
 			"Prone Scorpion",
 			"Scorpion Twist"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -144233,16 +145083,26 @@
 	{
 		"id": "3bbb838ebd",
 		"slug": {
-			"en": "sissy-squat"
+			"en": "sissy-squat",
+			"uk": "sissi-prysidannia",
+			"de": "sissy-kniebeuge",
+			"es": "sissy-squat",
+			"fr": "sissy-squat",
+			"pt": "agachamento-sissy"
 		},
 		"name": {
-			"en": "Sissy Squat"
+			"en": "Sissy Squat",
+			"uk": "Присідання",
+			"de": "Sissy-Kniebeuge",
+			"fr": "Sissy Squat",
+			"es": "Sissy squat",
+			"pt": "Agachamento sissy"
 		},
 		"aliases": [
 			"Kneeling Sissy Squat"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -144814,17 +145674,27 @@
 	{
 		"id": "2b612522a8",
 		"slug": {
-			"en": "smith-machine-jm-press"
+			"en": "smith-machine-jm-press",
+			"uk": "zhym-u-mashyni-smita",
+			"de": "smith-maschine-jm-druecken",
+			"es": "press-jm-con-smith-machine",
+			"fr": "developpe-jm-a-la-smith-machine",
+			"pt": "jm-press-com-maquina-de-smith"
 		},
 		"name": {
-			"en": "Smith Machine JM Press"
+			"en": "Smith Machine JM Press",
+			"uk": "Жим у машині Сміта",
+			"de": "Smith-Maschine JM-Drücken",
+			"fr": "Développé JM à la Smith Machine",
+			"es": "Press JM con Smith Machine",
+			"pt": "JM Press com Máquina de Smith"
 		},
 		"aliases": [
 			"Smith JM Press",
 			"JM Press on Smith Machine"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Strength",
@@ -145162,17 +146032,27 @@
 	{
 		"id": "1ce1f10db8",
 		"slug": {
-			"en": "smith-machine-sissy-squat"
+			"en": "smith-machine-sissy-squat",
+			"uk": "prysidannia-u-mashyni-smita",
+			"de": "smith-maschine-sissy-kniebeuge",
+			"es": "sentadilla-sissy-con-smith-machine",
+			"fr": "squat-sissy-a-la-smith-machine",
+			"pt": "agachamento-sissy-com-maquina-de-smith"
 		},
 		"name": {
-			"en": "Smith Machine Sissy Squat"
+			"en": "Smith Machine Sissy Squat",
+			"uk": "Присідання у машині Сміта",
+			"de": "Smith-Maschine Sissy-Kniebeuge",
+			"fr": "Squat sissy à la Smith Machine",
+			"es": "Sentadilla Sissy con Smith Machine",
+			"pt": "Agachamento Sissy com Máquina de Smith"
 		},
 		"aliases": [
 			"Machine Sissy Squat",
 			"Smith Sissy Squat"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Hypertrophy",
@@ -145521,10 +146401,20 @@
 	{
 		"id": "ef02db76fb",
 		"slug": {
-			"en": "split-jacks"
+			"en": "split-jacks",
+			"uk": "rozpashka-dzheky",
+			"de": "split-jacks",
+			"es": "split-jacks",
+			"fr": "fentes-alternees-en-saut",
+			"pt": "split-jacks"
 		},
 		"name": {
-			"en": "Split Jacks"
+			"en": "Split Jacks",
+			"uk": "Розпашка-джеки",
+			"de": "Split Jacks",
+			"fr": "Fentes alternées en saut",
+			"es": "Split Jacks",
+			"pt": "Split jacks"
 		},
 		"aliases": [
 			"Switch Jacks",
@@ -145532,7 +146422,7 @@
 			"Alternating Jump Lunges"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Conditioning",
@@ -145616,10 +146506,20 @@
 	{
 		"id": "58342c2b3d",
 		"slug": {
-			"en": "squat-to-stand"
+			"en": "squat-to-stand",
+			"uk": "prysidannia-z-pidiomom",
+			"de": "kniebeuge-zu-stand",
+			"es": "sentadilla-a-posicion-de-pie",
+			"fr": "montee-de-squat",
+			"pt": "agachamento-com-levantamento"
 		},
 		"name": {
-			"en": "Squat to Stand"
+			"en": "Squat to Stand",
+			"uk": "Присідання з підйомом",
+			"de": "Kniebeuge zu Stand",
+			"fr": "Montée de squat",
+			"es": "Sentadilla a posición de pie",
+			"pt": "Agachamento com levantamento"
 		},
 		"aliases": [
 			"Deep Squat Stretch",
@@ -145627,7 +146527,7 @@
 			"Hamstring Mobility Drill"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -146577,10 +147477,20 @@
 	{
 		"id": "831d612599",
 		"slug": {
-			"en": "suitcase-crunch"
+			"en": "suitcase-crunch",
+			"uk": "skruchuvannia",
+			"de": "suitcase-crunch",
+			"es": "crunch-maleta",
+			"fr": "crunch-valise",
+			"pt": "crunch-tipo-mala"
 		},
 		"name": {
-			"en": "Suitcase Crunch"
+			"en": "Suitcase Crunch",
+			"uk": "Скручування",
+			"de": "Suitcase Crunch",
+			"fr": "Crunch valise",
+			"es": "Crunch maleta",
+			"pt": "Crunch tipo mala"
 		},
 		"aliases": [
 			"Suitcase Crunch",
@@ -146588,7 +147498,7 @@
 			"V-Up Crunch"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -148587,10 +149497,20 @@
 	{
 		"id": "34b17ece52",
 		"slug": {
-			"en": "versaclimber"
+			"en": "versaclimber",
+			"uk": "trenazher-versaclimber",
+			"de": "versaclimber",
+			"es": "versaclimber",
+			"fr": "versaclimber",
+			"pt": "versaclimber"
 		},
 		"name": {
-			"en": "VersaClimber"
+			"en": "VersaClimber",
+			"uk": "Тренажер VersaClimber",
+			"de": "VersaClimber",
+			"fr": "VersaClimber",
+			"es": "VersaClimber",
+			"pt": "VersaClimber"
 		},
 		"aliases": [
 			"Vertical Climber",
@@ -148598,7 +149518,7 @@
 			"Versa Climber"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Conditioning",
@@ -148858,17 +149778,27 @@
 	{
 		"id": "5f2f6d7858",
 		"slug": {
-			"en": "wall-slide"
+			"en": "wall-slide",
+			"uk": "kovzannia-spynoiu-po-stini",
+			"de": "wand-gleiten",
+			"es": "deslizamiento-en-la-pared",
+			"fr": "wall-slide",
+			"pt": "deslizamento-na-parede"
 		},
 		"name": {
-			"en": "Wall Slide"
+			"en": "Wall Slide",
+			"uk": "Ковзання спиною по стіні",
+			"de": "Wand-Gleiten",
+			"fr": "Wall slide",
+			"es": "Deslizamiento en la pared",
+			"pt": "Deslizamento na parede"
 		},
 		"aliases": [
 			"Scapular Wall Slide",
 			"Wall Arm Slide"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -149120,17 +150050,27 @@
 	{
 		"id": "4f6b6c0814",
 		"slug": {
-			"en": "y-squat"
+			"en": "y-squat",
+			"uk": "y-prysidannia",
+			"de": "y-kniebeuge",
+			"es": "sentadilla-y",
+			"fr": "squat-y",
+			"pt": "agachamento-y"
 		},
 		"name": {
-			"en": "Y Squat"
+			"en": "Y Squat",
+			"uk": "Присідання",
+			"de": "Y-Kniebeuge",
+			"fr": "Squat Y",
+			"es": "Sentadilla y",
+			"pt": "Agachamento Y"
 		},
 		"aliases": [
 			"Overhead Y Squat",
 			"Y Raise Squat"
 		],
 		"popularity": 5,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -152336,10 +153276,20 @@
 	{
 		"id": "86549539ff",
 		"slug": {
-			"en": "handstand-push-up"
+			"en": "handstand-push-up",
+			"uk": "vidzhymannia-v-stiitsi-na-rukakh",
+			"de": "kopfstand-liegestuetz",
+			"es": "flexion-en-vertical",
+			"fr": "developpe-en-appui-renverse",
+			"pt": "flexao-em-parada-de-mao"
 		},
 		"name": {
-			"en": "Handstand Push-Up"
+			"en": "Handstand Push-Up",
+			"uk": "Віджимання",
+			"de": "Kopfstand-Liegestütz",
+			"fr": "Développé en appui renversé",
+			"es": "Flexión en vertical",
+			"pt": "Flexão em parada de mão"
 		},
 		"aliases": [
 			"HSPU",
@@ -152347,7 +153297,7 @@
 			"Inverted Pushup"
 		],
 		"popularity": 4,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -154828,17 +155778,27 @@
 	{
 		"id": "c24a3a2fe5",
 		"slug": {
-			"en": "tire-flip"
+			"en": "tire-flip",
+			"uk": "perevertannia-shyny",
+			"de": "reifen-flip",
+			"es": "volteo-de-llanta",
+			"fr": "retournement-de-pneu",
+			"pt": "virada-de-pneu"
 		},
 		"name": {
-			"en": "Tire Flip"
+			"en": "Tire Flip",
+			"uk": "Перевертання шини",
+			"de": "Reifen-Flip",
+			"fr": "Retournement de pneu",
+			"es": "Volteo de llanta",
+			"pt": "Virada de pneu"
 		},
 		"aliases": [
 			"Strongman Tire Flip",
 			"Tire Flipping"
 		],
 		"popularity": 4,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -155115,10 +156075,20 @@
 	{
 		"id": "d220403ec8",
 		"slug": {
-			"en": "wrist-roller"
+			"en": "wrist-roller",
+			"uk": "skruchuvannia-zapiastkom-wrist-roller",
+			"de": "unterarm-roller",
+			"es": "rodillo-de-muneca",
+			"fr": "wrist-roller",
+			"pt": "rolo-de-pulso"
 		},
 		"name": {
-			"en": "Wrist Roller"
+			"en": "Wrist Roller",
+			"uk": "Скручування зап’ястком (Wrist Roller)",
+			"de": "Unterarm-Roller",
+			"fr": "Wrist roller",
+			"es": "Rodillo de muñeca",
+			"pt": "Rolo de pulso"
 		},
 		"aliases": [
 			"Forearm Roller",
@@ -155126,7 +156096,7 @@
 			"Grip Roller"
 		],
 		"popularity": 4,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Hypertrophy",
@@ -156558,10 +157528,20 @@
 	{
 		"id": "1b6e387612",
 		"slug": {
-			"en": "barbell-snatch"
+			"en": "barbell-snatch",
+			"uk": "ryvok-zi-shtanhoiu",
+			"de": "langhantel-reissen",
+			"es": "snatch-con-barra",
+			"fr": "snatch-a-la-barre",
+			"pt": "arrancada-com-barra"
 		},
 		"name": {
-			"en": "Barbell Snatch"
+			"en": "Barbell Snatch",
+			"uk": "Ривок зі штангою",
+			"de": "Langhantel-Reißen",
+			"fr": "Snatch à la barre",
+			"es": "Snatch con barra",
+			"pt": "Arrancada com barra"
 		},
 		"aliases": [
 			"Olympic Snatch",
@@ -156569,7 +157549,7 @@
 			"Squat Snatch"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Expert",
 		"goals": [
 			"Power",
@@ -157547,10 +158527,20 @@
 	{
 		"id": "e55fe0dd9f",
 		"slug": {
-			"en": "dumbbell-radial-deviation"
+			"en": "dumbbell-radial-deviation",
+			"uk": "vidvedennia-kysti-z-hantelliu-v-promenevu-storonu",
+			"de": "kurzhantel-radiale-abweichung",
+			"es": "desviacion-radial-con-mancuernas",
+			"fr": "deviation-radiale-aux-halteres",
+			"pt": "desvio-radial-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Radial Deviation"
+			"en": "Dumbbell Radial Deviation",
+			"uk": "Відведення кисті з гантеллю в променеву сторону",
+			"de": "Kurzhantel-Radiale-Abweichung",
+			"fr": "Déviation radiale aux haltères",
+			"es": "Desviación radial con mancuernas",
+			"pt": "Desvio radial com halteres"
 		},
 		"aliases": [
 			"One-Arm Dumbbell Wrist Radial Deviation",
@@ -157558,7 +158548,7 @@
 			"Dumbbell Wrist Abduction"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -157789,10 +158779,20 @@
 	{
 		"id": "37a2a5ff6c",
 		"slug": {
-			"en": "dumbbell-ulnar-deviation"
+			"en": "dumbbell-ulnar-deviation",
+			"uk": "vidvedennia-kysti-z-hantelliu-v-liktovu-storonu",
+			"de": "kurzhantel-ulnare-abweichung",
+			"es": "desviacion-cubital-con-mancuernas",
+			"fr": "deviation-ulnaire-aux-halteres",
+			"pt": "desvio-ulnar-com-halteres"
 		},
 		"name": {
-			"en": "Dumbbell Ulnar Deviation"
+			"en": "Dumbbell Ulnar Deviation",
+			"uk": "Відведення кисті з гантеллю в ліктьову сторону",
+			"de": "Kurzhantel-Ulnare-Abweichung",
+			"fr": "Déviation ulnaire aux haltères",
+			"es": "Desviación cubital con mancuernas",
+			"pt": "Desvio ulnar com halteres"
 		},
 		"aliases": [
 			"Wrist Ulnar Deviation",
@@ -157800,7 +158800,7 @@
 			"Ulnar Wrist Flex"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -157861,10 +158861,20 @@
 	{
 		"id": "74559cc753",
 		"slug": {
-			"en": "kettlebell-bent-press"
+			"en": "kettlebell-bent-press",
+			"uk": "zhym-z-hyreiu",
+			"de": "kettlebell-bent-press",
+			"es": "bent-press-con-kettlebell",
+			"fr": "developpe-penche-a-la-kettlebell",
+			"pt": "press-inclinado-com-kettlebell"
 		},
 		"name": {
-			"en": "Kettlebell Bent Press"
+			"en": "Kettlebell Bent Press",
+			"uk": "Жим з гирею",
+			"de": "Kettlebell-Bent-Press",
+			"fr": "Développé penché à la kettlebell",
+			"es": "Bent press con kettlebell",
+			"pt": "Press inclinado com kettlebell"
 		},
 		"aliases": [
 			"One-Arm Bent Press",
@@ -157872,7 +158882,7 @@
 			"Bent Over Press"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Advanced",
 		"goals": [
 			"Strength",
@@ -158135,10 +159145,20 @@
 	{
 		"id": "7c735b456a",
 		"slug": {
-			"en": "neck-curl"
+			"en": "neck-curl",
+			"uk": "zghynannia-shyi-lezhachy-na-spyni",
+			"de": "nacken-curl",
+			"es": "curl-de-cuello",
+			"fr": "curl-cervical",
+			"pt": "curl-de-pescoco"
 		},
 		"name": {
-			"en": "Neck Curl"
+			"en": "Neck Curl",
+			"uk": "Згинання",
+			"de": "Nacken-Curl",
+			"fr": "Curl cervical",
+			"es": "Curl de cuello",
+			"pt": "Curl de pescoço"
 		},
 		"aliases": [
 			"Lying Neck Curl",
@@ -158147,7 +159167,7 @@
 			"Weighted Neck Curl"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Strength",
@@ -158198,10 +159218,20 @@
 	{
 		"id": "ad4d98dfc7",
 		"slug": {
-			"en": "neck-extension"
+			"en": "neck-extension",
+			"uk": "rozghynannia",
+			"de": "nackenstrecken",
+			"es": "extension-de-cuello",
+			"fr": "extension-cervicale",
+			"pt": "extensao-de-pescoco"
 		},
 		"name": {
-			"en": "Neck Extension"
+			"en": "Neck Extension",
+			"uk": "Розгинання",
+			"de": "Nackenstrecken",
+			"fr": "Extension cervicale",
+			"es": "Extensión de cuello",
+			"pt": "Extensão de pescoço"
 		},
 		"aliases": [
 			"Cervical Extension",
@@ -158209,7 +159239,7 @@
 			"Backward Neck Tilt"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Beginner",
 		"goals": [
 			"Mobility",
@@ -158263,10 +159293,20 @@
 	{
 		"id": "9ad7fd8a6d",
 		"slug": {
-			"en": "neck-flexion"
+			"en": "neck-flexion",
+			"uk": "zghynannia-shyi",
+			"de": "nackenbeugung",
+			"es": "flexion-de-cuello",
+			"fr": "flexion-cervicale",
+			"pt": "flexao-de-pescoco"
 		},
 		"name": {
-			"en": "Neck Flexion"
+			"en": "Neck Flexion",
+			"uk": "Згинання шиї",
+			"de": "Nackenbeugung",
+			"fr": "Flexion cervicale",
+			"es": "Flexión de cuello",
+			"pt": "Flexão de pescoço"
 		},
 		"aliases": [
 			"Plate Neck Flexion",
@@ -158274,7 +159314,7 @@
 			"Cervical Flexion"
 		],
 		"popularity": 3,
-		"indexed": false,
+		"indexed": true,
 		"difficulty": "Intermediate",
 		"goals": [
 			"Stability",

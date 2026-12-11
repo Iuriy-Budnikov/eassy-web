@@ -1,0 +1,439 @@
+{
+	"source": "Ahrefs Keywords Explorer, United States, monthly search volume of \"<exercise> alternative\"",
+	"checked": "2026-12-11",
+	"threshold": 100,
+	"pages": {
+		"machine-leg-extension": {
+			"searches": [
+				{
+					"keyword": "leg extension alternative",
+					"volume": 9400
+				}
+			]
+		},
+		"machine-leg-press": {
+			"searches": [
+				{
+					"keyword": "leg press alternative",
+					"volume": 9200
+				}
+			]
+		},
+		"barbell-deadlift": {
+			"searches": [
+				{
+					"keyword": "deadlift alternative",
+					"volume": 6400
+				},
+				{
+					"keyword": "barbell deadlift alternative",
+					"volume": 200
+				}
+			]
+		},
+		"barbell-hip-thrust": {
+			"searches": [
+				{
+					"keyword": "hip thrust alternative",
+					"volume": 3800
+				},
+				{
+					"keyword": "barbell hip thrust alternative",
+					"volume": 1300
+				}
+			]
+		},
+		"barbell-romanian-deadlift": {
+			"searches": [
+				{
+					"keyword": "romanian deadlift alternative",
+					"volume": 2300
+				}
+			]
+		},
+		"barbell-preacher-curl": {
+			"searches": [
+				{
+					"keyword": "preacher curl alternative",
+					"volume": 1300
+				}
+			]
+		},
+		"trap-bar-deadlift": {
+			"searches": [
+				{
+					"keyword": "trap bar deadlift alternative",
+					"volume": 1200
+				}
+			]
+		},
+		"inverted-row": {
+			"searches": [
+				{
+					"keyword": "inverted row alternative",
+					"volume": 1200
+				}
+			]
+		},
+		"cable-face-pull": {
+			"searches": [
+				{
+					"keyword": "face pull alternative",
+					"volume": 1100
+				},
+				{
+					"keyword": "cable face pull alternative",
+					"volume": 600
+				}
+			]
+		},
+		"barbell-bench-press": {
+			"searches": [
+				{
+					"keyword": "bench press alternative",
+					"volume": 1000
+				},
+				{
+					"keyword": "barbell bench press alternative",
+					"volume": 300
+				}
+			]
+		},
+		"barbell-front-squat": {
+			"searches": [
+				{
+					"keyword": "front squat alternative",
+					"volume": 1000
+				},
+				{
+					"keyword": "barbell front squat alternative",
+					"volume": 150
+				}
+			]
+		},
+		"cable-pallof-press": {
+			"searches": [
+				{
+					"keyword": "cable pallof press alternative",
+					"volume": 800
+				},
+				{
+					"keyword": "pallof press alternative",
+					"volume": 800
+				}
+			]
+		},
+		"barbell-back-squat": {
+			"searches": [
+				{
+					"keyword": "back squat alternative",
+					"volume": 800
+				},
+				{
+					"keyword": "barbell back squat alternative",
+					"volume": 600
+				},
+				{
+					"keyword": "squat alternative",
+					"volume": 150
+				}
+			]
+		},
+		"dips": {
+			"searches": [
+				{
+					"keyword": "dips alternative",
+					"volume": 600
+				}
+			]
+		},
+		"barbell-reverse-lunge": {
+			"searches": [
+				{
+					"keyword": "reverse lunge alternative",
+					"volume": 600
+				}
+			]
+		},
+		"dumbbell-row": {
+			"searches": [
+				{
+					"keyword": "dumbbell row alternative",
+					"volume": 600
+				}
+			]
+		},
+		"burpee": {
+			"searches": [
+				{
+					"keyword": "burpee alternative",
+					"volume": 600
+				}
+			]
+		},
+		"barbell-skull-crusher": {
+			"searches": [
+				{
+					"keyword": "skull crusher alternative",
+					"volume": 600
+				}
+			]
+		},
+		"barbell-bent-over-row": {
+			"searches": [
+				{
+					"keyword": "bent over row alternative",
+					"volume": 600
+				},
+				{
+					"keyword": "barbell bent over row alternative",
+					"volume": 250
+				}
+			]
+		},
+		"barbell-overhead-press": {
+			"searches": [
+				{
+					"keyword": "overhead press alternative",
+					"volume": 500
+				},
+				{
+					"keyword": "barbell overhead press alternative",
+					"volume": 100
+				}
+			]
+		},
+		"kettlebell-swing": {
+			"searches": [
+				{
+					"keyword": "kettlebell swing alternative",
+					"volume": 450
+				}
+			]
+		},
+		"glute-kickback": {
+			"searches": [
+				{
+					"keyword": "glute kickback alternative",
+					"volume": 450
+				}
+			]
+		},
+		"hanging-knee-raise": {
+			"searches": [
+				{
+					"keyword": "hanging knee raise alternative",
+					"volume": 450
+				}
+			]
+		},
+		"box-jump": {
+			"searches": [
+				{
+					"keyword": "box jump alternative",
+					"volume": 450
+				}
+			]
+		},
+		"barbell-decline-bench-press": {
+			"searches": [
+				{
+					"keyword": "decline bench press alternative",
+					"volume": 400
+				}
+			]
+		},
+		"dumbbell-shoulder-press": {
+			"searches": [
+				{
+					"keyword": "shoulder press alternative",
+					"volume": 400
+				},
+				{
+					"keyword": "dumbbell shoulder press alternative",
+					"volume": 100
+				}
+			]
+		},
+		"bodyweight-glute-bridge": {
+			"searches": [
+				{
+					"keyword": "glute bridge alternative",
+					"volume": 400
+				}
+			]
+		},
+		"barbell-incline-bench-press": {
+			"searches": [
+				{
+					"keyword": "incline bench press alternative",
+					"volume": 300
+				}
+			]
+		},
+		"machine-shoulder-press": {
+			"searches": [
+				{
+					"keyword": "machine shoulder press alternative",
+					"volume": 300
+				}
+			]
+		},
+		"side-plank": {
+			"searches": [
+				{
+					"keyword": "side plank alternative",
+					"volume": 300
+				}
+			]
+		},
+		"plank": {
+			"searches": [
+				{
+					"keyword": "plank alternative",
+					"volume": 250
+				}
+			]
+		},
+		"smith-machine-squat": {
+			"searches": [
+				{
+					"keyword": "smith machine squat alternative",
+					"volume": 250
+				}
+			]
+		},
+		"machine-seated-chest-press": {
+			"searches": [
+				{
+					"keyword": "chest press alternative",
+					"volume": 250
+				}
+			]
+		},
+		"jump-rope": {
+			"searches": [
+				{
+					"keyword": "jump rope alternative",
+					"volume": 200
+				}
+			]
+		},
+		"dumbbell-lateral-raise": {
+			"searches": [
+				{
+					"keyword": "dumbbell lateral raise alternative",
+					"volume": 200
+				}
+			]
+		},
+		"barbell-power-clean": {
+			"searches": [
+				{
+					"keyword": "power clean alternative",
+					"volume": 200
+				}
+			]
+		},
+		"dead-bug": {
+			"searches": [
+				{
+					"keyword": "dead bug alternative",
+					"volume": 200
+				}
+			]
+		},
+		"machine-row": {
+			"searches": [
+				{
+					"keyword": "machine row alternative",
+					"volume": 200
+				}
+			]
+		},
+		"cable-chest-press": {
+			"searches": [
+				{
+					"keyword": "cable chest press alternative",
+					"volume": 150
+				}
+			]
+		},
+		"barbell-sumo-deadlift": {
+			"searches": [
+				{
+					"keyword": "sumo deadlift alternative",
+					"volume": 150
+				}
+			]
+		},
+		"dumbbell-bench-press": {
+			"searches": [
+				{
+					"keyword": "dumbbell bench press alternative",
+					"volume": 150
+				}
+			]
+		},
+		"reverse-crunch": {
+			"searches": [
+				{
+					"keyword": "reverse crunch alternative",
+					"volume": 150
+				}
+			]
+		},
+		"dumbbell-fly": {
+			"searches": [
+				{
+					"keyword": "dumbbell fly alternative",
+					"volume": 150
+				}
+			]
+		},
+		"dumbbell-romanian-deadlift": {
+			"searches": [
+				{
+					"keyword": "dumbbell romanian deadlift alternative",
+					"volume": 100
+				}
+			]
+		},
+		"dumbbell-hip-thrust": {
+			"searches": [
+				{
+					"keyword": "dumbbell hip thrust alternative",
+					"volume": 100
+				}
+			]
+		},
+		"dumbbell-lunge": {
+			"searches": [
+				{
+					"keyword": "lunge alternative",
+					"volume": 100
+				},
+				{
+					"keyword": "dumbbell lunge alternative",
+					"volume": 100
+				}
+			]
+		},
+		"mountain-climber": {
+			"searches": [
+				{
+					"keyword": "mountain climber alternative",
+					"volume": 100
+				}
+			]
+		},
+		"barbell-push-press": {
+			"searches": [
+				{
+					"keyword": "push press alternative",
+					"volume": 100
+				}
+			]
+		}
+	}
+}

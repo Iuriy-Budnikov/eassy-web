@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit';
 
 import { isLang } from '$lib/i18n/languages';
+import ALTERNATIVES from '$lib/exercises/data/alternatives.json';
 import { EXERCISE_SLUGS, exercise, similar } from '$lib/server/exercises';
 
 import type { EntryGenerator } from './$types';
@@ -15,5 +16,9 @@ export const load = ({ params }: { params: { lang?: string; slug: string } }) =>
 	const lang = isLang(params.lang) ? params.lang : 'en';
 	const found = exercise(params.slug, lang);
 	if (!found) error(404, 'Not found');
-	return { exercise: found, similar: similar(params.slug, lang) };
+	return {
+		exercise: found,
+		similar: similar(params.slug, lang),
+		alternatives: params.slug in ALTERNATIVES.pages
+	};
 };

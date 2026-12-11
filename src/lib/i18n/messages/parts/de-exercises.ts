@@ -68,7 +68,8 @@ export default {
 			Adductors: 'Adduktoren-Übungen',
 			Abductors: 'Abduktoren-Übungen',
 			'Hip Flexors': 'Hüftbeuger-Übungen',
-			Calves: 'Wadenübungen'
+			Calves: 'Wadenübungen',
+			'Tibialis Anterior': 'Übungen für den Schienbeinmuskel'
 		}
 	},
 	equipment: {
@@ -119,6 +120,52 @@ export default {
 			Intermediate: 'Sie gilt als Übung für Fortgeschrittene. Wenn du neu bist, lern die Bewegung zuerst mit wenig Gewicht.',
 			Advanced: 'Sie gilt als Übung für Erfahrene. Bau zuerst mit einfacheren Varianten eine Grundlage auf, bevor du schwer belastest.',
 			Expert: 'Sie gilt als Profi-Übung, für Sportler mit sicherer Technik.'
+		}
+	},
+	/**
+	 * The alternatives pages: `{name}` is the exercise, `{muscle}` its main
+	 * muscle, `{first}`, `{rest}` and `{list}` swaps, each wrapped in `quote`.
+	 */
+	swaps: {
+		quote: ['„', '“'],
+		heading: 'Alternativen zu „{name}“',
+		metaTitle: 'Alternativen zu „{name}“: Übungen für dieselben Muskeln — eassy',
+		metaDesc: 'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment, aus der Übungsbibliothek von eassy.',
+		lead: 'Gerät besetzt, Gelenk zwickt oder Lust auf Abwechslung? Diese Übungen aus der Bibliothek von eassy trainieren denselben Hauptmuskel wie „{name}“ ({muscle}) und die meisten Muskeln drumherum, die ähnlichsten zuerst.',
+		match: '{n} % Muskelübereinstimmung',
+		how: 'So wählen wir aus: danach, wie stark sich Muskeln und Belastung mit „{name}“ in der Bibliothek von eassy decken, höchstens drei pro Art von Equipment.',
+		back: 'So geht „{name}“',
+		link: 'Alternativen zu „{name}“',
+		bestQ: 'Was ist die beste Alternative zu „{name}“?',
+		bestA: 'Am ähnlichsten ist in der Bibliothek von eassy {first}, danach {rest}.',
+		homeQ: 'Was kann ich statt „{name}“ ohne Equipment machen?',
+		homeA: 'Probier {list}: Dafür brauchst du kein Equipment oder nur ein Fitnessband.',
+		dbQ: 'Gibt es eine Kurzhantel-Alternative zu „{name}“?',
+		dbA: 'Ja: {list}.',
+	},
+	/**
+	 * The muscle × equipment hubs: `title` puts a Muscle hub title
+	 * (`{muscle}`) with a piece of equipment (`{equipment}`, from `with`).
+	 */
+	combo: {
+		title: '{muscle} {equipment}',
+		lead: 'Die Übungen aus der Bibliothek von eassy für diesen Muskel mit diesem Equipment, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
+		/** On a Muscle hub, its list of combinations. */
+		by: 'Nach Equipment',
+		with: {
+			dumbbell: 'mit Kurzhanteln',
+			barbell: 'mit der Langhantel',
+			kettlebell: 'mit der Kettlebell',
+			cable: 'am Kabelzug',
+			machine: 'an Geräten',
+			'smith-machine': 'an der Smith-Maschine',
+			bands: 'mit Fitnessbändern',
+			bodyweight: 'mit dem eigenen Körpergewicht',
+			'suspension-trainer': 'mit dem Schlingentrainer',
+			'ez-bar': 'mit der EZ-Stange',
+			'stability-ball': 'mit dem Gymnastikball',
+			'medicine-ball': 'mit dem Medizinball',
+			plates: 'mit Hantelscheiben'
 		}
 	},
 	all: 'Alle Übungen'
