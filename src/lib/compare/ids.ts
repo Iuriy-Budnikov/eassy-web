@@ -8,6 +8,20 @@ export const COMPETITOR_IDS = ['hevy', 'strong', 'fitbod', 'jefit', 'stronglifts
 
 export type CompetitorId = (typeof COMPETITOR_IDS)[number];
 
+/**
+ * Each competitor's name, as its data file has it, for the links to its pages
+ * from every page (the Footer directory, the Section nav) without loading the
+ * dataset. The build checks these against the data ($lib/compare).
+ */
+export const COMPETITOR_NAMES: Record<CompetitorId, string> = {
+	hevy: 'Hevy',
+	strong: 'Strong',
+	fitbod: 'Fitbod',
+	jefit: 'Jefit',
+	stronglifts: 'StrongLifts',
+	'alpha-progression': 'Alpha Progression'
+};
+
 /** Those with a Comparison page so far: `/compare/<id>`. */
 export const COMPARED: readonly CompetitorId[] = COMPETITOR_IDS;
 

@@ -29,6 +29,7 @@ const uk: Messages = {
 		home: 'Головна',
 		footer: {
 			label: 'Підвал сайту',
+			training: 'Тренування',
 			watch: 'Apple Watch',
 			tools: 'Калькулятори',
 			privacy: 'Конфіденційність',

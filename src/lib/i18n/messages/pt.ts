@@ -29,6 +29,7 @@ const pt: Messages = {
 		home: 'Início',
 		footer: {
 			label: 'Rodapé',
+			training: 'Treino',
 			watch: 'Apple Watch',
 			tools: 'Calculadoras',
 			privacy: 'Privacidade',

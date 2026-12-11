@@ -1,11 +1,12 @@
 import type { Lang } from '$lib/i18n';
 
-import type { CompetitorId } from './ids';
+import { COMPETITOR_NAMES, type CompetitorId } from './ids';
 import type { App, Fact, FactKey } from './types';
 
 export {
 	ALTERNATIVES,
 	COMPARED,
+	COMPETITOR_NAMES,
 	COMPETITOR_IDS,
 	ROUNDUP_IDS,
 	type CompetitorId,
@@ -36,6 +37,11 @@ for (const [file, a] of Object.entries(DATA)) {
 			throw new Error(`${file}: "${f.value}" needs a source URL and a checked date`);
 		}
 	}
+}
+
+// The names kept beside the ids match the data.
+for (const [id, name] of Object.entries(COMPETITOR_NAMES)) {
+	if (DATA[`./data/${id}.json`]?.name !== name) throw new Error(`COMPETITOR_NAMES.${id} isn't the data's name`);
 }
 
 export function app(id: CompetitorId | 'eassy'): App {

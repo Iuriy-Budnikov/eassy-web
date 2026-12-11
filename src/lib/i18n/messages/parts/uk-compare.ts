@@ -11,6 +11,8 @@ export default {
 		heading: 'eassy у порівнянні.',
 		intro: 'Чим eassy відрізняється від інших щоденників тренувань, за сторінками самих застосунків. Кожен факт має посилання на джерело.',
 		vs: 'eassy vs {name}',
+		/** The Section nav's group of Comparison pages. */
+		comparisons: 'eassy проти інших застосунків',
 		/** The second list on the hub, of Alternatives pages. */
 		alternatives: 'Думаєте змінити застосунок?',
 		alternativesTo: 'Альтернативи {name}'

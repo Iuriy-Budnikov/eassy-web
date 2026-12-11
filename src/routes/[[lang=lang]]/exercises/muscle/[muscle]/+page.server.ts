@@ -4,6 +4,7 @@ import { MUSCLES, muscleBySlug, musclePath } from '$lib/exercises';
 import { isLang } from '$lib/i18n/languages';
 import { muscleHub } from '$lib/server/exercises';
 import { muscleGuides } from '$lib/server/muscle-guides';
+import { exercisesNav } from '$lib/server/section-nav';
 
 import type { EntryGenerator } from './$types';
 
@@ -13,7 +14,7 @@ export const entries: EntryGenerator = () =>
 	MUSCLES.map((m) => ({ muscle: musclePath(m).split('/').at(-1)! }));
 
 /** Typed by hand: PageServerLoad would also demand the layout's `lang` and `m`. */
-export const load = ({ params }: { params: { lang?: string; muscle: string } }) => {
+export const load = async ({ params }: { params: { lang?: string; muscle: string } }) => {
 	const lang = isLang(params.lang) ? params.lang : 'en';
 	const muscle = muscleBySlug(params.muscle);
 	if (!muscle) error(404, 'Not found');
@@ -22,6 +23,7 @@ export const load = ({ params }: { params: { lang?: string; muscle: string } }) 
 		muscle,
 		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name, difficulty: e.difficulty })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
-		guide: muscleGuides(lang).find((g) => g.muscle === muscle)
+		guide: muscleGuides(lang).find((g) => g.muscle === muscle),
+		nav: await exercisesNav(lang, { muscle })
 	};
 };

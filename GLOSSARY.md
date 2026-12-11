@@ -128,6 +128,20 @@ _Avoid_: Alternatives page (that one is about competitors), substitutes
 A ranked list of apps for one need, eassy included.
 _Avoid_: Listicle, best-of post
 
+### Navigation
+
+**Section**:
+A group of Search pages under one hub: Exercises, Programs, Guides, Glossary, Tools, or Compare (which holds the Comparison pages, Alternatives pages and Roundups).
+_Avoid_: Category, area, part
+
+**Section nav**:
+The button floating at the foot of the screen that names the reader's page and opens onto every page in its Section, theirs marked, so they can see where they are and step sideways. In Exercises it lists the Muscle hubs and Equipment hubs, with the reader's own hub opened onto its exercises.
+_Avoid_: Sidebar, sidenav, menu, table of contents (that one lists a page's own headings)
+
+**Footer directory**:
+The columns of links at the foot of every page, one per Section or part of the site, each under its own heading.
+_Avoid_: Sitemap (that one is `sitemap.xml`), footer menu, mega footer
+
 ### Assets
 
 **Real screen**:

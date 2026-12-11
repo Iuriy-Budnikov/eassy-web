@@ -29,6 +29,7 @@ const de: Messages = {
 		home: 'Startseite',
 		footer: {
 			label: 'Fußzeile',
+			training: 'Training',
 			watch: 'Apple Watch',
 			tools: 'Rechner',
 			privacy: 'Datenschutz',

@@ -11,6 +11,8 @@ export default {
 		heading: 'eassy, frente a frente.',
 		intro: 'Cómo se compara eassy con otras apps para registrar entrenamientos, según las páginas de cada una. Cada dato enlaza a donde se publica.',
 		vs: 'eassy vs {name}',
+		/** The Section nav's group of Comparison pages. */
+		comparisons: 'eassy frente a otras apps',
 		/** The second list on the hub, of Alternatives pages. */
 		alternatives: '¿Quieres cambiar de app?',
 		alternativesTo: 'Alternativas a {name}'

@@ -1,15 +1,21 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 
+	import { page } from '$app/state';
+
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
-	import { m } from '$lib/i18n';
+	import { lang, lookup, m } from '$lib/i18n';
 	import { absolute, type Crumb } from '$lib/search/site';
+
+	import SectionNav from './SectionNav.svelte';
+	import { copyNav, type SectionNav as Nav } from './section-nav';
 
 	/**
 	 * The shell every Search page (GLOSSARY.md) sits in: the site header,
-	 * breadcrumbs, the page, a closing call to download, and the footer, with
+	 * breadcrumbs, the Section nav floating at the foot of the screen where it has one, the page,
+	 * a closing call to download, and the footer, with
 	 * the head tags a Search page needs (title, description, canonical, Open
 	 * Graph, and JSON-LD — the page's own plus a BreadcrumbList built from
 	 * `crumbs`). Black like the rest of the site (ADR 0001).
@@ -42,6 +48,11 @@
 	} = $props();
 
 	const path = $derived(crumbs[crumbs.length - 1].path);
+
+	/** From the page's server load, or built from the copy; none on a hub. */
+	const nav = $derived(
+		(page.data.nav as Nav | undefined) ?? copyNav(lookup(path)?.key ?? '', lang(), m())
+	);
 	const url = $derived(absolute(path));
 
 	const structured = $derived([
@@ -112,7 +123,13 @@
 	</section>
 </div>
 
-<Footer />
+<Footer {crumbs} />
+
+{#if nav}
+	<!-- Room under the footer for the Section nav floating over it. -->
+	<div class="nav-room"></div>
+	<SectionNav {nav} {path} name={crumbs[crumbs.length - 1].name} {placement} />
+{/if}
 </div>
 
 <style>
@@ -156,7 +173,12 @@
 	}
 
 	main {
+		min-width: 0;
 		padding-block: var(--space-40) 0;
+	}
+
+	.nav-room {
+		height: 5rem;
 	}
 
 	.close {

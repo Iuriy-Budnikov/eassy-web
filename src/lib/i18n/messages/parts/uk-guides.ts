@@ -17,6 +17,8 @@ export default {
 		title: '{title} — eassy'
 	},
 	/** The hub's list of "best <muscle> exercises" Guides. */
+	/** The Section nav's group of concept Guides. */
+	principles: 'Принципи тренувань',
 	byMuscle: 'Найкращі вправи за м’язами',
 	picks: 'Добірка',
 	picked:

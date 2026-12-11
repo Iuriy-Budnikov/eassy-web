@@ -13,6 +13,8 @@ export default {
 		heading: 'eassy, compared.',
 		intro: 'How eassy stacks up against other workout trackers, from each app’s own pages. Every fact links to where it’s stated.',
 		vs: 'eassy vs {name}',
+		/** The Section nav's group of Comparison pages. */
+		comparisons: 'eassy vs other apps',
 		/** The second list on the hub, of Alternatives pages. */
 		alternatives: 'Looking to switch?',
 		alternativesTo: '{name} alternatives'

@@ -10,6 +10,8 @@ export default {
 		heading: 'eassy face aux autres.',
 		intro: 'Comment eassy se situe face aux autres applications de suivi de musculation, d’après les pages de chaque app. Chaque information renvoie à l’endroit où elle est publiée.',
 		vs: 'eassy vs {name}',
+		/** The Section nav's group of Comparison pages. */
+		comparisons: 'eassy face aux autres applications',
 		/** The second list on the hub, of Alternatives pages. */
 		alternatives: 'Envie de changer ?',
 		alternativesTo: 'Alternatives à {name}'

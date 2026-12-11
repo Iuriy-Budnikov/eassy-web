@@ -38,6 +38,7 @@ const en = {
 		home: 'Home',
 		footer: {
 			label: 'Footer',
+			training: 'Training',
 			watch: 'Apple Watch',
 			tools: 'Tools',
 			privacy: 'Privacy',
