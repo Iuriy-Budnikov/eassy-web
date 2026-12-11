@@ -16,6 +16,12 @@ export default {
 	meta: {
 		title: '{title} — eassy'
 	},
+	/** The hub's list of "best <muscle> exercises" Guides. */
+	byMuscle: 'Best exercises by muscle',
+	picks: 'The pick',
+	picked:
+		'Picked from eassy’s exercise library: the exercises that work this muscle hardest, strength and muscle-building ones first, then the most popular, with no more than two of any kind of equipment.',
+	activation: 'Works it {n}/10',
 	terms: 'Terms in this guide',
 	sources: 'Sources',
 	all: 'All guides'

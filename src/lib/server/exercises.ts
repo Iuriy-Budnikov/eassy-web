@@ -26,6 +26,7 @@ interface Raw {
 	popularity: number;
 	indexed: boolean;
 	difficulty: string | null;
+	goals: string[];
 	equipment: string[];
 	muscles: { muscle: string; activation: number }[];
 	reps: { min: number; max: number } | null;
@@ -200,4 +201,42 @@ function own(e: Raw, lang: Lang): string {
 export function exerciseName(slug: string, lang: Lang): string | undefined {
 	const e = EXERCISES.find((x) => x.slug.en === slug);
 	return e && inLanguage(e, lang) ? own(e, lang) : undefined;
+}
+
+/**
+ * A "best <muscle> exercises" pick: the indexed exercises led by that muscle,
+ * strength and muscle-building ones first, then the ones that work it
+ * hardest and the most popular, with no more
+ * than two from any one kind of equipment so the list stays varied.
+ */
+export function musclePicks(
+	muscle: string,
+	lang: Lang,
+	count = 8
+): { slug: string; name: string; activation: number; equipment: string[]; difficulty: string | null }[] {
+	// Strength and muscle-building exercises first: stretches and mobility
+	// drills lead some muscles too, and only fill in where there are few.
+	const trains = (e: Raw) => Number(e.goals.includes('Strength') || e.goals.includes('Hypertrophy'));
+	const mine = EXERCISES.filter((e) => e.indexed && e.muscles[0]?.muscle === muscle).sort(
+		(a, b) =>
+			trains(b) - trains(a) ||
+			b.muscles[0].activation - a.muscles[0].activation ||
+			b.popularity - a.popularity
+	);
+	const perGroup = new Map<string, number>();
+	const picks: Raw[] = [];
+	for (const e of mine) {
+		const group = groupsOf(e.equipment)[0];
+		if ((perGroup.get(group) ?? 0) >= 2) continue;
+		perGroup.set(group, (perGroup.get(group) ?? 0) + 1);
+		picks.push(e);
+		if (picks.length === count) break;
+	}
+	return picks.map((e) => ({
+		slug: e.slug.en,
+		name: own(e, lang),
+		activation: e.muscles[0].activation,
+		equipment: e.equipment.map((q) => term('equipment', q, lang)),
+		difficulty: e.difficulty
+	}));
 }

@@ -1,0 +1,393 @@
+{
+	"Chest": {
+		"slug": "mejores-ejercicios-de-pecho",
+		"title": "Los mejores ejercicios de pecho",
+		"description": "Los ejercicios de pecho que más músculo y fuerza construyen: cómo funciona el pecho, cómo trabajarlo desde distintos ángulos y cada cuánto entrenarlo.",
+		"intro": [
+			"El pecho es sobre todo el pectoral mayor, un músculo en forma de abanico que va de la clavícula y el esternón hasta la parte alta del brazo. Lleva los brazos hacia delante y los cruza por delante del cuerpo. Las fibras superiores, junto a la clavícula, trabajan más cuando empujas hacia arriba en inclinado. Debajo está el pectoral menor, más pequeño, que mueve la escápula.",
+			"Casi todo el trabajo de pecho es un press: alejar un peso del pecho en banco plano, inclinado o declinado, o empujar tu propio cuerpo en fondos y flexiones. Añade aperturas, en las que abres los brazos y los cierras en arco, para cargar el músculo estirado. Barra, mancuernas, poleas y máquinas cambian el ángulo y el punto más duro de la repetición. Las series pesadas y las más ligeras construyen músculo por igual si las llevas cerca del fallo."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar pecho?",
+				"a": "A la mayoría le va bien entrenar pecho dos o tres veces por semana, repartiendo las series entre esos días. Importa más recuperarse que el horario exacto, así que deja uno o dos días entre sesiones duras."
+			},
+			{
+				"q": "¿Cómo desarrollo la parte superior del pecho?",
+				"a": "Haz press en banco inclinado y aperturas o cruces en polea que lleven los brazos hacia arriba y por delante del cuerpo. Con esos ángulos, las fibras junto a la clavícula se llevan más trabajo."
+			},
+			{
+				"q": "¿Bastan las flexiones para ganar pecho?",
+				"a": "Al principio, sí. Cuando hagas muchas repeticiones sin esfuerzo, complícalas con un chaleco lastrado, en déficit o más lentas, o añade presses en los que puedas seguir subiendo el peso."
+			}
+		]
+	},
+	"Shoulders": {
+		"slug": "mejores-ejercicios-de-hombro",
+		"title": "Los mejores ejercicios de hombro",
+		"description": "Los ejercicios de hombro que desarrollan las tres partes del deltoides: cómo funcionan los hombros, cómo entrenarlos para ganar volumen y cada cuánto.",
+		"intro": [
+			"La forma redondeada del hombro la da el deltoides, que tiene tres partes. El deltoides anterior sube el brazo hacia delante, el lateral lo levanta hacia el lado y da anchura a los hombros, y el posterior lo lleva hacia atrás. Por debajo, los músculos del manguito rotador mantienen la cabeza del húmero en su sitio y giran el brazo hacia dentro y hacia fuera.",
+			"El press militar trabaja el deltoides anterior y el lateral con cargas altas. Las elevaciones laterales aíslan el lateral, y los pájaros, los face pulls y los remos se encargan de la parte de atrás. Los presses y el trabajo de pecho ya cargan mucho el anterior, así que casi todo el mundo necesita más trabajo lateral y posterior del que cree. El lateral y el posterior suelen responder mejor a pesos ligeros y más repeticiones, con control y sin balanceos."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar hombro?",
+				"a": "Dos o tres veces por semana le funciona a la mayoría. El deltoides anterior también trabaja en cada press, así que tenlo en cuenta al planificar la semana."
+			},
+			{
+				"q": "¿Cómo consigo unos hombros más anchos?",
+				"a": "Trabaja el deltoides lateral de forma directa con elevaciones laterales con mancuernas, en polea o en máquina, y ve sumando series con el tiempo. El press ayuda, pero las elevaciones cargan más el lateral del hombro."
+			},
+			{
+				"q": "¿El press por encima de la cabeza es malo para los hombros?",
+				"a": "Para la mayoría, no. Usa un peso que controles, mantén las costillas abajo y elige un agarre y una trayectoria cómodos. Si te duele, consulta a un profesional cualificado antes de seguir apretando."
+			}
+		]
+	},
+	"Biceps": {
+		"slug": "mejores-ejercicios-de-biceps",
+		"title": "Los mejores ejercicios de bíceps",
+		"description": "Los ejercicios de bíceps que más tamaño y fuerza construyen: cómo funcionan los bíceps, por qué importan el agarre y la posición del brazo, y cada cuánto.",
+		"intro": [
+			"El bíceps está en la parte delantera del brazo y tiene dos cabezas: una larga, por fuera, y una corta, por dentro. Flexiona el codo y gira la palma hacia arriba. Debajo está el braquial, que también flexiona el codo y, al crecer, empuja el bíceps hacia fuera. El braquiorradial, en el antebrazo, ayuda cuando la palma mira hacia abajo o hacia dentro.",
+			"Todo ejercicio de bíceps es un curl o un tirón. Al cambiar el agarre y la posición del brazo cambias qué parte trabaja más: con las palmas arriba carga el bíceps, con agarre neutro, tipo martillo, entran el braquial y el braquiorradial, y los curls con el brazo por detrás del cuerpo estiran la cabeza larga. Los remos y las dominadas también trabajan el bíceps, pero el curl le da un trabajo que ellos no. Aquí van bien repeticiones medias o altas con todo el recorrido."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar bíceps?",
+				"a": "Dos o tres veces por semana le va bien a la mayoría. El bíceps ya trabaja en los remos y las dominadas, así que unas pocas series directas además de eso suelen bastar."
+			},
+			{
+				"q": "¿Tengo que entrenar bíceps si ya hago dominadas y remos?",
+				"a": "Los tirones desarrollan el bíceps, pero el curl le da más trabajo directo y te deja entrenarlo con todo el recorrido. Si quieres brazos más grandes, haz las dos cosas."
+			},
+			{
+				"q": "¿Curl con barra o con mancuernas?",
+				"a": "Los dos funcionan. Con barra mueves más peso; con mancuernas cada brazo trabaja por su cuenta y la muñeca gira libremente. Alternarlos con el tiempo le da más variedad al bíceps."
+			}
+		]
+	},
+	"Triceps": {
+		"slug": "mejores-ejercicios-de-triceps",
+		"title": "Los mejores ejercicios de tríceps",
+		"description": "Los ejercicios de tríceps que más tamaño y fuerza construyen: cómo trabajan sus tres cabezas, por qué importa la posición del brazo y cada cuánto entrenarlo.",
+		"intro": [
+			"El tríceps ocupa casi toda la parte trasera del brazo, así que pesa más en el tamaño del brazo que el bíceps. Tiene tres cabezas, la larga, la lateral y la medial, y las tres extienden el codo. La cabeza larga cruza además el hombro, por lo que se estira con el brazo por encima de la cabeza y ahí trabaja más.",
+			"El trabajo de tríceps se divide en dos grupos. Los presses y los fondos, como el press de banca con agarre cerrado o las flexiones, permiten mover cargas altas. Las extensiones aíslan el tríceps: jalones en polea con los brazos pegados al cuerpo, y extensiones por encima de la cabeza o tumbado, que estiran la cabeza larga. Combinar los dos tipos y cambiar la posición del brazo trabaja las tres cabezas. Las extensiones suelen ir mejor con pesos moderados y repeticiones controladas que no castiguen los codos."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar tríceps?",
+				"a": "Dos o tres veces por semana le funciona a la mayoría. El tríceps ya trabaja en cada press de pecho y de hombro, así que cuenta también ese trabajo."
+			},
+			{
+				"q": "¿Por qué importan las extensiones por encima de la cabeza?",
+				"a": "Con el brazo por encima de la cabeza, la cabeza larga del tríceps está estirada, así que estas extensiones la trabajan en una posición que los jalones en polea no alcanzan. Hacer ambas te da un trabajo de tríceps más completo."
+			},
+			{
+				"q": "¿Y si los ejercicios de tríceps me duelen en los codos?",
+				"a": "Prueba con menos peso y más repeticiones, otro agarre o una polea en lugar de una barra. Si el dolor sigue, consulta a un profesional cualificado."
+			}
+		]
+	},
+	"Forearms": {
+		"slug": "mejores-ejercicios-de-antebrazo",
+		"title": "Los mejores ejercicios de antebrazo",
+		"description": "Los ejercicios de antebrazo que dan más fuerza de agarre y antebrazos más grandes: cómo funcionan sus músculos, cómo entrenarlos y cada cuánto.",
+		"intro": [
+			"En el antebrazo hay muchos músculos pequeños. Los del lado de la palma flexionan la muñeca y cierran los dedos, que es casi todo tu agarre. Los del dorso extienden la muñeca y los dedos. El braquiorradial, el músculo grueso junto al codo, ayuda a flexionar el codo, sobre todo con la palma hacia abajo o hacia dentro.",
+			"El peso muerto pesado, los remos y los paseos de granjero ya exigen mucho al agarre. Para trabajar el antebrazo de forma directa, usa curls de muñeca normales e invertidos, curls con agarre prono y martillo, y aguantes o paseos con mucho peso. Estos músculos están hechos a trabajar horas cada día, así que suelen responder bien a repeticiones altas y aguantes duros. Empieza con poco peso: muñecas y codos llevan mal los saltos bruscos de carga."
+		],
+		"faq": [
+			{
+				"q": "¿Cómo gano fuerza de agarre?",
+				"a": "Aguanta pesos altos durante un tiempo con paseos de granjero y colgándote de la barra, y haz los tirones sin straps cuando puedas. Entrénalo a menudo y sube el tiempo o el peso poco a poco."
+			},
+			{
+				"q": "¿Tengo que entrenar antebrazo de forma directa?",
+				"a": "No siempre. El peso muerto, los remos y las dominadas ya trabajan el agarre, y a mucha gente le basta. Si quieres antebrazos más grandes o un agarre más fuerte, el trabajo directo ayuda."
+			},
+			{
+				"q": "¿Cada cuánto puedo entrenar antebrazo?",
+				"a": "El antebrazo suele recuperarse rápido, así que dos o tres veces por semana es lo habitual. Afloja si empiezan a dolerte las muñecas o los codos."
+			}
+		]
+	},
+	"Lats": {
+		"slug": "mejores-ejercicios-de-dorsales",
+		"title": "Los mejores ejercicios de dorsales",
+		"description": "Los ejercicios de dorsales que dan una espalda más ancha y fuerte: cómo funcionan los dorsales, por qué necesitas tirones verticales y horizontales, y cada cuánto.",
+		"intro": [
+			"El dorsal ancho es el músculo más grande de la espalda. Va desde la columna media y baja y la parte trasera de la pelvis hasta la parte alta del brazo. Lleva los brazos hacia abajo y hacia atrás, pegándolos al cuerpo, como en una dominada o un remo. Unos dorsales desarrollados son los que dan anchura a la espalda.",
+			"Los dorsales se entrenan con dos tipos de tirón. Los verticales, como las dominadas y los jalones, bajan los brazos desde arriba. Los horizontales, como los remos, los traen hacia el cuerpo. Intenta tirar con los codos y no con las manos, y deja que los brazos se estiren del todo arriba en cada repetición. Cambiar de agarre y alternar poleas, máquinas y peso libre trabaja el músculo a distintas longitudes. Para casi todo el trabajo de espalda van bien repeticiones medias con pleno control."
+		],
+		"faq": [
+			{
+				"q": "¿Cómo consigo una espalda más ancha?",
+				"a": "Trabaja los dorsales con dominadas o jalones y también con remos, con todo el recorrido, y sube el peso o las repeticiones con el tiempo. La anchura viene de que crezcan los dorsales, no de un agarre concreto."
+			},
+			{
+				"q": "¿Y si todavía no me sale una dominada?",
+				"a": "Haz jalones, dominadas asistidas o negativas lentas, bajando despacio desde arriba. A medida que ganes fuerza, quita ayuda hasta que puedas hacer repeticiones completas."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar dorsales?",
+				"a": "Dos o tres veces por semana le va bien a la mayoría. Como los remos y los jalones también trabajan el bíceps, organiza el trabajo de brazo en función de ellos."
+			}
+		]
+	},
+	"Traps": {
+		"slug": "mejores-ejercicios-de-trapecio",
+		"title": "Los mejores ejercicios de trapecio",
+		"description": "Los ejercicios de trapecio que desarrollan la parte alta de la espalda y el cuello: cómo funcionan sus tres partes, cómo entrenarlas y cada cuánto.",
+		"intro": [
+			"El trapecio es un músculo grande en forma de rombo que va desde la base del cráneo hasta la mitad de la espalda y se extiende hacia los hombros. Tiene tres partes. La superior sube los hombros hacia las orejas, la media junta las escápulas y la inferior las lleva hacia abajo. Entre las tres controlan las escápulas en casi cualquier ejercicio de tren superior.",
+			"Los encogimientos trabajan el trapecio superior de forma directa. Los tirones pesados, como el peso muerto, y los paseos de granjero también lo cargan. Los remos con los codos abiertos, los face pulls y las elevaciones tumbado boca abajo trabajan el trapecio medio e inferior, que además ayudan a que los hombros se muevan bien. Usa todo el recorrido: sube todo lo que puedas, para un instante y baja despacio. El superior aguanta cargas altas; el medio y el inferior suelen ir mejor con menos peso y una técnica cuidada."
+		],
+		"faq": [
+			{
+				"q": "¿Tengo que entrenar trapecio de forma directa?",
+				"a": "No siempre. El peso muerto, los remos y los paseos de granjero ya lo trabajan a fondo. Si quieres un trapecio más grande, añade encogimientos y algo de trabajo de deltoides posterior."
+			},
+			{
+				"q": "¿Hay que girar los hombros al hacer encogimientos?",
+				"a": "No. Sube en línea recta y baja en línea recta. Girarlos no le aporta nada al músculo."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar trapecio?",
+				"a": "Dos o tres veces por semana es lo habitual. El trapecio también trabaja en muchos tirones, así que tenlo en cuenta al planificar el trabajo directo."
+			}
+		]
+	},
+	"Lower Back": {
+		"slug": "mejores-ejercicios-de-espalda-baja",
+		"title": "Los mejores ejercicios de espalda baja",
+		"description": "Los ejercicios de espalda baja que dan una espalda fuerte y resistente: cómo funcionan sus músculos, cómo entrenarlos con seguridad y cada cuánto.",
+		"intro": [
+			"La espalda baja es sobre todo el erector de la columna, unos músculos largos que recorren la columna por ambos lados. Extienden la espalda y evitan que se redondee al inclinarte o al cargar peso. Otros músculos más pequeños y profundos, y el cuadrado lumbar a cada lado, les ayudan a mantener la columna estable.",
+			"La forma principal de entrenar la espalda baja es la bisagra de cadera: flexionar la cadera con la columna neutra y volver a subir, como en el peso muerto, los buenos días y las hiperextensiones. Las sentadillas, los remos y los paseos de granjero también obligan a la espalda baja a sostener la postura. Empieza con poco peso y súbelo poco a poco, porque aquí importa más el control que la carga. Las repeticiones medias con la columna firme y controlada son un buen punto de partida."
+		],
+		"faq": [
+			{
+				"q": "¿Es seguro entrenar la espalda baja?",
+				"a": "Para la mayoría de personas sanas, sí. Empieza con poco peso, aprende a hacer la bisagra con la espalda firme y sube la carga poco a poco. Si tienes dolor de espalda, consulta antes a un profesional cualificado."
+			},
+			{
+				"q": "¿Basta con el peso muerto para trabajar la espalda baja?",
+				"a": "Para mucha gente, sí, junto con las sentadillas y los remos. Las hiperextensiones añaden trabajo directo si quieres más."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar la espalda baja?",
+				"a": "La espalda baja trabaja en muchos ejercicios, así que una o dos sesiones de trabajo directo a la semana suelen bastar. Reparte las bisagras pesadas a lo largo de la semana en lugar de juntarlas."
+			}
+		]
+	},
+	"Abs": {
+		"slug": "mejores-ejercicios-de-abdominales",
+		"title": "Los mejores ejercicios de abdominales",
+		"description": "Los ejercicios de abdominales que dan un core fuerte: cómo funcionan los abdominales, por qué necesitas crunches y trabajo isométrico, y cada cuánto entrenarlos.",
+		"intro": [
+			"Los abdominales son el recto abdominal, el músculo largo que baja por la parte delantera del vientre desde las costillas hasta la pelvis. Flexiona la columna hacia delante y evita que se arquee demasiado hacia atrás. Por debajo, el transverso abdominal rodea la cintura como un cinturón y te ayuda a tensar el core. Los oblicuos, a los lados, trabajan con ellos.",
+			"Los abdominales se entrenan de dos maneras. Los ejercicios con movimiento, como los crunches y las elevaciones de piernas, flexionan la columna y trabajan el abdomen en todo su recorrido. Los isométricos, como la plancha y la rueda abdominal, obligan al abdomen a resistir el movimiento, igual que en una sentadilla pesada. Añade carga o variantes más difíciles con el tiempo, como harías con cualquier otro músculo. Van bien las repeticiones medias o altas. Que se marquen los abdominales depende sobre todo de la grasa corporal, no de cuántos ejercicios de abdomen hagas."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar abdominales?",
+				"a": "De dos a cuatro veces por semana le funciona a la mayoría. Los abdominales también se tensan en las sentadillas, el peso muerto y los presses, así que cuenta también ese trabajo."
+			},
+			{
+				"q": "¿Los abdominales queman la grasa de la tripa?",
+				"a": "No. No puedes perder grasa de una zona concreta entrenando el músculo que hay debajo. El trabajo de abdomen desarrolla el músculo; perder grasa depende de la dieta y de tu actividad en general."
+			},
+			{
+				"q": "¿Los crunches son malos para la espalda?",
+				"a": "Para la mayoría, no, si los haces con control. Si te molestan en la espalda, prueba la plancha, el dead bug o la rueda abdominal."
+			}
+		]
+	},
+	"Obliques": {
+		"slug": "mejores-ejercicios-de-oblicuos",
+		"title": "Los mejores ejercicios de oblicuos",
+		"description": "Los ejercicios de oblicuos que dan un core más fuerte: cómo funcionan los oblicuos, por qué necesitas trabajo de rotación y antirrotación, y cada cuánto.",
+		"intro": [
+			"Los oblicuos están a los lados de la cintura, en dos capas. Los oblicuos externos quedan encima y los internos debajo, con las fibras en direcciones opuestas. Juntos giran el tronco, lo inclinan hacia un lado y evitan que se incline o se gire cuando una carga tira de él. También ayudan a los abdominales a flexionarte hacia delante.",
+			"Entrena los oblicuos con tres tipos de movimiento: rotación, como los leñadores en polea; inclinación lateral, como las flexiones laterales y la plancha lateral; y resistir el movimiento, como mantener quieta una polea o cargar un peso con una sola mano. Este último es como más trabajan los oblicuos en el día a día y en los ejercicios pesados. Haz repeticiones controladas y sube la carga poco a poco. A casi todo el trabajo de oblicuos le van bien repeticiones medias o altas."
+		],
+		"faq": [
+			{
+				"q": "¿Los ejercicios de oblicuos ensanchan la cintura?",
+				"a": "Desarrollan el músculo, como cualquier entrenamiento, pero en la mayoría de la gente la cintura apenas cambia. La grasa corporal influye mucho más en cómo se ve la cintura."
+			},
+			{
+				"q": "¿Tengo que entrenar los oblicuos aparte de los abdominales?",
+				"a": "Muchos ejercicios de abdomen y de cuerpo completo ya usan los oblicuos. Añadir algo de rotación, inclinación lateral o paseos con peso en una mano asegura que reciban suficiente trabajo directo."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar oblicuos?",
+				"a": "Dos o tres veces por semana le funciona a la mayoría, a menudo en la misma sesión que los abdominales."
+			}
+		]
+	},
+	"Glutes": {
+		"slug": "mejores-ejercicios-de-gluteos",
+		"title": "Los mejores ejercicios de glúteos",
+		"description": "Los ejercicios de glúteos que más fuerza y volumen construyen: cómo funcionan, por qué necesitas bisagras, sentadillas y hip thrust, y cada cuánto entrenarlos.",
+		"intro": [
+			"Los glúteos son tres músculos. El glúteo mayor, el músculo más grande del cuerpo, extiende la cadera: te levanta al salir de una sentadilla y te impulsa hacia delante al esprintar. El glúteo medio y el menor están más arriba, en el lateral de la cadera. Separan la pierna hacia el lado y mantienen la pelvis nivelada cuando te apoyas en una sola pierna.",
+			"Trabaja el glúteo mayor con bisagras como el peso muerto, con sentadillas y zancadas, y con hip thrust y puentes de glúteo, que lo cargan al máximo con la cadera totalmente extendida. Trabaja el medio y el menor con abducciones y ejercicios a una pierna. Combinar estos patrones carga el glúteo tanto estirado como acortado. Los ejercicios compuestos pesados y el trabajo de aislamiento con menos peso y más repeticiones tienen su sitio."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar glúteos?",
+				"a": "Dos o tres veces por semana le va bien a la mayoría. Los glúteos también trabajan en las sentadillas, las zancadas y el peso muerto, así que cuenta también ese trabajo."
+			},
+			{
+				"q": "¿Bastan las sentadillas para hacer crecer los glúteos?",
+				"a": "Las sentadillas trabajan bien los glúteos, sobre todo si bajas profundo. Añadir hip thrust o puentes y algo de abducción los trabaja en posiciones a las que la sentadilla no llega."
+			},
+			{
+				"q": "¿Por qué no noto trabajar los glúteos?",
+				"a": "Ve más despacio, usa todo el recorrido y para un instante arriba en cada repetición. Con un peso menor que controles suele ser más fácil notar los glúteos."
+			}
+		]
+	},
+	"Quads": {
+		"slug": "mejores-ejercicios-de-cuadriceps",
+		"title": "Los mejores ejercicios de cuádriceps",
+		"description": "Los ejercicios de cuádriceps que más fuerza y volumen dan a las piernas: cómo funcionan, por qué necesitas sentadillas y extensiones, y cada cuánto entrenarlos.",
+		"intro": [
+			"El cuádriceps son cuatro músculos en la parte delantera del muslo. Los cuatro extienden la rodilla. Uno de ellos, el recto femoral, cruza además la cadera y ayuda a levantar el muslo. El vasto externo, por fuera, y el vasto interno, por dentro y junto a la rodilla, dan forma a la parte delantera del muslo.",
+			"Las sentadillas, la prensa y las zancadas trabajan más el cuádriceps cuando las rodillas avanzan y se flexionan a fondo. Las extensiones de cuádriceps lo aíslan y son la mejor forma de cargar el recto femoral, que apenas trabaja en una sentadilla. El trabajo a una pierna, como la sentadilla búlgara, ayuda a igualar diferencias entre piernas. El cuádriceps responde a un rango amplio de repeticiones, desde sentadillas pesadas hasta extensiones con más repeticiones, siempre que las series sean duras."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar cuádriceps?",
+				"a": "Dos o tres veces por semana le va bien a la mayoría. Las sentadillas pesadas cansan mucho, así que quizá te convenga un día de pierna más pesado y otro más ligero."
+			},
+			{
+				"q": "¿Las extensiones de cuádriceps son malas para las rodillas?",
+				"a": "Para la mayoría, no, si usas un peso que controlas. Si te molestan en las rodillas, prueba con menos recorrido o menos carga, y consulta si el dolor continúa."
+			},
+			{
+				"q": "¿Tengo que hacer sentadillas para desarrollar el cuádriceps?",
+				"a": "No. La prensa, las zancadas, la sentadilla búlgara y las extensiones también desarrollan el cuádriceps. La sentadilla es una buena opción entre varias."
+			}
+		]
+	},
+	"Hamstrings": {
+		"slug": "mejores-ejercicios-de-isquiotibiales",
+		"title": "Los mejores ejercicios de isquiotibiales",
+		"description": "Los ejercicios de isquiotibiales que dan volumen y fuerza: cómo trabajan en la cadera y la rodilla, por qué necesitas bisagras y curls, y cada cuánto entrenarlos.",
+		"intro": [
+			"Los isquiotibiales son tres músculos en la parte trasera del muslo. Tienen dos funciones: flexionan la rodilla y ayudan a los glúteos a extender la cadera. Como cruzan las dos articulaciones, cuánto trabajan depende de la posición de la cadera y la rodilla. Unos isquiotibiales fuertes son clave para esprintar y saltar, y equilibran la fuerza del cuádriceps.",
+			"Entrena los isquiotibiales en sus dos funciones. Las bisagras, como el peso muerto rumano y los buenos días, los cargan desde la cadera y los estiran bajo peso. El curl femoral, sentado o tumbado, los carga desde la rodilla. El curl sentado los estira más porque la cadera está flexionada. Combinar ambos tipos da un trabajo de isquiotibiales más completo que cualquiera de los dos por separado. Baja el peso despacio, porque el estiramiento con carga es buena parte del trabajo."
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debo entrenar isquiotibiales?",
+				"a": "Dos o tres veces por semana le funciona a la mayoría. Las bisagras pueden dejar agujetas, así que separa bien las sesiones pesadas."
+			},
+			{
+				"q": "¿Basta con el peso muerto para trabajar los isquiotibiales?",
+				"a": "El peso muerto trabaja los isquiotibiales, pero el peso muerto rumano y el curl femoral suelen cargarlos más. A casi todo el mundo le conviene añadir al menos un curl."
+			},
+			{
+				"q": "¿Por qué tengo los isquiotibiales tan cargados?",
+				"a": "Esa sensación suele reflejar cómo te sientas y te mueves, no un problema del músculo. Entrenarlos con todo el recorrido, como en el peso muerto rumano, puede ayudar con el tiempo."
+			}
+		]
+	},
+	"Adductors": {
+		"slug": "mejores-ejercicios-de-aductores",
+		"title": "Los mejores ejercicios de aductores",
+		"description": "Los ejercicios de aductores que fortalecen la cara interna del muslo: cómo funcionan los aductores, cómo entrenarlos con todo el recorrido y cada cuánto.",
+		"intro": [
+			"Los aductores son un grupo de músculos en la cara interna del muslo. Juntan las piernas y ayudan a estabilizar la cadera y las rodillas. El más grande, el aductor mayor, también ayuda a extender la cadera, así que trabaja mucho en sentadillas y peso muerto. Unos aductores fuertes te ayudan a cambiar de dirección y a mantener las rodillas alineadas al hacer sentadillas.",
+			"Las sentadillas profundas, el peso muerto sumo, la prensa con los pies abiertos y las zancadas trabajan los aductores dentro de movimientos más grandes. Para trabajarlos de forma directa, usa la máquina de aductores, la aducción en polea o la plancha Copenhague. Empieza con poca carga y un recorrido que controles, porque la cara interna del muslo se resiente con facilidad si fuerzas demasiado el estiramiento. Ve ampliando el recorrido y la carga poco a poco."
+		],
+		"faq": [
+			{
+				"q": "¿Tengo que entrenar los aductores de forma directa?",
+				"a": "Las sentadillas profundas y el peso muerto sumo ya los trabajan bien. El trabajo directo ayuda si haces deportes con muchos cambios de dirección o notas que la cara interna del muslo te limita en la sentadilla."
+			},
+			{
+				"q": "¿Merece la pena la máquina de aductores?",
+				"a": "Sí. Trabaja los aductores de forma directa con una carga que puedes ir subiendo con el tiempo. Usa todo el recorrido que controles."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar aductores?",
+				"a": "Lo habitual es una o dos veces por semana de trabajo directo, además de las sentadillas y las zancadas."
+			}
+		]
+	},
+	"Abductors": {
+		"slug": "mejores-ejercicios-de-abductores",
+		"title": "Los mejores ejercicios de abductores",
+		"description": "Los ejercicios de abductores que fortalecen la parte externa de la cadera: cómo funcionan, por qué importan para la fuerza a una pierna y cada cuánto entrenarlos.",
+		"intro": [
+			"Los abductores de la cadera separan la pierna hacia el lado. Los principales son el glúteo medio y el menor, en el lateral de la cadera, y el tensor de la fascia lata, por delante. Su función más importante es mantener la pelvis nivelada cuando te apoyas en una sola pierna, como en cada paso que das. Unos abductores fuertes ayudan a que las rodillas no se vayan hacia dentro al hacer sentadillas o al caer de un salto.",
+			"Entrena los abductores con ejercicios de abducción: la máquina de abductores, elevaciones laterales de pierna en polea o con banda, y elevaciones de pierna tumbado de lado. Los ejercicios a una pierna, como las subidas al cajón y la sentadilla búlgara, los obligan a trabajar para mantener la cadera nivelada. Estos músculos suelen responder bien a repeticiones medias o altas con control. Mantén el tronco quieto para que el movimiento salga de la cadera y no de inclinarte."
+		],
+		"faq": [
+			{
+				"q": "¿Tengo que entrenar los abductores de forma directa?",
+				"a": "Los ejercicios a una pierna los trabajan, pero el trabajo directo suma más. Merece la pena si las rodillas se te van hacia dentro en la sentadilla o quieres unos glúteos más fuertes."
+			},
+			{
+				"q": "¿Merece la pena la máquina de abductores?",
+				"a": "Sí. Trabaja el glúteo medio y el menor de forma directa con una carga que puedes ir subiendo con el tiempo. Si te inclinas un poco hacia delante, los glúteos se llevan más trabajo."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar abductores?",
+				"a": "Dos o tres veces por semana funciona bien, a menudo al final de una sesión de tren inferior."
+			}
+		]
+	},
+	"Hip Flexors": {
+		"slug": "mejores-ejercicios-de-flexores-de-cadera",
+		"title": "Los mejores ejercicios de flexores de cadera",
+		"description": "Los ejercicios de flexores de cadera que dan unas caderas más fuertes: cómo funcionan, cómo entrenarlos con todo el recorrido y cada cuánto.",
+		"intro": [
+			"Los flexores de cadera acercan el muslo al cuerpo y te inclinan hacia delante desde la cadera. El principal es el psoas ilíaco, un músculo profundo que va desde la parte baja de la columna y la pelvis hasta la parte alta del fémur. Le ayudan el recto femoral, uno de los cuádriceps, y algunos músculos más pequeños. Los usas cada vez que andas, corres, subes escaleras o te incorporas.",
+			"Entrena los flexores de cadera con elevaciones de piernas, colgado o tumbado, elevaciones de rodillas y marchas en polea o con banda. Los sit-ups también los trabajan. Usa todo el recorrido y sube las rodillas todo lo que puedas. Van bien las repeticiones medias o altas con control. A medida que ganen fuerza, añade tobilleras lastradas, sujeta una mancuerna entre los pies o usa una polea."
+		],
+		"faq": [
+			{
+				"q": "¿Tengo que entrenar los flexores de cadera?",
+				"a": "La mayoría ya los trabaja algo con las elevaciones de piernas y los sit-ups. El trabajo directo ayuda si esprintas, das patadas o quieres mejorar las elevaciones de piernas colgado."
+			},
+			{
+				"q": "¿Unos flexores de cadera débiles causan dolor de espalda?",
+				"a": "El dolor de espalda tiene muchas causas posibles, y eso solo no basta para saberlo. Si tienes dolor, consulta a un profesional cualificado."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar flexores de cadera?",
+				"a": "A la mayoría le basta con una o dos veces por semana de trabajo directo, a menudo junto con los abdominales."
+			}
+		]
+	},
+	"Calves": {
+		"slug": "mejores-ejercicios-de-gemelos",
+		"title": "Los mejores ejercicios de gemelos",
+		"description": "Los ejercicios que dan unos gemelos más grandes y fuertes: cómo trabajan el gastrocnemio y el sóleo, por qué importa el ángulo de la rodilla y cada cuánto.",
+		"intro": [
+			"La pantorrilla tiene dos músculos principales. El gastrocnemio, el gemelo propiamente dicho, es el músculo visible de dos cabezas junto a la parte trasera de la rodilla, y trabaja más con la rodilla estirada. El sóleo está debajo, baja más por la pierna y se lleva más trabajo con la rodilla flexionada. Los dos estiran el pie hacia abajo y levantan el talón del suelo.",
+			"Los gemelos se entrenan con elevaciones de talones. De pie, o con las rodillas estiradas, se centran en el gastrocnemio. Sentado, con las rodillas flexionadas, en el sóleo. Los gemelos te sostienen todo el día, así que aguantan mucho trabajo. Usa todo el recorrido: baja el talón todo lo que dé, para un instante en el estiramiento y sube todo lo que puedas. Las repeticiones lentas y controladas son mejores que los rebotes."
+		],
+		"faq": [
+			{
+				"q": "¿Se pueden hacer crecer los gemelos?",
+				"a": "Sí. A algunas personas les crecen con más facilidad que a otras, pero casi todo el mundo puede desarrollarlos con series duras y todo el recorrido, subiendo la carga con el tiempo y entrenando con constancia."
+			},
+			{
+				"q": "¿Cada cuánto debo entrenar gemelos?",
+				"a": "De dos a cuatro veces por semana le va bien a mucha gente. Los gemelos se recuperan rápido, así que es fácil entrenarlos a menudo."
+			},
+			{
+				"q": "¿Elevaciones de talones de pie o sentado?",
+				"a": "Las dos. De pie, con las rodillas estiradas, trabajas más el gastrocnemio; sentado, con las rodillas flexionadas, más el sóleo."
+			}
+		]
+	}
+}

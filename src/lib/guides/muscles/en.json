@@ -1,0 +1,376 @@
+{
+	"Chest": {
+		"title": "The best chest exercises",
+		"description": "The chest exercises that build the most muscle and strength, with how your chest works, how to train it from different angles and how often to train it.",
+		"intro": [
+			"Your chest is mostly the pectoralis major, a fan-shaped muscle that runs from your collarbone and breastbone to your upper arm. It pushes your arms forward and pulls them across your body. The upper fibres, near the collarbone, work harder when you press upward at an angle. Under it sits the smaller pectoralis minor, which moves your shoulder blade.",
+			"Most chest work is a press: pushing a weight away from your chest on a flat bench, an incline or a decline, or pushing your body up on dips and push-ups. Add a fly, where your arms open wide and close in an arc, to load the muscle in a stretched position. Barbells, dumbbells, cables and machines each change the angle and the hardest point of the rep. Heavy and lighter sets both build muscle when you take them close to failure."
+		],
+		"faq": [
+			{
+				"q": "How often should I train chest?",
+				"a": "Most people do well training chest two or three times a week, spreading the sets across those days. Recovery matters more than the exact schedule, so leave a day or two between hard sessions."
+			},
+			{
+				"q": "How do I build my upper chest?",
+				"a": "Press on an incline bench and do flyes or cable raises that move your arms upward and across your body. These angles put more of the work on the fibres near your collarbone."
+			},
+			{
+				"q": "Are push-ups enough to build chest?",
+				"a": "They can be at first. Once you can do many reps easily, make them harder with a weight vest, a deficit or slower reps, or add presses where you can keep adding load."
+			}
+		]
+	},
+	"Shoulders": {
+		"title": "The best shoulder exercises",
+		"description": "The shoulder exercises that build all three parts of your delts, with how your shoulders work, how to train them for size and how often to train them.",
+		"intro": [
+			"Your shoulder’s rounded shape comes from the deltoid, which has three parts. The front delt raises your arm forward, the side delt lifts it out to the side and gives your shoulders their width, and the rear delt pulls it back. Underneath, the rotator cuff muscles hold the ball of your upper arm in its socket and turn the arm in and out.",
+			"Overhead presses train the front and side delts with heavy loads. Raises to the side isolate the side delts, and rear delt flyes, face pulls and rows hit the back of the shoulder. Pressing and chest work already load your front delts a lot, so most people need more side and rear work than they think. The side and rear delts usually respond best to lighter weights for more reps, done with control rather than swinging."
+		],
+		"faq": [
+			{
+				"q": "How often should I train shoulders?",
+				"a": "Two or three times a week works well for most people. Your front delts also work during every press, so count that when you plan your week."
+			},
+			{
+				"q": "How do I get wider shoulders?",
+				"a": "Train your side delts directly with lateral raises from dumbbells, cables or machines, and add sets over time. Overhead presses help, but raises put more of the work on the side of the shoulder."
+			},
+			{
+				"q": "Is overhead pressing bad for your shoulders?",
+				"a": "Not for most people. Press with a weight you control, keep your ribs down, and choose a grip and path that feel comfortable. If pressing hurts, see a qualified professional before pushing through it."
+			}
+		]
+	},
+	"Biceps": {
+		"title": "The best biceps exercises",
+		"description": "The biceps exercises that build the most size and strength, with how your biceps work, why grip and arm position matter and how often to train them.",
+		"intro": [
+			"Your biceps sit on the front of your upper arm and have two heads, a long one on the outside and a short one on the inside. They bend your elbow and turn your palm up. Beneath them lies the brachialis, which also bends your elbow and pushes the biceps up as it grows. The brachioradialis, on your forearm, helps when your palm faces down or in.",
+			"Every biceps exercise is a curl or a pull. Changing your grip and your arm’s position changes which part works hardest: palms up loads the biceps, a neutral hammer grip brings in the brachialis and brachioradialis, and curls with your arm behind your body stretch the long head. Rows and chin-ups train the biceps too, but direct curls add work they can’t. Moderate to higher reps with a full range of motion work well here."
+		],
+		"faq": [
+			{
+				"q": "How often should I train biceps?",
+				"a": "Two or three times a week suits most people. Your biceps also work during rows and pull-ups, so a few direct sets on top of that is often enough."
+			},
+			{
+				"q": "Do I need to train biceps if I do pull-ups and rows?",
+				"a": "Pulling builds your biceps, but direct curls add more work for them and let you train them through a full range. If bigger arms are a goal, include both."
+			},
+			{
+				"q": "Should I curl with a barbell or dumbbells?",
+				"a": "Both work. A barbell lets you load more, while dumbbells let each arm work on its own and turn your wrist freely. Using both over time gives your biceps more variety."
+			}
+		]
+	},
+	"Triceps": {
+		"title": "The best triceps exercises",
+		"description": "The triceps exercises that build the most size and strength, with how the three heads work, why arm position matters and how often to train your triceps.",
+		"intro": [
+			"Your triceps make up most of the back of your upper arm, so they matter more for arm size than your biceps do. They have three heads, the long, lateral and medial, and all three straighten your elbow. The long head also crosses your shoulder, which means it gets stretched when your arm is overhead and works harder there.",
+			"Triceps work falls into two groups. Presses and dips, like close-grip bench and push-ups, let you handle heavy loads. Extensions isolate the triceps: pushdowns with your arms at your sides, and overhead or lying extensions that put the long head on a stretch. Using both kinds, and changing where your arm is, trains all three heads. Extensions are usually best with moderate weights and controlled reps that are easy on your elbows."
+		],
+		"faq": [
+			{
+				"q": "How often should I train triceps?",
+				"a": "Two or three times a week works for most people. Your triceps already work during every chest and shoulder press, so count that work too."
+			},
+			{
+				"q": "Why do overhead triceps extensions matter?",
+				"a": "With your arm overhead, the long head of the triceps is stretched, so overhead extensions train it in a position pushdowns don’t. Doing both gives you more complete triceps work."
+			},
+			{
+				"q": "What if triceps exercises hurt my elbows?",
+				"a": "Try a lighter weight with more reps, a different grip or a cable instead of a bar. If the pain stays, see a qualified professional."
+			}
+		]
+	},
+	"Forearms": {
+		"title": "The best forearm exercises",
+		"description": "The forearm exercises that build grip strength and bigger forearms, with how your forearm muscles work, how to train them and how often to train them.",
+		"intro": [
+			"Your forearm holds many small muscles. Those on the palm side bend your wrist and close your fingers, which is most of your grip. Those on the back side straighten your wrist and fingers. The brachioradialis, the thick muscle near your elbow, helps bend your elbow, especially with your palm facing down or in.",
+			"Heavy deadlifts, rows and carries already make your grip work hard. To train forearms directly, use wrist curls and reverse wrist curls, reverse-grip and hammer curls, and holds or carries with a heavy weight. Forearm muscles are used to long work every day, so they tend to respond well to higher reps and to hard holds. Start light, since wrists and elbows can be sensitive to sudden jumps in load."
+		],
+		"faq": [
+			{
+				"q": "How do I make my grip stronger?",
+				"a": "Hold heavy weights for time with carries and dead hangs, and do your pulls without straps when you can. Train it often and add time or load slowly."
+			},
+			{
+				"q": "Do I need to train forearms directly?",
+				"a": "Not always. Deadlifts, rows and pull-ups train your grip, which is enough for many people. If you want bigger forearms or a stronger grip, direct work helps."
+			},
+			{
+				"q": "How often can I train forearms?",
+				"a": "Forearms usually recover quickly, so two or three times a week is common. Back off if your wrists or elbows start to ache."
+			}
+		]
+	},
+	"Lats": {
+		"title": "The best lat exercises",
+		"description": "The lat exercises that build a wider, stronger back, with how your lats work, why you need both vertical and horizontal pulls and how often to train them.",
+		"intro": [
+			"Your latissimus dorsi, or lats, are the largest muscles of your back. They run from your lower and middle spine and the back of your pelvis up to your upper arm. They pull your arms down and back toward your body, as in a pull-up or a row. Well-developed lats give your back its width.",
+			"Train your lats with two kinds of pulling. Vertical pulls, like pull-ups and pulldowns, bring your arms down from overhead. Horizontal pulls, like rows, bring them back toward your body. Try to drive with your elbows rather than your hands, and let your arms stretch fully at the top of each rep. Changing grips and using cables, machines and free weights trains the muscle at different lengths. Moderate reps with full control work well for most back work."
+		],
+		"faq": [
+			{
+				"q": "How do I get a wider back?",
+				"a": "Train your lats with both pull-ups or pulldowns and rows, through a full range, and add weight or reps over time. Width comes from the lats growing, not from a specific grip."
+			},
+			{
+				"q": "What if I can’t do a pull-up yet?",
+				"a": "Use pulldowns, assisted pull-ups or slow negatives, lowering yourself from the top. As you get stronger, reduce the help until you can do full reps."
+			},
+			{
+				"q": "How often should I train lats?",
+				"a": "Two or three times a week suits most people. Since rows and pulldowns train your biceps too, plan arm work around them."
+			}
+		]
+	},
+	"Traps": {
+		"title": "The best trap exercises",
+		"description": "The trap exercises that build your upper back and neck, with how the three parts of your trapezius work, how to train them and how often to train them.",
+		"intro": [
+			"Your trapezius is a large, diamond-shaped muscle that runs from the back of your skull down to your mid-back and out to your shoulders. It has three parts. The upper traps lift your shoulders toward your ears, the middle traps pull your shoulder blades together, and the lower traps draw them down. Together they control your shoulder blades in almost every upper-body lift.",
+			"Shrugs train the upper traps directly. Heavy pulls like deadlifts and carries load them too. Rows with your elbows out, face pulls and raises done face-down train the middle and lower traps, which also help keep your shoulders moving well. Use a full range: lift as high as you can, pause, then lower slowly. Upper traps handle heavy loads; the middle and lower parts often do better with lighter weights and careful form."
+		],
+		"faq": [
+			{
+				"q": "Do I need to train traps directly?",
+				"a": "Not always. Deadlifts, rows and carries already work them hard. If you want bigger traps, add shrugs and some rear-shoulder work."
+			},
+			{
+				"q": "Should I roll my shoulders when I shrug?",
+				"a": "No. Lift straight up and lower straight down. Rolling adds nothing for the muscle."
+			},
+			{
+				"q": "How often should I train traps?",
+				"a": "Two or three times a week is common. Your traps also work in many pulls, so count that when you plan direct work."
+			}
+		]
+	},
+	"Lower Back": {
+		"title": "The best lower back exercises",
+		"description": "The lower back exercises that build a strong, resilient back, with how your lower back muscles work, how to train them safely and how often to train them.",
+		"intro": [
+			"Your lower back is mostly the erector spinae, long muscles that run along both sides of your spine. They straighten your back and keep it from rounding when you bend forward or carry a load. Deeper, smaller muscles, and the quadratus lumborum on each side, help them hold your spine steady.",
+			"The main way to train your lower back is the hinge: bending at your hips with a neutral spine, then standing back up, as in deadlifts, good mornings and back extensions. Squats, rows and carries also make your lower back work to hold your position. Start light and add load slowly, since control matters more than weight here. Moderate reps done with a steady, controlled spine are a good starting point."
+		],
+		"faq": [
+			{
+				"q": "Is it safe to train my lower back?",
+				"a": "For most healthy people, yes. Start light, learn to hinge with a steady back, and add weight slowly. If you have back pain, get advice from a qualified professional first."
+			},
+			{
+				"q": "Do deadlifts train the lower back enough?",
+				"a": "For many people, yes, along with squats and rows. Back extensions add direct work if you want more."
+			},
+			{
+				"q": "How often should I train my lower back?",
+				"a": "Your lower back works in many lifts, so direct work once or twice a week is often enough. Spread heavy hinges across the week rather than stacking them."
+			}
+		]
+	},
+	"Abs": {
+		"title": "The best ab exercises",
+		"description": "The ab exercises that build a strong midsection, with how your abs work, why you need both crunches and bracing work and how often to train your abs.",
+		"intro": [
+			"Your abs are the rectus abdominis, the long muscle that runs from your ribs to your pelvis down the front of your stomach. It bends your spine forward and stops it from arching too far back. Underneath, the transverse abdominis wraps around your middle like a belt and helps you brace. Your obliques, on the sides, work alongside them.",
+			"Train your abs two ways. Moving exercises, like crunches and leg raises, bend your spine and train the abs through a range. Holding exercises, like planks and rollouts, make your abs resist movement, much as they do under a heavy squat. Add load or harder variations over time, just as you would for any other muscle. Moderate to higher reps work well. Visible abs depend mostly on body fat, not on how many ab exercises you do."
+		],
+		"faq": [
+			{
+				"q": "How often should I train abs?",
+				"a": "Two to four times a week works for most people. Your abs also brace during squats, deadlifts and presses, so count that work too."
+			},
+			{
+				"q": "Can ab exercises burn belly fat?",
+				"a": "No. You can’t lose fat from one spot by training the muscle under it. Ab work builds the muscle; losing fat depends on your diet and overall activity."
+			},
+			{
+				"q": "Are crunches bad for your back?",
+				"a": "Not for most people when done with control. If they bother your back, try planks, dead bugs or rollouts instead."
+			}
+		]
+	},
+	"Obliques": {
+		"title": "The best oblique exercises",
+		"description": "The oblique exercises that build a stronger core, with how your obliques work, why you need rotation and anti-rotation work and how often to train them.",
+		"intro": [
+			"Your obliques sit on the sides of your waist in two layers. The external obliques are on top and the internal obliques lie beneath them, their fibres running in opposite directions. Together they twist your torso, bend it to the side and keep it from bending or twisting when a load pulls on it. They also help your abs bend you forward.",
+			"Train your obliques with three kinds of movement: rotation, like cable woodchops; side bending, like side bends and side planks; and resisting movement, like holding a cable still or carrying a weight in one hand. The last kind is how your obliques work most in daily life and in heavy lifts. Use controlled reps and add load slowly. Moderate to higher reps suit most oblique work."
+		],
+		"faq": [
+			{
+				"q": "Will oblique exercises make my waist wider?",
+				"a": "They build the muscle, as any training does, but for most people the change in waist size is small. Body fat has a much bigger effect on how your waist looks."
+			},
+			{
+				"q": "Do I need to train obliques separately from abs?",
+				"a": "Many ab and full-body exercises already use your obliques. Adding some rotation, side bending or one-sided carries makes sure they get enough direct work."
+			},
+			{
+				"q": "How often should I train obliques?",
+				"a": "Two or three times a week works for most people, often in the same session as your abs."
+			}
+		]
+	},
+	"Glutes": {
+		"title": "The best glute exercises",
+		"description": "The glute exercises that build the most strength and size, with how your glutes work, why you need hinges, squats and hip thrusts and how often to train them.",
+		"intro": [
+			"Your glutes are three muscles. The gluteus maximus, the largest muscle in your body, straightens your hip, driving you up from a squat or forward when you sprint. The gluteus medius and minimus sit higher on the side of your hip. They lift your leg out to the side and keep your pelvis level when you stand on one leg.",
+			"Train the gluteus maximus with hinges like deadlifts, with squats and lunges, and with hip thrusts and bridges, which load it hardest when your hips are fully straight. Train the medius and minimus with abduction work and single-leg exercises. Mixing these patterns loads the glutes both stretched and shortened. Heavy compound lifts and lighter, higher-rep isolation work both have a place."
+		],
+		"faq": [
+			{
+				"q": "How often should I train glutes?",
+				"a": "Two or three times a week works well for most people. Your glutes also work in squats, lunges and deadlifts, so count that work too."
+			},
+			{
+				"q": "Are squats enough to grow my glutes?",
+				"a": "Squats train your glutes well, especially when you go deep. Adding hip thrusts or bridges and some abduction work trains them in positions squats don’t."
+			},
+			{
+				"q": "Why don’t I feel my glutes working?",
+				"a": "Slow down, use a full range and pause at the top of each rep. A lighter weight you can control often makes the glutes easier to feel."
+			}
+		]
+	},
+	"Quads": {
+		"title": "The best quad exercises",
+		"description": "The quad exercises that build the most leg strength and size, with how your quads work, why you need squats and extensions and how often to train them.",
+		"intro": [
+			"Your quadriceps, or quads, are four muscles on the front of your thigh. All four straighten your knee. One of them, the rectus femoris, also crosses your hip and helps lift your thigh. The vastus lateralis on the outside and the vastus medialis on the inside, near your knee, give the front of your thigh its shape.",
+			"Squats, leg presses and lunges train your quads hardest when your knees travel forward and bend deeply. Leg extensions isolate them and are the best way to load the rectus femoris, since it does little in a squat. Single-leg work like split squats helps even out differences between your legs. Quads respond to a wide range of reps, from heavy squats to higher-rep extensions, as long as sets are hard."
+		],
+		"faq": [
+			{
+				"q": "How often should I train quads?",
+				"a": "Two or three times a week suits most people. Heavy squats are tiring, so you may want one heavier and one lighter leg day."
+			},
+			{
+				"q": "Are leg extensions bad for your knees?",
+				"a": "For most people, no, when done with a controlled weight. If they bother your knees, try a shorter range or a lighter load, and get advice if pain continues."
+			},
+			{
+				"q": "Do I need to squat to build my quads?",
+				"a": "No. Leg presses, lunges, split squats and extensions can build your quads too. Squats are one good option among several."
+			}
+		]
+	},
+	"Hamstrings": {
+		"title": "The best hamstring exercises",
+		"description": "The hamstring exercises that build size and strength, with how they work at the hip and knee, why you need hinges and curls and how often to train them.",
+		"intro": [
+			"Your hamstrings are three muscles on the back of your thigh. They do two jobs: they bend your knee, and they help your glutes straighten your hip. Because they cross both joints, how much they work depends on the position of your hip and knee. Strong hamstrings matter for sprinting and jumping, and they help balance the strength of your quads.",
+			"Train your hamstrings with both of their jobs. Hinges like Romanian deadlifts and good mornings load them at the hip, stretching them under weight. Leg curls, seated or lying, load them at the knee. Seated curls stretch them more because your hip is bent. Using both kinds gives more complete hamstring training than either alone. Lower the weight slowly, since the stretch under load is a large part of the work."
+		],
+		"faq": [
+			{
+				"q": "How often should I train hamstrings?",
+				"a": "Two or three times a week works for most people. Hinges can leave you sore, so space heavy sessions out."
+			},
+			{
+				"q": "Do deadlifts train hamstrings enough?",
+				"a": "Deadlifts work your hamstrings, but Romanian deadlifts and leg curls usually load them more. Most people benefit from adding at least one curl."
+			},
+			{
+				"q": "Why are my hamstrings so tight?",
+				"a": "Tightness often reflects how you sit and move, not a problem with the muscle. Training them through a full range, as in Romanian deadlifts, can help over time."
+			}
+		]
+	},
+	"Adductors": {
+		"title": "The best adductor exercises",
+		"description": "The adductor exercises that build stronger inner thighs, with how your adductors work, how to train them through a full range and how often to train them.",
+		"intro": [
+			"Your adductors are a group of muscles on the inside of your thigh. They pull your legs together and help steady your hips and knees. The largest, the adductor magnus, also helps straighten your hip, so it works hard in squats and deadlifts. Strong adductors help you change direction and keep your knees in line when you squat.",
+			"Deep squats, sumo deadlifts, wide-stance leg presses and lunges train your adductors as part of bigger movements. To train them directly, use the adduction machine, cable adduction or Copenhagen planks. Start with a light load and a range you can control, since the inner thigh is easy to strain when you push a stretch too far. Add range and load slowly over time."
+		],
+		"faq": [
+			{
+				"q": "Do I need to train adductors directly?",
+				"a": "Deep squats and sumo deadlifts already train them well. Direct work helps if you play sports with lots of changes of direction, or if you feel your inner thigh limits your squat."
+			},
+			{
+				"q": "Is the adduction machine worth using?",
+				"a": "Yes. It trains your adductors directly with a load you can add to over time. Use a full range you can control."
+			},
+			{
+				"q": "How often should I train adductors?",
+				"a": "Once or twice a week of direct work is common, on top of squats and lunges."
+			}
+		]
+	},
+	"Abductors": {
+		"title": "The best abductor exercises",
+		"description": "The abductor exercises that build stronger outer hips, with how your hip abductors work, why they matter for single-leg strength and how often to train them.",
+		"intro": [
+			"Your hip abductors lift your leg out to the side. The main ones are the gluteus medius and minimus, on the side of your hip, and the tensor fasciae latae, at the front. Their most important job is keeping your pelvis level when you stand on one leg, as you do with every step you take. Strong abductors help keep your knees from caving in when you squat or land.",
+			"Train your abductors with abduction exercises: the abduction machine, cable or band side raises, and lying side leg raises. Single-leg exercises like step-ups and split squats make them work to keep your hips level. These muscles usually respond well to moderate to higher reps with control. Keep your torso still so the movement comes from your hip, not from leaning."
+		],
+		"faq": [
+			{
+				"q": "Do I need to train abductors directly?",
+				"a": "Single-leg exercises work them, but direct work adds more. It is worth adding if your knees cave in when you squat or you want stronger glutes."
+			},
+			{
+				"q": "Is the abduction machine worth using?",
+				"a": "Yes. It trains your gluteus medius and minimus directly with a load you can add to over time. Leaning forward a little puts more of the work on the glutes."
+			},
+			{
+				"q": "How often should I train abductors?",
+				"a": "Two or three times a week works well, often at the end of a lower-body session."
+			}
+		]
+	},
+	"Hip Flexors": {
+		"title": "The best hip flexor exercises",
+		"description": "The hip flexor exercises that build stronger hips, with how your hip flexors work, how to train them through a full range and how often to train them.",
+		"intro": [
+			"Your hip flexors lift your thigh toward your body and bend you forward at the hips. The main one is the iliopsoas, a deep muscle that runs from your lower spine and pelvis to the top of your thigh. The rectus femoris, one of your quads, helps, along with a few smaller muscles. You use them every time you walk, run, climb stairs or sit up.",
+			"Train your hip flexors with leg raises, hanging or lying down, knee raises, and cable or band marches. Sit-ups use them too. Work through a full range, lifting your knees as high as you can. Moderate to higher reps with control work well. As they get stronger, add ankle weights, hold a dumbbell between your feet or use a cable."
+		],
+		"faq": [
+			{
+				"q": "Do I need to train my hip flexors?",
+				"a": "Most lifters get some hip flexor work from leg raises and sit-ups. Direct work helps if you sprint, kick or want stronger hanging leg raises."
+			},
+			{
+				"q": "Are weak hip flexors the cause of back pain?",
+				"a": "Back pain has many possible causes, and you can’t tell from that alone. If you have pain, get advice from a qualified professional."
+			},
+			{
+				"q": "How often should I train hip flexors?",
+				"a": "Once or twice a week of direct work is enough for most people, often alongside ab training."
+			}
+		]
+	},
+	"Calves": {
+		"title": "The best calf exercises",
+		"description": "The calf exercises that build bigger, stronger calves, with how the gastrocnemius and soleus work, why knee angle matters and how often to train your calves.",
+		"intro": [
+			"Your calves have two main muscles. The gastrocnemius is the visible, two-headed muscle near the back of your knee, and it works hardest when your knee is straight. The soleus lies under it, runs further down your leg, and does more of the work when your knee is bent. Both point your foot down and lift your heel off the ground.",
+			"Train your calves with raises. Standing raises, or any raise with straight knees, focus on the gastrocnemius. Seated raises, with bent knees, focus on the soleus. Your calves carry you all day, so they handle a lot of work. Use a full range: lower your heel as far as it goes, pause in the stretch, then rise as high as you can. Slow, controlled reps beat bouncing."
+		],
+		"faq": [
+			{
+				"q": "Can I grow my calves?",
+				"a": "Yes. Some people build calves more easily than others, but most people can grow them with hard sets through a full range, added load over time and steady training."
+			},
+			{
+				"q": "How often should I train calves?",
+				"a": "Two to four times a week works well for many people. Your calves recover quickly, so frequent training is easy to fit in."
+			},
+			{
+				"q": "Should I do standing or seated calf raises?",
+				"a": "Both. Standing raises with straight knees train the gastrocnemius more; seated raises with bent knees train the soleus more."
+			}
+		]
+	}
+}

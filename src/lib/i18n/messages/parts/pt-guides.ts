@@ -16,6 +16,12 @@ export default {
 	meta: {
 		title: '{title} — eassy'
 	},
+	/** The hub's list of "best <muscle> exercises" Guides. */
+	byMuscle: 'Os melhores exercícios por músculo',
+	picks: 'A seleção',
+	picked:
+		'Escolhidos da biblioteca de exercícios da eassy: os que mais trabalham este músculo, primeiro os de força e hipertrofia, depois os mais populares, com no máximo dois por tipo de equipamento.',
+	activation: 'Trabalha-o {n}/10',
 	terms: 'Termos deste guia',
 	sources: 'Fontes',
 	all: 'Todos os guias'

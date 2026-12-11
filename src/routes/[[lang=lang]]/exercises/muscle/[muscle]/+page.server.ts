@@ -3,6 +3,7 @@ import { error } from '@sveltejs/kit';
 import { MUSCLES, muscleBySlug, musclePath } from '$lib/exercises';
 import { isLang } from '$lib/i18n/languages';
 import { muscleHub } from '$lib/server/exercises';
+import { muscleGuides } from '$lib/server/muscle-guides';
 
 import type { EntryGenerator } from './$types';
 
@@ -20,6 +21,7 @@ export const load = ({ params }: { params: { lang?: string; muscle: string } }) 
 	return {
 		muscle,
 		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name })),
-		english: hub.english.map((e) => ({ slug: e.slug, name: e.name }))
+		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
+		guide: muscleGuides(lang).find((g) => g.muscle === muscle)
 	};
 };

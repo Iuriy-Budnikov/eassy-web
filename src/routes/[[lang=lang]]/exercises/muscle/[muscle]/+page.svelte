@@ -18,5 +18,6 @@
 		placement="exercises-muscle"
 		items={data.items}
 		english={data.english}
+		guide={data.guide}
 	/>
 {/key}

@@ -1,0 +1,393 @@
+{
+	"Chest": {
+		"slug": "beste-brustuebungen",
+		"title": "Die besten Brustübungen",
+		"description": "Die Brustübungen, die am meisten Muskeln und Kraft aufbauen: wie deine Brust arbeitet, wie du sie aus verschiedenen Winkeln trainierst und wie oft.",
+		"intro": [
+			"Deine Brust besteht vor allem aus dem großen Brustmuskel, dem Pectoralis major. Er verläuft fächerförmig von Schlüsselbein und Brustbein zum Oberarm, drückt die Arme nach vorn und zieht sie vor dem Körper zusammen. Die oberen Fasern nahe dem Schlüsselbein arbeiten stärker, wenn du schräg nach oben drückst. Darunter liegt der kleine Brustmuskel, der das Schulterblatt bewegt.",
+			"Die meisten Brustübungen sind Drückübungen: Du drückst ein Gewicht auf der Flach-, Schräg- oder Negativbank von der Brust weg oder drückst dich bei Dips und Liegestützen selbst hoch. Dazu kommen Flys, bei denen du die Arme weit öffnest und im Bogen wieder zusammenführst. So belastest du den Muskel in der Dehnung. Langhantel, Kurzhanteln, Kabelzug und Maschinen verändern jeweils den Winkel und den schwersten Punkt der Wiederholung. Schwere wie leichtere Sätze bauen Muskeln auf, wenn du sie nah ans Muskelversagen bringst."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich die Brust trainieren?",
+				"a": "Die meisten fahren gut mit zwei oder drei Brusteinheiten pro Woche und verteilen die Sätze auf diese Tage. Die Erholung zählt mehr als der genaue Plan, lass also ein oder zwei Tage zwischen harten Einheiten."
+			},
+			{
+				"q": "Wie baue ich die obere Brust auf?",
+				"a": "Drück auf der Schrägbank und mach Flys oder Kabelzugübungen, bei denen die Arme nach oben und vor den Körper wandern. In diesen Winkeln übernehmen die Fasern nahe dem Schlüsselbein mehr Arbeit."
+			},
+			{
+				"q": "Reichen Liegestütze für den Brustaufbau?",
+				"a": "Am Anfang schon. Sobald du viele Wiederholungen locker schaffst, mach sie schwerer, etwa mit Gewichtsweste, erhöhten Händen für mehr Tiefe oder langsameren Wiederholungen. Oder nimm Drückübungen dazu, bei denen du das Gewicht weiter steigern kannst."
+			}
+		]
+	},
+	"Shoulders": {
+		"slug": "beste-schulteruebungen",
+		"title": "Die besten Schulterübungen",
+		"description": "Die Schulterübungen, die alle drei Teile deiner Deltamuskeln aufbauen: wie deine Schultern arbeiten, wie du sie für Masse trainierst und wie oft.",
+		"intro": [
+			"Die runde Form deiner Schulter kommt vom Deltamuskel, der drei Teile hat. Der vordere hebt den Arm nach vorn, der seitliche hebt ihn zur Seite und macht die Schultern breit, der hintere zieht ihn nach hinten. Darunter halten die Muskeln der Rotatorenmanschette den Oberarmkopf in der Gelenkpfanne und drehen den Arm nach innen und außen.",
+			"Schulterdrücken über Kopf trainiert die vordere und die seitliche Schulter mit schweren Gewichten. Seitheben isoliert die seitliche Schulter, Reverse Flys, Face Pulls und Rudern treffen die hintere. Drück- und Brustübungen belasten die vordere Schulter schon stark, deshalb brauchen die meisten mehr Arbeit für die seitliche und hintere Schulter, als sie denken. Diese beiden sprechen meist am besten auf leichtere Gewichte und mehr Wiederholungen an, kontrolliert statt mit Schwung."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich die Schultern trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Die vordere Schulter arbeitet bei jeder Drückübung mit, das solltest du bei der Wochenplanung mitzählen."
+			},
+			{
+				"q": "Wie bekomme ich breitere Schultern?",
+				"a": "Trainier die seitliche Schulter direkt mit Seitheben an Kurzhanteln, Kabelzug oder Maschine und steigere die Sätze mit der Zeit. Schulterdrücken hilft, aber beim Seitheben arbeitet die seitliche Schulter mehr."
+			},
+			{
+				"q": "Schadet Schulterdrücken über Kopf den Schultern?",
+				"a": "Bei den meisten nicht. Drück mit einem Gewicht, das du kontrollierst, halt die Rippen unten und wähl einen Griff und eine Bahn, die sich gut anfühlen. Wenn das Drücken schmerzt, lass dich fachlich beraten, statt weiterzumachen."
+			}
+		]
+	},
+	"Biceps": {
+		"slug": "beste-bizepsuebungen",
+		"title": "Die besten Bizepsübungen",
+		"description": "Die Bizepsübungen, die am meisten Masse und Kraft aufbauen: wie dein Bizeps arbeitet, warum Griff und Armposition zählen und wie oft du ihn trainierst.",
+		"intro": [
+			"Dein Bizeps sitzt vorn am Oberarm und hat zwei Köpfe, einen langen außen und einen kurzen innen. Er beugt den Ellbogen und dreht die Handfläche nach oben. Unter ihm liegt der Brachialis, der ebenfalls den Ellbogen beugt und den Bizeps nach oben drückt, wenn er wächst. Der Brachioradialis am Unterarm hilft mit, wenn die Handfläche nach unten oder innen zeigt.",
+			"Jede Bizepsübung ist ein Curl oder ein Zug. Griff und Armposition bestimmen, welcher Teil am härtesten arbeitet: Der Untergriff belastet den Bizeps, der neutrale Hammergriff holt Brachialis und Brachioradialis dazu, und Curls mit dem Arm hinter dem Körper dehnen den langen Kopf. Rudern und Klimmzüge im Kammgriff trainieren den Bizeps auch, aber direkte Curls bringen Arbeit, die sie nicht leisten. Mittlere bis höhere Wiederholungszahlen über den vollen Bewegungsumfang funktionieren hier gut."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich den Bizeps trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Dein Bizeps arbeitet auch beim Rudern und bei Klimmzügen mit, da reichen oft ein paar direkte Sätze zusätzlich."
+			},
+			{
+				"q": "Muss ich den Bizeps trainieren, wenn ich Klimmzüge und Rudern mache?",
+				"a": "Ziehen baut den Bizeps auf, aber direkte Curls geben ihm mehr Arbeit und trainieren ihn über den vollen Bewegungsumfang. Wenn größere Arme dein Ziel sind, mach beides."
+			},
+			{
+				"q": "Sollte ich mit Langhantel oder Kurzhanteln curlen?",
+				"a": "Beides funktioniert. Mit der Langhantel bewegst du mehr Gewicht, mit Kurzhanteln arbeitet jeder Arm für sich und das Handgelenk dreht frei. Wenn du mit der Zeit beides nutzt, bringst du mehr Abwechslung ins Bizepstraining."
+			}
+		]
+	},
+	"Triceps": {
+		"slug": "beste-trizepsuebungen",
+		"title": "Die besten Trizepsübungen",
+		"description": "Die Trizepsübungen, die am meisten Masse und Kraft aufbauen: wie die drei Köpfe arbeiten, warum die Armposition zählt und wie oft du den Trizeps trainierst.",
+		"intro": [
+			"Dein Trizeps macht den größten Teil der Oberarmrückseite aus und zählt für den Armumfang deshalb mehr als der Bizeps. Er hat drei Köpfe, den langen, den seitlichen und den mittleren, und alle drei strecken den Ellbogen. Der lange Kopf läuft außerdem über das Schultergelenk. Mit dem Arm über dem Kopf wird er gedehnt und arbeitet dort härter.",
+			"Trizepsübungen teilen sich in zwei Gruppen. Drückübungen und Dips wie enges Bankdrücken und Liegestütze erlauben schwere Gewichte. Streckübungen isolieren den Trizeps: Trizepsdrücken am Kabel mit den Armen am Körper sowie Trizepsstrecken über Kopf und Stirndrücken, bei denen der lange Kopf gedehnt wird. Wenn du beide Arten nutzt und die Armposition wechselst, trainierst du alle drei Köpfe. Streckübungen gehen meist am besten mit mittleren Gewichten und kontrollierten Wiederholungen, die die Ellbogen schonen."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich den Trizeps trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Dein Trizeps arbeitet schon bei jeder Drückübung für Brust und Schultern mit, zähl das mit."
+			},
+			{
+				"q": "Warum ist Trizepsstrecken über Kopf wichtig?",
+				"a": "Mit dem Arm über dem Kopf ist der lange Trizepskopf gedehnt. So trainierst du ihn in einer Position, die Trizepsdrücken am Kabel nicht abdeckt. Mit beidem trainierst du den Trizeps vollständiger."
+			},
+			{
+				"q": "Was, wenn mir Trizepsübungen in den Ellbogen wehtun?",
+				"a": "Probier ein leichteres Gewicht mit mehr Wiederholungen, einen anderen Griff oder den Kabelzug statt einer Stange. Bleibt der Schmerz, lass dich fachlich beraten."
+			}
+		]
+	},
+	"Forearms": {
+		"slug": "beste-unterarmuebungen",
+		"title": "Die besten Unterarmübungen",
+		"description": "Die Unterarmübungen für mehr Griffkraft und kräftigere Unterarme: wie deine Unterarmmuskeln arbeiten, wie du sie trainierst und wie oft.",
+		"intro": [
+			"In deinem Unterarm sitzen viele kleine Muskeln. Die auf der Handflächenseite beugen das Handgelenk und schließen die Finger, das ist der größte Teil deines Griffs. Die auf der Rückseite strecken Handgelenk und Finger. Der Brachioradialis, der dicke Muskel nahe dem Ellbogen, hilft beim Beugen des Ellbogens, vor allem wenn die Handfläche nach unten oder innen zeigt.",
+			"Schweres Kreuzheben, Rudern und Tragen fordern deinen Griff schon stark. Für direktes Unterarmtraining nimmst du Handgelenkcurls und Reverse-Handgelenkcurls, Reverse- und Hammer-Curls sowie Halte- und Tragübungen mit schwerem Gewicht. Unterarmmuskeln sind lange Arbeit aus dem Alltag gewohnt und sprechen deshalb oft gut auf hohe Wiederholungszahlen und harte Halteübungen an. Fang leicht an, denn Handgelenke und Ellbogen reagieren empfindlich auf plötzliche Gewichtssprünge."
+		],
+		"faq": [
+			{
+				"q": "Wie bekomme ich einen stärkeren Griff?",
+				"a": "Halte schwere Gewichte auf Zeit, etwa beim Farmer’s Walk und beim Dead Hang, und zieh ohne Zughilfen, wenn es geht. Trainier den Griff oft und steigere Zeit oder Gewicht langsam."
+			},
+			{
+				"q": "Muss ich die Unterarme direkt trainieren?",
+				"a": "Nicht unbedingt. Kreuzheben, Rudern und Klimmzüge trainieren den Griff, und das reicht vielen. Wenn du kräftigere Unterarme oder einen stärkeren Griff willst, hilft direktes Training."
+			},
+			{
+				"q": "Wie oft kann ich die Unterarme trainieren?",
+				"a": "Unterarme erholen sich meist schnell, zwei- oder dreimal pro Woche ist üblich. Fahr zurück, wenn Handgelenke oder Ellbogen anfangen zu schmerzen."
+			}
+		]
+	},
+	"Lats": {
+		"slug": "beste-latissimus-uebungen",
+		"title": "Die besten Latissimus-Übungen",
+		"description": "Die Latissimus-Übungen für einen breiteren, stärkeren Rücken: wie dein Latissimus arbeitet, warum du vertikal und horizontal ziehen solltest und wie oft.",
+		"intro": [
+			"Der breite Rückenmuskel, der Latissimus dorsi oder kurz Lat, ist der größte Muskel deines Rückens. Er verläuft von der unteren und mittleren Wirbelsäule und der Rückseite des Beckens bis zum Oberarm. Er zieht die Arme nach unten und hinten zum Körper, wie bei Klimmzügen oder beim Rudern. Ein gut entwickelter Latissimus macht den Rücken breit.",
+			"Trainier den Latissimus mit zwei Arten von Zügen. Vertikale Züge wie Klimmzüge und Latziehen bringen die Arme von oben nach unten. Horizontale Züge wie Rudern bringen sie nach hinten zum Körper. Zieh möglichst mit den Ellbogen statt mit den Händen und lass die Arme oben in jeder Wiederholung ganz lang werden. Wechselnde Griffe und der Mix aus Kabelzug, Maschinen und freien Gewichten trainieren den Muskel in verschiedenen Längen. Mittlere Wiederholungszahlen mit voller Kontrolle passen für das meiste Rückentraining."
+		],
+		"faq": [
+			{
+				"q": "Wie bekomme ich einen breiteren Rücken?",
+				"a": "Trainier den Latissimus mit Klimmzügen oder Latziehen und mit Rudern, über den vollen Bewegungsumfang, und steigere mit der Zeit Gewicht oder Wiederholungen. Die Breite kommt vom Wachstum des Latissimus, nicht von einem bestimmten Griff."
+			},
+			{
+				"q": "Was, wenn ich noch keinen Klimmzug schaffe?",
+				"a": "Mach Latziehen, assistierte Klimmzüge oder langsame Negative, bei denen du dich von oben ablässt. Wenn du stärker wirst, nimm die Hilfe nach und nach weg, bis du ganze Wiederholungen schaffst."
+			},
+			{
+				"q": "Wie oft sollte ich den Latissimus trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Rudern und Latziehen trainieren auch den Bizeps, plan dein Armtraining also darum herum."
+			}
+		]
+	},
+	"Traps": {
+		"slug": "beste-trapezius-uebungen",
+		"title": "Die besten Trapezius-Übungen",
+		"description": "Die Trapezius-Übungen für oberen Rücken und Nacken: wie die drei Teile deines Trapezius arbeiten, wie du sie trainierst und wie oft.",
+		"intro": [
+			"Dein Trapezius ist ein großer, rautenförmiger Muskel, der vom Hinterkopf bis zur Mitte des Rückens und hinaus zu den Schultern reicht. Er hat drei Teile. Der obere zieht die Schultern zu den Ohren, der mittlere zieht die Schulterblätter zusammen und der untere zieht sie nach unten. Zusammen steuern sie die Schulterblätter bei fast jeder Übung für den Oberkörper.",
+			"Shrugs trainieren den oberen Trapezius direkt. Schwere Züge wie Kreuzheben und Tragen belasten ihn ebenfalls. Rudern mit abgespreizten Ellbogen, Face Pulls und Heben in Bauchlage trainieren den mittleren und unteren Trapezius, die auch dafür sorgen, dass sich die Schultern gut bewegen. Nutz den vollen Bewegungsumfang: so hoch wie möglich, kurz halten, dann langsam absenken. Der obere Trapezius verträgt schwere Gewichte, der mittlere und untere Teil kommen oft mit leichteren Gewichten und sauberer Technik besser zurecht."
+		],
+		"faq": [
+			{
+				"q": "Muss ich den Trapezius direkt trainieren?",
+				"a": "Nicht unbedingt. Kreuzheben, Rudern und Tragen fordern ihn schon stark. Wenn du einen größeren Trapezius willst, nimm Shrugs und etwas Training für die hintere Schulter dazu."
+			},
+			{
+				"q": "Sollte ich bei Shrugs die Schultern kreisen?",
+				"a": "Nein. Heb gerade nach oben und senk gerade ab. Das Kreisen bringt dem Muskel nichts."
+			},
+			{
+				"q": "Wie oft sollte ich den Trapezius trainieren?",
+				"a": "Zwei- oder dreimal pro Woche ist üblich. Dein Trapezius arbeitet auch bei vielen Zugübungen mit, zähl das bei der Planung deines direkten Trainings mit."
+			}
+		]
+	},
+	"Lower Back": {
+		"slug": "beste-uebungen-unterer-ruecken",
+		"title": "Die besten Übungen für den unteren Rücken",
+		"description": "Die Übungen für einen starken, belastbaren unteren Rücken: wie die Muskeln dort arbeiten, wie du sie sicher trainierst und wie oft.",
+		"intro": [
+			"Dein unterer Rücken besteht vor allem aus dem Rückenstrecker, langen Muskeln zu beiden Seiten der Wirbelsäule. Sie richten den Rücken auf und verhindern, dass er rund wird, wenn du dich vorbeugst oder eine Last trägst. Tiefere, kleinere Muskeln und der quadratische Lendenmuskel auf jeder Seite helfen ihnen, die Wirbelsäule stabil zu halten.",
+			"Am wichtigsten für den unteren Rücken ist der Hip Hinge: Du beugst dich mit neutraler Wirbelsäule in der Hüfte nach vorn und richtest dich wieder auf, wie bei Kreuzheben, Good Mornings und Rückenstrecken. Auch Kniebeugen, Rudern und Tragen fordern den unteren Rücken, weil er deine Position halten muss. Fang leicht an und steigere das Gewicht langsam, denn hier zählt Kontrolle mehr als Gewicht. Mittlere Wiederholungszahlen mit ruhiger, kontrollierter Wirbelsäule sind ein guter Einstieg."
+		],
+		"faq": [
+			{
+				"q": "Ist Training für den unteren Rücken sicher?",
+				"a": "Für die meisten Gesunden ja. Fang leicht an, lern den Hip Hinge mit stabilem Rücken und steigere das Gewicht langsam. Wenn du Rückenschmerzen hast, lass dich vorher fachlich beraten."
+			},
+			{
+				"q": "Reicht Kreuzheben für den unteren Rücken?",
+				"a": "Für viele ja, zusammen mit Kniebeugen und Rudern. Rückenstrecken bringt direktes Training, wenn du mehr willst."
+			},
+			{
+				"q": "Wie oft sollte ich den unteren Rücken trainieren?",
+				"a": "Dein unterer Rücken arbeitet bei vielen Übungen mit, da reicht direktes Training oft ein- oder zweimal pro Woche. Verteil schwere Hip Hinges über die Woche, statt sie zu bündeln."
+			}
+		]
+	},
+	"Abs": {
+		"slug": "beste-bauchuebungen",
+		"title": "Die besten Bauchübungen",
+		"description": "Die Bauchübungen für eine starke Körpermitte: wie deine Bauchmuskeln arbeiten, warum du Crunches und Halteübungen brauchst und wie oft.",
+		"intro": [
+			"Deine Bauchmuskeln sind vor allem der gerade Bauchmuskel, der vorn am Bauch von den Rippen bis zum Becken verläuft. Er beugt die Wirbelsäule nach vorn und verhindert, dass sie zu weit ins Hohlkreuz geht. Darunter liegt der quere Bauchmuskel, der sich wie ein Gürtel um deine Mitte legt und dir hilft, den Rumpf anzuspannen. Die schrägen Bauchmuskeln an den Seiten arbeiten mit.",
+			"Trainier den Bauch auf zwei Arten. Bewegungsübungen wie Crunches und Beinheben beugen die Wirbelsäule und trainieren die Bauchmuskeln über einen Bewegungsumfang. Halteübungen wie Planks und Rollouts lassen sie gegen eine Bewegung arbeiten, ähnlich wie bei einer schweren Kniebeuge. Steigere mit der Zeit das Gewicht oder nimm schwerere Varianten, wie bei jedem anderen Muskel. Mittlere bis höhere Wiederholungszahlen funktionieren gut. Ob man deine Bauchmuskeln sieht, hängt vor allem vom Körperfett ab, nicht davon, wie viele Bauchübungen du machst."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich den Bauch trainieren?",
+				"a": "Zwei- bis viermal pro Woche passt für die meisten. Deine Bauchmuskeln spannen auch bei Kniebeugen, Kreuzheben und Drückübungen an, zähl das mit."
+			},
+			{
+				"q": "Kann ich mit Bauchübungen Bauchfett verbrennen?",
+				"a": "Nein. Du kannst nicht gezielt an einer Stelle Fett verlieren, indem du den Muskel darunter trainierst. Bauchtraining baut den Muskel auf, Fettabbau hängt von deiner Ernährung und deiner Aktivität insgesamt ab."
+			},
+			{
+				"q": "Sind Crunches schlecht für den Rücken?",
+				"a": "Bei den meisten nicht, wenn sie kontrolliert ausgeführt werden. Wenn sie deinem Rücken nicht guttun, probier stattdessen Planks, Dead Bugs oder Rollouts."
+			}
+		]
+	},
+	"Obliques": {
+		"slug": "beste-uebungen-schraege-bauchmuskeln",
+		"title": "Die besten Übungen für die schrägen Bauchmuskeln",
+		"description": "Übungen für die schrägen Bauchmuskeln und einen stärkeren Core: wie sie arbeiten, warum du Rotation und Anti-Rotation brauchst und wie oft.",
+		"intro": [
+			"Deine schrägen Bauchmuskeln liegen in zwei Schichten an den Seiten der Taille. Die äußeren liegen oben, die inneren darunter, und ihre Fasern verlaufen in entgegengesetzte Richtungen. Zusammen drehen sie den Oberkörper, neigen ihn zur Seite und verhindern, dass er sich beugt oder verdreht, wenn eine Last daran zieht. Außerdem helfen sie den geraden Bauchmuskeln, dich nach vorn zu beugen.",
+			"Trainier die schrägen Bauchmuskeln mit drei Arten von Bewegung: Rotation wie Holzhacker am Kabelzug, Seitneigung wie Seitbeugen und Seitstütz und Widerstand gegen Bewegung, etwa wenn du ein Kabel ruhig hältst oder ein Gewicht in einer Hand trägst. Auf die letzte Art arbeiten sie im Alltag und bei schweren Übungen am meisten. Mach kontrollierte Wiederholungen und steigere das Gewicht langsam. Mittlere bis höhere Wiederholungszahlen passen für das meiste Training der schrägen Bauchmuskeln."
+		],
+		"faq": [
+			{
+				"q": "Wird meine Taille durch Übungen für die schrägen Bauchmuskeln breiter?",
+				"a": "Sie bauen Muskeln auf wie jedes Training, aber bei den meisten verändert sich der Taillenumfang dadurch kaum. Das Körperfett hat viel mehr Einfluss darauf, wie deine Taille aussieht."
+			},
+			{
+				"q": "Muss ich die schrägen Bauchmuskeln getrennt vom Bauch trainieren?",
+				"a": "Viele Bauch- und Ganzkörperübungen nutzen sie schon. Mit etwas Rotation, Seitneigung oder einseitigem Tragen bekommen sie genug direkte Arbeit."
+			},
+			{
+				"q": "Wie oft sollte ich die schrägen Bauchmuskeln trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten, oft in derselben Einheit wie dein Bauchtraining."
+			}
+		]
+	},
+	"Glutes": {
+		"slug": "beste-po-uebungen",
+		"title": "Die besten Po-Übungen",
+		"description": "Die Po-Übungen für die meiste Kraft und Masse: wie deine Gesäßmuskeln arbeiten, warum Hip Hinges, Kniebeugen und Hip Thrusts dazugehören und wie oft.",
+		"intro": [
+			"Deine Gesäßmuskeln sind drei Muskeln. Der große Gesäßmuskel, der größte Muskel deines Körpers, streckt die Hüfte und bringt dich aus der Kniebeuge hoch oder beim Sprint nach vorn. Der mittlere und der kleine Gesäßmuskel sitzen weiter oben an der Seite der Hüfte. Sie heben das Bein zur Seite und halten das Becken gerade, wenn du auf einem Bein stehst.",
+			"Den großen Gesäßmuskel trainierst du mit Hip Hinges wie Kreuzheben, mit Kniebeugen und Ausfallschritten und mit Hip Thrusts und Glute Bridges, die ihn bei ganz gestreckter Hüfte am stärksten belasten. Den mittleren und den kleinen trainierst du mit Abduktionsübungen und einbeinigen Übungen. Wenn du diese Muster mischst, belastest du den Po gedehnt und verkürzt. Schwere Grundübungen und leichtere Isolationsübungen mit mehr Wiederholungen haben beide ihren Platz."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich den Po trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Deine Gesäßmuskeln arbeiten auch bei Kniebeugen, Ausfallschritten und Kreuzheben, zähl das mit."
+			},
+			{
+				"q": "Reichen Kniebeugen für einen größeren Po?",
+				"a": "Kniebeugen trainieren die Gesäßmuskeln gut, vor allem wenn du tief gehst. Mit Hip Thrusts oder Glute Bridges und etwas Abduktionstraining trainierst du sie in Positionen, die Kniebeugen nicht abdecken."
+			},
+			{
+				"q": "Warum spüre ich meine Gesäßmuskeln nicht?",
+				"a": "Geh langsamer, nutz den vollen Bewegungsumfang und halte oben in jeder Wiederholung kurz inne. Mit einem leichteren Gewicht, das du kontrollierst, spürst du den Po oft leichter."
+			}
+		]
+	},
+	"Quads": {
+		"slug": "beste-quadrizeps-uebungen",
+		"title": "Die besten Quadrizeps-Übungen",
+		"description": "Die Quadrizeps-Übungen für die meiste Kraft und Masse in den Beinen: wie dein Quadrizeps arbeitet, warum Kniebeugen und Beinstrecker dazugehören und wie oft.",
+		"intro": [
+			"Dein Quadrizeps besteht aus vier Muskeln vorn am Oberschenkel. Alle vier strecken das Knie. Einer davon, der Rectus femoris, läuft auch über die Hüfte und hilft, den Oberschenkel zu heben. Der Vastus lateralis außen und der Vastus medialis innen nahe dem Knie geben der Oberschenkelvorderseite ihre Form.",
+			"Kniebeugen, Beinpresse und Ausfallschritte trainieren den Quadrizeps am stärksten, wenn die Knie nach vorn wandern und tief beugen. Beinstrecker isolieren ihn und sind der beste Weg, den Rectus femoris zu belasten, der bei der Kniebeuge wenig tut. Einbeinige Übungen wie Split Squats helfen, Unterschiede zwischen den Beinen auszugleichen. Der Quadrizeps spricht auf viele Wiederholungsbereiche an, von schweren Kniebeugen bis zu Beinstreckern mit mehr Wiederholungen, solange die Sätze hart sind."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich den Quadrizeps trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Schwere Kniebeugen ermüden, deshalb bietet sich ein schwererer und ein leichterer Beintag an."
+			},
+			{
+				"q": "Sind Beinstrecker schlecht für die Knie?",
+				"a": "Bei den meisten nicht, wenn du das Gewicht kontrollierst. Wenn sie deinen Knien nicht guttun, probier einen kürzeren Bewegungsumfang oder weniger Gewicht und lass dich beraten, wenn der Schmerz bleibt."
+			},
+			{
+				"q": "Muss ich Kniebeugen machen, um den Quadrizeps aufzubauen?",
+				"a": "Nein. Beinpresse, Ausfallschritte, Split Squats und Beinstrecker bauen den Quadrizeps ebenfalls auf. Kniebeugen sind eine gute Option unter mehreren."
+			}
+		]
+	},
+	"Hamstrings": {
+		"slug": "beste-beinbeuger-uebungen",
+		"title": "Die besten Beinbeuger-Übungen",
+		"description": "Die Beinbeuger-Übungen für Masse und Kraft: wie sie an Hüfte und Knie arbeiten, warum du Hip Hinges und Beincurls brauchst und wie oft du sie trainierst.",
+		"intro": [
+			"Deine Beinbeuger sind drei Muskeln an der Rückseite des Oberschenkels. Sie haben zwei Aufgaben: Sie beugen das Knie und helfen den Gesäßmuskeln, die Hüfte zu strecken. Weil sie über beide Gelenke laufen, hängt ihre Arbeit von der Stellung von Hüfte und Knie ab. Starke Beinbeuger zählen beim Sprinten und Springen und halten die Kraft des Quadrizeps im Gleichgewicht.",
+			"Trainier die Beinbeuger in beiden Aufgaben. Hip Hinges wie rumänisches Kreuzheben und Good Mornings belasten sie an der Hüfte und dehnen sie unter Gewicht. Beincurls, sitzend oder liegend, belasten sie am Knie. Sitzende Curls dehnen sie stärker, weil die Hüfte gebeugt ist. Mit beiden Arten trainierst du die Beinbeuger vollständiger als mit nur einer. Senk das Gewicht langsam ab, denn die Dehnung unter Last ist ein großer Teil der Arbeit."
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich die Beinbeuger trainieren?",
+				"a": "Zwei- oder dreimal pro Woche passt für die meisten. Hip Hinges können ordentlich Muskelkater machen, lass also Abstand zwischen schweren Einheiten."
+			},
+			{
+				"q": "Reicht Kreuzheben für die Beinbeuger?",
+				"a": "Kreuzheben trainiert die Beinbeuger, aber rumänisches Kreuzheben und Beincurls belasten sie meist stärker. Die meisten profitieren davon, mindestens eine Curl-Übung dazuzunehmen."
+			},
+			{
+				"q": "Warum sind meine Beinbeuger so verkürzt?",
+				"a": "Das Gefühl hängt oft damit zusammen, wie du sitzt und dich bewegst, und ist kein Problem des Muskels. Training über den vollen Bewegungsumfang wie beim rumänischen Kreuzheben kann mit der Zeit helfen."
+			}
+		]
+	},
+	"Adductors": {
+		"slug": "beste-adduktoren-uebungen",
+		"title": "Die besten Adduktoren-Übungen",
+		"description": "Die Adduktoren-Übungen für kräftigere Innenschenkel: wie deine Adduktoren arbeiten, wie du sie über den vollen Bewegungsumfang trainierst und wie oft.",
+		"intro": [
+			"Deine Adduktoren sind eine Muskelgruppe an der Innenseite des Oberschenkels. Sie ziehen die Beine zusammen und stabilisieren Hüfte und Knie. Der größte, der Adductor magnus, hilft auch beim Strecken der Hüfte und arbeitet deshalb bei Kniebeugen und Kreuzheben hart mit. Starke Adduktoren helfen dir bei Richtungswechseln und halten die Knie in der Kniebeuge in der Spur.",
+			"Tiefe Kniebeugen, Sumo-Kreuzheben, Beinpresse mit weitem Stand und Ausfallschritte trainieren die Adduktoren als Teil größerer Bewegungen. Direkt trainierst du sie an der Adduktorenmaschine, mit Adduktion am Kabelzug oder mit Copenhagen Planks. Fang mit wenig Gewicht und einem Bewegungsumfang an, den du kontrollierst, denn an der Innenseite des Oberschenkels zerrt man sich leicht, wenn man die Dehnung übertreibt. Steigere Bewegungsumfang und Gewicht mit der Zeit langsam."
+		],
+		"faq": [
+			{
+				"q": "Muss ich die Adduktoren direkt trainieren?",
+				"a": "Tiefe Kniebeugen und Sumo-Kreuzheben trainieren sie schon gut. Direktes Training hilft, wenn du Sport mit vielen Richtungswechseln machst oder merkst, dass dich die Innenschenkel bei der Kniebeuge bremsen."
+			},
+			{
+				"q": "Lohnt sich die Adduktorenmaschine?",
+				"a": "Ja. Sie trainiert die Adduktoren direkt mit einem Gewicht, das du mit der Zeit steigern kannst. Nutz den vollen Bewegungsumfang, den du kontrollierst."
+			},
+			{
+				"q": "Wie oft sollte ich die Adduktoren trainieren?",
+				"a": "Ein- oder zweimal pro Woche direktes Training ist üblich, zusätzlich zu Kniebeugen und Ausfallschritten."
+			}
+		]
+	},
+	"Abductors": {
+		"slug": "beste-abduktoren-uebungen",
+		"title": "Die besten Abduktoren-Übungen",
+		"description": "Die Abduktoren-Übungen für eine kräftigere Hüftaußenseite: wie deine Abduktoren arbeiten, warum sie für einbeinige Kraft zählen und wie oft.",
+		"intro": [
+			"Deine Hüftabduktoren heben das Bein zur Seite. Die wichtigsten sind der mittlere und der kleine Gesäßmuskel an der Seite der Hüfte und der Tensor fasciae latae vorn. Ihre wichtigste Aufgabe ist, das Becken gerade zu halten, wenn du auf einem Bein stehst, und das tust du bei jedem Schritt. Starke Abduktoren helfen, dass die Knie bei Kniebeugen und Landungen nicht nach innen knicken.",
+			"Trainier die Abduktoren mit Abduktionsübungen: an der Abduktorenmaschine, mit seitlichem Beinheben am Kabelzug oder mit Band und mit Beinheben in Seitenlage. Einbeinige Übungen wie Step-ups und Split Squats fordern sie, weil sie die Hüfte gerade halten müssen. Diese Muskeln sprechen meist gut auf mittlere bis höhere Wiederholungszahlen mit Kontrolle an. Halt den Oberkörper ruhig, damit die Bewegung aus der Hüfte kommt und nicht aus dem Wegkippen."
+		],
+		"faq": [
+			{
+				"q": "Muss ich die Abduktoren direkt trainieren?",
+				"a": "Einbeinige Übungen trainieren sie, aber direktes Training bringt mehr. Es lohnt sich, wenn deine Knie bei der Kniebeuge nach innen knicken oder du stärkere Gesäßmuskeln willst."
+			},
+			{
+				"q": "Lohnt sich die Abduktorenmaschine?",
+				"a": "Ja. Sie trainiert den mittleren und den kleinen Gesäßmuskel direkt mit einem Gewicht, das du mit der Zeit steigern kannst. Wenn du dich etwas nach vorn lehnst, arbeiten die Gesäßmuskeln mehr."
+			},
+			{
+				"q": "Wie oft sollte ich die Abduktoren trainieren?",
+				"a": "Zwei- oder dreimal pro Woche funktioniert gut, oft am Ende einer Einheit für den Unterkörper."
+			}
+		]
+	},
+	"Hip Flexors": {
+		"slug": "beste-hueftbeuger-uebungen",
+		"title": "Die besten Hüftbeuger-Übungen",
+		"description": "Die Hüftbeuger-Übungen für kräftigere Hüften: wie deine Hüftbeuger arbeiten, wie du sie über den vollen Bewegungsumfang trainierst und wie oft.",
+		"intro": [
+			"Deine Hüftbeuger ziehen den Oberschenkel zum Körper und beugen dich in der Hüfte nach vorn. Der wichtigste ist der Iliopsoas, ein tief liegender Muskel, der von der unteren Wirbelsäule und dem Becken zum oberen Ende des Oberschenkels läuft. Der Rectus femoris, einer der vier Quadrizepsmuskeln, hilft mit, dazu einige kleinere Muskeln. Du brauchst sie bei jedem Schritt, beim Laufen, Treppensteigen und Aufsetzen.",
+			"Trainier die Hüftbeuger mit Beinheben, hängend oder liegend, mit Knieheben und mit Marschieren am Kabelzug oder mit Band. Sit-ups nutzen sie ebenfalls. Arbeite über den vollen Bewegungsumfang und zieh die Knie so hoch wie möglich. Mittlere bis höhere Wiederholungszahlen mit Kontrolle funktionieren gut. Wenn sie stärker werden, nimm Fußgewichte, klemm eine Kurzhantel zwischen die Füße oder nutz den Kabelzug."
+		],
+		"faq": [
+			{
+				"q": "Muss ich meine Hüftbeuger trainieren?",
+				"a": "Wer Krafttraining macht, trainiert die Hüftbeuger meist schon etwas mit Beinheben und Sit-ups. Direktes Training hilft, wenn du sprintest, kickst oder beim hängenden Beinheben stärker werden willst."
+			},
+			{
+				"q": "Sind schwache Hüftbeuger die Ursache für Rückenschmerzen?",
+				"a": "Rückenschmerzen haben viele mögliche Ursachen, und daran allein lässt sich das nicht festmachen. Wenn du Schmerzen hast, lass dich fachlich beraten."
+			},
+			{
+				"q": "Wie oft sollte ich die Hüftbeuger trainieren?",
+				"a": "Ein- oder zweimal pro Woche direktes Training reicht den meisten, oft zusammen mit dem Bauchtraining."
+			}
+		]
+	},
+	"Calves": {
+		"slug": "beste-wadenuebungen",
+		"title": "Die besten Wadenübungen",
+		"description": "Die Wadenübungen für größere, stärkere Waden: wie Gastrocnemius und Soleus arbeiten, warum der Kniewinkel zählt und wie oft du deine Waden trainierst.",
+		"intro": [
+			"Deine Waden haben zwei Hauptmuskeln. Der Gastrocnemius ist der sichtbare, zweiköpfige Muskel unterhalb der Kniekehle und arbeitet am härtesten bei gestrecktem Knie. Der Soleus liegt darunter, reicht weiter am Bein hinunter und übernimmt bei gebeugtem Knie mehr Arbeit. Beide strecken den Fuß nach unten und heben die Ferse vom Boden.",
+			"Trainier die Waden mit Wadenheben. Stehendes Wadenheben oder jede Variante mit gestreckten Knien zielt auf den Gastrocnemius, sitzendes Wadenheben mit gebeugten Knien auf den Soleus. Deine Waden tragen dich den ganzen Tag und vertragen deshalb viel Arbeit. Nutz den vollen Bewegungsumfang: Senk die Ferse so weit wie möglich ab, halte kurz in der Dehnung und drück dich dann so hoch wie möglich. Langsame, kontrollierte Wiederholungen sind besser als Wippen."
+		],
+		"faq": [
+			{
+				"q": "Kann ich meine Waden aufbauen?",
+				"a": "Ja. Manchen fällt es leichter als anderen, aber die meisten bekommen größere Waden mit harten Sätzen über den vollen Bewegungsumfang, mehr Gewicht mit der Zeit und regelmäßigem Training."
+			},
+			{
+				"q": "Wie oft sollte ich die Waden trainieren?",
+				"a": "Zwei- bis viermal pro Woche funktioniert für viele gut. Deine Waden erholen sich schnell, häufiges Training lässt sich also leicht einbauen."
+			},
+			{
+				"q": "Stehendes oder sitzendes Wadenheben?",
+				"a": "Beides. Stehendes Wadenheben mit gestreckten Knien trainiert mehr den Gastrocnemius, sitzendes mit gebeugten Knien mehr den Soleus."
+			}
+		]
+	}
+}

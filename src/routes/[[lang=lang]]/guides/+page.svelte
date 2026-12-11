@@ -50,6 +50,13 @@
 			</li>
 		{/each}
 	</ul>
+
+	<h2 class="h-section by">{t.byMuscle}</h2>
+	<ul class="muscles">
+		{#each data.muscles as g (g.slug)}
+			<li><a href={href(`/guides/${g.slug}`)}>{g.title}</a></li>
+		{/each}
+	</ul>
 </SearchPage>
 
 <style>
@@ -98,6 +105,36 @@
 	.guides a:hover h2 {
 		text-decoration: underline;
 		text-underline-offset: 0.15em;
+	}
+
+	.by {
+		max-width: 64rem;
+		margin: var(--section-gap) auto var(--space-24);
+		font-size: clamp(1.5rem, 2.5vw, 2rem);
+	}
+
+	.muscles {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-8);
+		max-width: 64rem;
+		margin: 0 auto;
+		padding: 0;
+		list-style: none;
+	}
+
+	.muscles a {
+		display: block;
+		padding: 0.45em 1em;
+		border-radius: var(--radius-round);
+		background: var(--surface);
+		color: var(--fg);
+		text-decoration: none;
+	}
+
+	.muscles a:hover {
+		background: var(--lime-ink);
+		color: #000;
 	}
 
 	p {

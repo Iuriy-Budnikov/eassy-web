@@ -16,6 +16,12 @@ export default {
 	meta: {
 		title: '{title} — eassy'
 	},
+	/** The hub's list of "best <muscle> exercises" Guides. */
+	byMuscle: 'Die besten Übungen nach Muskel',
+	picks: 'Die Auswahl',
+	picked:
+		'Ausgewählt aus der Übungsbibliothek von eassy: die Übungen, die diesen Muskel am stärksten fordern, Kraft- und Muskelaufbauübungen zuerst, dann die beliebtesten, höchstens zwei pro Art von Equipment.',
+	activation: 'Belastung {n}/10',
 	terms: 'Begriffe aus diesem Ratgeber',
 	sources: 'Quellen',
 	all: 'Alle Ratgeber'

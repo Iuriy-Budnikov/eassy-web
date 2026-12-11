@@ -180,6 +180,7 @@ const exercises = chosen.map((e) => {
 		popularity: e.popularityScore,
 		indexed,
 		difficulty: e.difficulty?.[0] ?? null,
+		goals: e.goals ?? [],
 		equipment: e.equipment,
 		muscles: e.muscleBreakdown,
 		reps: e.repRange ?? null,

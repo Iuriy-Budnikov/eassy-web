@@ -17,7 +17,8 @@
 		key,
 		placement,
 		items: exercises,
-		english
+		english,
+		guide
 	}: {
 		title: string;
 		lead: string;
@@ -27,6 +28,8 @@
 		placement: string;
 		items: { slug: string; name: string }[];
 		english: { slug: string; name: string }[];
+		/** The "best <muscle> exercises" Guide, on a Muscle hub. */
+		guide?: { slug: string; title: string };
 	} = $props();
 
 	const t = $derived(m().exercises);
@@ -65,6 +68,10 @@
 		<p class="lead">{lead}</p>
 	</header>
 
+	{#if guide}
+		<p class="guide"><a class="link" href={href(`/guides/${guide.slug}`)}>{guide.title}</a></p>
+	{/if}
+
 	<ExerciseGrid {items} />
 
 	{#if english.length}
@@ -96,6 +103,11 @@
 
 	.lead {
 		max-width: 40rem;
+	}
+
+	.guide {
+		margin: calc(-1 * var(--space-24)) 0 clamp(2.5rem, 5vw, 4rem);
+		text-align: center;
 	}
 
 	.more {

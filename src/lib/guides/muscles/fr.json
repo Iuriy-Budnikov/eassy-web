@@ -1,0 +1,393 @@
+{
+	"Chest": {
+		"slug": "meilleurs-exercices-poitrine",
+		"title": "Les meilleurs exercices pour la poitrine",
+		"description": "Les exercices pour la poitrine qui développent le plus de muscle et de force : comment elle travaille, sous quels angles l’entraîner et à quelle fréquence.",
+		"intro": [
+			"Ta poitrine, c’est surtout le grand pectoral, un muscle en éventail qui part de la clavicule et du sternum pour s’attacher en haut du bras. Il pousse tes bras vers l’avant et les ramène devant le corps. Ses fibres supérieures, près de la clavicule, travaillent davantage quand tu pousses vers le haut, sur un plan incliné. En dessous se trouve le petit pectoral, qui mobilise l’omoplate.",
+			"L’essentiel du travail de la poitrine passe par le développé : pousser une charge loin de la poitrine sur banc plat, incliné ou décliné, ou pousser ton propre corps vers le haut aux dips et aux pompes. Ajoute un écarté, où les bras s’ouvrent puis se referment en arc de cercle, pour charger le muscle en position étirée. Barre, haltères, poulies et machines changent chacun l’angle et le point le plus dur de la répétition. Les séries lourdes comme les plus légères font progresser le muscle si tu les mènes près de l’échec."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner la poitrine ?",
+				"a": "Deux ou trois séances par semaine conviennent à la plupart des gens, en répartissant les séries sur ces jours. La récupération compte plus que le planning exact : laisse un ou deux jours entre deux séances difficiles."
+			},
+			{
+				"q": "Comment développer le haut de la poitrine ?",
+				"a": "Fais du développé sur banc incliné et des écartés ou des élévations à la poulie qui emmènent les bras vers le haut et devant le corps. Ces angles reportent davantage le travail sur les fibres proches de la clavicule."
+			},
+			{
+				"q": "Les pompes suffisent-elles pour développer la poitrine ?",
+				"a": "Au début, elles peuvent suffire. Quand tu enchaînes facilement beaucoup de répétitions, rends-les plus dures avec un gilet lesté, en déficit ou en ralentissant le tempo, ou ajoute des développés sur lesquels tu peux continuer à augmenter la charge."
+			}
+		]
+	},
+	"Shoulders": {
+		"slug": "meilleurs-exercices-epaules",
+		"title": "Les meilleurs exercices pour les épaules",
+		"description": "Les exercices pour les épaules qui développent les trois faisceaux du deltoïde : comment elles travaillent, comment les faire grossir et à quelle fréquence.",
+		"intro": [
+			"La forme arrondie de l’épaule vient du deltoïde, qui compte trois faisceaux. Le faisceau antérieur lève le bras vers l’avant, le faisceau latéral l’écarte sur le côté et donne leur largeur aux épaules, et le faisceau postérieur le tire vers l’arrière. En dessous, les muscles de la coiffe des rotateurs maintiennent la tête de l’humérus dans son logement et font tourner le bras vers l’intérieur et vers l’extérieur.",
+			"Le développé militaire et ses variantes travaillent l’avant et le côté de l’épaule avec de lourdes charges. Les élévations latérales isolent les deltoïdes latéraux, tandis que l’oiseau, le face pull et le rowing sollicitent l’arrière de l’épaule. Les développés et le travail de poitrine chargent déjà beaucoup l’avant de l’épaule, si bien que la plupart des gens ont besoin de plus de travail latéral et postérieur qu’ils ne le pensent. Les deltoïdes latéraux et postérieurs répondent en général mieux à des charges plus légères sur plus de répétitions, avec du contrôle et sans élan."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les épaules ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. L’avant de tes épaules travaille aussi à chaque développé : tiens-en compte quand tu prévois ta semaine."
+			},
+			{
+				"q": "Comment avoir des épaules plus larges ?",
+				"a": "Travaille directement les deltoïdes latéraux avec des élévations latérales aux haltères, à la poulie ou à la machine, et ajoute des séries au fil du temps. Le développé militaire aide, mais les élévations reportent davantage le travail sur le côté de l’épaule."
+			},
+			{
+				"q": "Le développé militaire est-il mauvais pour les épaules ?",
+				"a": "Pas pour la plupart des gens. Pousse une charge que tu contrôles, garde les côtes basses et choisis une prise et une trajectoire confortables. Si le développé te fait mal, consulte un professionnel qualifié avant de forcer."
+			}
+		]
+	},
+	"Biceps": {
+		"slug": "meilleurs-exercices-biceps",
+		"title": "Les meilleurs exercices pour les biceps",
+		"description": "Les exercices pour les biceps qui développent volume et force : comment ils travaillent, le rôle de la prise et de la position du bras, et à quelle fréquence.",
+		"intro": [
+			"Tes biceps se trouvent à l’avant du bras et ont deux chefs : un long à l’extérieur et un court à l’intérieur. Ils fléchissent le coude et tournent la paume vers le haut. En dessous se trouve le brachial, qui fléchit lui aussi le coude et pousse le biceps vers le haut en se développant. Le brachio-radial, sur l’avant-bras, participe quand ta paume est tournée vers le bas ou vers l’intérieur.",
+			"Tout exercice pour les biceps est un curl ou un tirage. Changer de prise et de position du bras change la partie qui travaille le plus : paumes vers le haut, tu charges le biceps ; en prise neutre, façon curl marteau, le brachial et le brachio-radial entrent en jeu ; et les curls avec le bras derrière le corps étirent le long chef. Le rowing et les tractions en supination travaillent aussi les biceps, mais les curls leur apportent un travail que les tirages ne donnent pas. Des répétitions moyennes à élevées en amplitude complète fonctionnent bien ici."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les biceps ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. Tes biceps travaillent aussi pendant le rowing et les tractions, donc quelques séries directes en plus suffisent souvent."
+			},
+			{
+				"q": "Faut-il entraîner les biceps si je fais des tractions et du rowing ?",
+				"a": "Les tirages développent tes biceps, mais les curls leur donnent plus de travail et les font travailler sur toute leur amplitude. Si tu veux de plus gros bras, fais les deux."
+			},
+			{
+				"q": "Vaut-il mieux faire le curl à la barre ou aux haltères ?",
+				"a": "Les deux fonctionnent. La barre permet de charger plus lourd, tandis que les haltères font travailler chaque bras séparément et laissent le poignet tourner librement. Alterner les deux au fil du temps varie le travail de tes biceps."
+			}
+		]
+	},
+	"Triceps": {
+		"slug": "meilleurs-exercices-triceps",
+		"title": "Les meilleurs exercices pour les triceps",
+		"description": "Les exercices pour les triceps qui développent le plus de volume et de force : le rôle des trois chefs, l’importance de la position du bras et à quelle fréquence.",
+		"intro": [
+			"Tes triceps forment l’essentiel de l’arrière du bras : ils comptent donc plus que les biceps pour le volume des bras. Ils ont trois chefs, le long, le latéral et le médial, et tous trois étendent le coude. Le long chef croise aussi l’épaule : il s’étire quand ton bras est au-dessus de la tête, et c’est là qu’il travaille le plus.",
+			"Le travail des triceps se divise en deux familles. Les développés et les dips, comme le développé couché prise serrée et les pompes, permettent de manier de lourdes charges. Les extensions isolent les triceps : les extensions à la poulie haute, bras le long du corps, et les extensions au-dessus de la tête ou allongé, qui mettent le long chef en étirement. Combiner les deux et varier la position du bras fait travailler les trois chefs. Les extensions se font en général avec des charges moyennes et des répétitions contrôlées, plus douces pour les coudes."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les triceps ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. Tes triceps travaillent déjà à chaque développé pour la poitrine et les épaules : compte aussi ce travail."
+			},
+			{
+				"q": "Pourquoi faire des extensions au-dessus de la tête ?",
+				"a": "Bras au-dessus de la tête, le long chef du triceps est étiré : les extensions dans cette position le travaillent d’une façon que les extensions à la poulie haute ne permettent pas. Faire les deux rend le travail des triceps plus complet."
+			},
+			{
+				"q": "Et si les exercices pour les triceps me font mal aux coudes ?",
+				"a": "Essaie une charge plus légère avec plus de répétitions, une autre prise, ou une poulie à la place de la barre. Si la douleur persiste, consulte un professionnel qualifié."
+			}
+		]
+	},
+	"Forearms": {
+		"slug": "meilleurs-exercices-avant-bras",
+		"title": "Les meilleurs exercices pour les avant-bras",
+		"description": "Les exercices pour les avant-bras qui renforcent la poigne et les font grossir : comment travaillent ces muscles, comment les entraîner et à quelle fréquence.",
+		"intro": [
+			"Ton avant-bras renferme de nombreux petits muscles. Ceux du côté de la paume fléchissent le poignet et ferment les doigts : c’est l’essentiel de ta poigne. Ceux du dos de l’avant-bras redressent le poignet et les doigts. Le brachio-radial, le muscle épais près du coude, aide à fléchir le coude, surtout paume vers le bas ou vers l’intérieur.",
+			"Le soulevé de terre lourd, le rowing et la marche du fermier sollicitent déjà fortement ta poigne. Pour travailler directement les avant-bras, fais des curls poignets et des curls poignets inversés, des curls en pronation et des curls marteau, et des maintiens ou des portés avec une charge lourde. Les muscles de l’avant-bras ont l’habitude de travailler longtemps au quotidien : ils répondent en général bien aux répétitions élevées et aux maintiens difficiles. Commence léger, car poignets et coudes supportent mal les hausses de charge brutales."
+		],
+		"faq": [
+			{
+				"q": "Comment renforcer ma poigne ?",
+				"a": "Tiens des charges lourdes le plus longtemps possible avec la marche du fermier et les suspensions à la barre, et fais tes tirages sans sangles quand tu le peux. Entraîne-la souvent et augmente la durée ou la charge progressivement."
+			},
+			{
+				"q": "Faut-il entraîner les avant-bras directement ?",
+				"a": "Pas toujours. Le soulevé de terre, le rowing et les tractions travaillent ta poigne, et cela suffit à beaucoup de gens. Si tu veux de plus gros avant-bras ou une poigne plus forte, le travail direct aide."
+			},
+			{
+				"q": "À quelle fréquence entraîner les avant-bras ?",
+				"a": "Les avant-bras récupèrent en général vite : deux ou trois fois par semaine, c’est courant. Lève le pied si tes poignets ou tes coudes commencent à te faire mal."
+			}
+		]
+	},
+	"Lats": {
+		"slug": "meilleurs-exercices-dorsaux",
+		"title": "Les meilleurs exercices pour les dorsaux",
+		"description": "Les exercices pour les dorsaux qui élargissent et renforcent le dos : leur rôle, pourquoi combiner tirages verticaux et horizontaux, et à quelle fréquence.",
+		"intro": [
+			"Le grand dorsal est le plus grand muscle de ton dos. Il part du bas et du milieu de la colonne et de l’arrière du bassin pour remonter jusqu’au haut du bras. Il ramène les bras vers le bas et vers l’arrière, contre le corps, comme dans une traction ou un rowing. Des dorsaux bien développés donnent sa largeur au dos.",
+			"Entraîne tes dorsaux avec deux types de tirage. Les tirages verticaux, comme les tractions et le tirage vertical à la poulie, ramènent les bras vers le bas depuis au-dessus de la tête. Les tirages horizontaux, comme le rowing, les ramènent vers le corps. Pense à tirer avec les coudes plutôt qu’avec les mains, et laisse les bras s’étirer complètement en haut de chaque répétition. Varier les prises et alterner poulies, machines et poids libres travaille le muscle à différentes longueurs. Des répétitions moyennes, bien contrôlées, conviennent à la plupart des exercices pour le dos."
+		],
+		"faq": [
+			{
+				"q": "Comment avoir un dos plus large ?",
+				"a": "Travaille tes dorsaux avec des tractions ou du tirage vertical et du rowing, en amplitude complète, et ajoute de la charge ou des répétitions au fil du temps. La largeur vient de la croissance des dorsaux, pas d’une prise en particulier."
+			},
+			{
+				"q": "Et si je n’arrive pas encore à faire une traction ?",
+				"a": "Fais du tirage vertical, des tractions assistées ou des négatives lentes, en descendant depuis la position haute. À mesure que tu te renforces, réduis l’aide jusqu’à faire des répétitions complètes."
+			},
+			{
+				"q": "À quelle fréquence entraîner les dorsaux ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. Le rowing et le tirage vertical travaillent aussi tes biceps : organise le travail des bras en conséquence."
+			}
+		]
+	},
+	"Traps": {
+		"slug": "meilleurs-exercices-trapezes",
+		"title": "Les meilleurs exercices pour les trapèzes",
+		"description": "Les exercices pour les trapèzes qui développent le haut du dos et la nuque : le rôle des trois faisceaux du trapèze, comment les entraîner et à quelle fréquence.",
+		"intro": [
+			"Le trapèze est un grand muscle en forme de losange qui part de l’arrière du crâne, descend jusqu’au milieu du dos et s’étend jusqu’aux épaules. Il compte trois faisceaux. Le faisceau supérieur hausse les épaules vers les oreilles, le moyen rapproche les omoplates et l’inférieur les abaisse. Ensemble, ils contrôlent les omoplates dans presque tous les exercices du haut du corps.",
+			"Les haussements d’épaules, ou shrugs, travaillent directement le haut des trapèzes. Les tirages lourds comme le soulevé de terre et la marche du fermier les chargent aussi. Le rowing coudes écartés, le face pull et les élévations à plat ventre travaillent le milieu et le bas des trapèzes, qui aident aussi tes épaules à bien bouger. Travaille en amplitude complète : monte le plus haut possible, marque une pause, puis redescends lentement. Le haut des trapèzes encaisse de lourdes charges ; le milieu et le bas réagissent souvent mieux à des charges plus légères et à une exécution soignée."
+		],
+		"faq": [
+			{
+				"q": "Faut-il entraîner les trapèzes directement ?",
+				"a": "Pas toujours. Le soulevé de terre, le rowing et la marche du fermier les font déjà beaucoup travailler. Si tu veux de plus gros trapèzes, ajoute des shrugs et un peu de travail pour l’arrière des épaules."
+			},
+			{
+				"q": "Faut-il faire rouler les épaules pendant les shrugs ?",
+				"a": "Non. Monte droit, redescends droit. Faire rouler les épaules n’apporte rien au muscle."
+			},
+			{
+				"q": "À quelle fréquence entraîner les trapèzes ?",
+				"a": "Deux ou trois fois par semaine, c’est courant. Tes trapèzes travaillent aussi dans beaucoup de tirages : tiens-en compte quand tu prévois le travail direct."
+			}
+		]
+	},
+	"Lower Back": {
+		"slug": "meilleurs-exercices-bas-du-dos",
+		"title": "Les meilleurs exercices pour le bas du dos",
+		"description": "Les exercices pour le bas du dos qui le rendent solide et résistant : comment travaillent ses muscles, comment les entraîner sans risque et à quelle fréquence.",
+		"intro": [
+			"Le bas du dos, ce sont surtout les érecteurs du rachis, de longs muscles qui longent la colonne des deux côtés. Ils redressent le dos et l’empêchent de s’arrondir quand tu te penches en avant ou portes une charge. Des muscles plus profonds et plus petits, ainsi que le carré des lombes de chaque côté, les aident à stabiliser la colonne.",
+			"Le bas du dos se travaille surtout avec la charnière de hanche : se pencher en fléchissant les hanches, colonne neutre, puis se redresser, comme au soulevé de terre, au good morning et aux extensions lombaires. Le squat, le rowing et la marche du fermier obligent aussi le bas du dos à travailler pour tenir la position. Commence léger et augmente la charge progressivement : ici, le contrôle compte plus que le poids. Des répétitions moyennes, avec une colonne stable et contrôlée, sont un bon point de départ."
+		],
+		"faq": [
+			{
+				"q": "Peut-on entraîner le bas du dos sans risque ?",
+				"a": "Oui, pour la plupart des gens en bonne santé. Commence léger, apprends la charnière de hanche avec un dos stable et augmente la charge progressivement. Si tu as mal au dos, demande d’abord conseil à un professionnel qualifié."
+			},
+			{
+				"q": "Le soulevé de terre suffit-il pour le bas du dos ?",
+				"a": "Pour beaucoup de gens, oui, avec le squat et le rowing. Les extensions lombaires ajoutent du travail direct si tu en veux plus."
+			},
+			{
+				"q": "À quelle fréquence entraîner le bas du dos ?",
+				"a": "Le bas du dos travaille dans beaucoup d’exercices : une ou deux séances de travail direct par semaine suffisent souvent. Répartis les charnières lourdes sur la semaine au lieu de les enchaîner."
+			}
+		]
+	},
+	"Abs": {
+		"slug": "meilleurs-exercices-abdominaux",
+		"title": "Les meilleurs exercices pour les abdominaux",
+		"description": "Les exercices pour les abdominaux qui renforcent la sangle abdominale : comment travaillent tes abdos, pourquoi associer crunchs et gainage, et à quelle fréquence.",
+		"intro": [
+			"Tes abdos, c’est le grand droit de l’abdomen, le long muscle qui descend des côtes au bassin sur l’avant du ventre. Il fléchit la colonne vers l’avant et l’empêche de trop se cambrer. En dessous, le transverse entoure ta taille comme une ceinture et t’aide à te gainer. Les obliques, sur les côtés, travaillent avec eux.",
+			"Entraîne tes abdos de deux façons. Les exercices dynamiques, comme les crunchs et les relevés de jambes, fléchissent la colonne et travaillent les abdos sur une amplitude. Les exercices de gainage, comme la planche et la roue abdominale, obligent les abdos à résister au mouvement, comme sous un squat lourd. Ajoute de la charge ou passe à des variantes plus dures au fil du temps, comme pour n’importe quel autre muscle. Des répétitions moyennes à élevées fonctionnent bien. Des abdos visibles dépendent surtout de ton taux de graisse, pas du nombre d’exercices d’abdos que tu fais."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les abdos ?",
+				"a": "Deux à quatre fois par semaine conviennent à la plupart des gens. Tes abdos se gainent aussi pendant le squat, le soulevé de terre et les développés : compte aussi ce travail."
+			},
+			{
+				"q": "Les exercices d’abdos font-ils perdre du ventre ?",
+				"a": "Non. On ne peut pas perdre de la graisse à un endroit précis en entraînant le muscle en dessous. Le travail des abdos développe le muscle ; la perte de graisse dépend de ton alimentation et de ton activité globale."
+			},
+			{
+				"q": "Les crunchs sont-ils mauvais pour le dos ?",
+				"a": "Pas pour la plupart des gens, s’ils sont faits avec contrôle. S’ils te gênent au dos, essaie plutôt la planche, le dead bug ou la roue abdominale."
+			}
+		]
+	},
+	"Obliques": {
+		"slug": "meilleurs-exercices-obliques",
+		"title": "Les meilleurs exercices pour les obliques",
+		"description": "Les exercices pour les obliques qui renforcent ta sangle abdominale : comment ils travaillent, pourquoi faire rotation et anti-rotation, et à quelle fréquence.",
+		"intro": [
+			"Tes obliques se trouvent sur les côtés de la taille, en deux couches. Les obliques externes sont en surface et les obliques internes en dessous, avec des fibres orientées en sens inverse. Ensemble, ils font tourner le buste, l’inclinent sur le côté et l’empêchent de s’incliner ou de tourner quand une charge le tire. Ils aident aussi tes abdos à te fléchir vers l’avant.",
+			"Entraîne tes obliques avec trois types de mouvement : la rotation, comme le bûcheron à la poulie ; l’inclinaison latérale, comme les flexions latérales et la planche latérale ; et la résistance au mouvement, comme maintenir une poulie immobile ou porter une charge d’une seule main. C’est surtout de cette dernière façon que tes obliques travaillent au quotidien et dans les exercices lourds. Fais des répétitions contrôlées et augmente la charge progressivement. Des répétitions moyennes à élevées conviennent à la plupart des exercices pour les obliques."
+		],
+		"faq": [
+			{
+				"q": "Les exercices pour les obliques vont-ils élargir ma taille ?",
+				"a": "Ils développent le muscle, comme tout entraînement, mais chez la plupart des gens le tour de taille change peu. Le taux de graisse influe bien plus sur l’allure de ta taille."
+			},
+			{
+				"q": "Faut-il entraîner les obliques à part des abdos ?",
+				"a": "Beaucoup d’exercices d’abdos et d’exercices qui font travailler tout le corps sollicitent déjà tes obliques. Un peu de rotation, d’inclinaison latérale ou de portés d’une main leur garantit assez de travail direct."
+			},
+			{
+				"q": "À quelle fréquence entraîner les obliques ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens, souvent dans la même séance que les abdos."
+			}
+		]
+	},
+	"Glutes": {
+		"slug": "meilleurs-exercices-fessiers",
+		"title": "Les meilleurs exercices pour les fessiers",
+		"description": "Les exercices pour les fessiers qui développent le plus de force et de volume : leur rôle, pourquoi combiner charnière, squat et hip thrust, et à quelle fréquence.",
+		"intro": [
+			"Tes fessiers sont trois muscles. Le grand fessier, le plus gros muscle du corps, étend la hanche : c’est lui qui te pousse vers le haut en sortie de squat ou vers l’avant quand tu sprintes. Le moyen et le petit fessier sont placés plus haut, sur le côté de la hanche. Ils écartent la jambe sur le côté et gardent ton bassin à niveau quand tu es sur une jambe.",
+			"Travaille le grand fessier avec des charnières comme le soulevé de terre, avec le squat et les fentes, et avec le hip thrust et le pont fessier, qui le chargent le plus quand tes hanches sont complètement tendues. Travaille le moyen et le petit fessier avec de l’abduction et des exercices sur une jambe. Mélanger ces mouvements charge les fessiers en position étirée comme raccourcie. Les gros exercices polyarticulaires lourds et l’isolation plus légère, sur plus de répétitions, ont tous deux leur place."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les fessiers ?",
+				"a": "Deux ou trois fois par semaine conviennent bien à la plupart des gens. Tes fessiers travaillent aussi au squat, aux fentes et au soulevé de terre : compte aussi ce travail."
+			},
+			{
+				"q": "Le squat suffit-il pour développer les fessiers ?",
+				"a": "Le squat travaille bien les fessiers, surtout quand tu descends bas. Ajouter du hip thrust ou du pont fessier et un peu d’abduction les travaille dans des positions que le squat n’atteint pas."
+			},
+			{
+				"q": "Pourquoi je ne sens pas mes fessiers travailler ?",
+				"a": "Ralentis, travaille en amplitude complète et marque une pause en haut de chaque répétition. Une charge plus légère que tu contrôles aide souvent à mieux sentir les fessiers."
+			}
+		]
+	},
+	"Quads": {
+		"slug": "meilleurs-exercices-quadriceps",
+		"title": "Les meilleurs exercices pour les quadriceps",
+		"description": "Les exercices pour les quadriceps qui développent la force et le volume des jambes : leur rôle, pourquoi faire squat et leg extension, et à quelle fréquence.",
+		"intro": [
+			"Tes quadriceps sont quatre muscles à l’avant de la cuisse. Tous les quatre étendent le genou. L’un d’eux, le droit fémoral, croise aussi la hanche et aide à lever la cuisse. Le vaste latéral, à l’extérieur, et le vaste médial, à l’intérieur près du genou, donnent sa forme à l’avant de la cuisse.",
+			"Le squat, la presse à jambes et les fentes travaillent le plus les quadriceps quand tes genoux avancent et se fléchissent profondément. Le leg extension les isole et reste le meilleur moyen de charger le droit fémoral, qui travaille peu au squat. Le travail sur une jambe, comme la fente statique, aide à corriger les écarts entre tes deux jambes. Les quadriceps répondent à une large plage de répétitions, du squat lourd au leg extension en séries longues, tant que les séries sont dures."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les quadriceps ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. Le squat lourd fatigue, alors tu peux prévoir une séance jambes plus lourde et une plus légère."
+			},
+			{
+				"q": "Le leg extension est-il mauvais pour les genoux ?",
+				"a": "Pour la plupart des gens, non, avec une charge contrôlée. S’il te gêne aux genoux, réduis l’amplitude ou la charge, et demande conseil si la douleur persiste."
+			},
+			{
+				"q": "Faut-il faire du squat pour développer les quadriceps ?",
+				"a": "Non. La presse à jambes, les fentes, la fente statique et le leg extension développent aussi les quadriceps. Le squat est une bonne option parmi d’autres."
+			}
+		]
+	},
+	"Hamstrings": {
+		"slug": "meilleurs-exercices-ischio-jambiers",
+		"title": "Les meilleurs exercices pour les ischio-jambiers",
+		"description": "Les exercices pour les ischio-jambiers qui développent volume et force : leur rôle à la hanche et au genou, charnières et leg curls, et la bonne fréquence.",
+		"intro": [
+			"Tes ischio-jambiers sont trois muscles à l’arrière de la cuisse. Ils ont deux rôles : ils fléchissent le genou et aident les fessiers à étendre la hanche. Comme ils croisent les deux articulations, leur travail dépend de la position de la hanche et du genou. Des ischio-jambiers forts comptent pour sprinter et sauter, et ils équilibrent la force de tes quadriceps.",
+			"Entraîne tes ischio-jambiers dans leurs deux rôles. Les charnières comme le soulevé de terre roumain et le good morning les chargent à la hanche, en étirement sous charge. Le leg curl, assis ou allongé, les charge au genou. Le leg curl assis les étire davantage, car ta hanche est fléchie. Combiner les deux donne un travail plus complet que l’un ou l’autre seul. Descends la charge lentement : l’étirement sous charge fait une grande partie du travail."
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence entraîner les ischio-jambiers ?",
+				"a": "Deux ou trois fois par semaine conviennent à la plupart des gens. Les charnières peuvent laisser des courbatures : espace les séances lourdes."
+			},
+			{
+				"q": "Le soulevé de terre suffit-il pour les ischio-jambiers ?",
+				"a": "Le soulevé de terre travaille tes ischio-jambiers, mais le soulevé de terre roumain et le leg curl les chargent en général davantage. La plupart des gens gagnent à ajouter au moins un leg curl."
+			},
+			{
+				"q": "Pourquoi mes ischio-jambiers sont-ils si raides ?",
+				"a": "Cette raideur reflète souvent ta façon de t’asseoir et de bouger, pas un problème du muscle. Les entraîner en amplitude complète, comme au soulevé de terre roumain, peut aider avec le temps."
+			}
+		]
+	},
+	"Adductors": {
+		"slug": "meilleurs-exercices-adducteurs",
+		"title": "Les meilleurs exercices pour les adducteurs",
+		"description": "Les exercices pour les adducteurs qui renforcent l’intérieur des cuisses : leur rôle, comment les entraîner en amplitude complète et à quelle fréquence.",
+		"intro": [
+			"Tes adducteurs sont un groupe de muscles à l’intérieur de la cuisse. Ils rapprochent les jambes et aident à stabiliser les hanches et les genoux. Le plus gros, le grand adducteur, aide aussi à étendre la hanche : il travaille donc beaucoup au squat et au soulevé de terre. Des adducteurs forts t’aident à changer de direction et à garder les genoux alignés au squat.",
+			"Le squat profond, le soulevé de terre sumo, la presse à jambes pieds écartés et les fentes travaillent tes adducteurs au sein de mouvements plus globaux. Pour les travailler directement, utilise la machine à adducteurs, l’adduction à la poulie ou la planche Copenhague. Commence avec une charge légère et une amplitude que tu contrôles : l’intérieur de la cuisse se froisse facilement si tu pousses l’étirement trop loin. Augmente l’amplitude et la charge progressivement."
+		],
+		"faq": [
+			{
+				"q": "Faut-il entraîner les adducteurs directement ?",
+				"a": "Le squat profond et le soulevé de terre sumo les travaillent déjà bien. Le travail direct aide si tu pratiques un sport avec beaucoup de changements de direction, ou si tu sens que l’intérieur de tes cuisses limite ton squat."
+			},
+			{
+				"q": "La machine à adducteurs vaut-elle le coup ?",
+				"a": "Oui. Elle travaille directement tes adducteurs avec une charge que tu peux augmenter au fil du temps. Travaille sur toute l’amplitude que tu contrôles."
+			},
+			{
+				"q": "À quelle fréquence entraîner les adducteurs ?",
+				"a": "Une ou deux séances de travail direct par semaine, c’est courant, en plus du squat et des fentes."
+			}
+		]
+	},
+	"Abductors": {
+		"slug": "meilleurs-exercices-abducteurs",
+		"title": "Les meilleurs exercices pour les abducteurs",
+		"description": "Les exercices pour les abducteurs qui renforcent l’extérieur des hanches : comment ils travaillent, leur rôle dans la force sur une jambe et à quelle fréquence.",
+		"intro": [
+			"Tes abducteurs de hanche écartent la jambe sur le côté. Les principaux sont le moyen et le petit fessier, sur le côté de la hanche, et le tenseur du fascia lata, à l’avant. Leur rôle le plus important : garder ton bassin à niveau quand tu es sur une jambe, comme à chaque pas. Des abducteurs forts empêchent tes genoux de rentrer vers l’intérieur au squat ou à la réception d’un saut.",
+			"Entraîne tes abducteurs avec des exercices d’abduction : la machine à abducteurs, les élévations latérales de jambe à la poulie ou à l’élastique, et les élévations de jambe allongé sur le côté. Les exercices sur une jambe, comme le step-up et la fente statique, les obligent à garder tes hanches à niveau. Ces muscles répondent en général bien à des répétitions moyennes à élevées, avec contrôle. Garde le buste immobile pour que le mouvement vienne de la hanche, pas d’une inclinaison du corps."
+		],
+		"faq": [
+			{
+				"q": "Faut-il entraîner les abducteurs directement ?",
+				"a": "Les exercices sur une jambe les travaillent, mais le travail direct en ajoute. Il vaut le coup si tes genoux rentrent vers l’intérieur au squat ou si tu veux des fessiers plus forts."
+			},
+			{
+				"q": "La machine à abducteurs vaut-elle le coup ?",
+				"a": "Oui. Elle travaille directement le moyen et le petit fessier avec une charge que tu peux augmenter au fil du temps. Te pencher un peu en avant reporte davantage le travail sur les fessiers."
+			},
+			{
+				"q": "À quelle fréquence entraîner les abducteurs ?",
+				"a": "Deux ou trois fois par semaine conviennent bien, souvent en fin de séance bas du corps."
+			}
+		]
+	},
+	"Hip Flexors": {
+		"slug": "meilleurs-exercices-flechisseurs-hanche",
+		"title": "Les meilleurs exercices pour les fléchisseurs de la hanche",
+		"description": "Les exercices pour les fléchisseurs de la hanche qui renforcent tes hanches : leur rôle, comment les entraîner en amplitude complète et à quelle fréquence.",
+		"intro": [
+			"Tes fléchisseurs de la hanche rapprochent la cuisse du buste et te penchent en avant au niveau des hanches. Le principal est l’ilio-psoas, un muscle profond qui va du bas de la colonne et du bassin jusqu’au haut de la cuisse. Le droit fémoral, l’un des quadriceps, y participe, avec quelques muscles plus petits. Tu t’en sers chaque fois que tu marches, cours, montes des escaliers ou te redresses depuis la position allongée.",
+			"Entraîne tes fléchisseurs de la hanche avec des relevés de jambes, suspendu ou allongé, des relevés de genoux et des marches à la poulie ou à l’élastique. Les sit-ups les sollicitent aussi. Travaille en amplitude complète, en montant les genoux aussi haut que possible. Des répétitions moyennes à élevées, avec contrôle, fonctionnent bien. À mesure qu’ils se renforcent, ajoute des chevillères lestées, tiens un haltère entre tes pieds ou utilise une poulie."
+		],
+		"faq": [
+			{
+				"q": "Faut-il entraîner les fléchisseurs de la hanche ?",
+				"a": "La plupart des pratiquants les travaillent déjà un peu avec les relevés de jambes et les sit-ups. Le travail direct aide si tu sprintes, si tu donnes des coups de pied ou si tu veux progresser aux relevés de jambes suspendu."
+			},
+			{
+				"q": "Des fléchisseurs de la hanche faibles causent-ils le mal de dos ?",
+				"a": "Le mal de dos a de nombreuses causes possibles, et ce seul élément ne permet pas de le savoir. Si tu as mal, demande conseil à un professionnel qualifié."
+			},
+			{
+				"q": "À quelle fréquence entraîner les fléchisseurs de la hanche ?",
+				"a": "Une ou deux séances de travail direct par semaine suffisent à la plupart des gens, souvent avec le travail des abdos."
+			}
+		]
+	},
+	"Calves": {
+		"slug": "meilleurs-exercices-mollets",
+		"title": "Les meilleurs exercices pour les mollets",
+		"description": "Les exercices pour des mollets plus gros et plus forts : le rôle du gastrocnémien et du soléaire, l’importance de l’angle du genou et la bonne fréquence.",
+		"intro": [
+			"Tes mollets comptent deux muscles principaux. Le gastrocnémien est le muscle visible à deux chefs, près de l’arrière du genou, et il travaille le plus quand le genou est tendu. Le soléaire se trouve en dessous, descend plus bas sur la jambe et prend une plus grande part du travail quand le genou est fléchi. Tous deux pointent le pied vers le bas et décollent le talon du sol.",
+			"Entraîne tes mollets avec des extensions de mollets. Debout, ou sur toute extension jambes tendues, tu cibles le gastrocnémien. Assis, genoux fléchis, tu cibles le soléaire. Tes mollets te portent toute la journée : ils encaissent donc beaucoup de travail. Travaille en amplitude complète : descends le talon aussi bas que possible, marque une pause en étirement, puis monte le plus haut possible. Des répétitions lentes et contrôlées valent mieux que les rebonds."
+		],
+		"faq": [
+			{
+				"q": "Peut-on faire grossir ses mollets ?",
+				"a": "Oui. Certains développent leurs mollets plus facilement que d’autres, mais la plupart des gens peuvent les faire grossir avec des séries dures en amplitude complète, une charge qui augmente au fil du temps et de la régularité."
+			},
+			{
+				"q": "À quelle fréquence entraîner les mollets ?",
+				"a": "Deux à quatre fois par semaine conviennent bien à beaucoup de gens. Tes mollets récupèrent vite : un entraînement fréquent se case facilement."
+			},
+			{
+				"q": "Vaut-il mieux faire les extensions de mollets debout ou assis ?",
+				"a": "Les deux. Debout, genoux tendus, tu travailles davantage le gastrocnémien ; assis, genoux fléchis, davantage le soléaire."
+			}
+		]
+	}
+}
