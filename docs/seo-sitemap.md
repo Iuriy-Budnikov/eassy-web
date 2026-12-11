@@ -43,9 +43,9 @@ Machine and cable exercises rank well for every competitor.
 - Exercise pages reuse the app's exercise data and images (`sentiff`:
   `scripts/exercises.json`, `fitness/images/<id>/`).
 - An Exercise page is indexed if its popularityScore is ≥ 7 **or** its name or
-  an alias has search volume in Ahrefs Keywords Explorer (one-off export). Every
-  other Exercise page is `noindex` and left out of `sitemap.xml`, and is in
-  English only: only indexed exercises are translated. The Ahrefs rule uses the
+  an alias has search volume in Ahrefs Keywords Explorer (one-off export), and
+  only these are translated. Every other Exercise page is in English only; since
+  2026-12-11 those are indexed and in `sitemap.xml` too. The Ahrefs rule uses the
   US monthly volume of each exercise's English name, 100 or more
   (`src/lib/exercises/data/search-volume.json`, checked 2026-12-11).
 - Phase 4 pages are built from the app's data with templated copy, so they need

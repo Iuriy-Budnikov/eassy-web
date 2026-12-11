@@ -1,15 +1,15 @@
 import { LANGUAGES } from '$lib/i18n/languages';
-import { PAGE_KEYS, alternates, indexed } from '$lib/i18n/pages';
+import { PAGE_KEYS, alternates } from '$lib/i18n/pages';
 import { absolute } from '$lib/search/site';
 
 export const prerender = true;
 
 /**
- * Every indexed page in every Site language, each naming its Language
+ * Every page in every Site language, each naming its Language
  * versions (and English as the default) so search engines pair them up.
  */
 export function GET() {
-	const urls = PAGE_KEYS.filter(indexed).flatMap((key) => {
+	const urls = PAGE_KEYS.flatMap((key) => {
 		const alts = alternates(key);
 		const links = [
 			...alts.map(

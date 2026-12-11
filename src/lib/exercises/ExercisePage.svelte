@@ -131,7 +131,6 @@
 	]}
 	{jsonLd}
 	reload
-	index={e.indexed}
 	placement="exercise"
 >
 	<header class="hero">

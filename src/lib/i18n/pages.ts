@@ -226,9 +226,8 @@ const EXERCISES: Record<Exclude<Lang, 'en'>, string> = {
 	fr: '/exercices',
 	pt: '/exercicios'
 };
-// Exercises that aren't indexed are in English only, with `noindex`.
+// Exercises that aren't translated are in English only.
 SLUGS['/exercises'] = EXERCISES;
-const NOINDEX = new Set<string>();
 for (const [en, slugs] of Object.entries(EXERCISE_SLUGS.indexed)) {
 	SLUGS[`/exercises/${en}`] = Object.fromEntries(
 		EXERCISE_SLUGS.languages.map((lang, i) => [
@@ -239,7 +238,6 @@ for (const [en, slugs] of Object.entries(EXERCISE_SLUGS.indexed)) {
 }
 for (const en of EXERCISE_SLUGS.english) {
 	SLUGS[`/exercises/${en}`] = {};
-	NOINDEX.add(`/exercises/${en}`);
 }
 
 // An alternatives page under each Exercise page that people search swaps for.
@@ -336,9 +334,6 @@ for (const [id, slugs] of Object.entries(PROGRAM_SLUGS.pages)) {
 		PROGRAM_SLUGS.languages.map((lang, i) => [lang, `${PROGRAMS[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`])
 	);
 }
-
-/** Whether a page is indexed and listed in `sitemap.xml`. */
-export const indexed = (key: string) => !NOINDEX.has(key);
 
 /** Every page, by its English path. */
 export const PAGE_KEYS = Object.keys(SLUGS);

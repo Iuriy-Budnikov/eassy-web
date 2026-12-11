@@ -5,7 +5,7 @@ import type { Messages } from './messages';
 import { localise } from './pages';
 
 export { LANGUAGES, LANGS, type Lang } from './languages';
-export { alternates, has, indexed, localise, lookup } from './pages';
+export { alternates, has, localise, lookup } from './pages';
 
 /*
  * The current page's Site language and copy, read from the [[lang]] layout's
