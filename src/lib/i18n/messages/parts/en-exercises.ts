@@ -73,5 +73,27 @@ export default {
 			Calves: 'Calf exercises'
 		}
 	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'By equipment',
+		lead: 'The exercises you can do with this equipment, most popular first. Each one shows how to do it, the muscles it works and the mistakes to avoid.',
+		more: 'More exercises with this equipment',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Dumbbell exercises',
+			barbell: 'Barbell exercises',
+			kettlebell: 'Kettlebell exercises',
+			cable: 'Cable exercises',
+			machine: 'Machine exercises',
+			'smith-machine': 'Smith machine exercises',
+			bands: 'Resistance band exercises',
+			bodyweight: 'Bodyweight exercises',
+			'suspension-trainer': 'Suspension trainer exercises',
+			'ez-bar': 'EZ bar exercises',
+			'stability-ball': 'Stability ball exercises',
+			'medicine-ball': 'Medicine ball exercises',
+			plates: 'Weight plate exercises'
+		}
+	},
 	all: 'All exercises'
 };

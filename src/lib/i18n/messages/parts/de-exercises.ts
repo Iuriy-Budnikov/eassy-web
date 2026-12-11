@@ -71,5 +71,27 @@ export default {
 			Calves: 'Wadenübungen'
 		}
 	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'Nach Equipment',
+		lead: 'Die Übungen, die du mit diesem Equipment machen kannst, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
+		more: 'Weitere Übungen mit diesem Equipment',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Kurzhantel-Übungen',
+			barbell: 'Langhantel-Übungen',
+			kettlebell: 'Kettlebell-Übungen',
+			cable: 'Kabelzug-Übungen',
+			machine: 'Übungen an Geräten',
+			'smith-machine': 'Übungen an der Smith-Maschine',
+			bands: 'Übungen mit Fitnessbändern',
+			bodyweight: 'Übungen mit dem eigenen Körpergewicht',
+			'suspension-trainer': 'Übungen mit dem Schlingentrainer',
+			'ez-bar': 'Übungen mit der EZ-Stange',
+			'stability-ball': 'Übungen mit dem Gymnastikball',
+			'medicine-ball': 'Übungen mit dem Medizinball',
+			plates: 'Übungen mit Hantelscheiben'
+		}
+	},
 	all: 'Alle Übungen'
 };

@@ -3,6 +3,7 @@
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 	import { image, MUSCLES, musclePath, type Exercise, type Muscle } from '.';
+	import { groupPath, type Group } from './equipment';
 
 	/**
 	 * An Exercise page (docs/seo-sitemap.md, Phase 2): one exercise from the
@@ -81,6 +82,15 @@
 				<div>
 					<dt>{t.facts.equipment}</dt>
 					<dd>{e.equipment.length ? e.equipment.join(', ') : t.facts.bodyweight}</dd>
+					{#if e.indexed}
+						<dd class="groups">
+							{#each e.groups as g (g)}
+								<a class="hub" href={href(groupPath(g as Group))}
+									>{t.equipment.titles[g as Group]}</a
+								>
+							{/each}
+						</dd>
+					{/if}
 				</div>
 				{#if e.difficulty}
 					<div>
@@ -232,6 +242,13 @@
 		text-decoration: underline;
 		text-decoration-color: var(--fg-3);
 		text-underline-offset: 0.2em;
+	}
+
+	.groups {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-4);
+		font-size: var(--font-size-100);
 	}
 
 	.hub:hover {

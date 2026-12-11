@@ -1,0 +1,24 @@
+import { error } from '@sveltejs/kit';
+
+import { GROUPS, type Group } from '$lib/exercises/equipment';
+import { isLang } from '$lib/i18n/languages';
+import { equipmentHub } from '$lib/server/exercises';
+
+import type { EntryGenerator } from './$types';
+
+export const prerender = true;
+
+export const entries: EntryGenerator = () => GROUPS.map((group) => ({ group }));
+
+/** Typed by hand: PageServerLoad would also demand the layout's `lang` and `m`. */
+export const load = ({ params }: { params: { lang?: string; group: string } }) => {
+	const lang = isLang(params.lang) ? params.lang : 'en';
+	const group = params.group as Group;
+	if (!GROUPS.includes(group)) error(404, 'Not found');
+	const hub = equipmentHub(group, lang);
+	return {
+		group,
+		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name })),
+		english: hub.english.map((e) => ({ slug: e.slug, name: e.name }))
+	};
+};

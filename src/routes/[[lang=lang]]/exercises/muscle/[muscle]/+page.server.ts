@@ -17,10 +17,9 @@ export const load = ({ params }: { params: { lang?: string; muscle: string } }) 
 	const muscle = muscleBySlug(params.muscle);
 	if (!muscle) error(404, 'Not found');
 	const hub = muscleHub(muscle, lang);
-	const card = (e: (typeof hub.indexed)[number]) => ({ slug: e.slug, name: e.name, muscle: '' });
 	return {
 		muscle,
-		items: hub.indexed.map(card),
+		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name }))
 	};
 };

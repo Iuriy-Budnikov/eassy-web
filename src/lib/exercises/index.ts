@@ -47,6 +47,8 @@ export interface Exercise {
 	description: string;
 	difficulty: string | null;
 	equipment: string[];
+	/** The Equipment hubs it's listed on ($lib/exercises/equipment.ts). */
+	groups: string[];
 	muscles: { name: string; activation: number }[];
 	/** The app's name for the main muscle, which has a Muscle hub when indexed. */
 	main: string | null;

@@ -71,5 +71,27 @@ export default {
 			Calves: 'Ejercicios de gemelos'
 		}
 	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'Por material',
+		lead: 'Los ejercicios que puedes hacer con este material, los más populares primero. Cada uno con su técnica, los músculos que trabaja y los errores que evitar.',
+		more: 'Más ejercicios con este material',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Ejercicios con mancuernas',
+			barbell: 'Ejercicios con barra',
+			kettlebell: 'Ejercicios con kettlebell',
+			cable: 'Ejercicios en polea',
+			machine: 'Ejercicios en máquina',
+			'smith-machine': 'Ejercicios en máquina Smith',
+			bands: 'Ejercicios con bandas elásticas',
+			bodyweight: 'Ejercicios con tu peso corporal',
+			'suspension-trainer': 'Ejercicios en suspensión',
+			'ez-bar': 'Ejercicios con barra EZ',
+			'stability-ball': 'Ejercicios con fitball',
+			'medicine-ball': 'Ejercicios con balón medicinal',
+			plates: 'Ejercicios con discos'
+		}
+	},
 	all: 'Todos los ejercicios'
 };

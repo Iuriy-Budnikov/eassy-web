@@ -5,16 +5,16 @@
 export default {
 	hub: {
 		crumb: 'Exercices',
-		title: 'Bibliothèque d’exercices : comment faire chaque exercice — eassy',
+		title: 'Bibliothèque d’exercices : comment faire chaque exercice — eassy',
 		description:
-			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
+			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
 		heading: 'La bibliothèque d’exercices.',
 		lead: 'Comment faire chaque exercice, les muscles qu’il sollicite et les erreurs à éviter. Les mêmes exercices que tu enregistres dans eassy.'
 	},
 	meta: {
-		title: '{name} : exécution et muscles sollicités — eassy',
+		title: '{name} : exécution et muscles sollicités — eassy',
 		description:
-			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.'
+			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.'
 	},
 	alt: '{name}',
 	facts: {
@@ -44,11 +44,11 @@ export default {
 		/** The /exercises/ hub's list of Muscle hubs. */
 		by: 'Par muscle',
 		meta: {
-			title: '{title} : comment faire chacun — eassy',
+			title: '{title} : comment faire chacun — eassy',
 			description:
-				'{title} tirés de la bibliothèque d’exercices d’eassy, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.'
+				'{title} tirés de la bibliothèque d’exercices d’eassy, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.'
 		},
-		lead: 'Les exercices qui sollicitent le plus ce muscle, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
+		lead: 'Les exercices qui sollicitent le plus ce muscle, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
 		more: 'Plus d’exercices pour ce muscle',
 		/** Each Muscle hub's heading, by the app's muscle name. */
 		titles: {
@@ -69,6 +69,28 @@ export default {
 			Abductors: 'Exercices pour les abducteurs',
 			'Hip Flexors': 'Exercices pour les fléchisseurs de la hanche',
 			Calves: 'Exercices pour les mollets'
+		}
+	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'Par matériel',
+		lead: 'Les exercices à faire avec ce matériel, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
+		more: 'Plus d’exercices avec ce matériel',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Exercices aux haltères',
+			barbell: 'Exercices à la barre',
+			kettlebell: 'Exercices au kettlebell',
+			cable: 'Exercices à la poulie',
+			machine: 'Exercices sur machine',
+			'smith-machine': 'Exercices à la machine Smith',
+			bands: 'Exercices avec élastique',
+			bodyweight: 'Exercices au poids du corps',
+			'suspension-trainer': 'Exercices avec sangles de suspension',
+			'ez-bar': 'Exercices à la barre EZ',
+			'stability-ball': 'Exercices avec ballon de stabilité',
+			'medicine-ball': 'Exercices au ballon médicinal',
+			plates: 'Exercices avec disques'
 		}
 	},
 	all: 'Tous les exercices'

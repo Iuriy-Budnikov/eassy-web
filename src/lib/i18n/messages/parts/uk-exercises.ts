@@ -71,5 +71,27 @@ export default {
 			Calves: 'Вправи на литки'
 		}
 	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'За обладнанням',
+		lead: 'Вправи, які можна виконувати з цим обладнанням, спершу найпопулярніші. Для кожної — техніка, робочі м’язи й типові помилки.',
+		more: 'Ще вправи з цим обладнанням',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Вправи з гантелями',
+			barbell: 'Вправи зі штангою',
+			kettlebell: 'Вправи з гирею',
+			cable: 'Вправи на блоках',
+			machine: 'Вправи на тренажерах',
+			'smith-machine': 'Вправи в машині Сміта',
+			bands: 'Вправи з гумовими стрічками',
+			bodyweight: 'Вправи з власною вагою',
+			'suspension-trainer': 'Вправи на петлях',
+			'ez-bar': 'Вправи з EZ-штангою',
+			'stability-ball': 'Вправи з фітболом',
+			'medicine-ball': 'Вправи з медболом',
+			plates: 'Вправи з млинцями'
+		}
+	},
 	all: 'Усі вправи'
 };

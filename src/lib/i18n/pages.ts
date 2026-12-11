@@ -1,5 +1,6 @@
 import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/ids';
 import EXERCISE_SLUGS from '../exercises/data/slugs.json';
+import { EQUIPMENT_PREFIX, GROUPS, GROUP_SLUGS } from '../exercises/equipment';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -246,6 +247,16 @@ for (const [en, ...slugs] of Object.values(EXERCISE_SLUGS.muscles)) {
 		EXERCISE_SLUGS.languages.map((lang, i) => [
 			lang,
 			`${EXERCISES[lang as Exclude<Lang, 'en'>]}${MUSCLE[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
+		])
+	);
+}
+
+// An Equipment hub per group of equipment.
+for (const group of GROUPS) {
+	SLUGS[`/exercises/equipment/${group}`] = Object.fromEntries(
+		Object.entries(GROUP_SLUGS[group]).map(([lang, slug]) => [
+			lang,
+			`${EXERCISES[lang as Exclude<Lang, 'en'>]}${EQUIPMENT_PREFIX[lang as Exclude<Lang, 'en'>]}/${slug}`
 		])
 	);
 }

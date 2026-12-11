@@ -1,12 +1,13 @@
 <script lang="ts">
 	import ExerciseGrid from '$lib/exercises/ExerciseGrid.svelte';
 	import { MUSCLES, musclePath } from '$lib/exercises';
+	import { GROUPS, groupPath } from '$lib/exercises/equipment';
 	import { href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
 	/*
-	 * The /exercises/ hub: the Muscle hubs, then every indexed Exercise page,
+	 * The /exercises/ hub: the Muscle and Equipment hubs, then every indexed Exercise page,
 	 * most popular first, as a card with the app's image, the exercise's
 	 * name and its main muscle.
 	 */
@@ -16,6 +17,10 @@
 	const items = $derived(data.items.map((e) => ({ ...e, path: href(`/exercises/${e.slug}`) })));
 	const muscles = $derived(
 		MUSCLES.map((muscle) => ({ path: href(musclePath(muscle)), title: t.muscle.titles[muscle] }))
+	);
+
+	const groups = $derived(
+		GROUPS.map((g) => ({ path: href(groupPath(g)), title: t.equipment.titles[g] }))
 	);
 
 	const jsonLd = $derived([
@@ -54,6 +59,15 @@
 		<ul>
 			{#each muscles as muscle (muscle.path)}
 				<li><a href={muscle.path}>{muscle.title}</a></li>
+			{/each}
+		</ul>
+	</nav>
+
+	<nav class="muscles" aria-labelledby="equipment-title">
+		<h2 class="h-section" id="equipment-title">{t.equipment.by}</h2>
+		<ul>
+			{#each groups as group (group.path)}
+				<li><a href={group.path}>{group.title}</a></li>
 			{/each}
 		</ul>
 	</nav>

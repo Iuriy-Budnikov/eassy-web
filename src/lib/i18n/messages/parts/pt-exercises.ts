@@ -71,5 +71,27 @@ export default {
 			Calves: 'Exercícios para os gémeos'
 		}
 	},
+	equipment: {
+		/** The /exercises/ hub's list of Equipment hubs. */
+		by: 'Por equipamento',
+		lead: 'Os exercícios que podes fazer com este equipamento, os mais populares primeiro. Cada um com a execução, os músculos que trabalha e os erros a evitar.',
+		more: 'Mais exercícios com este equipamento',
+		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
+		titles: {
+			dumbbell: 'Exercícios com halteres',
+			barbell: 'Exercícios com barra',
+			kettlebell: 'Exercícios com kettlebell',
+			cable: 'Exercícios na polia',
+			machine: 'Exercícios em máquina',
+			'smith-machine': 'Exercícios na máquina de Smith',
+			bands: 'Exercícios com bandas elásticas',
+			bodyweight: 'Exercícios com o peso do corpo',
+			'suspension-trainer': 'Exercícios com fitas de suspensão',
+			'ez-bar': 'Exercícios com barra EZ',
+			'stability-ball': 'Exercícios com bola de estabilidade',
+			'medicine-ball': 'Exercícios com bola medicinal',
+			plates: 'Exercícios com discos'
+		}
+	},
 	all: 'Todos os exercícios'
 };

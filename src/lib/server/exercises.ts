@@ -2,6 +2,7 @@ import type { Lang } from '$lib/i18n';
 import DATA from '$lib/exercises/data/exercises.json';
 import TERMS from '$lib/exercises/data/terms.json';
 import type { Exercise } from '$lib/exercises';
+import { groupsOf, type Group } from '$lib/exercises/equipment';
 
 /**
  * The Exercise library's data (docs/seo-sitemap.md, Phase 2), on the server
@@ -104,6 +105,7 @@ function view(e: Raw, lang: Lang): Exercise {
 		description: own?.description ?? e.description,
 		difficulty: e.difficulty,
 		equipment: e.equipment.map((q) => term('equipment', q, lang)),
+		groups: groupsOf(e.equipment),
 		muscles: e.muscles.map((m) => ({ name: term('muscles', m.muscle, lang), activation: m.activation })),
 		main: e.muscles[0]?.muscle ?? null,
 		reps: e.reps,
@@ -144,6 +146,20 @@ export function exercises(lang: Lang): Exercise[] {
  */
 export function muscleHub(muscle: string, lang: Lang): { indexed: Exercise[]; english: Exercise[] } {
 	const mine = EXERCISES.filter((e) => e.muscles[0]?.muscle === muscle).sort(
+		(a, b) => b.popularity - a.popularity
+	);
+	return {
+		indexed: mine.filter((e) => e.indexed).map((e) => view(e, lang)),
+		english: lang === 'en' ? mine.filter((e) => !e.indexed).map((e) => view(e, 'en')) : []
+	};
+}
+
+/**
+ * An Equipment hub: the exercises that use one group of equipment, most
+ * popular first, laid out as a Muscle hub is.
+ */
+export function equipmentHub(group: Group, lang: Lang): { indexed: Exercise[]; english: Exercise[] } {
+	const mine = EXERCISES.filter((e) => groupsOf(e.equipment).includes(group)).sort(
 		(a, b) => b.popularity - a.popularity
 	);
 	return {
