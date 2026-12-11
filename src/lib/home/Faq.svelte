@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { accordion } from '$lib/ui/accordion';
 	import { highlight } from '$lib/ui/highlight';
 	import { fill, href, m } from '$lib/i18n';
 
@@ -23,7 +24,7 @@
 		<div class="list">
 			{#each t.groups as g (g.title)}
 				<h3 class="group">{g.title}</h3>
-				<ul class="faq" use:highlight={'details:not([open])'}>
+				<ul class="faq" use:highlight={'details:not([open])'} use:accordion>
 					{#each g.items as item (item.q)}
 						<li>
 							<details name="faq">

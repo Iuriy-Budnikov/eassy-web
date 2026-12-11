@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { accordion } from '$lib/ui/accordion';
 	import { highlight } from '$lib/ui/highlight';
 	import { m } from '$lib/i18n';
 
@@ -20,7 +21,7 @@
 <section class="questions" aria-labelledby="questions-title">
 	<div class="wrap">
 		<h2 class="h-section" id="questions-title">{title}</h2>
-		<ul class="faq" use:highlight={'details:not([open])'}>
+		<ul class="faq" use:highlight={'details:not([open])'} use:accordion>
 			{#each items as item (item.q)}
 				<li>
 					<details name="questions">

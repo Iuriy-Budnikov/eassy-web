@@ -351,6 +351,19 @@
 			background: var(--dots);
 		}
 
+		/* The links slide open: a grid row eased from nothing to its height,
+		   which Safari animates, unlike height: auto. Shut, they're hidden
+		   from focus and screen readers once the row has closed. */
+		.column {
+			display: grid;
+			grid-template-rows: auto 0fr auto;
+			transition: grid-template-rows var(--duration-base) var(--ease-out);
+		}
+
+		.column:has(ul.open) {
+			grid-template-rows: auto 1fr auto;
+		}
+
 		h2 {
 			margin: 0;
 		}
@@ -371,13 +384,28 @@
 			transform: rotate(180deg);
 		}
 
+		/* No vertical padding: it would show through the closed row. */
 		.column ul {
-			display: none;
-			padding: 0 0 var(--space-16) var(--space-12);
+			min-height: 0;
+			overflow: hidden;
+			padding-inline-start: var(--space-12);
+			visibility: hidden;
+			transition: visibility 0s var(--duration-base);
 		}
 
 		.column ul.open {
-			display: block;
+			visibility: visible;
+			transition: none;
+		}
+
+		.column li:last-child {
+			padding-bottom: var(--space-16);
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.column {
+				transition: none;
+			}
 		}
 
 		.languages {

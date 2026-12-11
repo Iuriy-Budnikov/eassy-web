@@ -152,8 +152,6 @@
 	--ease-roll: cubic-bezier(0.76, 0, 0.24, 1);
 	--duration-roll: 350ms;
 
-	/* Lets `height: auto` participate in transitions (the FAQ accordion). */
-	interpolate-size: allow-keywords;
 }
 
 @media (max-width: 47.9375rem) {
@@ -166,6 +164,9 @@
    heeds it only on the root). */
 html {
 	overflow-x: clip;
+	/* No grey flash over whatever is tapped on iOS; the controls show their
+	   own state. */
+	-webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -584,7 +585,8 @@ a.badge:hover {
  * The FAQ accordion, on the homepage and Search pages: native disclosure
  * rows, the question set large. An open item becomes a grey card; on hover a
  * closed one is lit by the sliding highlight. One open at a time, through
- * the shared `name` on the details.
+ * the shared `name` on the details. The rows slide open and shut through
+ * `accordion` (src/lib/ui/accordion.ts), which Safari needs.
  */
 .faq {
 	display: grid;
@@ -599,9 +601,16 @@ a.badge:hover {
 	transition: background-color var(--duration-hover);
 }
 
-.faq details[open],
-.faq:not(.has-hl) details:hover {
+.faq details[open] {
 	background: var(--fill-10);
+}
+
+/* Only with a real pointer: a tap on a phone leaves :hover stuck on the row,
+   which kept a closed row grey. */
+@media (hover: hover) {
+	.faq:not(.has-hl) details:hover {
+		background: var(--fill-10);
+	}
 }
 
 .faq summary {
@@ -634,25 +643,13 @@ a.badge:hover {
 	transition: transform 0.3s var(--ease-out);
 }
 
-.faq details[open] summary::after {
+.faq details[open]:not(.closing) summary::after {
 	transform: translateY(-50%) rotate(45deg);
 }
 
 .faq summary:focus-visible {
 	outline: 2px solid var(--lime-ink);
 	outline-offset: -2px;
-}
-
-.faq details::details-content {
-	height: 0;
-	overflow: clip;
-	transition:
-		height 0.4s var(--ease-out),
-		content-visibility 0.4s allow-discrete;
-}
-
-.faq details[open]::details-content {
-	height: auto;
 }
 
 .faq details p {
@@ -679,7 +676,6 @@ a.badge:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.faq details::details-content,
 	.faq summary::after {
 		transition: none;
 	}

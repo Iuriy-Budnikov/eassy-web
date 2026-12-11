@@ -158,7 +158,7 @@
 			transform 0.25s var(--ease-out);
 	}
 
-	/* Keeps the menu laid out while it animates shut (as the FAQ does). */
+	/* Keeps the menu laid out while it animates shut. */
 	.filter::details-content {
 		transition: content-visibility 0.25s allow-discrete;
 	}
