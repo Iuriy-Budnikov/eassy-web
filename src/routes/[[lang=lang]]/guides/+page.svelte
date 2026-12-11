@@ -3,6 +3,7 @@
 	import { href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
+	import { seeMore } from '$lib/ui/see-more';
 
 	/* The /guides/ hub: every Guide, with its description. */
 	let { data } = $props();
@@ -41,7 +42,7 @@
 		<p class="lead">{t.hub.lead}</p>
 	</header>
 
-	<ul class="guides">
+	<ul class="guides card-grid" use:seeMore={{ items: 'a', label: m().common.seeMore }}>
 		{#each data.guides as g (g.id)}
 			<li class="tile">
 				<a href={href(guidePath(g.id))}>
@@ -55,7 +56,7 @@
 	<h2 class="h-section by">{t.byMuscle}</h2>
 	<ul class="muscles">
 		{#each data.muscles as g (g.slug)}
-			<li><a href={href(`/guides/${g.slug}`)}>{g.title}</a></li>
+			<li><a class="badge" href={href(`/guides/${g.slug}`)}>{g.title}</a></li>
 		{/each}
 	</ul>
 </SearchPage>
@@ -76,13 +77,7 @@
 	}
 
 	.guides {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
-		gap: var(--space-20);
-		max-width: 64rem;
-		margin: 0 auto;
-		padding: 0;
-		list-style: none;
+		max-width: 72rem;
 	}
 
 	.guides a {
@@ -90,7 +85,9 @@
 		flex-direction: column;
 		gap: var(--space-12);
 		height: 100%;
-		padding: clamp(1.5rem, 3vw, 2.25rem);
+		box-sizing: border-box;
+		min-height: 16rem;
+		padding: clamp(2rem, 3vw, 2.5rem);
 		color: var(--fg);
 		text-decoration: none;
 	}
@@ -98,14 +95,10 @@
 	h2 {
 		margin: 0;
 		font-family: var(--font-display);
-		font-size: clamp(1.25rem, 2vw, 1.5rem);
+		font-size: clamp(1.375rem, 2vw, 1.625rem);
 		font-weight: var(--weight-bold);
-		letter-spacing: -0.01em;
-	}
-
-	.guides a:hover h2 {
-		text-decoration: underline;
-		text-underline-offset: 0.15em;
+		line-height: 1.2;
+		letter-spacing: -0.02em;
 	}
 
 	.by {
@@ -124,19 +117,7 @@
 		list-style: none;
 	}
 
-	.muscles a {
-		display: block;
-		padding: 0.45em 1em;
-		border-radius: var(--radius-round);
-		background: var(--surface);
-		color: var(--fg);
-		text-decoration: none;
-	}
 
-	.muscles a:hover {
-		background: var(--lime-ink);
-		color: #000;
-	}
 
 	p {
 		margin: 0;

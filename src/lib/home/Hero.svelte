@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Roll from '$lib/ui/Roll.svelte';
 	import { framesShown } from './first-frame';
 	import { build3D } from './three-gate';
 	import { APP_STORE_URL } from '$lib';
@@ -166,9 +167,9 @@
 
 	<div class="detail">
 		<a
-			class="button"
+			class="btn btn-primary btn-sm"
 			href={APP_STORE_URL}
-			onclick={() => captureAppStoreClick(placement)}>{m().common.download}</a
+			onclick={() => captureAppStoreClick(placement)}><Roll text={m().common.download} /></a
 		>
 		<ul class="pricing">
 			{#each t.pricing as line (line)}
@@ -350,35 +351,6 @@
 			margin-top: 0;
 			padding-bottom: 48px;
 		}
-	}
-
-	/* The marquee button: a 14px pill, 36px tall. Apple's is blue; ours is
-	   the lime. */
-	.button {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		min-width: 60px;
-		padding: 8px 15px;
-		border-radius: 980px;
-		background: var(--btn-bg);
-		color: var(--btn-fg);
-		font-family: var(--font-sans);
-		font-size: 14px;
-		line-height: 1.4285914286;
-		font-weight: var(--weight-regular);
-		letter-spacing: -0.016em;
-		text-decoration: none;
-		transition: opacity var(--duration-fast) var(--ease-out);
-	}
-
-	.button:hover {
-		opacity: 0.85;
-	}
-
-	.button:focus-visible {
-		outline: 2px solid var(--lime-ink);
-		outline-offset: 3px;
 	}
 
 	/* typography-media-hero-body-reduced. */

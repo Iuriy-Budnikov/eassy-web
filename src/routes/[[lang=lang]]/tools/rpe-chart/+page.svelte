@@ -60,7 +60,7 @@
 	<section class="block" aria-labelledby="read-title">
 		<div class="copy">
 			<h2 class="h-section" id="read-title">
-				{t.read.title[0]}<br />{t.read.title[1]}
+				{t.read.title[0]}<br /><span class="h-more">{t.read.title[1]}</span>
 			</h2>
 			<p class="intro">{t.read.intro}</p>
 		</div>

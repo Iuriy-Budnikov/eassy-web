@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import Roll from '$lib/ui/Roll.svelte';
 	import { fill, href, lang, LANGUAGES, m } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -150,7 +152,7 @@
 	{/if}
 
 	<p class="all">
-		<a class="link" href={href('/exercises')}>{t.all}</a>
+		<a class="split sm" href={href('/exercises')}><span class="split-text"><Roll text={t.all} /></span><span class="split-arrow"><Arrow size={18} /></span></a>
 	</p>
 </SearchPage>
 
@@ -190,16 +192,20 @@
 
 	.related a {
 		display: block;
-		padding: 0.45em 1em;
+		padding: 0.625em 1em;
+		border: 1px solid var(--hairline-strong);
 		border-radius: var(--radius-round);
-		background: var(--surface);
 		color: var(--fg);
+		font-weight: var(--weight-semibold);
+		transition:
+			background-color var(--duration-hover),
+			border-color var(--duration-hover);
 		text-decoration: none;
 	}
 
 	.related a:hover {
-		background: var(--lime-ink);
-		color: #000;
+		border-color: var(--fill-20);
+		background: var(--fill-20);
 	}
 
 	.faq {

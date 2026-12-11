@@ -59,7 +59,7 @@
 	<section class="block" aria-labelledby="why-title">
 		<div class="copy">
 			<h2 class="h-section" id="why-title">
-				{t.why.title[0]}<br />{t.why.title[1]}
+				{t.why.title[0]}<br /><span class="h-more">{t.why.title[1]}</span>
 			</h2>
 			<p class="intro">{t.why.intro}</p>
 		</div>

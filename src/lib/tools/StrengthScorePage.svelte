@@ -92,7 +92,7 @@
 	<section class="block" aria-labelledby="scale-title">
 		<div class="copy">
 			<h2 class="h-section" id="scale-title">
-				{t.scale.title[0]}<br />{t.scale.title[1]}
+				{t.scale.title[0]}<br /><span class="h-more">{t.scale.title[1]}</span>
 			</h2>
 			<p class="intro">{t.scale.intro}</p>
 		</div>

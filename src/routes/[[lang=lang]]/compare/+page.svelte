@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import { seeMore } from '$lib/ui/see-more';
 	import { ALTERNATIVES, app, COMPARED, ROUNDUP_IDS, type CompetitorId } from '$lib/compare';
 	import { fill, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -57,28 +59,28 @@
 		<p class="lead">{t.hub.intro}</p>
 	</header>
 
-	<ul class="tiles">
+	<ul class="tiles card-grid" use:seeMore={{ items: 'a', label: m().common.seeMore }}>
 		{#each items as item (item.path)}
 			<li class="tile">
-				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
+				<a href={item.path}>{item.title}<span class="arrow"><Arrow /></span></a>
 			</li>
 		{/each}
 	</ul>
 
 	<h2 class="h-section switch">{t.hub.alternatives}</h2>
-	<ul class="tiles">
+	<ul class="tiles card-grid" use:seeMore={{ items: 'a', label: m().common.seeMore }}>
 		{#each switching as item (item.path)}
 			<li class="tile">
-				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
+				<a href={item.path}>{item.title}<span class="arrow"><Arrow /></span></a>
 			</li>
 		{/each}
 	</ul>
 
 	<h2 class="h-section switch">{m().roundups.hub}</h2>
-	<ul class="tiles">
+	<ul class="tiles card-grid" use:seeMore={{ items: 'a', label: m().common.seeMore }}>
 		{#each best as item (item.path)}
 			<li class="tile">
-				<a href={item.path}>{item.title}<span aria-hidden="true"> ›</span></a>
+				<a href={item.path}>{item.title}<span class="arrow"><Arrow /></span></a>
 			</li>
 		{/each}
 	</ul>
@@ -105,18 +107,18 @@
 	}
 
 	.tiles {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
-		gap: var(--space-20);
-		max-width: 64rem;
-		margin: 0 auto;
-		padding: 0;
-		list-style: none;
+		max-width: 72rem;
 	}
 
 	.tiles a {
-		display: block;
-		padding: clamp(1.5rem, 3vw, 2.25rem);
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: var(--space-32);
+		box-sizing: border-box;
+		height: 100%;
+		min-height: 12rem;
+		padding: clamp(2rem, 3vw, 2.5rem);
 		font-family: var(--font-display);
 		font-size: clamp(1.375rem, 2.2vw, 1.75rem);
 		font-weight: var(--weight-bold);
@@ -125,12 +127,31 @@
 		text-decoration: none;
 	}
 
-	.tiles a span {
-		color: var(--lime-ink);
+	/* The arrow turns to point the way, as on Flatstudio's cases. */
+	.arrow {
+		display: grid;
+		place-items: center;
+		align-self: flex-start;
+		width: 2.5rem;
+		height: 2.5rem;
+		border-radius: var(--radius-plate);
+		background: var(--fill-20);
+		color: var(--fg);
+		transition:
+			background-color var(--duration-hover),
+			color var(--duration-hover);
 	}
 
-	.tiles a:hover {
-		text-decoration: underline;
-		text-underline-offset: 0.2em;
+	.arrow :global(svg) {
+		transition: transform var(--duration-hover);
+	}
+
+	.tiles a:hover .arrow {
+		background: var(--lime);
+		color: var(--brand-ink);
+	}
+
+	.tiles a:hover .arrow :global(svg) {
+		transform: rotate(45deg);
 	}
 </style>

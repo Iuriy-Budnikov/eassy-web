@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import Roll from '$lib/ui/Roll.svelte';
 	import { fill, href, lang, LANGUAGES, m, num } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -284,8 +286,8 @@
 	{/if}
 
 	<p class="all">
-		{#if oneRepMax}<a class="link" href={oneRepMax}>{t.oneRepMax}</a>{/if}
-		<a class="link" href={href('/exercises')}>{t.all}</a>
+		{#if oneRepMax}<a class="split sm" href={oneRepMax}><span class="split-text"><Roll text={t.oneRepMax} /></span><span class="split-arrow"><Arrow size={18} /></span></a>{/if}
+		<a class="split sm" href={href('/exercises')}><span class="split-text"><Roll text={t.all} /></span><span class="split-arrow"><Arrow size={18} /></span></a>
 	</p>
 </SearchPage>
 
@@ -302,7 +304,7 @@
 	.card {
 		margin: 0;
 		overflow: hidden;
-		border-radius: var(--radius-card, 1.75rem);
+		border-radius: var(--radius-card);
 		background: #fff;
 	}
 
@@ -318,8 +320,10 @@
 		gap: var(--space-20);
 	}
 
+	/* White: the global .intro would set it grey with the copy under it. */
 	.intro h1 {
 		margin: 0;
+		color: var(--fg);
 	}
 
 	.lead {
@@ -492,7 +496,7 @@
 	.thumb {
 		display: block;
 		overflow: hidden;
-		border-radius: var(--radius-card, 1.25rem);
+		border-radius: 1.5rem;
 		background: #fff;
 	}
 

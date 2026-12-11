@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import Roll from '$lib/ui/Roll.svelte';
 	import { image, musclePath, type Muscle } from '$lib/exercises';
 	import { fill, href, lang, LANGUAGES, m, num } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
@@ -122,7 +124,7 @@
 		<Questions items={g.faq} />
 	</div>
 
-	<p class="all"><a class="link" href={href('/guides')}>{t.all}</a></p>
+	<p class="all"><a class="split sm" href={href('/guides')}><span class="split-text"><Roll text={t.all} /></span><span class="split-arrow"><Arrow size={18} /></span></a></p>
 </SearchPage>
 
 <style>
@@ -178,7 +180,7 @@
 	.thumb {
 		display: block;
 		overflow: hidden;
-		border-radius: var(--radius-card, 1rem);
+		border-radius: 1.5rem;
 		background: #fff;
 	}
 

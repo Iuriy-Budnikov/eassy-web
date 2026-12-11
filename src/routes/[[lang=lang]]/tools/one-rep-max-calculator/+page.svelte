@@ -77,7 +77,7 @@
 
 	<section class="block" aria-labelledby="percent-title">
 		<div class="copy">
-			<h2 class="h-section" id="percent-title">{t.percent.title[0]}<br />{t.percent.title[1]}</h2>
+			<h2 class="h-section" id="percent-title">{t.percent.title[0]}<br /><span class="h-more">{t.percent.title[1]}</span></h2>
 			<p class="intro">{t.percent.intro}</p>
 		</div>
 		<PercentTable oneRepMax={set.oneRepMax} />

@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import Roll from '$lib/ui/Roll.svelte';
 	import { fill, href, m, plural } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -121,7 +123,7 @@
 		</section>
 	{/if}
 
-	<p class="all"><a class="link" href={href('/programs')}>{t.all}</a></p>
+	<p class="all"><a class="split sm" href={href('/programs')}><span class="split-text"><Roll text={t.all} /></span><span class="split-arrow"><Arrow size={18} /></span></a></p>
 </SearchPage>
 
 <style>

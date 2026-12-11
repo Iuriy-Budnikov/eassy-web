@@ -54,7 +54,7 @@
 		display: block;
 		overflow: hidden;
 		margin-bottom: var(--space-8);
-		border-radius: var(--radius-card, 1.5rem);
+		border-radius: 1.5rem;
 		background: #fff;
 	}
 

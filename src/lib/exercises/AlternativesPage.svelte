@@ -178,7 +178,7 @@
 	.thumb {
 		display: block;
 		overflow: hidden;
-		border-radius: var(--radius-card, 1rem);
+		border-radius: 1.5rem;
 		background: #fff;
 	}
 

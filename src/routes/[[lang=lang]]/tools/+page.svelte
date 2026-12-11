@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { seeMore } from '$lib/ui/see-more';
 	import TermLinks from '$lib/glossary/TermLinks.svelte';
 	import { fill, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -34,7 +35,7 @@
 	<h1 class="h-section">{t.heading}</h1>
 	<p class="intro">{t.intro}</p>
 
-	<ul class="tools">
+	<ul class="tools" use:seeMore={{ items: '.main', label: m().common.seeMore }}>
 		{#each TOOLS as tool (tool.path)}
 			<li class="tile">
 				<a class="main" href={href(tool.path)}>
@@ -89,17 +90,16 @@
 		display: flex;
 		flex-direction: column;
 		height: 100%;
-		transition: background-color var(--duration-fast) var(--ease-out);
 	}
 
 	.tile:has(.main:hover) {
-		background: var(--border);
+		background: var(--fill-20);
 	}
 
 	.main {
 		display: block;
 		flex: 1;
-		padding: var(--space-32) var(--space-32) var(--space-20);
+		padding: var(--space-40) var(--space-40) var(--space-20);
 		border-radius: inherit;
 		color: var(--fg);
 		text-decoration: none;
@@ -115,7 +115,7 @@
 		flex-wrap: wrap;
 		gap: var(--space-8);
 		margin: 0;
-		padding: 0 var(--space-32) var(--space-32);
+		padding: 0 var(--space-40) var(--space-40);
 		list-style: none;
 	}
 
@@ -124,21 +124,27 @@
 		align-items: center;
 		height: 2rem;
 		padding: 0 var(--space-16);
-		border: 1px solid var(--border-strong);
+		border: 1px solid var(--hairline-strong);
 		border-radius: var(--radius-round);
 		color: var(--fg);
 		font-size: var(--font-size-150);
+		font-weight: var(--weight-semibold);
 		text-decoration: none;
+		transition:
+			background-color var(--duration-hover),
+			color var(--duration-hover);
 	}
 
 	.variants a:hover {
-		border-color: var(--fg-muted);
+		border-color: var(--fg);
+		background: var(--fg);
+		color: #000;
 	}
 
 	h2 {
 		margin: 0 0 var(--space-8);
 		font-size: var(--type-tile);
-		font-weight: var(--weight-semibold);
+		font-weight: var(--weight-bold);
 		letter-spacing: -0.02em;
 	}
 

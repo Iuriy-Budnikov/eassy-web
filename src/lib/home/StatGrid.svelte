@@ -18,7 +18,7 @@
 
 <section class="section" aria-labelledby="stats-title">
 	<div class="section-inner">
-		<h2 class="h-section copy-block" id="stats-title">{t.title[0]}<br />{t.title[1]}</h2>
+		<h2 class="h-section copy-block" id="stats-title">{t.title[0]}<br /><span class="h-more">{t.title[1]}</span></h2>
 
 		<ul class="grid">
 			{#each stats as s (s.label)}

@@ -70,7 +70,7 @@
 			</g>
 		</g>
 	</svg>
-	<h2 class="h-xl" id="cta-title">{t.title[0]}<br />{t.title[1]}</h2>
+	<h2 class="h-xl" id="cta-title">{t.title[0]}<br /><span class="h-more">{t.title[1]}</span></h2>
 	<p class="lead">{t.lead}</p>
 	<AppStoreBadge {placement} />
 	<p class="meta">{t.meta}</p>

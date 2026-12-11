@@ -14,7 +14,7 @@
 <section class="app" aria-labelledby="app-title">
 	<div class="copy">
 		<span class="eyebrow">{m().appClose.eyebrow}</span>
-		<h2 class="h-section" id="app-title">{title[0]}<br />{title[1]}</h2>
+		<h2 class="h-section" id="app-title">{title[0]}<br /><span class="h-more">{title[1]}</span></h2>
 		<p class="intro">{@render children()}</p>
 	</div>
 	<picture>

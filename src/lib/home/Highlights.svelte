@@ -372,7 +372,7 @@
 		margin-top: var(--section-gap);
 		padding: 200px 0 224px;
 		background: rgb(17 17 17);
-		scroll-margin-top: 3.25rem;
+		scroll-margin-top: var(--header-h);
 	}
 
 	@media (max-width: 1068px) {
@@ -485,8 +485,8 @@
 		container-type: size;
 		aspect-ratio: var(--card-ratio);
 		isolation: isolate;
-		clip-path: inset(1px round 28px);
-		border-radius: 28px;
+		clip-path: inset(1px round var(--radius-card));
+		border-radius: var(--radius-card);
 		background: #000;
 	}
 

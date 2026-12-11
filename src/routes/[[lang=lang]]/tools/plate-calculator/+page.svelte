@@ -62,7 +62,7 @@
 	<section class="block" aria-labelledby="loading-title">
 		<div class="copy">
 			<h2 class="h-section" id="loading-title">
-				{t.loading.title[0]}<br />{t.loading.title[1]}
+				{t.loading.title[0]}<br /><span class="h-more">{t.loading.title[1]}</span>
 			</h2>
 			<p class="intro">{t.loading.intro}</p>
 		</div>

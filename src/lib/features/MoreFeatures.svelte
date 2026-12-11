@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { seeMore } from '$lib/ui/see-more';
 	import { href, m } from '$lib/i18n';
 	import { FEATURES } from '.';
 
@@ -25,7 +26,7 @@
 <section class="section" aria-labelledby="more-title">
 	<div class="section-inner">
 		<h2 class="h-section" id="more-title">{m().features.more}</h2>
-		<ul>
+		<ul use:seeMore={{ items: 'a', label: m().common.seeMore }}>
 			{#each items as item (item.path)}
 				<li class="tile">
 					<a href={href(item.path)}>
@@ -61,7 +62,7 @@
 		gap: var(--space-12);
 		height: 100%;
 		box-sizing: border-box;
-		padding: clamp(1.5rem, 3vw, 2.25rem);
+		padding: clamp(2rem, 3vw, 2.5rem);
 		color: var(--fg);
 		text-decoration: none;
 	}
@@ -82,15 +83,10 @@
 		line-height: 1.5;
 	}
 
-	a:hover .link {
-		text-decoration: underline;
-		text-underline-offset: 0.2em;
-	}
-
 	a:focus-visible {
 		outline: 2px solid var(--lime-ink);
 		outline-offset: -2px;
-		border-radius: var(--radius-tile);
+		border-radius: var(--radius-card);
 	}
 
 	@media (max-width: 48rem) {

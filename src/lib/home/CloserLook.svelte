@@ -354,7 +354,7 @@
 		grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
 		align-items: center;
 		gap: clamp(1.5rem, 4vw, 4rem);
-		height: min(44rem, calc(100svh - 3.25rem - 3rem));
+		height: min(44rem, calc(100svh - var(--header-h) - 3rem));
 		padding: clamp(1.5rem, 3vw, 3rem);
 		border-radius: var(--radius-tile);
 		background: radial-gradient(120% 90% at 70% 50%, #18181a 0%, #000 70%);
@@ -365,13 +365,13 @@
 	   past, one stop per 70% of a screen. */
 	@media (min-width: 48.0625rem) {
 		.track {
-			height: calc(100svh - 3.25rem + (var(--stops) - 1) * 70svh);
+			height: calc(100svh - var(--header-h) + (var(--stops) - 1) * 70svh);
 		}
 
 		.pin {
 			position: sticky;
-			top: 3.25rem;
-			height: calc(100svh - 3.25rem);
+			top: var(--header-h);
+			height: calc(100svh - var(--header-h));
 			display: grid;
 			align-content: center;
 		}
@@ -400,7 +400,7 @@
 		padding: 0;
 		overflow: hidden;
 		border: 0;
-		border-radius: 1.75rem;
+		border-radius: 1.5rem;
 		background: rgb(255 255 255 / 10%);
 		backdrop-filter: blur(12px);
 		color: var(--fg);
