@@ -17,6 +17,8 @@ export default {
 	},
 
 	hero: {
+		/** The badge over the headline. */
+		badge: 'Free for iPhone and Apple Watch',
 		title: ['Every rep.', 'On your wrist.'],
 		alt: 'eassy on Apple Watch Ultra mid-workout: set 2 of Dumbbell Incline Bench Press is started, finished, logged at 10 reps of 60 lb, and the rest timer starts.',
 		pricing: [
@@ -257,6 +259,8 @@ export default {
 	},
 
 	cta: {
+		/** The giant link to the App Store: at rest, then on hover. */
+		big: ['Get eassy', 'It’s free'],
 		title: ['Less app.', 'More training.'],
 		lead: 'Free on the App Store for iPhone and Apple Watch.',
 		meta: 'No account. Your data stays on your iPhone.'

@@ -13,6 +13,8 @@ export default {
 	},
 
 	hero: {
+		/** The badge over the headline. */
+		badge: 'Gratuit pour iPhone et Apple Watch',
 		title: ['Chaque répétition.', 'Au poignet.'],
 		alt: 'eassy sur Apple Watch Ultra en pleine séance : la série 2 de développé incliné aux haltères est lancée, terminée, enregistrée à 10 répétitions à 60 lb, et le minuteur de repos démarre.',
 		pricing: [
@@ -245,6 +247,8 @@ export default {
 	},
 
 	cta: {
+		/** The giant link to the App Store: at rest, then on hover. */
+		big: ['Essaie eassy', 'C’est gratuit'],
 		title: ['Moins d’app.', 'Plus d’entraînement.'],
 		lead: 'Gratuit sur l’App Store pour iPhone et Apple Watch.',
 		meta: 'Pas de compte. Tes données restent sur ton iPhone.'

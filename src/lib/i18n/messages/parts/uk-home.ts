@@ -13,6 +13,8 @@ export default {
 	},
 
 	hero: {
+		/** The badge over the headline. */
+		badge: 'Безкоштовно для iPhone і Apple Watch',
 		title: ['Кожне повторення.', 'На зап’ясті.'],
 		alt: 'eassy на Apple Watch Ultra під час тренування: другий підхід жиму гантелей на похилій лаві розпочато, завершено й записано — 10 повторень із 60 lb, — і запускається таймер відпочинку.',
 		pricing: [
@@ -245,6 +247,8 @@ export default {
 	},
 
 	cta: {
+		/** The giant link to the App Store: at rest, then on hover. */
+		big: ['Спробуйте eassy', 'Це безкоштовно'],
 		title: ['Менше в телефоні.', 'Більше в залі.'],
 		lead: 'Безкоштовно в App Store для iPhone і Apple Watch.',
 		meta: 'Без облікового запису. Ваші дані залишаються на вашому iPhone.'

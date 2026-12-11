@@ -664,6 +664,28 @@ a.badge:hover {
 	}
 }
 
+/* A badge in the accent, for a section's eyebrow. */
+.badge.accent {
+	color: var(--lime-ink);
+}
+
+/*
+ * A homepage section's head after Flatstudio: the eyebrow as a badge, the
+ * claim, then grey copy, set left in the page column.
+ */
+.section-head {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-24);
+	max-width: var(--width-copy);
+	text-align: start;
+}
+
+.section-head > * {
+	margin: 0;
+}
+
 /* A dotted rule between parts of a page. */
 .rule {
 	height: 4px;
@@ -681,8 +703,9 @@ a.badge:hover {
 	scroll-margin-top: var(--header-h);
 }
 
+/* The page column, the same width as the header's panel and the footer. */
 .section-inner {
-	max-width: var(--width-page);
+	max-width: calc(var(--width-page) - 2 * var(--gutter));
 	margin-inline: auto;
 }
 

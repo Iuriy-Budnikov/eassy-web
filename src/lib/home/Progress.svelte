@@ -1,12 +1,15 @@
 <script lang="ts">
 	import { href, m } from '$lib/i18n';
 	import { featurePath } from '$lib/features';
+	import Arrow from '$lib/ui/Arrow.svelte';
+	import Roll from '$lib/ui/Roll.svelte';
 	import ScrollPhone, { type ScrollClip } from './ScrollPhone.svelte';
 
 	/**
-	 * Progress, after Apple's "Run circles around your data": a large claim,
-	 * then one feature per row — headline, a paragraph, the screen — with the
-	 * screen alternating sides. Copy is condensed from the FAQ and /support;
+	 * Progress, after Apple's "Run circles around your data" in Flatstudio's
+	 * dress: the section head set left, then one feature per row — the screen
+	 * on black beside a grey card with the eyebrow, headline and paragraph —
+	 * with the screen alternating sides. Copy is condensed from the FAQ and /support;
 	 * each row's is under its id in home.progress. Rows with a Feature
 	 * landing link to it.
 	 */
@@ -21,8 +24,8 @@
 
 <section class="section" id="progress" aria-labelledby="progress-title">
 	<div class="section-inner">
-		<div class="copy-block head">
-			<p class="eyebrow">{t.eyebrow}</p>
+		<div class="section-head">
+			<p class="badge accent">{t.eyebrow}</p>
 			<h2 class="h-xl" id="progress-title">{t.title}</h2>
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 			<p class="lead">{@html t.lead}</p>
@@ -35,12 +38,16 @@
 						<ScrollPhone clip={f.clip} side={i % 2 === 1 ? 'right' : 'left'} alt={f.alt} />
 					</div>
 					<div class="text">
-						<p class="eyebrow small">{f.eyebrow}</p>
+						<p class="badge accent">{f.eyebrow}</p>
 						<h3 class="h-section">{f.title}</h3>
 						<p class="intro">{f.body} <strong>{f.strong}</strong></p>
 						{#if f.id !== 'trends'}
 							<p class="more">
-								<a class="link" href={href(featurePath(f.id))}>{m().features[f.id].link}</a>
+<a class="split sm" href={href(featurePath(f.id))}
+									><span class="split-text"><Roll text={m().features[f.id].link} /></span><span class="split-arrow"
+										><Arrow size={18} /></span
+									></a
+								>
 							</p>
 						{/if}
 					</div>
@@ -51,19 +58,11 @@
 </section>
 
 <style>
-	.head {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-24);
-		text-align: center;
-	}
-
 	.rows {
 		display: flex;
 		flex-direction: column;
 		gap: clamp(5rem, 10vw, 9rem);
-		max-width: 64rem;
-		margin: clamp(4rem, 8vw, 7rem) auto 0;
+		margin: clamp(4rem, 8vw, 7rem) 0 0;
 		padding: 0;
 		list-style: none;
 	}
@@ -88,15 +87,19 @@
 		margin: 0;
 	}
 
+	/* The row's copy in a grey card; the phone beside it stays on black. */
 	.text {
 		display: flex;
 		flex-direction: column;
-		gap: var(--space-16);
+		align-items: flex-start;
+		gap: var(--space-20);
+		padding: clamp(2rem, 4vw, 3.5rem);
+		border-radius: var(--radius-card);
+		background: var(--fill-10);
 	}
 
-	.eyebrow.small {
+	.text > * {
 		margin: 0;
-		font-size: var(--font-size-300);
 	}
 
 	@media (max-width: 48rem) {

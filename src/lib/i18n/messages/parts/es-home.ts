@@ -13,6 +13,8 @@ export default {
 	},
 
 	hero: {
+		/** The badge over the headline. */
+		badge: 'Gratis para iPhone y Apple Watch',
 		title: ['Cada repetición.', 'En tu muñeca.'],
 		alt: 'eassy en un Apple Watch Ultra en pleno entrenamiento: la serie 2 de press inclinado con mancuernas empieza, termina y queda registrada con 10 repeticiones con 60 lb, y arranca el temporizador de descanso.',
 		pricing: [
@@ -245,6 +247,8 @@ export default {
 	},
 
 	cta: {
+		/** The giant link to the App Store: at rest, then on hover. */
+		big: ['Prueba eassy', 'Es gratis'],
 		title: ['Menos app.', 'Más entreno.'],
 		lead: 'Gratis en el App Store para iPhone y Apple Watch.',
 		meta: 'Sin cuenta. Tus datos se quedan en tu iPhone.'

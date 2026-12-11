@@ -11,7 +11,7 @@ The one device the homepage is built around — Apple Watch. iPhone appears only
 _Avoid_: Main product, featured device
 
 **Hero**:
-The first screen: the headline, a large tilted Apple Watch playing the Hero clip, the download button and the two lines on price and privacy.
+The first screen: a badge, the headline with the Hero clip playing small in its first line, a large tilted Apple Watch playing the Hero clip, the download button and the two lines on price and privacy.
 _Avoid_: Banner, header, marquee
 
 **Hero clip**:
@@ -47,7 +47,7 @@ One feature in Progress (Smart Progression, Training Balance, Trends): its eyebr
 _Avoid_: Feature card, slide, block
 
 **Stat grid**:
-The two-by-two block of big numbers with a label under each.
+The four big numbers, each with a label under it.
 _Avoid_: Counters, metrics, KPIs
 
 ### Search pages

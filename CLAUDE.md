@@ -82,7 +82,10 @@ black (`docs/adr/0001-black-only-site.md`). Page vocabulary (Hero device,
 Highlights, Closer look, Real screen, Atmosphere shot/break) is in
 `GLOSSARY.md`.
 
-The structure is Apple's; the interface details follow flatstudio.co
+The 3D watch, Highlights, Closer look and the Atmosphere breaks keep Apple's
+structure; the other homepage sections (Hero headline, Readiness, Progress,
+Stat grid, Privacy, FAQ, the giant close) and every interface detail follow
+flatstudio.co
 (`docs/adr/0004-apple-structure-flatstudio-details.md`): 40px cards
 (`--radius-card`), rounded-rectangle buttons (`.btn`, the split `.split`),
 `.link` with an arrow, `.badge` pills, `.card-grid` with its staggered middle

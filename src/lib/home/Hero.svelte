@@ -8,7 +8,12 @@
 	import type { Pose } from './hero-watch';
 
 	/**
-	 * The Hero, built to Apple's Watch Ultra 4 media hero
+	 * The headline follows Flatstudio's hero (docs/adr/0004): a badge, then a
+ * large headline set left in the page column, the Hero clip playing small
+ * inside its first line and its second sentence in grey. The media and the
+ * action under it are still Apple's, below.
+ *
+ * The rest was built to Apple's Watch Ultra 4 media hero
 	 * (section-media-hero, media-layout-inline-center, headline-uppercase):
 	 *
 	 * Measured on apple.com at 1920x873 and copied, from the bottom of the
@@ -75,6 +80,14 @@
 	let canvas = $state<HTMLCanvasElement>();
 	let video = $state<HTMLVideoElement>();
 	let drawn = $state(false);
+	let thumb = $state<HTMLVideoElement>();
+	let playing = $state(false);
+
+	// The inline clip plays only for readers who don't ask for less motion.
+	$effect(() => {
+		if (!thumb || window.matchMedia(still).matches) return;
+		thumb.play().catch(() => {});
+	});
 
 	$effect(() => {
 		if (!media || !canvas || !video || window.matchMedia(still).matches) return;
@@ -140,7 +153,18 @@
 
 <section class="hero" aria-labelledby="hero-title">
 	<div class="header">
-		<h1 class="headline" id="hero-title">{headline[0]}<br />{headline[1]}</h1>
+		<span class="badge">{t.badge}</span>
+		<h1 class="headline" id="hero-title">
+			<!-- The Hero clip, small and inline at the start of the headline, as
+			     Flatstudio sets its showreel. Left out with reduced motion. -->
+			<span class="thumb" class:playing aria-hidden="true">
+				<video bind:this={thumb} muted loop playsinline preload="none" onplaying={() => (playing = true)}>
+					<source src="{recording}.av1.mp4" type="video/mp4; codecs=av01.0.01M.08" />
+					<source src="{recording}.mp4" type="video/mp4" />
+				</video>
+			</span>
+			{headline[0]} <span class="h-more">{headline[1]}</span>
+		</h1>
 	</div>
 
 	<div class="media" class:standing={scene} bind:this={media}>
@@ -205,8 +229,17 @@
 		}
 	}
 
+	/* The headline block, in the page column and set left. */
 	.header {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--space-24);
+		box-sizing: border-box;
+		width: 100%;
+		max-width: var(--width-page);
 		padding: var(--marquee-padding) var(--gutter) 0;
+		text-align: start;
 	}
 
 	.header + .media {
@@ -217,6 +250,7 @@
 	   screen, with Safari's bars showing. */
 	@media (max-width: 734px) {
 		.header {
+			gap: var(--space-16);
 			padding-top: 28px;
 		}
 
@@ -225,32 +259,50 @@
 		}
 	}
 
-	/* typography-media-hero-headline-base, in capitals. */
+	.badge {
+		color: var(--fg-muted);
+	}
+
+	/* Flatstudio's hero headline: bold, tight, sentence case. */
 	.headline {
 		margin: 0;
-		padding-top: 8px;
 		font-family: var(--font-display);
-		font-size: 64px;
-		line-height: 1.0625;
-		font-weight: var(--weight-semibold);
-		letter-spacing: -0.009em;
-		text-transform: uppercase;
-		color: #f5f5f7;
+		font-size: clamp(2.5rem, 7.6vw, 7.5rem);
+		line-height: 1;
+		font-weight: var(--weight-bold);
+		letter-spacing: -0.04em;
+		color: var(--fg);
+		text-wrap: balance;
 	}
 
-	@media (max-width: 1068px) {
-		.headline {
-			font-size: 56px;
-			line-height: 1.0714285714;
-			letter-spacing: -0.005em;
-		}
+	/* The clip as a rounded plate the height of the capitals. */
+	.thumb {
+		display: inline-block;
+		width: 1.4em;
+		height: 0.74em;
+		margin-inline-end: 0.12em;
+		overflow: hidden;
+		border-radius: 0.22em;
+		background: var(--fill-20);
+		vertical-align: baseline;
 	}
 
-	@media (max-width: 734px) {
-		.headline {
-			font-size: 32px;
-			line-height: 1.125;
-			letter-spacing: 0.004em;
+	.thumb video {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		opacity: 0;
+		transition: opacity 0.4s;
+	}
+
+	.thumb.playing video {
+		opacity: 1;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.thumb {
+			display: none;
 		}
 	}
 
@@ -267,14 +319,14 @@
 	}
 
 	/* Phones: the square frame, cut down to what the screen's height leaves
-	   once the bar, headline, button and pricing lines are counted (about
-	   20.5rem). The watch keeps its width (hero-watch.ts frames by width on
+	   once the bar, badge, headline, button and pricing lines are counted
+	   (about 27rem). The watch keeps its width (hero-watch.ts frames by width on
 	   narrow frames), so only the black above and below it goes. */
 	@media (max-width: 734px) {
 		.media {
 			width: min(100vw, 540px);
 			aspect-ratio: auto;
-			height: clamp(15rem, calc(100svh - 20.5rem), calc(min(100vw, 540px) * 594 / 540));
+			height: clamp(15rem, calc(100svh - 27rem), calc(min(100vw, 540px) * 594 / 540));
 		}
 	}
 

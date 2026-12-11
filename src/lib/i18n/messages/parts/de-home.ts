@@ -13,6 +13,8 @@ export default {
 	},
 
 	hero: {
+		/** The badge over the headline. */
+		badge: 'Kostenlos für iPhone und Apple Watch',
 		title: ['Jede Wiederholung.', 'Am Handgelenk.'],
 		alt: 'eassy auf der Apple Watch Ultra mitten im Training: Satz 2 Kurzhantel-Schrägbankdrücken wird gestartet, beendet und mit 10 Wiederholungen à 60 lb erfasst, dann startet der Pausen-Timer.',
 		pricing: [
@@ -252,6 +254,8 @@ export default {
 	},
 
 	cta: {
+		/** The giant link to the App Store: at rest, then on hover. */
+		big: ['Hol dir eassy', 'Kostenlos'],
 		title: ['Weniger App.', 'Mehr Training.'],
 		lead: 'Kostenlos im App Store für iPhone und Apple Watch.',
 		meta: 'Kein Konto. Deine Daten bleiben auf deinem iPhone.'
