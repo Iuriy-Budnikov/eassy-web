@@ -170,5 +170,12 @@ export default {
 			plates: 'Weight plate'
 		}
 	},
+	/** Questions on the hubs, filled from their lists: `{title}` is the hub's, lowercased mid-sentence. */
+	hubFaq: {
+		bestQ: 'What are the best {title}?',
+		bestA: 'The most popular in eassy’s exercise library are the {list}.',
+		beginnerQ: 'Which of them suit beginners?',
+		beginnerA: 'Start with the {list}: eassy’s library rates them beginner level.'
+	},
 	all: 'All exercises'
 };

@@ -168,5 +168,12 @@ export default {
 			plates: 'mit Hantelscheiben'
 		}
 	},
+	/** Questions on the hubs, filled from their lists: `{title}` is the hub's, lowercased mid-sentence. */
+	hubFaq: {
+		bestQ: 'Was sind die besten {title}?',
+		bestA: 'Am beliebtesten in der Übungsbibliothek von eassy sind {list}.',
+		beginnerQ: 'Welche davon eignen sich für Anfänger?',
+		beginnerA: 'Fang mit {list} an: Die Bibliothek von eassy stuft sie als Anfängerübungen ein.'
+	},
 	all: 'Alle Übungen'
 };

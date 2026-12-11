@@ -168,5 +168,12 @@ export default {
 			plates: 'con discos'
 		}
 	},
+	/** Questions on the hubs, filled from their lists: `{title}` is the hub's, lowercased mid-sentence. */
+	hubFaq: {
+		bestQ: '¿Cuáles son los mejores {title}?',
+		bestA: 'Los más populares en la biblioteca de ejercicios de eassy son {list}.',
+		beginnerQ: '¿Cuáles son buenos para principiantes?',
+		beginnerA: 'Empieza por {list}: la biblioteca de eassy los clasifica como de nivel principiante.'
+	},
 	all: 'Todos los ejercicios'
 };

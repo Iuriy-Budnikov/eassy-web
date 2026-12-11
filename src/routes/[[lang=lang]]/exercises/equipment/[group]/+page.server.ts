@@ -18,7 +18,7 @@ export const load = ({ params }: { params: { lang?: string; group: string } }) =
 	const hub = equipmentHub(group, lang);
 	return {
 		group,
-		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name })),
+		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name, difficulty: e.difficulty })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name }))
 	};
 };

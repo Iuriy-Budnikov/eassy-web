@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { fill, href, m } from '$lib/i18n';
+	import { fill, href, lang, LANGUAGES, m } from '$lib/i18n';
+	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
@@ -28,7 +29,7 @@
 		/** The hub's English path. */
 		key: string;
 		placement: string;
-		items: { slug: string; name: string }[];
+		items: { slug: string; name: string; difficulty?: string | null }[];
 		english: { slug: string; name: string }[];
 		/** The "best <muscle> exercises" Guide, on a Muscle hub. */
 		guide?: { slug: string; title: string };
@@ -42,6 +43,29 @@
 	const path = $derived(href(key));
 	const items = $derived(exercises.map((e) => ({ ...e, path: href(`/exercises/${e.slug}`) })));
 
+	/** Two questions filled from the list: the most popular, and the beginner-level ones. */
+	const faq = $derived.by(() => {
+		const f = t.hubFaq;
+		const q = t.swaps.quote;
+		const list = (names: string[]) =>
+			new Intl.ListFormat(LANGUAGES[lang()].numbers, { type: 'conjunction' }).format(
+				names.map((n) => `${q[0]}${n}${q[1]}`)
+			);
+		const named = lang() === 'de' ? title : title.charAt(0).toLocaleLowerCase() + title.slice(1);
+		const out: { q: string; a: string }[] = [];
+		if (exercises.length >= 3) {
+			out.push({
+				q: fill(f.bestQ, { title: named }),
+				a: fill(f.bestA, { list: list(exercises.slice(0, 3).map((e) => e.name)) })
+			});
+		}
+		const easy = exercises.filter((e) => e.difficulty === 'Beginner').slice(0, 3);
+		if (easy.length) {
+			out.push({ q: f.beginnerQ, a: fill(f.beginnerA, { list: list(easy.map((e) => e.name)) }) });
+		}
+		return out;
+	});
+
 	const jsonLd = $derived([
 		{
 			'@context': 'https://schema.org',
@@ -54,7 +78,20 @@
 				name: e.name,
 				url: absolute(e.path)
 			}))
-		}
+		},
+		...(faq.length
+			? [
+					{
+						'@context': 'https://schema.org',
+						'@type': 'FAQPage',
+						mainEntity: faq.map((x) => ({
+							'@type': 'Question',
+							name: x.q,
+							acceptedAnswer: { '@type': 'Answer', text: x.a }
+						}))
+					}
+				]
+			: [])
 	]);
 </script>
 
@@ -94,6 +131,12 @@
 	{/each}
 
 	<ExerciseGrid {items} />
+
+	{#if faq.length}
+		<div class="faq">
+			<Questions items={faq} />
+		</div>
+	{/if}
 
 	{#if english.length}
 		<section class="more" aria-labelledby="more-title">
@@ -157,6 +200,11 @@
 	.related a:hover {
 		background: var(--lime-ink);
 		color: #000;
+	}
+
+	.faq {
+		max-width: 44rem;
+		margin: clamp(4rem, 8vw, 6rem) auto 0;
 	}
 
 	.guide {

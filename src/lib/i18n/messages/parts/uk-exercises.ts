@@ -168,5 +168,12 @@ export default {
 			plates: 'з млинцями'
 		}
 	},
+	/** Questions on the hubs, filled from their lists: `{title}` is the hub's, lowercased mid-sentence. */
+	hubFaq: {
+		bestQ: 'Які найкращі {title}?',
+		bestA: 'Найпопулярніші в бібліотеці вправ eassy: {list}.',
+		beginnerQ: 'Які з них підходять новачкам?',
+		beginnerA: 'Почніть із таких: {list}. У бібліотеці eassy це вправи початкового рівня.'
+	},
 	all: 'Усі вправи'
 };
