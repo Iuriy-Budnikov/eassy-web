@@ -1,0 +1,466 @@
+{
+	"progressive-overload": {
+		"slug": "sobrecarga-progresiva",
+		"title": "Sobrecarga progresiva: cómo seguir ganando fuerza",
+		"description": "Qué es la sobrecarga progresiva, cómo aplicarla (peso, repeticiones, series, variantes más duras), a qué ritmo progresar y cuándo frenar.",
+		"lead": "Tu cuerpo se adapta al entrenamiento que le das y después deja de cambiar. La sobrecarga progresiva consiste en pedirle un poco más con el tiempo, para que la adaptación no se agote nunca.",
+		"sections": [
+			{
+				"heading": "De dónde viene la idea",
+				"paragraphs": [
+					"En los años cuarenta, Thomas DeLorme rehabilitaba a soldados heridos con series de levantamientos cada vez más pesados y subía la carga a medida que ganaban fuerza. Su ejercicio de resistencia progresiva es la base de cómo siguen funcionando la mayoría de los programas de fuerza.",
+					"La postura del American College of Sports Medicine sobre el entrenamiento de fuerza incluye la sobrecarga progresiva entre sus principios fundamentales, junto con la especificidad y la variación."
+				]
+			},
+			{
+				"heading": "Cuatro formas de hacer más",
+				"paragraphs": [
+					"Subir el peso es la más evidente, pero no la única. Cualquiera de estas hace que un entrenamiento sea más duro que el anterior:"
+				],
+				"list": [
+					"Más peso con las mismas repeticiones.",
+					"Más repeticiones con el mismo peso.",
+					"Más series para el mismo músculo.",
+					"Una variante más difícil, más rango de movimiento o una bajada más lenta."
+				]
+			},
+			{
+				"heading": "Elige la progresión según el ejercicio",
+				"paragraphs": [
+					"Si estás empezando, normalmente puedes subir un poco de peso en cada sesión. Es la progresión lineal, y programas como el 5×5 se basan en ella durante meses.",
+					"Cuando se estanca, entra la doble progresión: mantén el peso hasta llegar al tope de tu rango de repeticiones en todas las series, y entonces sube el peso y vuelve a la parte baja del rango. Va bien en ejercicios donde el salto de peso más pequeño es grande, como las mancuernas o las máquinas con placas pesadas.",
+					"Los multiarticulares pesados avanzan despacio y exigen cumplir cada objetivo; los ejercicios de aislamiento admiten pasos más pequeños y suaves."
+				]
+			},
+			{
+				"heading": "Cuándo no subir",
+				"paragraphs": [
+					"El progreso no es una línea recta. Después de un parón, empieza desde donde estás, no desde donde estabas. Los días en que has dormido poco o la última semana ha sido mucho más dura de lo normal, mantener tus números ya es progresar. Y cada pocas semanas de entrenamiento duro, una descarga planificada deja que se disipe la fatiga para que el siguiente empujón funcione."
+				]
+			},
+			{
+				"heading": "Cómo lo hace eassy",
+				"paragraphs": [
+					"Smart Progression aplica la sobrecarga progresiva por ti. Observa tus cinco primeros entrenamientos y después fija tus próximos pesos y repeticiones a partir de lo que has levantado de verdad: los multiarticulares exigen haber cumplido el objetivo, los de aislamiento dan un paso más suave y los multiarticulares con mancuernas suman repeticiones antes que peso. Mantiene la carga tras un parón largo y en los días de preparación baja, y puedes cambiar cualquier objetivo en la propia serie."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿A qué ritmo debería subir el peso?",
+				"a": "Tan rápido como puedas sin dejar de completar tus repeticiones con buena técnica. Al principio a menudo se puede subir un poco en cada sesión; a medida que ganas fuerza, el progreso se frena a una vez por semana o menos, y sumar repeticiones primero pasa a ser más útil."
+			},
+			{
+				"q": "¿Y si ya no puedo subir peso?",
+				"a": "Suma repeticiones o series con el mismo peso, pasa a la doble progresión o haz una semana de descarga. Estancarse tras meses de progreso lineal es normal, no una señal de que algo va mal."
+			},
+			{
+				"q": "¿Tengo que subir peso en cada entrenamiento?",
+				"a": "No. Vale cualquier cambio que haga el trabajo más duro: más repeticiones, más series, una variante más difícil o una bajada más lenta."
+			}
+		]
+	},
+	"deload": {
+		"slug": "descarga",
+		"title": "Cómo y cuándo hacer una descarga",
+		"description": "Qué es una descarga, señales de que la necesitas, cómo reducir el volumen o el peso durante una semana y cómo volver de ella con más fuerza.",
+		"lead": "Una descarga es un paso atrás corto y planificado: una semana más o menos de entrenamiento más suave para que se disipe la fatiga sin perder el hábito ni la técnica de tus levantamientos.",
+		"sections": [
+			{
+				"heading": "Por qué dar un paso atrás",
+				"paragraphs": [
+					"El entrenamiento duro genera forma física y fatiga a la vez. La forma física dura; la fatiga se va antes. La descarga aprovecha esa diferencia: si aflojas unos días, la fatiga baja mientras conservas casi todo lo que has construido, y a menudo vuelves con más fuerza."
+				]
+			},
+			{
+				"heading": "Señales de que toca",
+				"paragraphs": [
+					"Algunos programas meten una descarga cada pocas semanas. Otros la hacen cuando el cuerpo la pide:"
+				],
+				"list": [
+					"Pesos que subían bien te pesan durante más de una o dos sesiones.",
+					"Fallas repeticiones que la semana pasada sacaste.",
+					"Empeoran el sueño, el ánimo o las ganas, o las molestias no se van.",
+					"Tu frecuencia cardíaca en reposo sube o tu VFC baja respecto a lo normal para ti durante varios días."
+				]
+			},
+			{
+				"heading": "Cómo hacer la descarga",
+				"paragraphs": [
+					"Sigue entrenando, pero menos. Lo habitual es reducir el volumen (menos series), la intensidad (pesos más ligeros) o ambos, manteniendo los mismos ejercicios para no perder la práctica del movimiento. La mayoría de los entrenadores no alargan la descarga más de una semana.",
+					"En un consenso Delphi de 2023 con entrenadores de fuerza y de físico, dirigido por Bell, los expertos coincidieron en que una descarga es una reducción planificada de la exigencia del entrenamiento y sirve para gestionar la fatiga, pero no hubo una única forma mejor de hacerla."
+				]
+			},
+			{
+				"heading": "La vuelta",
+				"paragraphs": [
+					"Después de la descarga, vuelve a tu entrenamiento normal con los pesos que usabas antes, no con más. Si estabas estancado, a menudo es ahí donde se reanuda el progreso."
+				]
+			},
+			{
+				"heading": "Cómo te ayuda eassy",
+				"paragraphs": [
+					"La preparación para entrenar puntúa cada mañana tu sueño, tu VFC, tu frecuencia cardíaca en reposo y tu carga de entrenamiento frente a tus propios últimos 28 días, y el equilibrio de entrenamiento te muestra cuándo tu última semana ha ido muy por delante de las seis anteriores. Varios días seguidos de preparación baja, o un equilibrio de entrenamiento que se queda alto, son buenos motivos para planificar una semana más suave."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Cada cuánto debería hacer una descarga?",
+				"a": "No hay un intervalo correcto único. Algunos programas meten una cada pocas semanas; otros la hacen cuando el progreso se estanca o las señales de recuperación empeoran durante varios días."
+			},
+			{
+				"q": "¿Perderé fuerza durante una descarga?",
+				"a": "No en una semana de entrenamiento más ligero. La forma física se pierde mucho más despacio que la fatiga, y por eso muchos se notan más fuertes después de una descarga."
+			},
+			{
+				"q": "¿Debo dejar de entrenar durante la descarga?",
+				"a": "No. Mantén los mismos ejercicios con menos series o pesos más ligeros, para no perder la práctica de los movimientos mientras se disipa la fatiga."
+			}
+		]
+	},
+	"hrv-training": {
+		"slug": "vfc-entrenamiento",
+		"title": "VFC y entrenamiento: cómo leer tu recuperación",
+		"description": "Qué te dice la variabilidad de la frecuencia cardíaca, cómo la mide el Apple Watch, por qué importa tu propia base y cómo usarla para planificar tus días.",
+		"lead": "La variabilidad de la frecuencia cardíaca es una de las pocas señales de recuperación que puedes seguir cada día sin hacer nada. Comparada con lo normal para ti, te dice cuándo tu cuerpo está listo para apretar y cuándo aún se está recuperando.",
+		"sections": [
+			{
+				"heading": "Qué es la VFC",
+				"paragraphs": [
+					"Tu corazón no late a un ritmo perfectamente constante: el tiempo entre latidos cambia un poco de uno a otro. La variabilidad de la frecuencia cardíaca mide esos cambios. Dependen del equilibrio del sistema nervioso, así que se mueven con el estrés, el sueño, las enfermedades y el entrenamiento duro.",
+					"Hay varias formas de calcularla. El Apple Watch registra la SDNN, la desviación estándar de los intervalos entre latidos, en milisegundos, y la guarda en Apple Health."
+				]
+			},
+			{
+				"heading": "Por qué importa tu propia base",
+				"paragraphs": [
+					"La VFC varía mucho de una persona a otra y con la edad, así que lo bajo para uno es alto para otro. Comparar tu cifra con una tabla dice poco. Lo que importa es cómo está hoy respecto a lo habitual en ti y cómo evoluciona a lo largo de una semana o más.",
+					"Los investigadores que monitorizan a deportistas, como Plews y colaboradores, recomiendan fijarse en una media móvil y no en lecturas sueltas, porque el valor de un solo día tiene mucho ruido."
+				]
+			},
+			{
+				"heading": "Qué puede significar una bajada",
+				"paragraphs": [
+					"Una lectura muy por debajo de lo normal suele venir después de una noche corta, alcohol, una enfermedad, un viaje o un bloque de entrenamiento duro. Por sí sola no es una regla para saltarte el gimnasio; es un motivo para fijarte en cómo te encuentras y en tus otras señales."
+				]
+			},
+			{
+				"heading": "Cómo usarla para planificar",
+				"paragraphs": [
+					"Una forma sencilla de usar la VFC:"
+				],
+				"list": [
+					"Cerca de lo normal o por encima: entrena según lo previsto, o aprieta si te encuentras bien.",
+					"Claramente por debajo un día: mantén la sesión, quizá sin buscar marcas personales.",
+					"Por debajo varios días: plantéate una semana más suave."
+				]
+			},
+			{
+				"heading": "Cómo la usa eassy",
+				"paragraphs": [
+					"La preparación para entrenar lee cada mañana tu VFC en Apple Health, junto con el sueño, la frecuencia cardíaca en reposo y la carga de entrenamiento, compara cada una con tus propios últimos 28 días y lo convierte todo en una puntuación del 0 al 100 %. En un día de preparación Moderada, Smart Progression sugiere solo el aumento más pequeño; en uno de preparación Baja o Deficiente, mantiene tus objetivos. Hasta que hay historial suficiente, eassy te indica que está creando tu base en lugar de adivinar."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Qué es una buena VFC?",
+				"a": "No hay una cifra única. La VFC varía mucho de una persona a otra y con la edad, así que compara la lectura de hoy con tu propio rango habitual, no con el de otra persona."
+			},
+			{
+				"q": "¿Cuándo debería medir la VFC?",
+				"a": "A la misma hora y en las mismas condiciones cada día, idealmente por la noche o nada más despertarte. El Apple Watch toma lecturas durante el día y la noche y las guarda en Apple Health."
+			},
+			{
+				"q": "¿Me salto el gimnasio si tengo la VFC baja?",
+				"a": "No por una sola lectura baja. Fíjate en cómo te encuentras y en tus otras señales; si la VFC sigue baja varios días, planifica una sesión o una semana más suave."
+			}
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "ratio-agudo-cronico",
+		"title": "Carga de entrenamiento y ratio agudo:crónico de carga",
+		"description": "Cómo medir la carga en las pesas con el RPE de la sesión, qué muestra el ratio agudo:crónico de carga, qué dice la investigación y sus límites.",
+		"lead": "Cuánto has entrenado esta semana importa menos que cómo se compara con aquello a lo que estás acostumbrado. El ratio agudo:crónico de carga resume esa comparación en una sola cifra.",
+		"sections": [
+			{
+				"heading": "Medir la carga en las pesas",
+				"paragraphs": [
+					"Para comparar semanas necesitas una cifra para cada entrenamiento. La frecuencia cardíaca sirve para correr, pero apenas se mueve durante una serie, así que hace parecer fácil una sesión dura de pesas. Foster y colaboradores propusieron en su lugar el RPE de la sesión: valora toda la sesión del 1 al 10 al terminar y multiplícalo por sus minutos. Una sesión de 60 minutos valorada con un 7 suma 420."
+				]
+			},
+			{
+				"heading": "Aguda frente a crónica",
+				"paragraphs": [
+					"La carga aguda es lo que has hecho últimamente, normalmente la última semana. La carga crónica es aquello a lo que se ha adaptado tu cuerpo, normalmente las últimas cuatro semanas o más. Divide la primera entre la segunda y tienes el ratio.",
+					"Alrededor de 1 significa que entrenas más o menos como siempre. Muy por encima de 1, que has subido la carga de golpe. Por debajo de 1, que haces menos de lo que estás acostumbrado, como en una descarga o una puesta a punto."
+				]
+			},
+			{
+				"heading": "Qué dice la investigación",
+				"paragraphs": [
+					"Los estudios en deportes de equipo, empezando por el trabajo de Hulin y colaboradores con lanzadores rápidos de críquet, relacionaron los picos bruscos de carga con más lesiones. La revisión de Gabbett de 2016 describió un rango de 0,8 a 1,3 aproximadamente en el que el riesgo de lesión era menor, y un riesgo más alto por encima de 1,5 más o menos.",
+					"La idea tiene críticos. Impellizzeri y colaboradores sostuvieron que el ratio tiene problemas estadísticos y no debería tratarse como un predictor de lesiones. Lo mejor es leerlo como una guía sencilla de lo rápido que estás subiendo la carga, no como un umbral médico.",
+					"Williams y colaboradores propusieron las medias ponderadas exponencialmente, que dan más peso a los días recientes, como una forma mejor de calcularlo."
+				]
+			},
+			{
+				"heading": "Cómo usarlo",
+				"paragraphs": [
+					"Sube la carga poco a poco, no a saltos. Una semana alta puede ser un bloque duro a propósito; varias seguidas merecen atención. Después de un tiempo parado, ve recuperando la carga en lugar de volver directamente a la de antes."
+				]
+			},
+			{
+				"heading": "Cómo lo calcula eassy",
+				"paragraphs": [
+					"El equilibrio de entrenamiento puntúa un entrenamiento de fuerza como sus minutos multiplicados por el esfuerzo que valoras al terminar, y el cardio por los minutos en cada zona de frecuencia cardíaca de Apple Health. Tu carga aguda es una media de 7 días y la crónica, una de 42, en las que los días recientes pesan más. Mientras se completa la base de 42 días, eassy marca el valor como en desarrollo en lugar de mostrar una cifra inventada."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Qué es un buen ratio agudo:crónico de carga?",
+				"a": "La revisión de Gabbett de 2016 describió el rango de 0,8 a 1,3 aproximadamente como aquel en el que el riesgo de lesión en deportes de equipo era menor. Tómalo como una guía de lo rápido que estás subiendo la carga, no como un umbral médico."
+			},
+			{
+				"q": "¿Cómo mido la carga de entrenamiento en las pesas?",
+				"a": "Con el RPE de la sesión: valora todo el entrenamiento del 1 al 10 al terminar y multiplícalo por sus minutos. La frecuencia cardíaca apenas sube durante una serie, así que infravalora las pesas."
+			},
+			{
+				"q": "¿Un ratio alto significa que me voy a lesionar?",
+				"a": "No. Significa que estás haciendo mucho más de lo que acostumbras. Una semana alta puede estar planificada; varias seguidas son un motivo para subir la carga más despacio."
+			}
+		]
+	},
+	"rpe-training": {
+		"slug": "entrenar-con-rpe",
+		"title": "Entrenar con RPE",
+		"description": "Cómo funciona la escala RPE en las pesas, cómo valorar una serie con sinceridad, cómo elegir el peso del día con el RPE y su relación con tu 1RM.",
+		"lead": "Los porcentajes del RM dan por hecho que eres el mismo cada día. Con el RPE, el peso se adapta a cómo estás de verdad: buscas una serie que se sienta de cierta manera y eliges la carga que te lleva ahí.",
+		"sections": [
+			{
+				"heading": "La escala",
+				"paragraphs": [
+					"La escala RPE de las pesas valora una serie por cuántas repeticiones más podrías haber hecho. Zourdos y colaboradores la describieron en 2016, a partir del uso que le daba el entrenador de powerlifting Mike Tuchscherer."
+				],
+				"list": [
+					"RPE 10: no quedaba ninguna repetición.",
+					"RPE 9: quedaba una repetición.",
+					"RPE 8: quedaban dos repeticiones.",
+					"RPE 7: quedaban tres repeticiones.",
+					"Los medios puntos, como 8,5, significan que quizá quedaba una."
+				]
+			},
+			{
+				"heading": "Valorar una serie",
+				"paragraphs": [
+					"Valora justo después de la última repetición, preguntándote cuántas más podrías haber hecho con buena técnica. La velocidad de la barra ayuda: las repeticiones se frenan mucho cerca del fallo. Quien empieza con la escala tiende a subestimar cuántas repeticiones le quedaban y va afinando con la práctica, y por eso es entre los más experimentados donde más se usa."
+				]
+			},
+			{
+				"heading": "Usar el RPE para elegir el peso",
+				"paragraphs": [
+					"Un programa puede pedir «3 × 5 a RPE 8». Sube hasta un peso con el que creas que podrías hacer 7 repeticiones, haz tus 5 y ajusta la siguiente serie si te ha resultado más fácil o más difícil. En un buen día el peso sube; en uno malo baja, y en ambos casos el entrenamiento se queda en el esfuerzo adecuado.",
+					"Como el RPE va ligado a las repeticiones en reserva, también se relaciona con los porcentajes de tu repetición máxima: una serie de 5 a RPE 8 equivale a un 7RM. Una tabla RPE convierte cualquier combinación de repeticiones y RPE en un porcentaje."
+				]
+			},
+			{
+				"heading": "El RPE de la sesión es otra cosa",
+				"paragraphs": [
+					"Valorar un entrenamiento entero del 1 al 10 al terminar también se llama RPE, o RPE de la sesión. Mide lo dura que ha sido la sesión en conjunto y sirve para seguir la carga de entrenamiento, no para elegir pesos."
+				]
+			},
+			{
+				"heading": "El RPE en eassy",
+				"paragraphs": [
+					"Después de cada entrenamiento de fuerza, eassy te pide que valores tu esfuerzo, en el iPhone o en el Apple Watch. Esa valoración multiplicada por los minutos del entrenamiento es su carga de entrenamiento, que alimenta el equilibrio de entrenamiento y la preparación para entrenar."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Qué diferencia hay entre RPE y RIR?",
+				"a": "Son dos formas de decir lo mismo de una serie: RPE 8 significa 2 repeticiones en reserva; RPE 9, una; RPE 10, ninguna."
+			},
+			{
+				"q": "¿Es fiable el RPE para principiantes?",
+				"a": "Al principio, menos: quien empieza tiende a subestimar cuántas repeticiones le quedan. Se afina con la práctica, sobre todo cerca del fallo."
+			},
+			{
+				"q": "¿A qué RPE debería entrenar?",
+				"a": "A la mayoría le van bien casi todas las series de trabajo entre RPE 7 y 9, con los multiarticulares pesados en la parte baja y los ejercicios de aislamiento más cerca de 9 o 10."
+			}
+		]
+	},
+	"reps-in-reserve": {
+		"slug": "repeticiones-en-reserva",
+		"title": "Repeticiones en reserva: cuánto acercarse al fallo",
+		"description": "Qué son las repeticiones en reserva (RIR), qué dice la investigación sobre llegar o no al fallo y cuántas dejar para ganar fuerza y músculo.",
+		"lead": "Cada serie termina en algún punto entre fácil y el fallo. Las repeticiones en reserva ponen un número a dónde paraste, y elegir bien ese número es una de las formas más sencillas de entrenar duro sin quemarte.",
+		"sections": [
+			{
+				"heading": "Qué significa el RIR",
+				"paragraphs": [
+					"Las repeticiones en reserva cuentan las repeticiones que te quedaban al terminar una serie. Parar cuando aún tenías dos repeticiones buenas es RIR 2. Llegar al punto en que ninguna repetición más subiría es RIR 0, o el fallo. Encaja directamente con la escala RPE de las pesas: RIR 2 es RPE 8."
+				]
+			},
+			{
+				"heading": "¿Hace falta llegar al fallo?",
+				"paragraphs": [
+					"Normalmente no. Un metaanálisis de Grgic y colaboradores encontró ganancias de fuerza y de músculo parecidas tanto si las series se llevaban al fallo como si no. Refalo y colaboradores vieron que el crecimiento muscular era parecido con distintas cercanías al fallo, aunque las series llevadas cerca del fallo, y no lejos de él, tendían a dar mejor resultado.",
+					"El fallo tiene un coste: suma fatiga, retrasa la recuperación entre sesiones y, en los multiarticulares pesados, aumenta la probabilidad de que una repetición salga mal."
+				]
+			},
+			{
+				"heading": "Un rango práctico",
+				"paragraphs": [
+					"A la mayoría le va bien terminar casi todas las series con 1 a 3 repeticiones en reserva:"
+				],
+				"list": [
+					"Multiarticulares pesados: más lejos del fallo, en torno a RIR 2 o 3.",
+					"Ejercicios de aislamiento y máquinas: acercarse es más seguro, RIR 0 a 2.",
+					"Última serie de un ejercicio: buen momento para apurar más, si la técnica aguanta."
+				]
+			},
+			{
+				"heading": "Afinar tu estimación",
+				"paragraphs": [
+					"Al principio se suele subestimar cuántas repeticiones quedan. De vez en cuando, lleva al fallo un ejercicio seguro para comprobarlo: si creías que te quedaban 2 y hiciste 5 más, tus series han sido más fáciles de lo que pensabas."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Entrenar al fallo es mejor para ganar músculo?",
+				"a": "No está claro. Los metaanálisis de Grgic y colaboradores y de Refalo y colaboradores encontraron un crecimiento parecido cuando las series se quedan un poco antes del fallo, con menos fatiga."
+			},
+			{
+				"q": "¿Cuántas repeticiones debo dejar en reserva?",
+				"a": "Entre 1 y 3 en la mayoría de las series: en torno a 2 o 3 en los multiarticulares pesados, y de 0 a 2 en los ejercicios de aislamiento y las máquinas."
+			},
+			{
+				"q": "¿Cómo sé cuántas repeticiones me quedaban?",
+				"a": "Fíjate en la velocidad de la barra, que se frena mucho cerca del fallo, y compruébalo de vez en cuando llevando al fallo un ejercicio seguro."
+			}
+		]
+	},
+	"warm-up-sets": {
+		"slug": "calentamiento",
+		"title": "Cómo calentar antes de entrenar fuerza",
+		"description": "Un calentamiento sencillo para entrenar fuerza: calentamiento general, series de aproximación a tu peso de trabajo, cuántas hacer y cómo no cansarte.",
+		"lead": "Un buen calentamiento te deja listo para tu primera serie de trabajo, pero no cansado. En las pesas, eso significa sobre todo unas cuantas series más ligeras del ejercicio que vas a hacer.",
+		"sections": [
+			{
+				"heading": "Por qué calentar",
+				"paragraphs": [
+					"Calentar sube la temperatura muscular, ensaya el movimiento y te deja comprobar cómo sientes el peso antes de que cuente. Un metaanálisis de Fradkin y colaboradores encontró que calentar mejoraba el rendimiento en la mayoría de los estudios revisados."
+				]
+			},
+			{
+				"heading": "Empieza por lo general",
+				"paragraphs": [
+					"Cinco minutos de cardio suave, como remo, bici o caminar a paso ligero, bastan para entrar en calor. Añade unos movimientos para las articulaciones que vas a cargar, como sentadillas sin peso antes de la sentadilla o aperturas con banda antes de los empujes."
+				]
+			},
+			{
+				"heading": "Después, aproxímate",
+				"paragraphs": [
+					"El calentamiento específico son unas cuantas series de tu primer ejercicio, subiendo hacia tu peso de trabajo:"
+				],
+				"list": [
+					"Empieza con la barra vacía o un peso ligero, de 8 a 10 repeticiones fáciles.",
+					"Sube el peso por escalones, con menos repeticiones a medida que pesa más.",
+					"Termina con una o dos repeticiones cerca de tu peso de trabajo.",
+					"Descansa poco entre series de calentamiento; no deberían cansarte."
+				]
+			},
+			{
+				"heading": "Cuánto calentar",
+				"paragraphs": [
+					"Cuanto más pesadas sean tus series de trabajo, más escalones necesitas: una serie ligera de curl necesita una serie de calentamiento o ninguna; una sentadilla pesada, cuatro o cinco. Los ejercicios que vienen después en el entrenamiento necesitan menos, porque ya estás caliente.",
+					"Las series de calentamiento no cuentan para tu volumen de trabajo, así que hazlas cortas y fáciles."
+				]
+			},
+			{
+				"heading": "Calcula los pesos",
+				"paragraphs": [
+					"La calculadora de calentamiento convierte cualquier peso de trabajo en series de calentamiento redondeadas a los discos que puedes cargar, y la calculadora de discos te dice qué poner a cada lado de la barra."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Cuántas series de calentamiento debo hacer?",
+				"a": "Depende del peso: un ejercicio de aislamiento ligero necesita una o ninguna; una sentadilla o un peso muerto pesados, cuatro o cinco, subiendo por escalones hacia tu peso de trabajo."
+			},
+			{
+				"q": "¿Debo estirar antes de levantar?",
+				"a": "Un calentamiento general y unas series más ligeras del propio ejercicio te preparan mejor que los estiramientos estáticos largos. Unos ejercicios cortos de movilidad para las articulaciones que vas a cargar están bien."
+			},
+			{
+				"q": "¿Las series de calentamiento cuentan como series de trabajo?",
+				"a": "No. Te preparan para las series de trabajo y deben ser fáciles, así que no cuentan para tu volumen de entrenamiento."
+			}
+		]
+	},
+	"one-rep-max": {
+		"slug": "repeticion-maxima",
+		"title": "Cómo saber tu repetición máxima (1RM)",
+		"description": "Dos formas de saber tu 1RM: un test seguro con series de aproximación o una estimación con la fórmula de Epley o de Brzycki, y cómo usarlo al entrenar.",
+		"lead": "Tu repetición máxima es la referencia que usan la mayoría de los programas para fijar los pesos. Puedes medirla directamente o estimarla con una serie más ligera, y para la mayoría la estimación es la mejor opción.",
+		"sections": [
+			{
+				"heading": "Para qué sirve el 1RM",
+				"paragraphs": [
+					"La repetición máxima es el mayor peso que puedes levantar una vez con buena técnica. Los programas la usan para fijar los pesos de entrenamiento en porcentajes, como 5 series de 5 al 75 %, y es la medida más clara de tu fuerza en un ejercicio."
+				]
+			},
+			{
+				"heading": "Estimarlo a partir de una serie",
+				"paragraphs": [
+					"Una serie dura de pocas repeticiones te dice casi lo mismo que un intento máximo, con mucho menos riesgo. Las fórmulas convierten el peso y las repeticiones en un máximo estimado. La de Epley multiplica el peso por 1 + repeticiones ÷ 30; la de Brzycki lo divide entre 1,0278 − 0,0278 × repeticiones. Coinciden mucho con pocas repeticiones y se separan a medida que suben, así que las estimaciones más útiles salen de series de 10 repeticiones o menos.",
+					"Usa siempre la misma fórmula: una estimación constante sigue tu progreso mejor que ir cambiando de una a otra."
+				]
+			},
+			{
+				"heading": "Hacer el test",
+				"paragraphs": [
+					"Si quieres un máximo real, para una competición o un programa que lo pida, haz el test con cuidado:"
+				],
+				"list": [
+					"Calienta bien y sube por escalones con menos repeticiones cada vez: 5, 3, 2 y luego repeticiones sueltas.",
+					"Descansa de 3 a 5 minutos entre las repeticiones sueltas pesadas.",
+					"Sube menos peso a medida que te acercas, y para cuando la barra se frene mucho o la técnica falle.",
+					"Usa un compañero que te asista o barras de seguridad en el press de banca y la sentadilla."
+				]
+			},
+			{
+				"heading": "Usar tu máximo",
+				"paragraphs": [
+					"Tu máximo cambia con el entrenamiento, el sueño y el día, así que toma la cifra del mes pasado como una referencia. Los objetivos de RPE hacen que el peso se ajuste a la fuerza que tienes hoy, y una tabla RPE relaciona ambos."
+				]
+			},
+			{
+				"heading": "En eassy",
+				"paragraphs": [
+					"eassy calcula un máximo estimado para cada ejercicio a partir de las series que registras, con la fórmula de Epley, para que veas cómo evoluciona tu fuerza sin hacer tests."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "¿Es seguro hacer un test de 1RM?",
+				"a": "Con un calentamiento cuidadoso, saltos pequeños cerca del máximo, buena técnica y un compañero que te asista o barras de seguridad, la mayoría de los levantadores con experiencia pueden hacerlo con seguridad. Si estás empezando, mejor estímalo a partir de una serie."
+			},
+			{
+				"q": "¿Qué fórmula de 1RM es más precisa?",
+				"a": "Ninguna es exacta para todo el mundo. Epley y Brzycki coinciden mucho con pocas repeticiones; las estimaciones más fiables salen de series de 10 repeticiones o menos, y lo que más importa es usar siempre la misma fórmula."
+			},
+			{
+				"q": "¿Cada cuánto debería hacer un test de máximo?",
+				"a": "Pocas veces. Estimarlo a partir de tus series habituales te deja seguir tu fuerza cada semana sin el coste de un intento máximo."
+			}
+		]
+	}
+}

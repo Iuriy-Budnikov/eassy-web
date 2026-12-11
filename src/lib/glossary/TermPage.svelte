@@ -1,9 +1,10 @@
 <script lang="ts">
-	import { featurePath, type FeatureId } from '$lib/features';
+	import { guidePath } from '$lib/guides';
 	import { fill, href, m } from '$lib/i18n';
+	import { resolveLink } from '$lib/links';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
-	import { termPath, type Term, type TermLink } from '.';
+	import { termPath, type Term } from '.';
 
 	/**
 	 * A Term page (GLOSSARY.md): a short definition, how eassy uses the idea
@@ -15,30 +16,7 @@
 	const g = $derived(m().glossary);
 	const path = $derived(href(termPath(t.id)));
 
-	const TOOL_PATHS: Record<string, string> = {
-		oneRepMax: '/tools/one-rep-max-calculator',
-		plates: '/tools/plate-calculator',
-		warmUp: '/tools/warm-up-calculator',
-		rpe: '/tools/rpe-chart',
-		wilks: '/tools/wilks-calculator',
-		dots: '/tools/dots-calculator',
-		ipfGl: '/tools/ipf-gl-calculator'
-	};
-
-	/** A link's path and its name in the current language. */
-	function resolve(l: TermLink): { path: string; name: string } {
-		if (l.kind === 'tool') {
-			const tools = m().tools as unknown as Record<string, { name: string }>;
-			return { path: href(TOOL_PATHS[l.key]), name: tools[l.key].name };
-		}
-		if (l.kind === 'feature') {
-			return { path: href(featurePath(l.key as FeatureId)), name: m().features[l.key as FeatureId].name };
-		}
-		if (l.kind === 'exercise') return { path: href(`/exercises/${l.key}`), name: l.name };
-		return { path: href(l.key), name: m().exercises.hub.crumb };
-	}
-
-	const links = $derived(t.links.map(resolve));
+	const links = $derived(t.links.map(resolveLink));
 
 	const jsonLd = $derived([
 		{
@@ -70,6 +48,12 @@
 		{#each t.body as paragraph, i (i)}
 			<p class="intro">{paragraph}</p>
 		{/each}
+
+		{#if t.guide}
+			<p class="guide">
+				<a class="link" href={href(guidePath(t.guide.id))}>{fill(g.guide, { title: t.guide.title })}</a>
+			</p>
+		{/if}
 
 		{#if links.length}
 			<h2 class="h-section">{g.seeAlso}</h2>
@@ -111,6 +95,11 @@
 		margin: 0 0 var(--space-20);
 		line-height: 1.6;
 		color: var(--fg-muted);
+	}
+
+	.guide {
+		margin: var(--space-32) 0 0;
+		font-size: var(--type-intro);
 	}
 
 	.h-section {

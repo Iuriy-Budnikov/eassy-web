@@ -1,0 +1,466 @@
+{
+	"progressive-overload": {
+		"slug": "progressive-overload",
+		"title": "Progressive Overload: so wirst du immer weiter stärker",
+		"description": "Was Progressive Overload ist, wie du es umsetzt (Gewicht, Wiederholungen, Sätze, schwerere Varianten), wie schnell du steigerst und wann du lieber hältst.",
+		"lead": "Dein Körper passt sich an das Training an, das du ihm gibst, und hört dann auf, sich zu verändern. Progressive Overload heißt, mit der Zeit ein bisschen mehr zu verlangen, damit die Anpassung nie zum Stillstand kommt.",
+		"sections": [
+			{
+				"heading": "Woher die Idee kommt",
+				"paragraphs": [
+					"In den 1940er-Jahren brachte Thomas DeLorme verletzte Soldaten mit Sätzen immer schwererer Gewichte wieder auf die Beine und erhöhte die Last, sobald sie stärker wurden. Sein progressives Widerstandstraining ist bis heute die Grundlage der meisten Kraftprogramme.",
+					"Das American College of Sports Medicine nennt Progressive Overload in seinem Positionspapier zum Krafttraining als eines der Grundprinzipien, zusammen mit Spezifität und Variation."
+				]
+			},
+			{
+				"heading": "Vier Wege zu mehr",
+				"paragraphs": [
+					"Mehr Gewicht liegt auf der Hand, ist aber nicht der einzige Weg. Mit jedem dieser Punkte wird ein Training härter als beim letzten Mal:"
+				],
+				"list": [
+					"Mehr Gewicht bei gleichen Wiederholungen.",
+					"Mehr Wiederholungen mit gleichem Gewicht.",
+					"Mehr Sätze für denselben Muskel.",
+					"Eine schwerere Variante, ein größerer Bewegungsumfang oder eine langsamere Absenkphase."
+				]
+			},
+			{
+				"heading": "Die passende Progression für jede Übung",
+				"paragraphs": [
+					"Anfänger können meist jedes Training ein wenig Gewicht draufpacken. Das ist lineare Progression, und Programme wie 5×5 kommen damit monatelang aus.",
+					"Stockt das, übernimmt die doppelte Progression: Du bleibst beim Gewicht, bis du in jedem Satz das obere Ende deines Wiederholungsbereichs schaffst, dann erhöhst du das Gewicht und fängst wieder am unteren Ende an. Das passt zu Übungen, bei denen schon der kleinste Gewichtssprung groß ist, etwa Kurzhanteln und Maschinen mit groben Steckgewichten.",
+					"Schwere Grundübungen steigen langsam, und jedes Ziel muss erreicht sein; Isolationsübungen vertragen kleinere, sanftere Schritte."
+				]
+			},
+			{
+				"heading": "Wann du nicht mehr draufpackst",
+				"paragraphs": [
+					"Fortschritt verläuft nicht geradlinig. Nach einer Pause fängst du da an, wo du jetzt stehst, nicht da, wo du mal warst. Nach einer kurzen Nacht oder einer deutlich härteren Woche als sonst ist es schon Fortschritt, deine Werte zu halten. Und nach jeweils ein paar Wochen hartem Training baut ein geplanter Deload die Ermüdung ab, damit der nächste Anlauf greift."
+				]
+			},
+			{
+				"heading": "So macht es eassy",
+				"paragraphs": [
+					"Smart Progression setzt Progressive Overload für dich um. Bei deinen ersten fünf Trainings schaut sie nur zu, danach legt sie deine nächsten Gewichte und Wiederholungen nach dem fest, was du tatsächlich gehoben hast: Bei Grundübungen muss das Ziel erreicht sein, Isolationsübungen machen einen sanfteren Schritt, Grundübungen mit Kurzhanteln steigern erst die Wiederholungen, dann das Gewicht. Nach einer langen Pause und an Tagen mit geringer Bereitschaft hält sie, und jedes Ziel kannst du direkt am Satz ändern."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Wie schnell sollte ich das Gewicht steigern?",
+				"a": "So schnell, wie du deine Wiederholungen noch sauber schaffst. Anfänger können oft jedes Training ein wenig draufpacken; je stärker du wirst, desto langsamer geht es, eher wöchentlich oder seltener, und es lohnt sich mehr, zuerst die Wiederholungen zu steigern."
+			},
+			{
+				"q": "Was, wenn ich kein Gewicht mehr draufpacken kann?",
+				"a": "Mach mehr Wiederholungen oder Sätze mit demselben Gewicht, steig auf doppelte Progression um oder leg eine Deload-Woche ein. Ein Plateau nach Monaten linearer Fortschritte ist normal und kein Zeichen, dass etwas falsch läuft."
+			},
+			{
+				"q": "Muss ich in jedem Training mehr Gewicht nehmen?",
+				"a": "Nein. Jede Änderung, die die Arbeit härter macht, zählt: mehr Wiederholungen, mehr Sätze, eine schwerere Variante oder eine langsamere Absenkphase."
+			}
+		]
+	},
+	"deload": {
+		"slug": "deload",
+		"title": "Deload: wann und wie du ihn machst",
+		"description": "Was ein Deload ist, woran du merkst, dass du einen brauchst, wie du für eine Woche Volumen oder Gewicht senkst und danach stärker zurückkommst.",
+		"lead": "Ein Deload ist ein kurzer, geplanter Schritt zurück: etwa eine Woche leichteres Training, in der die Ermüdung abklingt, während Gewohnheit und Technik deiner Übungen erhalten bleiben.",
+		"sections": [
+			{
+				"heading": "Warum überhaupt zurückschalten",
+				"paragraphs": [
+					"Hartes Training baut Fitness und Ermüdung gleichzeitig auf. Die Fitness bleibt, die Ermüdung verfliegt schneller. Ein Deload nutzt diesen Unterschied: Fährst du ein paar Tage zurück, sinkt die Ermüdung, während das meiste von dem, was du aufgebaut hast, bleibt, und oft kommst du stärker zurück."
+				]
+			},
+			{
+				"heading": "Woran du merkst, dass es Zeit ist",
+				"paragraphs": [
+					"Manche Programme planen alle paar Wochen einen Deload ein. Andere legen ihn ein, wenn der Körper danach verlangt:"
+				],
+				"list": [
+					"Gewichte, die gut liefen, fühlen sich länger als ein, zwei Trainings schwer an.",
+					"Du verpasst Wiederholungen, die du letzte Woche noch geschafft hast.",
+					"Schlaf, Stimmung oder Motivation lassen nach, oder Beschwerden gehen nicht weg.",
+					"Dein Ruhepuls liegt mehrere Tage lang über oder deine HRV unter deinem eigenen Normalwert."
+				]
+			},
+			{
+				"heading": "So geht ein Deload",
+				"paragraphs": [
+					"Trainier weiter, nur weniger. Die üblichen Ansätze senken das Volumen (weniger Sätze), die Intensität (leichtere Gewichte) oder beides und behalten dieselben Übungen bei, damit die Bewegung eingeübt bleibt. Die meisten Coaches beschränken einen Deload auf etwa eine Woche.",
+					"In einem Delphi-Konsens von 2023 unter Leitung von Bell, mit Coaches aus Kraft- und Physique-Sport, waren sich die Fachleute einig, dass ein Deload eine geplante Verringerung der Trainingsanforderung ist und der Steuerung von Ermüdung dient. Den einen besten Weg dafür gab es aber nicht."
+				]
+			},
+			{
+				"heading": "Der Wiedereinstieg",
+				"paragraphs": [
+					"Nach dem Deload kehrst du zu deinem normalen Training zurück, mit den Gewichten von davor, nicht mit höheren. Wenn du festgesteckt hast, geht es oft genau dort wieder voran."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"Die Trainingsbereitschaft bewertet jeden Morgen deinen Schlaf, deine HRV, deinen Ruhepuls und deine Trainingsbelastung im Vergleich zu deinen eigenen letzten 28 Tagen, und die Trainingsbalance zeigt, wenn deine letzte Woche deutlich über den sechs davor lag. Mehrere Tage mit geringer Bereitschaft hintereinander oder eine Trainingsbalance, die hoch bleibt, sind gute Gründe, eine leichtere Woche einzuplanen."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Wie oft sollte ich einen Deload machen?",
+				"a": "Den einen richtigen Abstand gibt es nicht. Manche Programme planen alle paar Wochen einen ein; andere legen einen Deload ein, wenn der Fortschritt stockt oder die Erholungswerte mehrere Tage lang sinken."
+			},
+			{
+				"q": "Verliere ich während eines Deloads Kraft?",
+				"a": "Nicht in einer Woche leichteren Trainings. Fitness baut sich viel langsamer ab als Ermüdung, deshalb fühlen sich viele nach einem Deload stärker."
+			},
+			{
+				"q": "Sollte ich während eines Deloads mit dem Training pausieren?",
+				"a": "Nein. Behalte dieselben Übungen mit weniger Sätzen oder leichteren Gewichten bei, damit die Bewegungen eingeübt bleiben, während die Ermüdung abklingt."
+			}
+		]
+	},
+	"hrv-training": {
+		"slug": "hrv-training",
+		"title": "HRV und Training: deine Erholung richtig lesen",
+		"description": "Was die HRV über deine Erholung verrät, wie die Apple Watch sie misst, warum dein eigener Normalwert zählt und wie du damit harte und leichte Tage planst.",
+		"lead": "Die Herzfrequenzvariabilität ist eines der wenigen Erholungssignale, die du jeden Tag ohne Aufwand verfolgen kannst. Gemessen an deinem eigenen Normalwert zeigt sie, wann dein Körper bereit ist, Gas zu geben, und wann er noch hinterherhinkt.",
+		"sections": [
+			{
+				"heading": "Was HRV ist",
+				"paragraphs": [
+					"Dein Herz schlägt nicht völlig gleichmäßig: Die Zeit zwischen zwei Schlägen schwankt von Schlag zu Schlag ein wenig. Die Herzfrequenzvariabilität misst diese Schwankungen. Sie hängen vom Gleichgewicht des Nervensystems ab und verändern sich deshalb mit Stress, Schlaf, Krankheit und hartem Training.",
+					"Es gibt mehrere Arten, sie zu berechnen. Die Apple Watch erfasst SDNN, die Standardabweichung der Abstände zwischen den Herzschlägen, in Millisekunden, und speichert sie in Apple Health."
+				]
+			},
+			{
+				"heading": "Warum dein eigener Normalwert zählt",
+				"paragraphs": [
+					"Die HRV unterscheidet sich stark von Mensch zu Mensch und mit dem Alter: Was für den einen niedrig ist, ist für den anderen hoch. Deine Zahl mit einer Tabelle zu vergleichen, sagt dir wenig. Entscheidend ist, wie der heutige Wert zu deinem üblichen steht und wie er sich über eine Woche oder länger entwickelt.",
+					"Forschende, die Athleten überwachen, etwa Plews und Kollegen, empfehlen einen gleitenden Durchschnitt statt einzelner Messungen, weil der Wert eines einzelnen Tages stark schwankt."
+				]
+			},
+			{
+				"heading": "Was ein Abfall bedeuten kann",
+				"paragraphs": [
+					"Ein Wert deutlich unter deinem Normalwert folgt oft auf eine kurze Nacht, Alkohol, eine Krankheit, eine Reise oder eine Phase harten Trainings. Für sich genommen ist er kein Grund, das Gym ausfallen zu lassen, wohl aber einer, auf dein Befinden und deine anderen Signale zu achten."
+				]
+			},
+			{
+				"heading": "Damit das Training planen",
+				"paragraphs": [
+					"So kannst du die HRV ganz einfach nutzen:"
+				],
+				"list": [
+					"Nahe an oder über deinem Normalwert: nach Plan trainieren, oder Gas geben, wenn du dich gut fühlst.",
+					"Einen Tag lang deutlich darunter: das Training machen, vielleicht ohne neue Bestleistungen.",
+					"Mehrere Tage darunter: über eine leichtere Woche nachdenken."
+				]
+			},
+			{
+				"heading": "So nutzt eassy sie",
+				"paragraphs": [
+					"Die Trainingsbereitschaft liest jeden Morgen deine HRV aus Apple Health, zusammen mit Schlaf, Ruhepuls und Trainingsbelastung, vergleicht jeden Wert mit deinen eigenen letzten 28 Tagen und macht daraus einen Wert von 0 bis 100 %. An einem Tag mit „Mäßig“ schlägt Smart Progression nur den kleinsten Schritt nach oben vor, bei „Gering“ oder „Schlecht“ hält sie deine Ziele. Solange es nicht genug Verlauf gibt, zeigt eassy an, dass dein Normalwert noch ermittelt wird, statt zu raten."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Was ist eine gute HRV?",
+				"a": "Die eine Zahl gibt es nicht. Die HRV unterscheidet sich stark von Mensch zu Mensch und mit dem Alter, deshalb vergleichst du den heutigen Wert besser mit deinem eigenen üblichen Bereich als mit dem anderer."
+			},
+			{
+				"q": "Wann sollte ich die HRV messen?",
+				"a": "Jeden Tag zur selben Zeit und im selben Zustand, am besten über Nacht oder direkt nach dem Aufwachen. Die Apple Watch misst tagsüber und nachts und speichert die Werte in Apple Health."
+			},
+			{
+				"q": "Sollte ich bei niedriger HRV aufs Training verzichten?",
+				"a": "Nicht wegen eines einzelnen niedrigen Werts. Achte darauf, wie du dich fühlst, und auf deine anderen Signale; bleibt die HRV mehrere Tage niedrig, plan eine leichtere Einheit oder Woche ein."
+			}
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "acwr",
+		"title": "Trainingsbelastung und Acute:Chronic Workload Ratio",
+		"description": "Wie du die Trainingsbelastung im Krafttraining mit der Session-RPE misst, was die Acute:Chronic Workload Ratio zeigt, die Forschung dahinter und ihre Grenzen.",
+		"lead": "Wie viel du diese Woche trainiert hast, zählt weniger als der Vergleich mit dem, was du gewohnt bist. Die Acute:Chronic Workload Ratio fasst diesen Vergleich in einer Zahl zusammen.",
+		"sections": [
+			{
+				"heading": "Belastung im Krafttraining messen",
+				"paragraphs": [
+					"Um Wochen zu vergleichen, brauchst du für jedes Training eine Zahl. Beim Laufen taugt die Herzfrequenz, während eines Satzes steigt sie aber kaum, und so wirkt ein hartes Krafttraining leicht. Foster und Kollegen schlugen stattdessen die Session-RPE vor: Du bewertest die ganze Einheit nach dem Ende von 1 bis 10 und multiplizierst mit ihren Minuten. Eine 60-minütige Einheit mit der Bewertung 7 ergibt 420."
+				]
+			},
+			{
+				"heading": "Akut gegen chronisch",
+				"paragraphs": [
+					"Die akute Belastung ist das, was du zuletzt gemacht hast, meist in der letzten Woche. Die chronische Belastung ist das, woran dein Körper gewöhnt ist, meist über die letzten vier Wochen oder länger. Teilst du die erste durch die zweite, erhältst du das Verhältnis.",
+					"Um 1 heißt: Du trainierst etwa so viel wie sonst. Deutlich über 1 heißt: Du steigerst sprunghaft. Unter 1 heißt: Du machst weniger, als du gewohnt bist, etwa bei einem Deload oder Tapering."
+				]
+			},
+			{
+				"heading": "Was die Forschung sagt",
+				"paragraphs": [
+					"Studien aus Mannschaftssportarten, angefangen mit der Arbeit von Hulin und Kollegen an schnellen Bowlern im Cricket, brachten plötzliche Belastungsspitzen mit mehr Verletzungen in Verbindung. Gabbetts Übersichtsarbeit von 2016 beschrieb einen Bereich von etwa 0,8 bis 1,3 mit dem geringsten Verletzungsrisiko und ein höheres Risiko ab etwa 1,5.",
+					"Die Idee hat Kritiker. Impellizzeri und Kollegen argumentierten, dass das Verhältnis statistische Probleme hat und nicht als Vorhersage für Verletzungen gelten sollte. Am besten liest man es als einfachen Richtwert dafür, wie schnell du steigerst, nicht als medizinischen Grenzwert.",
+					"Williams und Kollegen schlugen als bessere Berechnung exponentiell gewichtete Durchschnitte vor, bei denen jüngere Tage stärker zählen."
+				]
+			},
+			{
+				"heading": "So nutzt du sie",
+				"paragraphs": [
+					"Steigere die Belastung nach und nach statt in Sprüngen. Eine harte Woche kann ein bewusst harter Block sein; mehrere hintereinander verdienen Aufmerksamkeit. Nach einer Pause baust du wieder auf, statt direkt zu deiner alten Belastung zurückzukehren."
+				]
+			},
+			{
+				"heading": "So rechnet eassy",
+				"paragraphs": [
+					"Die Trainingsbalance bewertet ein Krafttraining mit seinen Minuten mal der Anstrengung, die du danach angibst, und Cardio nach den Minuten in jeder Herzfrequenzzone aus Apple Health. Deine akute Belastung ist ein 7-Tage-Durchschnitt, deine chronische ein 42-Tage-Durchschnitt, wobei jüngere Tage stärker zählen. Solange sich die 42-Tage-Basis noch füllt, markiert eassy den Wert als „im Aufbau“, statt eine erfundene Zahl zu zeigen."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Was ist eine gute Acute:Chronic Workload Ratio?",
+				"a": "Gabbetts Übersichtsarbeit von 2016 beschrieb etwa 0,8 bis 1,3 als den Bereich, in dem das Verletzungsrisiko in Mannschaftssportarten am geringsten war. Nimm ihn als Richtwert dafür, wie schnell du steigerst, nicht als medizinischen Grenzwert."
+			},
+			{
+				"q": "Wie messe ich die Trainingsbelastung im Krafttraining?",
+				"a": "Mit der Session-RPE: Bewerte das ganze Training nach dem Ende von 1 bis 10 und multipliziere mit seinen Minuten. Die Herzfrequenz steigt während eines Satzes kaum und unterschätzt Krafttraining deshalb."
+			},
+			{
+				"q": "Heißt ein hohes Verhältnis, dass ich mich verletze?",
+				"a": "Nein. Es heißt, dass du viel mehr machst, als du gewohnt bist. Eine harte Woche kann geplant sein; mehrere hintereinander sind ein Grund, langsamer zu steigern."
+			}
+		]
+	},
+	"rpe-training": {
+		"slug": "rpe-training",
+		"title": "Training mit RPE",
+		"description": "Wie die RPE-Skala im Krafttraining funktioniert, wie du Sätze ehrlich bewertest, mit RPE-Zielen deine Gewichte wählst und was RPE mit Prozent vom 1RM zu tun hat.",
+		"lead": "Prozentwerte deines Maximums setzen voraus, dass du jeden Tag gleich stark bist. Mit RPE richtet sich das Gewicht danach, wie du wirklich drauf bist: Du peilst einen Satz an, der sich auf eine bestimmte Art anfühlt, und wählst das Gewicht, mit dem du dort landest.",
+		"sections": [
+			{
+				"heading": "Die Skala",
+				"paragraphs": [
+					"Die RPE-Skala im Krafttraining bewertet einen Satz danach, wie viele Wiederholungen noch drin gewesen wären. Zourdos und Kollegen haben sie 2016 beschrieben, aufbauend darauf, wie der Powerlifting-Coach Mike Tuchscherer sie einsetzte."
+				],
+				"list": [
+					"RPE 10: keine Wiederholung mehr möglich.",
+					"RPE 9: noch eine Wiederholung drin.",
+					"RPE 8: noch zwei Wiederholungen drin.",
+					"RPE 7: noch drei Wiederholungen drin.",
+					"Halbe Stufen wie 8,5 heißen: Eine weitere wäre vielleicht noch gegangen."
+				]
+			},
+			{
+				"heading": "Einen Satz bewerten",
+				"paragraphs": [
+					"Bewerte direkt nach der letzten Wiederholung und frag dich, wie viele du noch sauber geschafft hättest. Die Stangengeschwindigkeit hilft: Kurz vor dem Muskelversagen werden die Wiederholungen deutlich langsamer. Wer neu mit der Skala ist, unterschätzt meist, wie viele Wiederholungen noch drin waren, und wird mit Übung genauer. Deshalb nutzen sie vor allem Erfahrene."
+				]
+			},
+			{
+				"heading": "Mit RPE Gewichte wählen",
+				"paragraphs": [
+					"Ein Programm sagt vielleicht „3 × 5 bei RPE 8“. Arbeite dich zu einem Gewicht hoch, das du schätzungsweise 7-mal heben könntest, mach deine 5 und pass den nächsten Satz an, wenn es sich leichter oder schwerer angefühlt hat. An einem guten Tag geht das Gewicht hoch, an einem schlechten runter, und die Anstrengung stimmt in beiden Fällen.",
+					"Weil RPE an die Wiederholungen in Reserve gekoppelt ist, hängt es auch mit Prozentwerten deines One Rep Max zusammen: Ein Satz mit 5 Wiederholungen bei RPE 8 entspricht einem 7-Wiederholungs-Maximum. Eine RPE-Tabelle macht aus beliebigen Wiederholungen und RPE einen Prozentwert."
+				]
+			},
+			{
+				"heading": "Session-RPE ist etwas anderes",
+				"paragraphs": [
+					"Ein ganzes Training nach dem Ende von 1 bis 10 zu bewerten, heißt ebenfalls RPE, genauer Session-RPE. Sie misst, wie hart die Einheit insgesamt war, und dient dazu, die Trainingsbelastung zu verfolgen, nicht dazu, Gewichte festzulegen."
+				]
+			},
+			{
+				"heading": "RPE in eassy",
+				"paragraphs": [
+					"Nach jedem Krafttraining bittet dich eassy, deine Anstrengung zu bewerten, auf dem iPhone oder auf der Apple Watch. Diese Bewertung mal die Minuten des Trainings ergibt seine Trainingsbelastung, die in die Trainingsbalance und die Trainingsbereitschaft einfließt."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Was ist der Unterschied zwischen RPE und RIR?",
+				"a": "Es sind zwei Arten, dasselbe über einen Satz zu sagen: RPE 8 heißt 2 Wiederholungen in Reserve, RPE 9 eine, RPE 10 keine."
+			},
+			{
+				"q": "Ist RPE für Anfänger genau?",
+				"a": "Anfangs weniger: Wer neu ist, unterschätzt meist, wie viele Wiederholungen noch drin sind. Mit Übung wird es genauer, vor allem nah am Muskelversagen."
+			},
+			{
+				"q": "Mit welchem RPE sollte ich trainieren?",
+				"a": "Für die meisten passen Arbeitssätze um RPE 7 bis 9, schwere Grundübungen eher am unteren Ende, Isolationsübungen näher an 9 oder 10."
+			}
+		]
+	},
+	"reps-in-reserve": {
+		"slug": "wiederholungen-in-reserve",
+		"title": "Wiederholungen in Reserve: wie nah ans Muskelversagen?",
+		"description": "Was RIR bedeutet, was Studien zum Training bis zum Muskelversagen zeigen und wie viele Wiederholungen du für Kraft und Muskelaufbau übrig lässt.",
+		"lead": "Jeder Satz endet irgendwo zwischen locker und Muskelversagen. Wiederholungen in Reserve geben an, wo du aufgehört hast, und diese Zahl gut zu wählen, ist einer der einfachsten Wege, hart zu trainieren, ohne auszubrennen.",
+		"sections": [
+			{
+				"heading": "Was RIR bedeutet",
+				"paragraphs": [
+					"Wiederholungen in Reserve zählen, wie viele Wiederholungen noch drin waren, als du den Satz beendet hast. Hörst du mit zwei sauberen Wiederholungen im Tank auf, ist das RIR 2. Geht keine weitere Wiederholung mehr hoch, ist das RIR 0, also Muskelversagen. Es lässt sich direkt auf die RPE-Skala im Krafttraining übertragen: RIR 2 ist RPE 8."
+				]
+			},
+			{
+				"heading": "Musst du bis zum Muskelversagen gehen?",
+				"paragraphs": [
+					"Meistens nicht. Eine Metaanalyse von Grgic und Kollegen fand ähnliche Zuwächse an Kraft und Muskelmasse, egal ob die Sätze bis zum Muskelversagen gingen oder nicht. Refalo und Kollegen fanden ein ähnliches Muskelwachstum bei unterschiedlichem Abstand zum Muskelversagen, wobei Sätze nah am Muskelversagen tendenziell besser abschnitten als weit davon entfernte.",
+					"Muskelversagen hat seinen Preis: Es erzeugt zusätzliche Ermüdung, verlangsamt die Erholung zwischen den Einheiten und erhöht bei schweren Grundübungen die Gefahr, dass eine Wiederholung schiefgeht."
+				]
+			},
+			{
+				"heading": "Ein praktischer Bereich",
+				"paragraphs": [
+					"Die meisten fahren gut damit, die meisten Sätze mit etwa 1 bis 3 Wiederholungen in Reserve zu beenden:"
+				],
+				"list": [
+					"Schwere Grundübungen: mehr Abstand zum Muskelversagen, etwa RIR 2 bis 3.",
+					"Isolations- und Maschinenübungen: Hier ist näher dran unbedenklicher, RIR 0 bis 2.",
+					"Letzter Satz einer Übung: ein guter Moment, näher heranzugehen, solange die Technik hält."
+				]
+			},
+			{
+				"heading": "Richtig einschätzen",
+				"paragraphs": [
+					"Anfänger unterschätzen meist, wie viele Wiederholungen noch drin sind. Geh ab und zu bei einer sicheren Übung bis zum Muskelversagen, um das zu prüfen: Dachtest du, es wären noch 2 drin, und hast dann 5 weitere geschafft, waren deine Sätze leichter als gedacht."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Ist Training bis zum Muskelversagen besser für den Muskelaufbau?",
+				"a": "Nicht eindeutig. Metaanalysen von Grgic und Kollegen sowie von Refalo und Kollegen fanden ähnliches Wachstum, wenn Sätze knapp vor dem Muskelversagen enden, bei weniger Ermüdung."
+			},
+			{
+				"q": "Wie viele Wiederholungen sollte ich in Reserve lassen?",
+				"a": "Bei den meisten Sätzen etwa 1 bis 3: bei schweren Grundübungen etwa 2 bis 3, bei Isolations- und Maschinenübungen 0 bis 2."
+			},
+			{
+				"q": "Woher weiß ich, wie viele Wiederholungen noch drin waren?",
+				"a": "Achte auf die Stangengeschwindigkeit, die kurz vor dem Muskelversagen deutlich sinkt, und prüf dich ab und zu, indem du eine sichere Übung bis zum Muskelversagen machst."
+			}
+		]
+	},
+	"warm-up-sets": {
+		"slug": "aufwaermen",
+		"title": "Richtig aufwärmen fürs Krafttraining",
+		"description": "Aufwärmen fürs Krafttraining: allgemein warm werden, Aufwärmsätze bis zum Arbeitsgewicht, wie viele Sätze und Wiederholungen und wie du dabei frisch bleibst.",
+		"lead": "Ein gutes Aufwärmen bringt dich bereit, aber nicht müde zu deinem ersten Arbeitssatz. Im Krafttraining heißt das vor allem: ein paar leichtere Sätze der Übung, die gleich ansteht.",
+		"sections": [
+			{
+				"heading": "Warum aufwärmen",
+				"paragraphs": [
+					"Aufwärmen erhöht die Muskeltemperatur, übt den Bewegungsablauf ein und lässt dich prüfen, wie sich das Gewicht anfühlt, bevor es darauf ankommt. Eine Metaanalyse von Fradkin und Kollegen fand, dass Aufwärmen die Leistung in den meisten der untersuchten Studien verbesserte."
+				]
+			},
+			{
+				"heading": "Erst allgemein",
+				"paragraphs": [
+					"Fünf Minuten lockeres Cardio wie Rudern, Radfahren oder zügiges Gehen reichen, um warm zu werden. Dazu ein paar Bewegungen für die Gelenke, die gleich belastet werden, etwa Kniebeugen ohne Gewicht vor den Kniebeugen oder Band Pull-Aparts vor dem Drücken."
+				]
+			},
+			{
+				"heading": "Dann steigern",
+				"paragraphs": [
+					"Das spezifische Aufwärmen besteht aus ein paar Sätzen deiner ersten Übung, die sich an dein Arbeitsgewicht heranarbeiten:"
+				],
+				"list": [
+					"Fang mit der leeren Stange oder einem leichten Gewicht für 8 bis 10 lockere Wiederholungen an.",
+					"Steigere das Gewicht in Stufen und mach weniger Wiederholungen, je schwerer es wird.",
+					"Schließ mit einer oder zwei Wiederholungen nah an deinem Arbeitsgewicht ab.",
+					"Mach zwischen den Aufwärmsätzen nur kurze Pausen; sie sollen dich nicht ermüden."
+				]
+			},
+			{
+				"heading": "Wie viel Aufwärmen",
+				"paragraphs": [
+					"Je schwerer deine Arbeitssätze, desto mehr Stufen brauchst du: Ein leichter Satz Curls braucht einen Aufwärmsatz oder keinen, schwere Kniebeugen vier oder fünf. Spätere Übungen im Training brauchen weniger, weil du schon warm bist.",
+					"Aufwärmsätze zählen nicht zu deinem Trainingsvolumen, halte sie also kurz und locker."
+				]
+			},
+			{
+				"heading": "Die Gewichte ausrechnen",
+				"paragraphs": [
+					"Der Aufwärm-Rechner macht aus jedem Arbeitsgewicht Aufwärmsätze, gerundet auf Scheiben, die du auch auflegen kannst, und der Hantelscheiben-Rechner zeigt, was auf jede Seite der Stange kommt."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Wie viele Aufwärmsätze sollte ich machen?",
+				"a": "Das hängt vom Gewicht ab: Eine leichte Isolationsübung braucht einen oder keinen, schwere Kniebeugen oder schweres Kreuzheben vier oder fünf, in Stufen bis an dein Arbeitsgewicht heran."
+			},
+			{
+				"q": "Sollte ich mich vor dem Krafttraining dehnen?",
+				"a": "Ein allgemeines Aufwärmen und leichtere Sätze der Übung selbst bereiten dich besser vor als langes statisches Dehnen. Kurze Mobilitätsübungen für die Gelenke, die gleich belastet werden, sind in Ordnung."
+			},
+			{
+				"q": "Zählen Aufwärmsätze als Arbeitssätze?",
+				"a": "Nein. Sie bereiten dich auf die Arbeitssätze vor und sollen locker bleiben, deshalb zählen sie nicht zu deinem Trainingsvolumen."
+			}
+		]
+	},
+	"one-rep-max": {
+		"slug": "1rm-bestimmen",
+		"title": "So bestimmst du dein One Rep Max",
+		"description": "Zwei Wege zu deinem 1RM: sicher testen mit gestaffeltem Aufwärmen oder aus einem Satz mit der Epley- oder Brzycki-Formel schätzen, und wie du es im Training nutzt.",
+		"lead": "Dein One Rep Max ist der Maßstab, nach dem die meisten Programme die Gewichte festlegen. Du kannst es direkt testen oder aus einem leichteren Satz schätzen, und für die meisten ist die Schätzung die bessere Wahl.",
+		"sections": [
+			{
+				"heading": "Wofür ein 1RM gut ist",
+				"paragraphs": [
+					"Ein One Rep Max ist das meiste Gewicht, das du einmal sauber heben kannst. Programme legen damit Trainingsgewichte in Prozent fest, etwa 5 Sätze mit 5 Wiederholungen bei 75 %, und es ist das klarste einzelne Maß für deine Kraft bei einer Übung."
+				]
+			},
+			{
+				"heading": "Aus einem Satz schätzen",
+				"paragraphs": [
+					"Ein harter Satz mit wenigen Wiederholungen verrät dir fast so viel wie ein Maximalversuch, bei weit geringerem Risiko. Formeln machen aus Gewicht und Wiederholungen ein geschätztes Maximum. Epley multipliziert das Gewicht mit 1 + Wiederholungen ÷ 30, Brzycki teilt es durch 1,0278 − 0,0278 × Wiederholungen. Bei wenigen Wiederholungen liegen beide eng beieinander, mit mehr Wiederholungen driften sie auseinander, deshalb sind Schätzungen aus Sätzen mit 10 oder weniger Wiederholungen am nützlichsten.",
+					"Bleib über die Zeit bei derselben Formel: Eine einheitliche Schätzung zeigt deinen Fortschritt besser, als wenn du zwischen Formeln wechselst."
+				]
+			},
+			{
+				"heading": "Direkt testen",
+				"paragraphs": [
+					"Wenn du ein echtes Maximum willst, für einen Wettkampf oder ein Programm, das eines braucht, teste es mit Bedacht:"
+				],
+				"list": [
+					"Wärm dich gut auf und arbeite dich dann in Stufen hoch, mit jedes Mal weniger Wiederholungen: 5, 3, 2, dann Einzelwiederholungen.",
+					"Mach zwischen schweren Einzelwiederholungen 3 bis 5 Minuten Pause.",
+					"Steigere in kleineren Schritten, je näher du ans Maximum kommst, und hör auf, wenn die Stange deutlich langsamer wird oder die Technik nachlässt.",
+					"Nimm beim Bankdrücken und bei der Kniebeuge einen Sicherungspartner oder Sicherheitsablagen."
+				]
+			},
+			{
+				"heading": "Dein Maximum nutzen",
+				"paragraphs": [
+					"Dein Maximum ändert sich mit Training, Schlaf und Tagesform, also sieh eine Zahl vom letzten Monat als Richtwert. Mit RPE-Zielen richtet sich das Gewicht danach, wie stark du heute bist, und eine RPE-Tabelle verbindet beides."
+				]
+			},
+			{
+				"heading": "In eassy",
+				"paragraphs": [
+					"eassy berechnet aus deinen erfassten Sätzen mit der Epley-Formel für jede Übung ein geschätztes Maximum, damit du deine Kraftentwicklung siehst, ohne zu testen."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Ist es sicher, mein 1RM zu testen?",
+				"a": "Mit gründlichem Aufwärmen, kleinen Sprüngen nah am Maximum, sauberer Technik und einem Sicherungspartner oder Sicherheitsablagen können die meisten Erfahrenen sicher testen. Anfänger schätzen es besser aus einem Satz mit mehreren Wiederholungen."
+			},
+			{
+				"q": "Welche 1RM-Formel ist am genauesten?",
+				"a": "Keine stimmt für alle exakt. Epley und Brzycki liegen bei wenigen Wiederholungen eng beieinander; Schätzungen aus Sätzen mit 10 oder weniger Wiederholungen sind am verlässlichsten, und am wichtigsten ist, konsequent bei einer Formel zu bleiben."
+			},
+			{
+				"q": "Wie oft sollte ich mein Maximum testen?",
+				"a": "Selten. Wenn du es aus deinen normalen Sätzen schätzt, verfolgst du deine Kraft jede Woche, ohne den Preis eines Maximalversuchs."
+			}
+		]
+	}
+}

@@ -8,6 +8,7 @@ import alternatives from './parts/uk-alternatives';
 import roundups from './parts/uk-roundups';
 import exercises from './parts/uk-exercises';
 import glossary from './parts/uk-glossary';
+import guides from './parts/uk-guides';
 
 /** The site's copy in Ukrainian, translated from en.ts (docs/translation.md). */
 const uk: Messages = {
@@ -20,6 +21,7 @@ const uk: Messages = {
 	roundups,
 	exercises,
 	glossary,
+	guides,
 	common: {
 		download: 'Завантажити',
 		home: 'Головна',

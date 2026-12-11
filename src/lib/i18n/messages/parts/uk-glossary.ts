@@ -15,6 +15,8 @@ export default {
 	meta: {
 		title: '{term}: що це означає — eassy'
 	},
+	/** On a Term page, the link to the Guide that covers it. */
+	guide: 'Читати посібник: {title}',
 	seeAlso: 'Де це застосувати',
 	related: 'Пов’язані терміни',
 	all: 'Усі терміни'

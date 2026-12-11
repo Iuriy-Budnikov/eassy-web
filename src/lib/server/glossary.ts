@@ -1,7 +1,7 @@
-import { FEATURES } from '$lib/features';
-import type { TermLink, Term } from '$lib/glossary';
+import type { Term } from '$lib/glossary';
 import type { Lang } from '$lib/i18n';
-import { exerciseName } from '$lib/server/exercises';
+import { guideFor } from '$lib/server/guides';
+import { link } from '$lib/server/links';
 
 /** One term in a language's content file; English also has its links. */
 interface Entry {
@@ -32,21 +32,6 @@ for (const [file, entries] of Object.entries(FILES)) {
 /** The glossary's terms, by English id, in English order. */
 export const TERM_IDS = Object.keys(EN);
 
-const TOOLS = ['oneRepMax', 'plates', 'warmUp', 'rpe', 'wilks', 'dots', 'ipfGl'];
-
-function link(token: string, lang: Lang): TermLink {
-	const [kind, key] = token.split(':') as [TermLink['kind'], string];
-	const bad = () => new Error(`Glossary link ${token} points nowhere`);
-	if (kind === 'exercise') {
-		const name = exerciseName(key, lang);
-		if (!name) throw bad();
-		return { kind, key, name };
-	}
-	if (kind === 'feature' && !FEATURES.some((f) => f.id === key)) throw bad();
-	if (kind === 'tool' && !TOOLS.includes(key)) throw bad();
-	return { kind, key } as TermLink;
-}
-
 /** One term in a language, or undefined if there's none by that id. */
 export function term(id: string, lang: Lang): Term | undefined {
 	const en = EN[id];
@@ -58,7 +43,8 @@ export function term(id: string, lang: Lang): Term | undefined {
 		short: t.short,
 		body: t.body,
 		related: (en.related ?? []).map((r) => ({ id: r, term: content(lang)[r].term })),
-		links: (en.links ?? []).map((l) => link(l, lang))
+		links: (en.links ?? []).map((l) => link(l, lang)),
+		guide: guideFor(id, lang)
 	};
 }
 

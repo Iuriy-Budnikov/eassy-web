@@ -3,6 +3,8 @@ import EXERCISE_SLUGS from '../exercises/data/slugs.json';
 import { EQUIPMENT_PREFIX, GROUPS, GROUP_SLUGS } from '../exercises/equipment';
 import { GLOSSARY } from '../glossary';
 import GLOSSARY_SLUGS from '../glossary/slugs.json';
+import { GUIDES } from '../guides';
+import GUIDE_SLUGS from '../guides/slugs.json';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -264,14 +266,22 @@ for (const group of GROUPS) {
 }
 
 // The glossary: the hub and a Term page per term, slugged from its name in
-// each language (scripts/glossary-slugs.mjs).
+// each language (scripts/content-slugs.mjs).
 SLUGS['/glossary'] = GLOSSARY;
-for (const [id, slugs] of Object.entries(GLOSSARY_SLUGS.terms)) {
+for (const [id, slugs] of Object.entries(GLOSSARY_SLUGS.pages)) {
 	SLUGS[`/glossary/${id}`] = Object.fromEntries(
 		GLOSSARY_SLUGS.languages.map((lang, i) => [
 			lang,
 			`${GLOSSARY[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
 		])
+	);
+}
+
+// The Guides, the same way.
+SLUGS['/guides'] = GUIDES;
+for (const [id, slugs] of Object.entries(GUIDE_SLUGS.pages)) {
+	SLUGS[`/guides/${id}`] = Object.fromEntries(
+		GUIDE_SLUGS.languages.map((lang, i) => [lang, `${GUIDES[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`])
 	);
 }
 

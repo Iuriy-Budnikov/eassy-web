@@ -1,0 +1,466 @@
+{
+	"progressive-overload": {
+		"slug": "surcharge-progressive",
+		"title": "Surcharge progressive : comment continuer à prendre de la force",
+		"description": "La surcharge progressive : comment l’appliquer (charge, répétitions, séries, variantes plus dures), à quel rythme progresser et quand lever le pied.",
+		"lead": "Ton corps s’adapte à l’entraînement que tu lui donnes, puis il cesse d’évoluer. La surcharge progressive, c’est l’habitude d’en demander un peu plus au fil du temps, pour que l’adaptation ne s’arrête jamais.",
+		"sections": [
+			{
+				"heading": "D’où vient l’idée",
+				"paragraphs": [
+					"Dans les années 1940, Thomas DeLorme rééduquait des soldats blessés avec des séries de plus en plus lourdes, en augmentant la charge à mesure qu’ils gagnaient en force. Son « progressive resistance exercise » est à la base de la plupart des programmes de force actuels.",
+					"La prise de position de l’American College of Sports Medicine sur l’entraînement en résistance place la surcharge progressive parmi ses principes fondamentaux, avec la spécificité et la variation."
+				]
+			},
+			{
+				"heading": "Quatre façons d’en faire plus",
+				"paragraphs": [
+					"Ajouter du poids est la plus évidente, mais pas la seule. Chacune de ces options rend la séance plus dure que la dernière fois :"
+				],
+				"list": [
+					"Plus de charge pour les mêmes répétitions.",
+					"Plus de répétitions avec la même charge.",
+					"Plus de séries pour le même muscle.",
+					"Une variante plus difficile, une plus grande amplitude ou une descente plus lente."
+				]
+			},
+			{
+				"heading": "Choisis une progression adaptée à l’exercice",
+				"paragraphs": [
+					"Un débutant peut en général ajouter un peu de charge à chaque séance. C’est la progression linéaire, et des programmes comme le 5×5 en vivent pendant des mois.",
+					"Quand elle cale, la double progression prend le relais : garde la même charge jusqu’à atteindre le haut de ta fourchette de répétitions sur toutes les séries, puis ajoute du poids et repars du bas de la fourchette. Elle convient aux exercices où le plus petit saut de charge est important, comme les haltères ou les machines à gros crans.",
+					"Les gros exercices polyarticulaires progressent lentement et exigent chaque objectif atteint ; les exercices d’isolation peuvent avancer par pas plus petits et plus souples."
+				]
+			},
+			{
+				"heading": "Quand ne pas en rajouter",
+				"paragraphs": [
+					"La progression n’est pas une ligne droite. Après une pause, repars de là où tu en es, pas de là où tu étais. Les jours où tu as peu dormi ou après une semaine bien plus dure que d’habitude, tenir tes chiffres suffit. Et après quelques semaines d’entraînement intense, un deload prévu laisse retomber la fatigue pour que la prochaine poussée porte ses fruits."
+				]
+			},
+			{
+				"heading": "Comment eassy s’y prend",
+				"paragraphs": [
+					"La progression intelligente applique la surcharge progressive pour toi. Elle observe tes cinq premières séances, puis fixe tes prochaines charges et répétitions d’après ce que tu as réellement soulevé : les polyarticulaires exigent l’objectif atteint, les exercices d’isolation avancent plus en douceur, les polyarticulaires aux haltères gagnent des répétitions avant de la charge. Elle maintient après une longue pause et les jours de forme faible, et tu peux modifier n’importe quel objectif sur la série."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "À quel rythme ajouter de la charge ?",
+				"a": "Aussi vite que tu peux tout en réussissant tes répétitions avec une bonne technique. Un débutant peut souvent ajouter un peu à chaque séance ; en gagnant en force, la progression ralentit à une fois par semaine ou moins, et ajouter d’abord des répétitions devient plus utile."
+			},
+			{
+				"q": "Et si je n’arrive plus à ajouter de charge ?",
+				"a": "Ajoute des répétitions ou des séries à charge égale, passe à la double progression ou fais une semaine de deload. Un plateau après des mois de progression linéaire est normal, pas le signe que quelque chose cloche."
+			},
+			{
+				"q": "Faut-il ajouter de la charge à chaque séance ?",
+				"a": "Non. Tout changement qui rend le travail plus dur compte : plus de répétitions, plus de séries, une variante plus difficile ou une descente plus lente."
+			}
+		]
+	},
+	"deload": {
+		"slug": "deload",
+		"title": "Deload : comment et quand lever le pied",
+		"description": "Ce qu’est un deload, les signes qu’il t’en faut un, comment réduire le volume ou la charge pendant une semaine, et comment repartir plus fort.",
+		"lead": "Un deload est un petit pas en arrière, prévu : une semaine environ d’entraînement plus léger qui laisse retomber la fatigue tout en gardant l’habitude et la technique de tes mouvements.",
+		"sections": [
+			{
+				"heading": "Pourquoi reculer",
+				"paragraphs": [
+					"L’entraînement intense construit à la fois la condition physique et la fatigue. La condition dure, la fatigue s’efface plus vite. Le deload joue sur cet écart : en levant le pied quelques jours, la fatigue baisse alors que l’essentiel de ce que tu as construit reste, et tu reviens souvent plus fort."
+				]
+			},
+			{
+				"heading": "Les signes qu’il est temps",
+				"paragraphs": [
+					"Certains programmes placent un deload toutes les quelques semaines. D’autres en prévoient un quand le corps le réclame :"
+				],
+				"list": [
+					"Des charges qui passaient bien te semblent lourdes pendant plus d’une ou deux séances.",
+					"Tu rates des répétitions réussies la semaine dernière.",
+					"Le sommeil, l’humeur ou la motivation baissent, ou des douleurs traînent.",
+					"Ta fréquence cardiaque au repos monte ou ta VFC baisse par rapport à ta propre normale pendant plusieurs jours."
+				]
+			},
+			{
+				"heading": "Comment faire un deload",
+				"paragraphs": [
+					"Continue de t’entraîner, simplement moins. Les approches courantes réduisent le volume (moins de séries), l’intensité (des charges plus légères) ou les deux, en gardant les mêmes exercices pour entretenir le geste. La plupart des coachs limitent un deload à une semaine environ.",
+					"Dans un consensus Delphi de 2023 mené par Bell auprès de coachs en force et en physique, les experts s’accordaient à dire qu’un deload est une réduction prévue de la sollicitation et sert à gérer la fatigue, mais sans meilleure façon unique de le faire."
+				]
+			},
+			{
+				"heading": "La reprise",
+				"paragraphs": [
+					"Après le deload, reprends ton entraînement normal avec les charges d’avant, pas plus lourdes. Si tu stagnais, c’est souvent là que la progression repart."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"La forme d’entraînement note chaque matin ton sommeil, ta VFC, ta fréquence cardiaque au repos et ta charge d’entraînement par rapport à tes propres 28 derniers jours, et l’équilibre d’entraînement montre quand ta dernière semaine a nettement dépassé les six précédentes. Plusieurs jours de forme faible d’affilée, ou un équilibre d’entraînement qui reste élevé, sont de bonnes raisons de prévoir une semaine plus légère."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "À quelle fréquence faire un deload ?",
+				"a": "Il n’y a pas d’intervalle idéal unique. Certains programmes en prévoient un toutes les quelques semaines ; d’autres le déclenchent quand la progression stagne ou que les signes de récupération baissent pendant plusieurs jours."
+			},
+			{
+				"q": "Vais-je perdre de la force pendant un deload ?",
+				"a": "Pas en une semaine d’entraînement plus léger. La condition physique s’efface bien plus lentement que la fatigue, c’est pourquoi beaucoup de pratiquants se sentent plus forts après un deload."
+			},
+			{
+				"q": "Faut-il arrêter de s’entraîner pendant un deload ?",
+				"a": "Non. Garde les mêmes exercices avec moins de séries ou des charges plus légères, pour entretenir le geste pendant que la fatigue retombe."
+			}
+		]
+	},
+	"hrv-training": {
+		"slug": "vfc-entrainement",
+		"title": "VFC et entraînement : lire ta récupération",
+		"description": "Ce que la VFC dit à un pratiquant, comment l’Apple Watch la mesure, pourquoi ta propre référence compte le plus et comment planifier jours durs et faciles.",
+		"lead": "La variabilité de la fréquence cardiaque est l’un des rares signaux de récupération que tu peux suivre chaque jour sans effort. Lue par rapport à ta propre normale, elle dit quand ton corps est prêt à pousser et quand il rattrape encore son retard.",
+		"sections": [
+			{
+				"heading": "Ce qu’est la VFC",
+				"paragraphs": [
+					"Ton cœur ne bat pas à un rythme parfaitement régulier : l’intervalle entre deux battements varie légèrement de l’un à l’autre. La variabilité de la fréquence cardiaque mesure ces écarts. Ils dépendent de l’équilibre du système nerveux, donc ils bougent avec le stress, le sommeil, la maladie et l’entraînement intense.",
+					"Il existe plusieurs façons de la calculer. L’Apple Watch enregistre le SDNN, l’écart type des intervalles entre battements, en millisecondes, et l’envoie dans Apple Santé."
+				]
+			},
+			{
+				"heading": "Pourquoi ta propre référence compte",
+				"paragraphs": [
+					"La VFC varie beaucoup d’une personne à l’autre et avec l’âge : la valeur basse de l’un est la valeur haute d’un autre. Comparer ton chiffre à un tableau ne t’apprend pas grand-chose. Ce qui compte, c’est où tu te situes aujourd’hui par rapport à d’habitude, et la tendance sur une semaine ou plus.",
+					"Les chercheurs qui suivent des athlètes, comme Plews et ses collègues, conseillent de regarder une moyenne glissante plutôt que des mesures isolées, car la valeur d’un seul jour est bruitée."
+				]
+			},
+			{
+				"heading": "Ce que peut signifier une baisse",
+				"paragraphs": [
+					"Une mesure bien en dessous de ta normale suit souvent une nuit courte, de l’alcool, une maladie, un voyage ou un bloc d’entraînement intense. Seule, ce n’est pas une règle pour sauter la salle ; c’est une raison de regarder comment tu te sens et ce que disent tes autres signaux."
+				]
+			},
+			{
+				"heading": "S’en servir pour planifier",
+				"paragraphs": [
+					"Une façon simple d’utiliser la VFC :"
+				],
+				"list": [
+					"Proche de ta normale ou au-dessus : entraîne-toi comme prévu, ou pousse si tu te sens bien.",
+					"Nettement en dessous pendant un jour : garde la séance, peut-être sans chercher de record.",
+					"En dessous pendant plusieurs jours : envisage une semaine plus légère."
+				]
+			},
+			{
+				"heading": "Comment eassy l’utilise",
+				"paragraphs": [
+					"Chaque matin, la forme d’entraînement lit ta VFC dans Apple Santé, avec ton sommeil, ta fréquence cardiaque au repos et ta charge d’entraînement, compare chacun à tes propres 28 derniers jours et en tire un score unique, de 0 à 100 %. Un jour de forme modérée, la progression intelligente ne propose que la plus petite hausse ; un jour de forme faible ou médiocre, elle maintient tes objectifs. Tant que l’historique ne suffit pas, eassy indique qu’il établit ta référence au lieu de deviner."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Qu’est-ce qu’une bonne VFC ?",
+				"a": "Il n’y a pas de chiffre unique. La VFC varie beaucoup d’une personne à l’autre et avec l’âge : compare la mesure du jour à ta propre plage habituelle plutôt qu’à celle de quelqu’un d’autre."
+			},
+			{
+				"q": "Quand mesurer sa VFC ?",
+				"a": "Au même moment et dans le même état chaque jour, idéalement pendant la nuit ou juste après le réveil. L’Apple Watch prend des mesures jour et nuit et les enregistre dans Apple Santé."
+			},
+			{
+				"q": "Faut-il sauter la salle quand ma VFC est basse ?",
+				"a": "Pas à cause d’une seule mesure basse. Regarde comment tu te sens et tes autres signaux ; si la VFC reste basse plusieurs jours, prévois une séance ou une semaine plus légère."
+			}
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "ratio-aigu-chronique",
+		"title": "Charge d’entraînement et ratio aigu:chronique",
+		"description": "Mesurer la charge d’entraînement en musculation avec le RPE de séance, ce que montre le ratio aigu:chronique, les études qui le fondent et ses limites.",
+		"lead": "Ce que tu as fait cette semaine compte moins que la comparaison avec ce à quoi tu es habitué. Le ratio de charge aigu:chronique résume cette comparaison en un seul chiffre.",
+		"sections": [
+			{
+				"heading": "Mesurer la charge en musculation",
+				"paragraphs": [
+					"Pour comparer des semaines, il faut un chiffre par séance. La fréquence cardiaque fonctionne pour la course mais bouge à peine pendant une série, si bien qu’une séance de muscu difficile paraît facile. Foster et ses collègues ont proposé à la place le RPE de séance : note toute la séance de 1 à 10 une fois terminée et multiplie par sa durée en minutes. Une séance de 60 minutes notée 7 vaut 420."
+				]
+			},
+			{
+				"heading": "Aigu contre chronique",
+				"paragraphs": [
+					"La charge aiguë, c’est ce que tu as fait récemment, en général la dernière semaine. La charge chronique, c’est ce à quoi ton corps est adapté, en général les quatre dernières semaines ou plus. Divise la première par la seconde et tu obtiens le ratio.",
+					"Autour de 1, tu t’entraînes à peu près autant que d’habitude. Nettement au-dessus de 1, tu montes brusquement en charge. En dessous de 1, tu en fais moins que d’habitude, comme pendant un deload ou un affûtage."
+				]
+			},
+			{
+				"heading": "Ce que disent les études",
+				"paragraphs": [
+					"Des études en sports collectifs, à commencer par les travaux de Hulin et ses collègues sur les lanceurs rapides au cricket, ont associé les pics soudains de charge à davantage de blessures. La revue de Gabbett de 2016 décrivait une plage d’environ 0,8 à 1,3 où le risque de blessure était le plus faible, et un risque plus élevé au-delà d’environ 1,5.",
+					"L’idée a ses détracteurs. Impellizzeri et ses collègues ont soutenu que le ratio pose des problèmes statistiques et ne devrait pas servir à prédire les blessures. Mieux vaut le lire comme un repère simple sur la vitesse à laquelle tu montes en charge, pas comme un seuil médical.",
+					"Williams et ses collègues ont proposé des moyennes à pondération exponentielle, qui donnent plus de poids aux jours récents, comme meilleure façon de le calculer."
+				]
+			},
+			{
+				"heading": "Comment s’en servir",
+				"paragraphs": [
+					"Augmente la charge progressivement plutôt que par à-coups. Une semaine élevée peut être un bloc dur voulu ; plusieurs d’affilée méritent ton attention. Après un arrêt, remonte progressivement au lieu de reprendre directement ton ancienne charge."
+				]
+			},
+			{
+				"heading": "Comment eassy le calcule",
+				"paragraphs": [
+					"L’équilibre d’entraînement compte une séance de musculation comme sa durée en minutes multipliée par l’effort que tu notes ensuite, et le cardio d’après les minutes passées dans chaque zone de fréquence cardiaque dans Apple Santé. Ta charge aiguë est une moyenne sur 7 jours et ta charge chronique une moyenne sur 42 jours, les jours récents comptant davantage. Tant que la référence sur 42 jours se construit, eassy signale la valeur comme en construction au lieu d’afficher un chiffre inventé."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Qu’est-ce qu’un bon ratio aigu:chronique ?",
+				"a": "La revue de Gabbett de 2016 décrivait environ 0,8 à 1,3 comme la plage où le risque de blessure en sports collectifs était le plus faible. Prends-le comme un repère sur la vitesse à laquelle tu montes en charge, pas comme un seuil médical."
+			},
+			{
+				"q": "Comment mesurer la charge d’entraînement en musculation ?",
+				"a": "Avec le RPE de séance : note toute la séance de 1 à 10 une fois terminée et multiplie par sa durée en minutes. La fréquence cardiaque monte à peine pendant une série, elle sous-estime donc la musculation."
+			},
+			{
+				"q": "Un ratio élevé veut-il dire que je vais me blesser ?",
+				"a": "Non. Il veut dire que tu en fais beaucoup plus que d’habitude. Une semaine élevée peut être prévue ; plusieurs d’affilée sont une raison de ralentir le rythme des hausses."
+			}
+		]
+	},
+	"rpe-training": {
+		"slug": "entrainement-rpe",
+		"title": "S’entraîner au RPE",
+		"description": "Comment fonctionne l’échelle RPE en musculation, comment noter une série honnêtement, régler tes charges au jour le jour et faire le lien avec les % de ton max.",
+		"lead": "Les pourcentages de ton max supposent que tu es le même pratiquant chaque jour. Le RPE laisse la charge suivre ta forme réelle : tu vises une série qui doit se ressentir d’une certaine façon, et tu choisis la charge qui t’y mène.",
+		"sections": [
+			{
+				"heading": "L’échelle",
+				"paragraphs": [
+					"L’échelle RPE en musculation note une série selon le nombre de répétitions que tu aurais encore pu faire. Zourdos et ses collègues l’ont décrite en 2016, en s’appuyant sur l’usage qu’en faisait le coach de force athlétique Mike Tuchscherer."
+				],
+				"list": [
+					"RPE 10 : plus aucune répétition possible.",
+					"RPE 9 : encore une répétition en réserve.",
+					"RPE 8 : encore deux répétitions en réserve.",
+					"RPE 7 : encore trois répétitions en réserve.",
+					"Les demi-points, comme 8,5, veulent dire que tu en aurais peut-être fait une de plus."
+				]
+			},
+			{
+				"heading": "Noter une série",
+				"paragraphs": [
+					"Note juste après la dernière répétition, en te demandant combien tu aurais encore pu en faire avec une bonne technique. La vitesse de la barre aide : les répétitions ralentissent nettement près de l’échec. Ceux qui découvrent l’échelle ont tendance à sous-estimer les répétitions qui leur restaient, et deviennent plus précis avec la pratique, c’est pourquoi ce sont surtout les pratiquants expérimentés qui l’utilisent."
+				]
+			},
+			{
+				"heading": "Choisir ses charges au RPE",
+				"paragraphs": [
+					"Un programme peut indiquer « 3 × 5 à RPE 8 ». Monte jusqu’à une charge que tu penses pouvoir soulever 7 fois, fais tes 5, et ajuste la série suivante si c’était plus facile ou plus dur. Un bon jour, la charge monte ; un mauvais jour, elle baisse, et l’effort reste juste dans les deux cas.",
+					"Comme le RPE est lié aux répétitions en réserve, il se relie aussi aux pourcentages de ton 1RM : une série de 5 à RPE 8 équivaut à un 7RM. Un tableau RPE convertit n’importe quel nombre de répétitions et RPE en pourcentage."
+				]
+			},
+			{
+				"heading": "Le RPE de séance, c’est autre chose",
+				"paragraphs": [
+					"Noter toute une séance de 1 à 10 une fois terminée s’appelle aussi RPE, ou RPE de séance. Il mesure la difficulté globale de la séance et sert à suivre la charge d’entraînement, pas à régler les charges."
+				]
+			},
+			{
+				"heading": "Le RPE dans eassy",
+				"paragraphs": [
+					"Après chaque séance de musculation, eassy te demande de noter ton effort, sur iPhone ou sur Apple Watch. Cette note multipliée par la durée de la séance en minutes donne sa charge d’entraînement, qui alimente l’équilibre d’entraînement et la forme d’entraînement."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Quelle différence entre RPE et RIR ?",
+				"a": "Ce sont deux façons de dire la même chose pour une série : RPE 8 veut dire 2 répétitions en réserve, RPE 9 une, RPE 10 aucune."
+			},
+			{
+				"q": "Le RPE est-il fiable pour un débutant ?",
+				"a": "Moins au début : les nouveaux pratiquants ont tendance à sous-estimer les répétitions qui leur restent. La précision s’améliore avec la pratique, surtout près de l’échec."
+			},
+			{
+				"q": "À quel RPE s’entraîner ?",
+				"a": "Des séries de travail autour de RPE 7 à 9 conviennent à la plupart des pratiquants, avec les gros polyarticulaires vers le bas de cette plage et les exercices d’isolation plus proches de 9 ou 10."
+			}
+		]
+	},
+	"reps-in-reserve": {
+		"slug": "repetitions-en-reserve",
+		"title": "Répétitions en réserve : jusqu’où aller vers l’échec",
+		"description": "Ce que veut dire RIR, ce que disent les études sur l’échec musculaire ou l’arrêt avant, et combien de répétitions garder pour la force et la masse musculaire.",
+		"lead": "Chaque série s’arrête quelque part entre facile et l’échec. Les répétitions en réserve mettent un chiffre sur l’endroit où tu t’es arrêté, et bien choisir ce chiffre est l’une des façons les plus simples de t’entraîner dur sans t’épuiser.",
+		"sections": [
+			{
+				"heading": "Ce que veut dire RIR",
+				"paragraphs": [
+					"Les répétitions en réserve comptent les répétitions qui te restaient quand tu as arrêté la série. T’arrêter avec encore deux bonnes répétitions dans les bras, c’est 2 RIR. Arriver au point où plus aucune répétition ne passerait, c’est 0 RIR, ou l’échec. Le RIR se transpose directement sur l’échelle RPE : 2 RIR correspond à RPE 8."
+				]
+			},
+			{
+				"heading": "Faut-il aller à l’échec ?",
+				"paragraphs": [
+					"Pas en général. Une méta-analyse de Grgic et ses collègues a trouvé des gains de force et de masse musculaire similaires, que les séries soient menées à l’échec ou non. Refalo et ses collègues ont constaté une prise de muscle similaire sur toute une plage de proximités de l’échec, les séries menées près de l’échec, plutôt que loin, ayant tendance à mieux réussir.",
+					"L’échec a un coût : il ajoute de la fatigue, ralentit la récupération entre les séances et, sur les gros polyarticulaires lourds, augmente le risque qu’une répétition tourne mal."
+				]
+			},
+			{
+				"heading": "Une plage pratique",
+				"paragraphs": [
+					"La plupart des pratiquants s’en sortent bien en finissant la majorité de leurs séries avec 1 à 3 répétitions en réserve :"
+				],
+				"list": [
+					"Gros polyarticulaires lourds : reste plus loin de l’échec, autour de 2 à 3 RIR.",
+					"Exercices d’isolation et machines : s’approcher est moins risqué, 0 à 2 RIR.",
+					"Dernière série d’un exercice : un bon moment pour pousser plus près, si la technique tient."
+				]
+			},
+			{
+				"heading": "Affiner ton estimation",
+				"paragraphs": [
+					"Les débutants ont tendance à sous-estimer les répétitions qui leur restent. De temps en temps, mène un exercice sans risque jusqu’à l’échec pour vérifier : si tu pensais en avoir 2 en réserve et que tu en as fait 5 de plus, tes séries étaient plus faciles que tu ne le croyais."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "L’échec musculaire est-il meilleur pour la prise de muscle ?",
+				"a": "Pas clairement. Les méta-analyses de Grgic et ses collègues et de Refalo et ses collègues ont trouvé une prise de muscle similaire quand les séries s’arrêtent un peu avant l’échec, avec moins de fatigue."
+			},
+			{
+				"q": "Combien de répétitions garder en réserve ?",
+				"a": "Environ 1 à 3 sur la plupart des séries : autour de 2 à 3 sur les gros polyarticulaires lourds, 0 à 2 sur les exercices d’isolation et les machines."
+			},
+			{
+				"q": "Comment savoir combien de répétitions il me restait ?",
+				"a": "Surveille la vitesse de la barre, qui ralentit nettement près de l’échec, et vérifie de temps en temps en menant un exercice sans risque jusqu’à l’échec."
+			}
+		]
+	},
+	"warm-up-sets": {
+		"slug": "echauffement-musculation",
+		"title": "Comment s’échauffer en musculation",
+		"description": "S’échauffer en musculation : échauffement général, séries d’approche jusqu’à ta charge de travail, combien de séries et de répétitions, sans te fatiguer.",
+		"lead": "Un bon échauffement t’amène à ta première série de travail prêt, mais pas fatigué. En musculation, cela veut surtout dire quelques séries plus légères de l’exercice que tu t’apprêtes à faire.",
+		"sections": [
+			{
+				"heading": "Pourquoi s’échauffer",
+				"paragraphs": [
+					"S’échauffer augmente la température des muscles, répète le mouvement et te permet de sentir la charge avant que ça compte. Une méta-analyse de Fradkin et ses collègues a montré que l’échauffement améliorait la performance dans la plupart des études examinées."
+				]
+			},
+			{
+				"heading": "Commence par du général",
+				"paragraphs": [
+					"Cinq minutes de cardio tranquille, comme du rameur, du vélo ou de la marche rapide, suffisent pour te réchauffer. Ajoute quelques mouvements pour les articulations que tu vas charger, comme des squats au poids du corps avant de squatter ou des écartés à l’élastique avant de pousser."
+				]
+			},
+			{
+				"heading": "Puis monte en charge",
+				"paragraphs": [
+					"L’échauffement spécifique, ce sont quelques séries de ton premier exercice, en montant vers ta charge de travail :"
+				],
+				"list": [
+					"Commence avec la barre à vide ou une charge légère pour 8 à 10 répétitions faciles.",
+					"Ajoute du poids par paliers, en faisant moins de répétitions à mesure que ça s’alourdit.",
+					"Termine par une ou deux répétitions proches de ta charge de travail.",
+					"Repose-toi peu entre les séries d’échauffement ; elles ne doivent pas te fatiguer."
+				]
+			},
+			{
+				"heading": "Combien d’échauffement",
+				"paragraphs": [
+					"Plus tes séries de travail sont lourdes, plus il te faut de paliers : une série légère de curls demande une série d’échauffement, voire aucune, un squat lourd quatre ou cinq. Les exercices suivants de la séance en demandent moins, car tu es déjà chaud.",
+					"Les séries d’échauffement ne comptent pas dans ton volume de travail : garde-les courtes et faciles."
+				]
+			},
+			{
+				"heading": "Calcule les charges",
+				"paragraphs": [
+					"Le calculateur d’échauffement transforme n’importe quelle charge de travail en séries d’échauffement arrondies aux disques que tu peux charger, et le calculateur de disques montre ce qu’il faut mettre de chaque côté de la barre."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Combien de séries d’échauffement faire ?",
+				"a": "Ça dépend de la charge : un exercice d’isolation léger en demande une ou aucune, un squat ou un soulevé de terre lourd quatre ou cinq, en montant par paliers vers ta charge de travail."
+			},
+			{
+				"q": "Faut-il s’étirer avant la musculation ?",
+				"a": "Un échauffement général et des séries plus légères de l’exercice lui-même te préparent mieux que de longs étirements statiques. De courts exercices de mobilité pour les articulations que tu vas charger, ça va."
+			},
+			{
+				"q": "Les séries d’échauffement comptent-elles comme séries de travail ?",
+				"a": "Non. Elles te préparent aux séries de travail et doivent rester faciles, donc elles ne comptent pas dans ton volume d’entraînement."
+			}
+		]
+	},
+	"one-rep-max": {
+		"slug": "1rm",
+		"title": "Comment trouver ton 1RM",
+		"description": "Deux façons de trouver ton 1RM : le tester sans risque avec une montée en paliers, ou l’estimer à partir d’une série avec la formule d’Epley ou de Brzycki.",
+		"lead": "Ton 1RM est l’étalon que la plupart des programmes utilisent pour fixer les charges. Tu peux le tester directement ou l’estimer à partir d’une série plus légère, et pour la plupart des pratiquants, l’estimation est le meilleur choix.",
+		"sections": [
+			{
+				"heading": "À quoi sert le 1RM",
+				"paragraphs": [
+					"Le 1RM est la charge la plus lourde que tu peux soulever une fois avec une bonne technique. Les programmes s’en servent pour fixer les charges en pourcentage, comme 5 séries de 5 à 75 %, et c’est la mesure unique la plus claire de ta force sur un exercice."
+				]
+			},
+			{
+				"heading": "L’estimer à partir d’une série",
+				"paragraphs": [
+					"Une série difficile de quelques répétitions en dit presque autant qu’une tentative maximale, avec bien moins de risque. Des formules transforment la charge et les répétitions en max estimé. Celle d’Epley multiplie la charge par 1 + répétitions ÷ 30 ; celle de Brzycki la divise par 1,0278 − 0,0278 × répétitions. Elles concordent bien à peu de répétitions et s’écartent quand les répétitions augmentent, donc les estimations tirées de séries de 10 répétitions ou moins sont les plus utiles.",
+					"Garde la même formule dans le temps : une estimation constante suit mieux ta progression que de passer de l’une à l’autre."
+				]
+			},
+			{
+				"heading": "Le tester directement",
+				"paragraphs": [
+					"Si tu veux un vrai max, pour une compétition ou un programme qui en demande un, teste-le avec soin :"
+				],
+				"list": [
+					"Échauffe-toi bien, puis monte par paliers avec moins de répétitions à chaque fois : 5, 3, 2, puis des répétitions uniques.",
+					"Repose-toi 3 à 5 minutes entre les répétitions uniques lourdes.",
+					"Ajoute de plus petites charges en approchant du max, et arrête quand la vitesse de la barre chute nettement ou que la technique se dégrade.",
+					"Prends un pareur ou des barres de sécurité au développé couché et au squat."
+				]
+			},
+			{
+				"heading": "Utiliser ton max",
+				"paragraphs": [
+					"Ton max varie avec l’entraînement, le sommeil et la journée : prends un chiffre du mois dernier comme un repère. Les objectifs au RPE laissent la charge suivre ta force du jour, et un tableau RPE fait le lien entre les deux."
+				]
+			},
+			{
+				"heading": "Dans eassy",
+				"paragraphs": [
+					"eassy calcule un max estimé pour chaque exercice à partir des séries que tu enregistres, avec la formule d’Epley, pour que tu voies l’évolution de ta force sans avoir à tester."
+				]
+			}
+		],
+		"faq": [
+			{
+				"q": "Tester son 1RM, c’est dangereux ?",
+				"a": "Avec un échauffement soigné, de petits sauts près du max, une bonne technique et un pareur ou des barres de sécurité, la plupart des pratiquants expérimentés peuvent tester sans risque. Un débutant a plutôt intérêt à l’estimer à partir d’une série."
+			},
+			{
+				"q": "Quelle formule de 1RM est la plus précise ?",
+				"a": "Aucune n’est exacte pour tout le monde. Epley et Brzycki concordent bien à peu de répétitions ; les estimations tirées de séries de 10 répétitions ou moins sont les plus fiables, et garder la même formule est ce qui compte le plus."
+			},
+			{
+				"q": "À quelle fréquence tester son max ?",
+				"a": "Rarement. L’estimer à partir de tes séries habituelles te permet de suivre ta force chaque semaine sans payer le prix d’une tentative maximale."
+			}
+		]
+	}
+}

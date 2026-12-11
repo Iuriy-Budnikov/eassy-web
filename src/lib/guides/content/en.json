@@ -1,0 +1,577 @@
+{
+	"progressive-overload": {
+		"title": "Progressive overload: how to keep getting stronger",
+		"description": "What progressive overload is, the ways to apply it (weight, reps, sets, harder variations), how fast to progress, and when to hold back.",
+		"lead": "Your body adapts to the training you give it, then stops changing. Progressive overload is the habit of asking for a little more over time, so the adaptation never runs out.",
+		"sections": [
+			{
+				"heading": "Where the idea comes from",
+				"paragraphs": [
+					"In the 1940s Thomas DeLorme rehabilitated injured soldiers with sets of increasingly heavy lifts, raising the load as they got stronger. His progressive resistance exercise is the root of how most strength programs still work.",
+					"The American College of Sports Medicine’s position on resistance training lists progressive overload as one of its core principles, together with specificity and variation."
+				]
+			},
+			{
+				"heading": "Four ways to do more",
+				"paragraphs": [
+					"Adding weight is the obvious one, but not the only one. Any of these makes a workout harder than last time:"
+				],
+				"list": [
+					"More weight for the same reps.",
+					"More reps with the same weight.",
+					"More sets for the same muscle.",
+					"A harder variation, a longer range of motion or a slower lowering phase."
+				]
+			},
+			{
+				"heading": "Pick a progression that fits the lift",
+				"paragraphs": [
+					"Beginners can usually add a little weight every session. This is linear progression, and programs like 5×5 run on it for months.",
+					"When that stalls, double progression takes over: keep the weight until you hit the top of your rep range on every set, then add weight and drop back to the bottom of the range. It suits exercises where the smallest weight jump is large, like dumbbells and machines with heavy pin steps.",
+					"Heavy compound lifts move slowly and need every target hit; isolation exercises can take smaller, softer steps."
+				]
+			},
+			{
+				"heading": "When not to add more",
+				"paragraphs": [
+					"Progress isn’t a straight line. After a break, start from where you are, not where you were. On days when sleep was short or the last week was much harder than usual, holding your numbers is progress enough. And every few weeks of hard training, a planned deload lets fatigue clear so the next push works."
+				]
+			},
+			{
+				"heading": "How eassy does it",
+				"paragraphs": [
+					"Smart Progression applies progressive overload for you. It watches your first five workouts, then sets your next weights and reps from what you actually lifted: compound lifts need the target hit, isolation exercises take a softer step, dumbbell compounds build reps before weight. It holds after a long break and on low-readiness days, and you can change any target on the set."
+				]
+			}
+		],
+		"sources": [
+			"DeLorme TL. Restoring muscle power by heavy-resistance exercises. <em>J Bone Joint Surg</em>. 1945;27(4):645–667.",
+			"American College of Sports Medicine. Progression models in resistance training for healthy adults. <em>Med Sci Sports Exerc</em>. 2009;41(3):687–708."
+		],
+		"terms": [
+			"progressive-overload",
+			"linear-progression",
+			"double-progression",
+			"deload"
+		],
+		"links": [
+			"feature:progression",
+			"tool:oneRepMax",
+			"page:/exercises"
+		],
+		"faq": [
+			{
+				"q": "How fast should I add weight?",
+				"a": "As fast as you can while still hitting your reps with good form. Beginners can often add a little every session; as you get stronger, progress slows to every week or longer, and adding reps first becomes more useful."
+			},
+			{
+				"q": "What if I can’t add weight anymore?",
+				"a": "Add reps or sets at the same weight, switch to double progression, or take a deload week. A plateau after months of linear progress is normal, not a sign that something is wrong."
+			},
+			{
+				"q": "Do I have to add weight every workout?",
+				"a": "No. Any change that makes the work harder counts: more reps, more sets, a harder variation or a slower lowering phase."
+			}
+		]
+	},
+	"deload": {
+		"title": "How and when to deload",
+		"description": "What a deload is, signs you need one, how to cut volume or weight for a week, and how to come back from it stronger.",
+		"lead": "A deload is a short, planned step back: a week or so of easier training that lets fatigue clear while you keep the habit and the skill of your lifts.",
+		"sections": [
+			{
+				"heading": "Why step back at all",
+				"paragraphs": [
+					"Hard training builds fitness and fatigue at the same time. Fitness lasts; fatigue fades faster. A deload exploits the difference: by easing off for a few days, fatigue drops while most of what you built stays, and you often come back stronger."
+				]
+			},
+			{
+				"heading": "Signs it’s time",
+				"paragraphs": [
+					"Some programs schedule a deload every few weeks. Others take one when the body asks for it:"
+				],
+				"list": [
+					"Weights that moved well feel heavy for more than a session or two.",
+					"You miss reps you made last week.",
+					"Sleep, mood or motivation drop, or aches linger.",
+					"Your resting heart rate is up or your HRV is down against your own normal for several days."
+				]
+			},
+			{
+				"heading": "How to deload",
+				"paragraphs": [
+					"Keep training, just less of it. The common approaches cut volume (fewer sets), intensity (lighter weights) or both, while keeping the same exercises so the movement stays practised. Most coaches keep a deload to about a week.",
+					"In a 2023 Delphi consensus of strength and physique coaches led by Bell, the experts agreed that a deload means a planned reduction in training demand and is used to manage fatigue, but there was no single best way to do one."
+				]
+			},
+			{
+				"heading": "Coming back",
+				"paragraphs": [
+					"After the deload, return to your normal training at the weights you were using before it, not higher. If you were stalled, that is often where progress restarts."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"Training Readiness scores your sleep, HRV, resting heart rate and training load each morning against your own last 28 days, and Training Balance shows when your last week has run well ahead of the six before it. Several low readiness days in a row, or a Training Balance that stays high, are good reasons to plan a lighter week."
+				]
+			}
+		],
+		"sources": [
+			"Bell L, Strafford BW, Coleman M, Androulakis Korakakis P, Nolan D. Integrating deloading into strength and physique sports training programmes: an international Delphi consensus approach. <em>Sports Med Open</em>. 2023;9:87."
+		],
+		"terms": [
+			"deload",
+			"mesocycle",
+			"periodization",
+			"training-load"
+		],
+		"links": [
+			"feature:readiness",
+			"feature:balance"
+		],
+		"faq": [
+			{
+				"q": "How often should I deload?",
+				"a": "There’s no single right interval. Some programs schedule one every few weeks; others deload when progress stalls or recovery signs drop for several days."
+			},
+			{
+				"q": "Will I lose strength during a deload?",
+				"a": "Not in a week of lighter training. Fitness fades much more slowly than fatigue, which is why many lifters feel stronger after a deload."
+			},
+			{
+				"q": "Should I stop training during a deload?",
+				"a": "No. Keep the same exercises with fewer sets or lighter weights, so the movements stay practised while fatigue clears."
+			}
+		]
+	},
+	"hrv-training": {
+		"title": "HRV and training: reading your recovery",
+		"description": "What heart rate variability tells a lifter, how Apple Watch measures it, why your own baseline matters most, and how to use it to plan hard and easy days.",
+		"lead": "Heart rate variability is one of the few recovery signals you can track every day without effort. Read against your own normal, it says when your body is ready to push and when it’s still catching up.",
+		"sections": [
+			{
+				"heading": "What HRV is",
+				"paragraphs": [
+					"Your heart doesn’t beat at a perfectly steady rhythm: the time between beats shifts slightly from one beat to the next. Heart rate variability measures those shifts. They come from the balance of the nervous system, so they move with stress, sleep, illness and hard training.",
+					"There are several ways to calculate it. Apple Watch records SDNN, the standard deviation of the intervals between beats, in milliseconds, and saves it to Apple Health."
+				]
+			},
+			{
+				"heading": "Why your own baseline matters",
+				"paragraphs": [
+					"HRV varies widely between people and with age, so one person’s low is another’s high. Comparing your number with a chart tells you little. What matters is how today compares with your usual, and how it trends over a week or more.",
+					"Researchers who monitor athletes, such as Plews and colleagues, recommend looking at a rolling average rather than single readings, because one day’s value is noisy."
+				]
+			},
+			{
+				"heading": "What a drop can mean",
+				"paragraphs": [
+					"A reading well below your normal often follows a short night, alcohol, illness, travel or a block of hard training. On its own it isn’t a rule to skip the gym; it’s a reason to look at how you feel and at your other signals."
+				]
+			},
+			{
+				"heading": "Using it to plan training",
+				"paragraphs": [
+					"A simple way to use HRV:"
+				],
+				"list": [
+					"Near or above your normal: train as planned, or push if you feel good.",
+					"Clearly below for a day: keep the session, maybe without new personal bests.",
+					"Below for several days: consider a lighter week."
+				]
+			},
+			{
+				"heading": "How eassy uses it",
+				"paragraphs": [
+					"Training Readiness reads your HRV from Apple Health each morning, together with sleep, resting heart rate and training load, compares each with your own last 28 days, and turns them into one score from 0 to 100%. On a Moderate day Smart Progression suggests only the smallest step up; on a Low or Poor day it holds your targets. Until there’s enough history, eassy says it’s building your baseline instead of guessing."
+				]
+			}
+		],
+		"sources": [
+			"Shaffer F, Ginsberg JP. An overview of heart rate variability metrics and norms. <em>Front Public Health</em>. 2017;5:258.",
+			"Plews DJ, Laursen PB, Stanley J, Kilding AE, Buchheit M. Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring. <em>Sports Med</em>. 2013;43(9):773–781."
+		],
+		"terms": [
+			"hrv",
+			"resting-heart-rate",
+			"deload",
+			"training-load"
+		],
+		"links": [
+			"feature:readiness",
+			"feature:progression"
+		],
+		"faq": [
+			{
+				"q": "What is a good HRV?",
+				"a": "There isn’t one number. HRV varies widely between people and with age, so compare today’s reading with your own usual range rather than with anyone else’s."
+			},
+			{
+				"q": "When should I measure HRV?",
+				"a": "At the same time and in the same state each day, ideally overnight or just after waking. Apple Watch takes readings through the day and night and saves them to Apple Health."
+			},
+			{
+				"q": "Should I skip the gym when my HRV is low?",
+				"a": "Not because of one low reading. Look at how you feel and at your other signals; if HRV stays low for several days, plan a lighter session or week."
+			}
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"title": "Training load and the acute:chronic workload ratio",
+		"description": "How to measure training load for lifting with session RPE, what the acute:chronic workload ratio shows, the research behind it and its limits.",
+		"lead": "How much you trained this week matters less than how it compares with what you’re used to. The acute:chronic workload ratio puts that comparison in one number.",
+		"sections": [
+			{
+				"heading": "Measuring load for lifting",
+				"paragraphs": [
+					"To compare weeks you need a number for each workout. Heart rate works for running but barely moves during a set, so it makes a hard lifting session look easy. Foster and colleagues proposed session RPE instead: rate the whole session from 1 to 10 when it’s over and multiply by its minutes. A 60-minute session rated 7 scores 420."
+				]
+			},
+			{
+				"heading": "Acute against chronic",
+				"paragraphs": [
+					"Acute load is what you’ve done recently, usually the last week. Chronic load is what your body is adapted to, usually the last four weeks or more. Divide the first by the second and you get the ratio.",
+					"Around 1 means you’re training about as much as usual. Well above 1 means a sharp ramp-up. Below 1 means you’re doing less than you’re used to, as in a deload or taper."
+				]
+			},
+			{
+				"heading": "What the research says",
+				"paragraphs": [
+					"Studies in team sports, starting with Hulin and colleagues’ work on cricket fast bowlers, linked sudden spikes in workload with more injuries. Gabbett’s 2016 review described a range of about 0.8 to 1.3 where injury risk was lowest and higher risk above about 1.5.",
+					"The idea has critics. Impellizzeri and colleagues argued that the ratio has statistical problems and shouldn’t be treated as an injury predictor. It is best read as a simple guide to how fast you’re ramping up, not a medical threshold.",
+					"Williams and colleagues suggested exponentially weighted averages, which count recent days more, as a better way to calculate it."
+				]
+			},
+			{
+				"heading": "How to use it",
+				"paragraphs": [
+					"Increase load gradually rather than in jumps. One high week can be a deliberate hard block; several in a row deserve attention. After time off, build back up instead of returning straight to your old load."
+				]
+			},
+			{
+				"heading": "How eassy calculates it",
+				"paragraphs": [
+					"Training Balance scores a strength workout as its minutes times the effort you rate after it, and cardio by the minutes in each heart-rate zone from Apple Health. Your acute load is a 7-day average and your chronic load a 42-day one, recent days counting more. While the 42-day baseline fills in, eassy marks the value as developing instead of showing a made-up number."
+				]
+			}
+		],
+		"sources": [
+			"Foster C, Florhaug JA, Franklin J, et al. A new approach to monitoring exercise training. <em>J Strength Cond Res</em>. 2001;15(1):109–115.",
+			"Hulin BT, Gabbett TJ, Blanch P, Chapman P, Bailey D, Orchard JW. Spikes in acute workload are associated with increased injury risk in elite cricket fast bowlers. <em>Br J Sports Med</em>. 2014;48(8):708–712.",
+			"Gabbett TJ. The training–injury prevention paradox: should athletes be training smarter and harder? <em>Br J Sports Med</em>. 2016;50(5):273–280.",
+			"Williams S, West S, Cross MJ, Stokes KA. Better way to determine the acute:chronic workload ratio? <em>Br J Sports Med</em>. 2017;51(3):209–210.",
+			"Impellizzeri FM, Tenan MS, Kempton T, Novak A, Coutts AJ. Acute:chronic workload ratio: conceptual issues and fundamental pitfalls. <em>Int J Sports Physiol Perform</em>. 2020;15(6):907–913."
+		],
+		"terms": [
+			"acute-chronic-workload-ratio",
+			"training-load",
+			"rpe",
+			"deload"
+		],
+		"links": [
+			"feature:balance",
+			"feature:readiness"
+		],
+		"faq": [
+			{
+				"q": "What is a good acute:chronic workload ratio?",
+				"a": "Gabbett’s 2016 review described about 0.8 to 1.3 as the range where injury risk in team sports was lowest. Treat it as a guide to how fast you’re ramping up, not a medical threshold."
+			},
+			{
+				"q": "How do I measure training load for lifting?",
+				"a": "Session RPE: rate the whole workout from 1 to 10 when it’s over and multiply by its minutes. Heart rate barely rises during a set, so it underrates lifting."
+			},
+			{
+				"q": "Does a high ratio mean I’ll get injured?",
+				"a": "No. It means you’re doing much more than you’re used to. One high week can be planned; several in a row are a reason to ease the pace of increases."
+			}
+		]
+	},
+	"rpe-training": {
+		"title": "Training with RPE",
+		"description": "How the lifting RPE scale works, how to rate a set honestly, how to use RPE targets to set your weights day to day, and how it links to percentages of your max.",
+		"lead": "Percentages of your max assume you’re the same lifter every day. RPE lets the weight follow how you actually are: you aim for a set that feels a certain way, and pick the load that gets you there.",
+		"sections": [
+			{
+				"heading": "The scale",
+				"paragraphs": [
+					"The lifting RPE scale rates a set by how many more reps you could have done. Zourdos and colleagues described it in 2016, building on powerlifting coach Mike Tuchscherer’s use of it."
+				],
+				"list": [
+					"RPE 10: no more reps possible.",
+					"RPE 9: one more rep left.",
+					"RPE 8: two more reps left.",
+					"RPE 7: three more reps left.",
+					"Half points, like 8.5, mean you might have managed one more."
+				]
+			},
+			{
+				"heading": "Rating a set",
+				"paragraphs": [
+					"Rate right after the last rep, by asking how many more you could have done with good form. Bar speed helps: reps slow down sharply near failure. Lifters new to the scale tend to underestimate how many reps they had left, and get more accurate with practice, which is why experienced lifters use it most."
+				]
+			},
+			{
+				"heading": "Using RPE to choose weights",
+				"paragraphs": [
+					"A program might say “3 × 5 at RPE 8”. Work up to a weight you think you could lift 7 times, do your 5, and adjust the next set if it felt easier or harder. On a good day the weight goes up; on a bad day it comes down, and the training stays at the right effort either way.",
+					"Because RPE is tied to reps in reserve, it also links to percentages of your one rep max: a set of 5 at RPE 8 is like a 7-rep max. An RPE chart turns any reps and RPE into a percentage."
+				]
+			},
+			{
+				"heading": "Session RPE is different",
+				"paragraphs": [
+					"Rating a whole workout from 1 to 10 when it’s over is also called RPE, or session RPE. It measures how hard the session was overall and is used to track training load, not to set weights."
+				]
+			},
+			{
+				"heading": "RPE in eassy",
+				"paragraphs": [
+					"After each strength workout eassy asks you to rate your effort, on iPhone or on Apple Watch. That rating times the workout’s minutes is its training load, which feeds Training Balance and Training Readiness."
+				]
+			}
+		],
+		"sources": [
+			"Zourdos MC, Klemp A, Dolan C, et al. Novel resistance training-specific rating of perceived exertion scale measuring repetitions in reserve. <em>J Strength Cond Res</em>. 2016;30(1):267–275.",
+			"Helms ER, Cronin J, Storey A, Zourdos MC. Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training. <em>Strength Cond J</em>. 2016;38(4):42–49."
+		],
+		"terms": [
+			"rpe",
+			"rir",
+			"one-rep-max",
+			"muscular-failure"
+		],
+		"links": [
+			"tool:rpe",
+			"tool:oneRepMax",
+			"feature:balance"
+		],
+		"faq": [
+			{
+				"q": "What is the difference between RPE and RIR?",
+				"a": "They are two ways of saying the same thing for a set: RPE 8 means 2 reps in reserve, RPE 9 one, RPE 10 none."
+			},
+			{
+				"q": "Is RPE accurate for beginners?",
+				"a": "Less so at first: new lifters tend to underestimate how many reps they have left. Accuracy improves with practice, especially close to failure."
+			},
+			{
+				"q": "What RPE should I train at?",
+				"a": "Most working sets around RPE 7 to 9 suit most lifters, with heavy compound lifts at the lower end and isolation exercises closer to 9 or 10."
+			}
+		]
+	},
+	"reps-in-reserve": {
+		"title": "Reps in reserve: how close to failure to train",
+		"description": "What reps in reserve (RIR) means, what research says about training to failure versus stopping short, and how many reps to leave for strength and muscle.",
+		"lead": "Every set ends somewhere between easy and failure. Reps in reserve puts a number on where you stopped, and choosing that number well is one of the simplest ways to train hard without burning out.",
+		"sections": [
+			{
+				"heading": "What RIR means",
+				"paragraphs": [
+					"Reps in reserve counts the reps you had left when you ended a set. Stopping with two good reps still in you is 2 RIR. Reaching the point where no more rep would go up is 0 RIR, or failure. It maps directly onto the lifting RPE scale: 2 RIR is RPE 8."
+				]
+			},
+			{
+				"heading": "Do you need to reach failure?",
+				"paragraphs": [
+					"Not usually. A meta-analysis by Grgic and colleagues found similar strength and muscle gains whether sets were taken to failure or not. Refalo and colleagues found that muscle growth was similar across a range of proximities to failure, with sets taken close to failure, rather than far from it, tending to do better.",
+					"Failure has a cost: it adds fatigue, slows recovery between sessions and, on heavy compound lifts, raises the chance of a rep going badly."
+				]
+			},
+			{
+				"heading": "A practical range",
+				"paragraphs": [
+					"Most lifters do well finishing most sets with about 1 to 3 reps left:"
+				],
+				"list": [
+					"Heavy compound lifts: stay further from failure, around 2 to 3 RIR.",
+					"Isolation and machine exercises: closer is safer, 0 to 2 RIR.",
+					"Last set of an exercise: a good place to push closer, if form holds."
+				]
+			},
+			{
+				"heading": "Getting your estimate right",
+				"paragraphs": [
+					"Beginners tend to underestimate how many reps they have left. Every so often, take a safe exercise to failure to check: if you thought you had 2 left and did 5 more, your sets have been easier than you thought."
+				]
+			}
+		],
+		"sources": [
+			"Grgic J, Schoenfeld BJ, Orazem J, Sabol F. Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: a systematic review and meta-analysis. <em>J Sport Health Sci</em>. 2022;11(2):202–211.",
+			"Refalo MC, Helms ER, Trexler ET, Hamilton DL, Fyfe JJ. Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: a systematic review with meta-analysis. <em>Sports Med</em>. 2023;53(3):649–665.",
+			"Helms ER, Cronin J, Storey A, Zourdos MC. Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training. <em>Strength Cond J</em>. 2016;38(4):42–49."
+		],
+		"terms": [
+			"rir",
+			"rpe",
+			"muscular-failure",
+			"hypertrophy"
+		],
+		"links": [
+			"tool:rpe",
+			"feature:progression"
+		],
+		"faq": [
+			{
+				"q": "Is training to failure better for muscle growth?",
+				"a": "Not clearly. Meta-analyses by Grgic and colleagues and by Refalo and colleagues found similar growth when sets stop a little short of failure, with less fatigue."
+			},
+			{
+				"q": "How many reps should I leave in reserve?",
+				"a": "About 1 to 3 on most sets: around 2 to 3 on heavy compound lifts, 0 to 2 on isolation and machine exercises."
+			},
+			{
+				"q": "How do I know how many reps I had left?",
+				"a": "Watch bar speed, which slows sharply near failure, and check yourself now and then by taking a safe exercise to failure."
+			}
+		]
+	},
+	"warm-up-sets": {
+		"title": "How to warm up for lifting",
+		"description": "A simple warm-up for strength training: general warm-up, ramping sets up to your working weight, how many reps and sets, and how to keep it from tiring you.",
+		"lead": "A good warm-up gets you to your first working set ready but not tired. For lifting, that mostly means a few lighter sets of the exercise you’re about to do.",
+		"sections": [
+			{
+				"heading": "Why warm up",
+				"paragraphs": [
+					"Warming up raises muscle temperature, rehearses the movement and lets you check how the weight feels before it matters. A meta-analysis by Fradkin and colleagues found that warming up improved performance in most of the studies they reviewed."
+				]
+			},
+			{
+				"heading": "Start general",
+				"paragraphs": [
+					"Five minutes of easy cardio, like rowing, cycling or brisk walking, is enough to get warm. Add a few movements for the joints you’re about to load, like bodyweight squats before squatting or band pull-aparts before pressing."
+				]
+			},
+			{
+				"heading": "Then ramp up",
+				"paragraphs": [
+					"The specific warm-up is a few sets of your first exercise, climbing toward your working weight:"
+				],
+				"list": [
+					"Start with the empty bar or a light weight for 8 to 10 easy reps.",
+					"Add weight in steps, doing fewer reps as it gets heavier.",
+					"Finish with a single or double close to your working weight.",
+					"Rest briefly between warm-up sets; they shouldn’t tire you."
+				]
+			},
+			{
+				"heading": "How much warm-up",
+				"paragraphs": [
+					"The heavier your working sets, the more steps you need: a light set of curls needs one warm-up set or none, a heavy squat four or five. Later exercises in a workout need fewer, because you’re already warm.",
+					"Warm-up sets don’t count toward your working volume, so keep them short and easy."
+				]
+			},
+			{
+				"heading": "Work out the weights",
+				"paragraphs": [
+					"The warm-up calculator turns any working weight into warm-up sets rounded to plates you can load, and the plate calculator shows what goes on each side of the bar."
+				]
+			}
+		],
+		"sources": [
+			"Fradkin AJ, Zazryn TR, Smoliga JM. Effects of warming-up on physical performance: a systematic review with meta-analysis. <em>J Strength Cond Res</em>. 2010;24(1):140–148."
+		],
+		"terms": [
+			"warm-up-set",
+			"working-set",
+			"one-rep-max"
+		],
+		"links": [
+			"tool:warmUp",
+			"tool:plates"
+		],
+		"faq": [
+			{
+				"q": "How many warm-up sets should I do?",
+				"a": "It depends on the weight: a light isolation exercise needs one or none, a heavy squat or deadlift four or five, climbing in steps toward your working weight."
+			},
+			{
+				"q": "Should I stretch before lifting?",
+				"a": "A general warm-up and lighter sets of the lift itself prepare you better than long static stretches. Short mobility drills for the joints you’re about to load are fine."
+			},
+			{
+				"q": "Do warm-up sets count as working sets?",
+				"a": "No. They prepare you for the working sets and should stay easy, so they don’t count toward your training volume."
+			}
+		]
+	},
+	"one-rep-max": {
+		"title": "How to find your one rep max",
+		"description": "Two ways to find your 1RM: testing it safely with a warm-up ladder, or estimating it from a set of reps with the Epley or Brzycki formula, and how to use it in training.",
+		"lead": "Your one rep max is the yardstick most programs use to set weights. You can test it directly or estimate it from a lighter set, and for most lifters the estimate is the better choice.",
+		"sections": [
+			{
+				"heading": "What a 1RM is for",
+				"paragraphs": [
+					"A one rep max is the most you can lift once with good form. Programs use it to set training weights as percentages, like 5 sets of 5 at 75%, and it’s the clearest single measure of strength on a lift."
+				]
+			},
+			{
+				"heading": "Estimating it from a set",
+				"paragraphs": [
+					"A hard set of a few reps tells you nearly as much as a max attempt, with far less risk. Formulas turn the weight and reps into an estimated max. Epley’s multiplies the weight by 1 + reps ÷ 30; Brzycki’s divides it by 1.0278 − 0.0278 × reps. They agree closely at low reps and drift apart as reps go up, so estimates from sets of 10 or fewer are the most useful.",
+					"Use the same formula over time: a consistent estimate tracks your progress better than switching between them."
+				]
+			},
+			{
+				"heading": "Testing it directly",
+				"paragraphs": [
+					"If you want a true max, for a meet or a program that needs one, test it carefully:"
+				],
+				"list": [
+					"Warm up well, then work up in steps with fewer reps each time: 5, 3, 2, then singles.",
+					"Rest 3 to 5 minutes between heavy singles.",
+					"Add smaller amounts as you get close, and stop when bar speed drops sharply or form slips.",
+					"Use a spotter or safety pins on the bench press and squat."
+				]
+			},
+			{
+				"heading": "Using your max",
+				"paragraphs": [
+					"Your max changes with training, sleep and the day, so treat a number from last month as a guide. RPE targets let the weight follow how strong you are today, and an RPE chart links the two."
+				]
+			},
+			{
+				"heading": "In eassy",
+				"paragraphs": [
+					"eassy works out an estimated max for every exercise from the sets you log, with the Epley formula, so you can see your strength trend without testing."
+				]
+			}
+		],
+		"sources": [
+			"Epley B. <em>Poundage chart.</em> Boyd Epley Workout. Lincoln, NE: Body Enterprises; 1985.",
+			"Brzycki M. Strength testing — predicting a one-rep max from reps-to-fatigue. <em>J Phys Educ Recreat Dance</em>. 1993;64(1):88–90."
+		],
+		"terms": [
+			"one-rep-max",
+			"rpe",
+			"warm-up-set",
+			"powerlifting-total"
+		],
+		"links": [
+			"tool:oneRepMax",
+			"tool:rpe",
+			"tool:warmUp",
+			"exercise:barbell-bench-press",
+			"exercise:barbell-back-squat",
+			"exercise:barbell-deadlift"
+		],
+		"faq": [
+			{
+				"q": "Is it safe to test my 1RM?",
+				"a": "With a careful warm-up, small jumps near your max, good form and a spotter or safety pins, most experienced lifters can test safely. Beginners are better off estimating it from a set of reps."
+			},
+			{
+				"q": "Which 1RM formula is most accurate?",
+				"a": "None is exact for everyone. Epley and Brzycki agree closely at low reps; estimates from sets of 10 or fewer are the most reliable, and using one formula consistently matters most."
+			},
+			{
+				"q": "How often should I test my max?",
+				"a": "Rarely. Estimating it from your regular sets lets you follow your strength every week without the cost of a max attempt."
+			}
+		]
+	}
+}

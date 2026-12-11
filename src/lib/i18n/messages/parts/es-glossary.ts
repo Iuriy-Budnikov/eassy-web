@@ -15,6 +15,8 @@ export default {
 	meta: {
 		title: '{term}: qué significa — eassy'
 	},
+	/** On a Term page, the link to the Guide that covers it. */
+	guide: 'Lee la guía: {title}',
 	seeAlso: 'Dónde usarlo',
 	related: 'Términos relacionados',
 	all: 'Todos los términos'
