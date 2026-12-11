@@ -91,11 +91,9 @@
 </div>
 
 <style>
-	/* The page under it can't scroll while it's open. */
-	:global(:root:has(#site-menu:popover-open)) {
-		overflow: hidden;
-	}
-
+	/* The page under it isn't locked: locking it reflows the page, which
+	   shifts and flickers as the menu opens and closes. The menu keeps its
+	   own scroll (overscroll-behavior), and the backdrop covers the page. */
 	.site-menu {
 		position: fixed;
 		inset: var(--space-8) var(--gutter) auto;
@@ -133,25 +131,25 @@
 		}
 	}
 
+	/* The blur is fixed and only its opacity animates: animating the blur
+	   radius over the whole page repaints every frame and flickers. */
 	.site-menu::backdrop {
-		background: rgb(0 0 0 / 0%);
-		backdrop-filter: blur(0);
+		background: rgb(0 0 0 / 50%);
+		backdrop-filter: blur(20px);
+		opacity: 0;
 		transition:
-			background 0.4s,
-			backdrop-filter 0.4s,
-			display 0.4s allow-discrete,
-			overlay 0.4s allow-discrete;
+			opacity 0.3s,
+			display 0.3s allow-discrete,
+			overlay 0.3s allow-discrete;
 	}
 
 	.site-menu:popover-open::backdrop {
-		background: rgb(0 0 0 / 50%);
-		backdrop-filter: blur(20px);
+		opacity: 1;
 	}
 
 	@starting-style {
 		.site-menu:popover-open::backdrop {
-			background: rgb(0 0 0 / 0%);
-			backdrop-filter: blur(0);
+			opacity: 0;
 		}
 	}
 

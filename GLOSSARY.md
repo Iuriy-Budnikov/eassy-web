@@ -11,7 +11,7 @@ The one device the homepage is built around — Apple Watch. iPhone appears only
 _Avoid_: Main product, featured device
 
 **Hero**:
-The first screen: a badge, the headline with the Hero clip playing small in its first line, a large tilted Apple Watch playing the Hero clip, the download button and the two lines on price and privacy.
+The first screen: a badge, the headline, a large tilted Apple Watch playing the Hero clip, the download button and the two lines on price and privacy.
 _Avoid_: Banner, header, marquee
 
 **Hero clip**:

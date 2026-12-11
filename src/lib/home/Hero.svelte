@@ -9,8 +9,7 @@
 
 	/**
 	 * The headline follows Flatstudio's hero (docs/adr/0004): a badge, then a
- * large headline set left in the page column, the Hero clip playing small
- * inside its first line and its second sentence in grey. The media and the
+ * large headline set left in the page column, its second sentence in grey. The media and the
  * action under it are still Apple's, below.
  *
  * The rest was built to Apple's Watch Ultra 4 media hero
@@ -80,14 +79,6 @@
 	let canvas = $state<HTMLCanvasElement>();
 	let video = $state<HTMLVideoElement>();
 	let drawn = $state(false);
-	let thumb = $state<HTMLVideoElement>();
-	let playing = $state(false);
-
-	// The inline clip plays only for readers who don't ask for less motion.
-	$effect(() => {
-		if (!thumb || window.matchMedia(still).matches) return;
-		thumb.play().catch(() => {});
-	});
 
 	$effect(() => {
 		if (!media || !canvas || !video || window.matchMedia(still).matches) return;
@@ -154,17 +145,7 @@
 <section class="hero" aria-labelledby="hero-title">
 	<div class="header">
 		<span class="badge">{t.badge}</span>
-		<h1 class="headline" id="hero-title">
-			<!-- The Hero clip, small and inline at the start of the headline, as
-			     Flatstudio sets its showreel. Left out with reduced motion. -->
-			<span class="thumb" class:playing aria-hidden="true">
-				<video bind:this={thumb} muted loop playsinline preload="none" onplaying={() => (playing = true)}>
-					<source src="{recording}.av1.mp4" type="video/mp4; codecs=av01.0.01M.08" />
-					<source src="{recording}.mp4" type="video/mp4" />
-				</video>
-			</span>
-			{headline[0]} <span class="h-more">{headline[1]}</span>
-		</h1>
+		<h1 class="headline" id="hero-title">{headline[0]}<br /><span class="h-more">{headline[1]}</span></h1>
 	</div>
 
 	<div class="media" class:standing={scene} bind:this={media}>
@@ -273,37 +254,6 @@
 		letter-spacing: -0.04em;
 		color: var(--fg);
 		text-wrap: balance;
-	}
-
-	/* The clip as a rounded plate the height of the capitals. */
-	.thumb {
-		display: inline-block;
-		width: 1.4em;
-		height: 0.74em;
-		margin-inline-end: 0.12em;
-		overflow: hidden;
-		border-radius: 0.22em;
-		background: var(--fill-20);
-		vertical-align: baseline;
-	}
-
-	.thumb video {
-		display: block;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		opacity: 0;
-		transition: opacity 0.4s;
-	}
-
-	.thumb.playing video {
-		opacity: 1;
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		.thumb {
-			display: none;
-		}
 	}
 
 	/* As Apple's media-hero video: 1680x594, scaled down with the viewport

@@ -7,6 +7,7 @@
 	import { FEATURES } from '$lib/features';
 	import { LANGS, LANGUAGES, href, lang, lookup, m } from '$lib/i18n';
 	import type { Crumb } from '$lib/search/site';
+	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { highlight } from '$lib/ui/highlight';
 
@@ -82,14 +83,16 @@
 							</svg>
 						</button>
 					</h2>
-					<ul id="footer-column-{i}" class:open={open[i]}>
+					<ul id="footer-column-{i}" class:open={open[i]} use:highlight={'a'}>
 						{#each col.links as link (link.path)}
 							<li>
 								{#if link.store}
-									<a href={link.path} onclick={() => captureAppStoreClick('footer')}><Roll text={link.name} /></a>
+									<a href={link.path} onclick={() => captureAppStoreClick('footer')}
+										><Roll text={link.name} /><span class="plate"><Arrow size={14} /></span></a
+									>
 								{:else}
 									<a href={link.path} data-sveltekit-reload={link.reload ? '' : undefined}
-										><Roll text={link.name} /></a
+										><Roll text={link.name} /><span class="plate"><Arrow size={14} /></span></a
 									>
 								{/if}
 							</li>
@@ -282,7 +285,17 @@
 		transition: transform var(--duration-fast) var(--ease-out);
 	}
 
+	/* As in the Site menu: a plate slides to the link under the pointer and
+	   an arrow fades in at its end. The padding is pulled back out, so the
+	   text still lines up with the heading. */
 	.column a {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--space-8);
+		margin-inline: calc(-1 * var(--space-12));
+		padding: var(--space-8) var(--space-12);
+		border-radius: 1rem;
 		color: var(--fg);
 		font-size: var(--font-size-200);
 		font-weight: var(--weight-semibold);
@@ -291,8 +304,29 @@
 		text-decoration: none;
 	}
 
+	.plate {
+		display: grid;
+		flex: none;
+		place-items: center;
+		width: 1.75rem;
+		height: 1.75rem;
+		border-radius: 0.625rem;
+		background: var(--fg);
+		color: #000;
+		opacity: 0;
+		translate: -0.625rem 0;
+		transition:
+			opacity var(--duration-hover),
+			translate var(--duration-hover) var(--ease-out);
+	}
+
+	.column a:hover .plate {
+		opacity: 1;
+		translate: none;
+	}
+
 	.column li + li {
-		margin-top: var(--space-12);
+		margin-top: var(--space-4);
 	}
 
 	/* The small print: copyright, legal links, the Language switcher. */
