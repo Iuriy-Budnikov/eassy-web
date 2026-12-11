@@ -4,6 +4,7 @@ import { MUSCLES, muscleBySlug, musclePath } from '$lib/exercises';
 import { isLang } from '$lib/i18n/languages';
 import { muscleHub } from '$lib/server/exercises';
 import { muscleGuides } from '$lib/server/muscle-guides';
+import { exerciseFilters } from '$lib/server/exercise-filter';
 import { exercisesNav } from '$lib/server/section-nav';
 
 import type { EntryGenerator } from './$types';
@@ -24,6 +25,7 @@ export const load = async ({ params }: { params: { lang?: string; muscle: string
 		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name, difficulty: e.difficulty })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
 		guide: muscleGuides(lang).find((g) => g.muscle === muscle),
-		nav: await exercisesNav(lang, { muscle })
+		nav: await exercisesNav(lang, { muscle }),
+		filters: await exerciseFilters(lang, { muscle })
 	};
 };

@@ -56,6 +56,10 @@ _Avoid_: Counters, metrics, KPIs
 A page about one thing eassy does (Apple Watch, a headline feature, or being a free tracker), written for people already searching for that thing.
 _Avoid_: Product page, feature page (for the homepage's sections)
 
+**Exercise library**:
+The hub of the Exercises Section: every Exercise page, with a way into each Muscle hub and Equipment hub.
+_Avoid_: Exercise catalog, exercise list, exercises hub
+
 **Exercise page**:
 One exercise from the app's library: what it works, how to do it, coaching tips, and similar exercises.
 _Avoid_: Exercise guide, exercise article
@@ -67,6 +71,10 @@ _Avoid_: Muscle page, body part page
 **Equipment hub**:
 The list of exercises that use one group of equipment.
 _Avoid_: Gear page
+
+**Combination hub**:
+The list of exercises for one muscle with one group of equipment, such as dumbbell chest exercises. It exists only for the pairs people search for.
+_Avoid_: Combo page, muscle-equipment page
 
 **Program page**:
 One classic training split or program (such as PPL or 5x5) laid out week by week.

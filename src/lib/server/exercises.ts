@@ -4,6 +4,7 @@ import TERMS from '$lib/exercises/data/terms.json';
 import SEARCH from '$lib/exercises/data/search-names.json';
 import type { Exercise } from '$lib/exercises';
 import { groupsOf, type Group } from '$lib/exercises/equipment';
+import { exerciseFilters } from '$lib/server/exercise-filter';
 
 /**
  * The Exercise library's data (docs/seo-sitemap.md, Phase 2), on the server
@@ -311,5 +312,16 @@ export function comboHub(muscle: string, group: Group, lang: Lang): { indexed: E
 	return {
 		indexed: mine.filter((e) => e.indexed).map((e) => view(e, lang)),
 		english: lang === 'en' ? mine.filter((e) => !e.indexed).map((e) => view(e, 'en')) : []
+	};
+}
+
+/**
+ * Every page of the Exercise library: all its exercises (each page shows its
+ * own and loads the rest on scroll) and the filters.
+ */
+export async function libraryData(lang: Lang) {
+	return {
+		items: exercises(lang).map((e) => ({ slug: e.slug, name: e.name, muscle: e.muscles[0]?.name ?? '' })),
+		filters: await exerciseFilters(lang)
 	};
 }

@@ -8,8 +8,20 @@ export default {
 		title: 'Übungsbibliothek: So führst du jede Übung richtig aus — eassy',
 		description:
 			'So machst du die gängigsten Übungen im Gym: Ausführung Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.',
-		heading: 'Die Übungsbibliothek.',
-		lead: 'Wie du jede Übung ausführst, welche Muskeln sie trainiert und welche Fehler du vermeiden solltest. Dieselben Übungen, die du in eassy protokollierst.'
+		heading: 'Alle Übungen. Brust. Rücken. Beine. Schultern.',
+		lead: 'Wie du jede Übung ausführst, welche Muskeln sie trainiert und welche Fehler du vermeiden solltest. Dieselben Übungen, die du in eassy protokollierst.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Seite {n}',
+		pageTitle: 'Übungsbibliothek, Seite {n} — eassy',
+		previous: 'Vorherige Übungen',
+		next: 'Mehr Übungen'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'Muskel',
+		anyMuscle: 'Alle',
+		equipment: 'Equipment',
+		anyEquipment: 'Alles'
 	},
 	meta: {
 		title: '{name}: richtige Ausführung und beanspruchte Muskeln — eassy',
@@ -78,6 +90,22 @@ export default {
 		by: 'Nach Equipment',
 		lead: 'Die Übungen, die du mit diesem Equipment machen kannst, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
 		more: 'Weitere Übungen mit diesem Equipment',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Kurzhanteln',
+			barbell: 'Langhantel',
+			kettlebell: 'Kettlebell',
+			cable: 'Kabelzug',
+			machine: 'Geräte',
+			'smith-machine': 'Multipresse',
+			bands: 'Theraband',
+			bodyweight: 'Ohne Geräte',
+			'suspension-trainer': 'Schlingentrainer',
+			'ez-bar': 'SZ-Stange',
+			'stability-ball': 'Pezziball',
+			'medicine-ball': 'Medizinball',
+			plates: 'Hantelscheiben'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Kurzhantel-Übungen',
@@ -151,8 +179,6 @@ export default {
 	combo: {
 		title: '{muscle} {equipment}',
 		lead: 'Die Übungen aus der Bibliothek von eassy für diesen Muskel mit diesem Equipment, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'Nach Equipment',
 		with: {
 			dumbbell: 'mit Kurzhanteln',
 			barbell: 'mit der Langhantel',

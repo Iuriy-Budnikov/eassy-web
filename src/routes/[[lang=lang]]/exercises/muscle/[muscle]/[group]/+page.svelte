@@ -2,7 +2,6 @@
 	import ListHub from '$lib/exercises/ListHub.svelte';
 	import { comboPath, musclePath, type Muscle } from '$lib/exercises';
 	import { comboTitle } from '$lib/exercises/combo';
-	import { groupPath, type Group } from '$lib/exercises/equipment';
 	import { m } from '$lib/i18n';
 
 	/* A muscle × equipment hub ("dumbbell chest exercises"), under its Muscle hub. */
@@ -22,11 +21,7 @@
 		items={data.items}
 		english={data.english}
 		parent={{ name: t.muscle.titles[muscle], key: musclePath(muscle) }}
-		links={[
-			{
-				heading: t.equipment.by,
-				items: [{ key: groupPath(data.group as Group), title: t.equipment.titles[data.group as Group] }]
-			}
-		]}
+		filters={data.filters}
+		badge="level"
 	/>
 {/key}

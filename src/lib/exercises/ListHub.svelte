@@ -7,11 +7,14 @@
 	import { absolute } from '$lib/search/site';
 
 	import ExerciseGrid from './ExerciseGrid.svelte';
+	import ExercisesHead from './ExercisesHead.svelte';
+	import type { ExerciseFilter } from './filter';
 
 	/**
-	 * A Muscle or Equipment hub (GLOSSARY.md): a heading, its exercises as
+	 * A Muscle, Equipment or Combination hub (GLOSSARY.md): the Exercise
+	 * library's head with the filters set to this hub, its exercises as
 	 * cards, most popular first, and in English the exercises that aren't
-	 * indexed as a plain list, so every Exercise page is reachable from a hub.
+	 * indexed as dotted rows, so every Exercise page is reachable from a hub.
 	 */
 	let {
 		title,
@@ -23,7 +26,8 @@
 		english,
 		guide,
 		parent,
-		links = []
+		filters,
+		badge
 	}: {
 		title: string;
 		lead: string;
@@ -31,19 +35,32 @@
 		/** The hub's English path. */
 		key: string;
 		placement: string;
-		items: { slug: string; name: string; difficulty?: string | null }[];
+		items: { slug: string; name: string; difficulty?: string | null; muscle?: string }[];
 		english: { slug: string; name: string }[];
 		/** The "best <muscle> exercises" Guide, on a Muscle hub. */
 		guide?: { slug: string; title: string };
 		/** The hub above this one, for a muscle × equipment hub. */
 		parent?: { name: string; key: string };
-		/** Related hubs to list under a heading, by English path. */
-		links?: { heading: string; items: { key: string; title: string }[] }[];
+		filters: ExerciseFilter[];
+		/** What each card's badge names: its main muscle, or on a muscle's own hubs its level. */
+		badge: 'muscle' | 'level';
 	} = $props();
 
 	const t = $derived(m().exercises);
 	const path = $derived(href(key));
-	const items = $derived(exercises.map((e) => ({ ...e, path: href(`/exercises/${e.slug}`) })));
+	const items = $derived(
+		exercises.map((e) => ({
+			slug: e.slug,
+			name: e.name,
+			path: href(`/exercises/${e.slug}`),
+			badge:
+				badge === 'muscle'
+					? e.muscle
+					: e.difficulty
+						? t.difficulty[e.difficulty as keyof typeof t.difficulty]
+						: undefined
+		}))
+	);
 
 	/** Two questions filled from the list: the most popular, and the beginner-level ones. */
 	const faq = $derived.by(() => {
@@ -110,27 +127,12 @@
 	reload
 	{placement}
 >
-	<header class="hero">
-		<h1 class="h-xl">{title}</h1>
-		<p class="lead">{lead}</p>
-	</header>
-
-	{#if guide}
-		<p class="guide"><a class="link" href={href(`/guides/${guide.slug}`)}>{guide.title}</a></p>
-	{/if}
-
-	{#each links as group (group.heading)}
-		{#if group.items.length}
-			<nav class="related" aria-label={group.heading}>
-				<h2 class="h-section">{group.heading}</h2>
-				<ul>
-					{#each group.items as l (l.key)}
-						<li><a href={href(l.key)}>{l.title}</a></li>
-					{/each}
-				</ul>
-			</nav>
-		{/if}
-	{/each}
+	<ExercisesHead
+		{title}
+		{lead}
+		{filters}
+		guide={guide && { path: href(`/guides/${guide.slug}`), title: guide.title }}
+	/>
 
 	<ExerciseGrid {items} />
 
@@ -145,7 +147,7 @@
 			<h2 class="h-section" id="more-title">{more}</h2>
 			<ul>
 				{#each english as e (e.slug)}
-					<li><a href={href(`/exercises/${e.slug}`)}>{e.name}</a></li>
+					<li><a href={href(`/exercises/${e.slug}`)}><Roll text={e.name} /></a></li>
 				{/each}
 			</ul>
 		</section>
@@ -157,71 +159,14 @@
 </SearchPage>
 
 <style>
-	.hero {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		gap: var(--space-20);
-		max-width: var(--width-copy);
-		margin: 0 auto clamp(2.5rem, 5vw, 4rem);
-		text-align: center;
-	}
-
-	.lead {
-		max-width: 40rem;
-	}
-
-	.related {
-		max-width: 64rem;
-		margin: 0 auto clamp(2.5rem, 5vw, 3.5rem);
-	}
-
-	.related .h-section {
-		margin: 0 0 var(--space-16);
-		font-size: clamp(1.25rem, 2vw, 1.5rem);
-	}
-
-	.related ul {
-		display: flex;
-		flex-wrap: wrap;
-		gap: var(--space-8);
-		margin: 0;
-		padding: 0;
-		list-style: none;
-	}
-
-	.related a {
-		display: block;
-		padding: 0.625em 1em;
-		border: 1px solid var(--hairline-strong);
-		border-radius: var(--radius-round);
-		color: var(--fg);
-		font-weight: var(--weight-semibold);
-		transition:
-			background-color var(--duration-hover),
-			border-color var(--duration-hover);
-		text-decoration: none;
-	}
-
-	.related a:hover {
-		border-color: var(--fill-20);
-		background: var(--fill-20);
-	}
-
 	/* The page column's full width: Questions sets its heading beside the
 	   questions when there's room. */
 	.faq {
 		margin: clamp(4rem, 8vw, 6rem) 0 0;
 	}
 
-	.guide {
-		margin: calc(-1 * var(--space-24)) 0 clamp(2.5rem, 5vw, 4rem);
-		text-align: center;
-	}
-
 	.more {
-		max-width: 64rem;
-		margin: clamp(4rem, 8vw, 6rem) auto 0;
+		margin: clamp(4rem, 8vw, 6rem) 0 0;
 	}
 
 	.more .h-section {
@@ -229,9 +174,10 @@
 		font-size: clamp(1.5rem, 2.5vw, 2rem);
 	}
 
+	/* Dotted rows in columns, each name rolling on hover. */
 	.more ul {
-		columns: 3 14rem;
-		gap: var(--space-24);
+		columns: 3 16rem;
+		gap: var(--space-32);
 		margin: 0;
 		padding: 0;
 		list-style: none;
@@ -239,18 +185,26 @@
 
 	.more li {
 		break-inside: avoid;
-		padding: var(--space-4) 0;
+		background: var(--dots);
+		background-position: 0 100%;
 	}
 
 	.more a {
+		display: block;
+		padding: var(--space-12) 0 var(--space-12);
 		color: var(--fg-muted);
+		font-weight: var(--weight-medium);
 		text-decoration: none;
+		transition: color var(--duration-hover);
 	}
 
 	.more a:hover {
 		color: var(--fg);
-		text-decoration: underline;
-		text-underline-offset: 0.15em;
+	}
+
+	.more a:focus-visible {
+		outline: 2px solid var(--lime-ink);
+		outline-offset: 2px;
 	}
 
 	.all {

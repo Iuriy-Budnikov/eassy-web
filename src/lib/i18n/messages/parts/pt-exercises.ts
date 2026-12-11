@@ -8,8 +8,20 @@ export default {
 		title: 'Biblioteca de exercícios: como fazer cada exercício — eassy',
 		description:
 			'Como fazer os exercícios mais comuns no ginásio: a execução passo a passo, os músculos que cada um trabalha, dicas de técnica e erros comuns, da biblioteca de exercícios da app eassy.',
-		heading: 'A biblioteca de exercícios.',
-		lead: 'Como fazer cada exercício, que músculos trabalha e que erros evitar. Os mesmos exercícios que registas na eassy.'
+		heading: 'Todos os exercícios. Peito. Costas. Pernas. Ombros.',
+		lead: 'Como fazer cada exercício, que músculos trabalha e que erros evitar. Os mesmos exercícios que registas na eassy.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Página {n}',
+		pageTitle: 'Biblioteca de exercícios, página {n} — eassy',
+		previous: 'Exercícios anteriores',
+		next: 'Mais exercícios'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'Músculo',
+		anyMuscle: 'Todos',
+		equipment: 'Equipamento',
+		anyEquipment: 'Todo'
 	},
 	meta: {
 		title: '{name}: como fazer e músculos trabalhados — eassy',
@@ -78,6 +90,22 @@ export default {
 		by: 'Por equipamento',
 		lead: 'Os exercícios que podes fazer com este equipamento, os mais populares primeiro. Cada um com a execução, os músculos que trabalha e os erros a evitar.',
 		more: 'Mais exercícios com este equipamento',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Halteres',
+			barbell: 'Barra',
+			kettlebell: 'Kettlebell',
+			cable: 'Polia',
+			machine: 'Máquinas',
+			'smith-machine': 'Máquina de Smith',
+			bands: 'Bandas elásticas',
+			bodyweight: 'Peso do corpo',
+			'suspension-trainer': 'Fitas de suspensão',
+			'ez-bar': 'Barra EZ',
+			'stability-ball': 'Bola de estabilidade',
+			'medicine-ball': 'Bola medicinal',
+			plates: 'Discos'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Exercícios com halteres',
@@ -151,8 +179,6 @@ export default {
 	combo: {
 		title: '{muscle} {equipment}',
 		lead: 'Os exercícios da biblioteca da eassy para este músculo com este equipamento, os mais populares primeiro. Cada um com a execução, os músculos que trabalha e os erros a evitar.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'Por equipamento',
 		with: {
 			dumbbell: 'com halteres',
 			barbell: 'com barra',

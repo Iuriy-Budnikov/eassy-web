@@ -66,6 +66,23 @@
 	</div>
 </header>
 
+<!-- On a phone the path leaves the bar for a row of its own under it, whole. -->
+{#if path.length}
+	<nav class="crumbs-row" aria-label={m().common.breadcrumb}>
+		<ol>
+			{#each path as crumb, i (crumb.path)}
+				<li>
+					{#if i < path.length - 1}
+						<a href={crumb.path}>/{crumb.name}</a>
+					{:else}
+						<span aria-current="page">/{crumb.name}</span>
+					{/if}
+				</li>
+			{/each}
+		</ol>
+	</nav>
+{/if}
+
 <SiteMenu />
 
 <style>
@@ -75,7 +92,7 @@
 		z-index: 20;
 		box-sizing: border-box;
 		height: var(--header-h);
-		padding: var(--space-8) var(--gutter);
+		padding: var(--space-16) var(--gutter) var(--space-8);
 	}
 
 	/*
@@ -213,18 +230,13 @@
 		margin-inline-end: auto;
 	}
 
-	/* A phone: the section only; a small phone: the logo alone. */
-	@media (max-width: 47.9375rem) {
-		.crumbs li.current:not(:first-child) {
-			display: none;
-		}
-
-		.crumbs ol {
-			font-size: var(--font-size-300);
-		}
+	.crumbs-row {
+		display: none;
 	}
 
-	@media (max-width: 26rem) {
+	/* A phone: the bar keeps the logo and the buttons, and the whole path
+	   moves to a row under it that scrolls away with the page. */
+	@media (max-width: 47.9375rem) {
 		.crumbs {
 			display: none;
 		}
@@ -233,6 +245,41 @@
 			margin-inline-end: auto;
 		}
 
+		.crumbs-row {
+			display: block;
+			padding: var(--space-4) var(--gutter) 0;
+		}
+
+		.crumbs-row ol {
+			display: flex;
+			flex-wrap: wrap;
+			gap: var(--space-4) var(--space-8);
+			margin: 0;
+			padding: 0;
+			list-style: none;
+			font-size: var(--font-size-150);
+			font-weight: var(--weight-semibold);
+			letter-spacing: -0.01em;
+			line-height: 1.3;
+			color: var(--fg-muted);
+		}
+
+		.crumbs-row a {
+			color: inherit;
+			text-decoration: none;
+		}
+
+		.crumbs-row span {
+			color: var(--fg-3);
+		}
+
+		.crumbs-row a:focus-visible {
+			outline: 2px solid var(--lime-ink);
+			outline-offset: 2px;
+		}
+	}
+
+	@media (max-width: 26rem) {
 		.topbar-inner {
 			padding-inline-start: var(--space-12);
 		}

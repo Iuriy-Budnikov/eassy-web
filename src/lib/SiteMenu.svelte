@@ -96,15 +96,18 @@
 	   own scroll (overscroll-behavior), and the backdrop covers the page. */
 	.site-menu {
 		position: fixed;
-		inset: var(--space-8) var(--gutter) auto;
+		/* Exactly over the header's bar, so its row lands on the bar's. */
+		inset: var(--space-16) var(--gutter) auto;
 		box-sizing: border-box;
 		width: auto;
 		max-width: calc(var(--width-page) - 2 * var(--gutter));
-		max-height: calc(100svh - 2 * var(--space-8));
+		max-height: calc(100svh - var(--space-16) - var(--space-8));
 		margin: 0 auto;
-		padding: var(--space-8) var(--space-8) var(--space-32);
+		padding: 0 var(--space-8) var(--space-32);
 		overflow-y: auto;
 		overscroll-behavior: contain;
+		/* A scrollbar would take width and pull the row off the header's. */
+		scrollbar-width: none;
 		border: 1px solid var(--hairline);
 		border-radius: var(--radius-card);
 		background: var(--bg);
@@ -158,7 +161,8 @@
 		display: flex;
 		align-items: center;
 		gap: var(--space-8);
-		height: 3.5rem;
+		/* The bar's height inside its border. */
+		height: calc(3.5rem - 2px);
 		padding-inline: var(--space-12) 0;
 	}
 
@@ -177,6 +181,12 @@
 	.wordmark img {
 		width: auto;
 		height: 12px;
+	}
+
+	/* The buttons keep their size, as in the header. */
+	.top .btn,
+	.toggle {
+		flex: none;
 	}
 
 	.toggle {
@@ -332,11 +342,18 @@
 		}
 	}
 
-	@media (max-width: 40rem) {
-		.site-menu {
-			inset-inline: var(--space-8);
+	/* The header's small-phone row: the logo further left, a narrower button. */
+	@media (max-width: 26rem) {
+		.top {
+			padding-inline-start: var(--space-4);
 		}
 
+		.top .btn {
+			padding-inline: 0.625rem;
+		}
+	}
+
+	@media (max-width: 40rem) {
 		.columns {
 			grid-template-columns: minmax(0, 1fr);
 			gap: var(--space-24);

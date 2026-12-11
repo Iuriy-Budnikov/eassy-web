@@ -8,8 +8,20 @@ export default {
 		title: 'Бібліотека вправ: як правильно виконувати кожну вправу — eassy',
 		description:
 			'Як виконувати найпоширеніші вправи в залі: техніка крок за кроком, м’язи, які працюють, підказки до техніки й типові помилки, з бібліотеки вправ застосунку eassy.',
-		heading: 'Бібліотека вправ.',
-		lead: 'Як виконувати кожну вправу, які м’язи вона навантажує і яких помилок уникати. Ті самі вправи, які ви записуєте в eassy.'
+		heading: 'Усі вправи. Груди. Спина. Ноги. Плечі.',
+		lead: 'Як виконувати кожну вправу, які м’язи вона навантажує і яких помилок уникати. Ті самі вправи, які ви записуєте в eassy.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Сторінка {n}',
+		pageTitle: 'Бібліотека вправ, сторінка {n} — eassy',
+		previous: 'Попередні вправи',
+		next: 'Більше вправ'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'М’язи',
+		anyMuscle: 'Усі',
+		equipment: 'Обладнання',
+		anyEquipment: 'Усе'
 	},
 	meta: {
 		title: '{name}: техніка виконання і робочі м’язи — eassy',
@@ -78,6 +90,22 @@ export default {
 		by: 'За обладнанням',
 		lead: 'Вправи, які можна виконувати з цим обладнанням, спершу найпопулярніші. Для кожної — техніка, робочі м’язи й типові помилки.',
 		more: 'Ще вправи з цим обладнанням',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Гантелі',
+			barbell: 'Штанга',
+			kettlebell: 'Гиря',
+			cable: 'Блоки',
+			machine: 'Тренажери',
+			'smith-machine': 'Машина Сміта',
+			bands: 'Резинка',
+			bodyweight: 'Власна вага',
+			'suspension-trainer': 'Петлі',
+			'ez-bar': 'EZ-штанга',
+			'stability-ball': 'Фітбол',
+			'medicine-ball': 'Медбол',
+			plates: 'Млинці'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Вправи з гантелями',
@@ -151,8 +179,6 @@ export default {
 	combo: {
 		title: '{muscle} {equipment}',
 		lead: 'Вправи з бібліотеки eassy на цей м’яз із цим обладнанням, спершу найпопулярніші. Для кожної — техніка, робочі м’язи й типові помилки.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'За обладнанням',
 		with: {
 			dumbbell: 'з гантелями',
 			barbell: 'зі штангою',

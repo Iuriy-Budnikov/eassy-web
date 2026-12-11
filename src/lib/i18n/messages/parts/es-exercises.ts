@@ -8,8 +8,20 @@ export default {
 		title: 'Biblioteca de ejercicios: cómo hacer cada ejercicio — eassy',
 		description:
 			'Cómo hacer los ejercicios más habituales del gimnasio: la técnica paso a paso, los músculos que trabaja cada uno, claves de técnica y errores frecuentes, de la biblioteca de ejercicios de la app eassy.',
-		heading: 'La biblioteca de ejercicios.',
-		lead: 'Cómo hacer cada ejercicio, qué músculos trabaja y qué errores evitar. Los mismos ejercicios que registras en eassy.'
+		heading: 'Todos los ejercicios. Pecho. Espalda. Piernas. Hombros.',
+		lead: 'Cómo hacer cada ejercicio, qué músculos trabaja y qué errores evitar. Los mismos ejercicios que registras en eassy.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Página {n}',
+		pageTitle: 'Biblioteca de ejercicios, página {n} — eassy',
+		previous: 'Ejercicios anteriores',
+		next: 'Más ejercicios'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'Músculo',
+		anyMuscle: 'Todos',
+		equipment: 'Material',
+		anyEquipment: 'Todo'
 	},
 	meta: {
 		title: '{name}: cómo hacerlo y músculos trabajados — eassy',
@@ -78,6 +90,22 @@ export default {
 		by: 'Por material',
 		lead: 'Los ejercicios que puedes hacer con este material, los más populares primero. Cada uno con su técnica, los músculos que trabaja y los errores que evitar.',
 		more: 'Más ejercicios con este material',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Mancuernas',
+			barbell: 'Barra',
+			kettlebell: 'Kettlebell',
+			cable: 'Polea',
+			machine: 'Máquinas',
+			'smith-machine': 'Multipower',
+			bands: 'Gomas elásticas',
+			bodyweight: 'Sin material',
+			'suspension-trainer': 'TRX',
+			'ez-bar': 'Barra EZ',
+			'stability-ball': 'Fitball',
+			'medicine-ball': 'Balón medicinal',
+			plates: 'Discos'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Ejercicios con mancuernas',
@@ -151,8 +179,6 @@ export default {
 	combo: {
 		title: '{muscle} {equipment}',
 		lead: 'Los ejercicios de la biblioteca de eassy para este músculo con este material, los más populares primero. Cada uno con su técnica, los músculos que trabaja y los errores que evitar.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'Por material',
 		with: {
 			dumbbell: 'con mancuernas',
 			barbell: 'con barra',

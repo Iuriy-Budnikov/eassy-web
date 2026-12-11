@@ -2,6 +2,7 @@ import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/
 import EXERCISE_SLUGS from '../exercises/data/slugs.json';
 import ALTERNATIVE_PAGES from '../exercises/data/alternatives.json';
 import COMBOS from '../exercises/data/combos.json';
+import { LIBRARY_PAGES, libraryPath } from '../exercises';
 import { EQUIPMENT_PREFIX, GROUPS, GROUP_SLUGS } from '../exercises/equipment';
 import { GLOSSARY } from '../glossary';
 import GLOSSARY_SLUGS from '../glossary/slugs.json';
@@ -238,6 +239,21 @@ for (const [en, slugs] of Object.entries(EXERCISE_SLUGS.indexed)) {
 }
 for (const en of EXERCISE_SLUGS.english) {
 	SLUGS[`/exercises/${en}`] = {};
+}
+
+// The Exercise library's later pages, which scrolling the first one walks
+// through (ExerciseGrid.svelte).
+const PAGE: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/storinka',
+	de: '/seite',
+	es: '/pagina',
+	fr: '/page',
+	pt: '/pagina'
+};
+for (let n = 2; n <= LIBRARY_PAGES; n++) {
+	SLUGS[libraryPath(n)] = Object.fromEntries(
+		(Object.keys(PAGE) as Exclude<Lang, 'en'>[]).map((lang) => [lang, `${EXERCISES[lang]}${PAGE[lang]}/${n}`])
+	);
 }
 
 // An alternatives page under each Exercise page that people search swaps for.

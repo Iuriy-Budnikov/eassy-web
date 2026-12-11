@@ -86,3 +86,12 @@ export const COMBO_KEYS = COMBOS as string[];
 
 /** A muscle × equipment hub's English path. */
 export const comboPath = (muscle: Muscle, group: string) => `${musclePath(muscle)}/${group}`;
+
+/** Exercises on each page of the Exercise library; the rest load on scroll. */
+export const LIBRARY_PAGE = 48;
+
+/** The Exercise library's pages: one per LIBRARY_PAGE indexed exercises, the same in every language. */
+export const LIBRARY_PAGES = Math.ceil(Object.keys(SLUGS.indexed).length / LIBRARY_PAGE);
+
+/** A page of the Exercise library's English path: the first is the library itself. */
+export const libraryPath = (n: number) => (n > 1 ? `/exercises/page/${n}` : '/exercises');

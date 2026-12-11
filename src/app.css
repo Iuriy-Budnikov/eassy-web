@@ -94,8 +94,8 @@
 	--width-copy: 61rem;
 	--width-prose: 48rem;
 
-	/* The header: a 3.5rem panel with 0.5rem above and below. */
-	--header-h: 4.5rem;
+	/* The header: a 3.5rem panel, 1rem below the top of the screen and 0.5rem above the page. */
+	--header-h: 5rem;
 
 	/* eassy brand, from the app icon. */
 	--brand-ink: #0e0e10;
@@ -160,6 +160,12 @@
 	:root {
 		--radius-card: 2rem;
 	}
+}
+
+/* Nothing wider than the screen pans the page sideways (mobile Safari
+   heeds it only on the root). */
+html {
+	overflow-x: clip;
 }
 
 body {
@@ -253,13 +259,15 @@ body {
 .split {
 	display: inline-flex;
 	gap: 0.25rem;
-	height: 3.5rem;
+	/* A label too long for the screen wraps rather than pushing the page wide. */
+	max-width: 100%;
+	min-height: 3.5rem;
 	color: var(--fg);
 	font-size: 1.0625rem;
 	font-weight: var(--weight-semibold);
 	letter-spacing: -0.01em;
-	line-height: 1;
-	white-space: nowrap;
+	line-height: 1.2;
+	text-align: start;
 	text-decoration: none;
 }
 
@@ -280,10 +288,13 @@ body {
 .split-text {
 	position: relative;
 	z-index: 1;
-	padding: 0 1.25rem;
+	min-width: 0;
+	padding: 0.625rem 1.25rem;
+	text-wrap: balance;
 }
 
 .split-arrow {
+	flex: none;
 	justify-content: center;
 	width: 3.5rem;
 }
@@ -293,7 +304,7 @@ body {
 }
 
 .split.sm {
-	height: 3rem;
+	min-height: 3rem;
 	font-size: 1rem;
 }
 
@@ -303,7 +314,7 @@ body {
 }
 
 .split.sm .split-text {
-	padding: 0 1.125rem;
+	padding: 0.5rem 1.125rem;
 }
 
 .split.sm .split-arrow {

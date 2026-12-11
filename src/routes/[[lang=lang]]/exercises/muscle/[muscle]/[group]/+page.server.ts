@@ -4,6 +4,7 @@ import { COMBO_KEYS, muscleBySlug, musclePath, type Muscle } from '$lib/exercise
 import type { Group } from '$lib/exercises/equipment';
 import { isLang } from '$lib/i18n/languages';
 import { comboHub } from '$lib/server/exercises';
+import { exerciseFilters } from '$lib/server/exercise-filter';
 import { exercisesNav } from '$lib/server/section-nav';
 
 import type { EntryGenerator } from './$types';
@@ -28,6 +29,7 @@ export const load = async ({ params }: { params: { lang?: string; muscle: string
 		group,
 		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name, difficulty: e.difficulty })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
-		nav: await exercisesNav(lang, { muscle })
+		nav: await exercisesNav(lang, { muscle }),
+		filters: await exerciseFilters(lang, { muscle, group })
 	};
 };

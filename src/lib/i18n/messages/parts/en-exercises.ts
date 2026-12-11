@@ -10,8 +10,20 @@ export default {
 		title: 'Exercise library: how to do each exercise — eassy',
 		description:
 			'How to do the gym’s most common exercises: step-by-step form, the muscles each one works, form cues and common mistakes, from the exercise library in the eassy app.',
-		heading: 'The exercise library.',
-		lead: 'How to do each exercise, the muscles it works and the mistakes to avoid. The same exercises you log in eassy.'
+		heading: 'Every exercise. Chest. Back. Legs. Shoulders.',
+		lead: 'How to do each exercise, the muscles it works and the mistakes to avoid. The same exercises you log in eassy.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Page {n}',
+		pageTitle: 'Exercise library, page {n} — eassy',
+		previous: 'Previous exercises',
+		next: 'More exercises'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'Muscle',
+		anyMuscle: 'All',
+		equipment: 'Equipment',
+		anyEquipment: 'All'
 	},
 	meta: {
 		title: '{name}: how to do it and muscles worked — eassy',
@@ -81,6 +93,22 @@ export default {
 		by: 'By equipment',
 		lead: 'The exercises you can do with this equipment, most popular first. Each one shows how to do it, the muscles it works and the mistakes to avoid.',
 		more: 'More exercises with this equipment',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Dumbbells',
+			barbell: 'Barbell',
+			kettlebell: 'Kettlebell',
+			cable: 'Cable',
+			machine: 'Machines',
+			'smith-machine': 'Smith machine',
+			bands: 'Resistance bands',
+			bodyweight: 'Bodyweight',
+			'suspension-trainer': 'Suspension trainer',
+			'ez-bar': 'EZ bar',
+			'stability-ball': 'Stability ball',
+			'medicine-ball': 'Medicine ball',
+			plates: 'Weight plates'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Dumbbell exercises',
@@ -154,8 +182,6 @@ export default {
 	combo: {
 		title: '{equipment} {muscle}',
 		lead: 'The exercises in eassy’s library for this muscle with this equipment, most popular first. Each one shows how to do it, the muscles it works and the mistakes to avoid.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'By equipment',
 		with: {
 			dumbbell: 'Dumbbell',
 			barbell: 'Barbell',

@@ -8,8 +8,20 @@ export default {
 		title: 'Bibliothèque d’exercices : comment faire chaque exercice — eassy',
 		description:
 			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
-		heading: 'La bibliothèque d’exercices.',
-		lead: 'Comment faire chaque exercice, les muscles qu’il sollicite et les erreurs à éviter. Les mêmes exercices que tu enregistres dans eassy.'
+		heading: 'Tous les exercices. Pectoraux. Dos. Jambes. Épaules.',
+		lead: 'Comment faire chaque exercice, les muscles qu’il sollicite et les erreurs à éviter. Les mêmes exercices que tu enregistres dans eassy.',
+		/** A later page of the library: its crumb and title, and the links between pages. */
+		page: 'Page {n}',
+		pageTitle: 'Bibliothèque d’exercices, page {n} — eassy',
+		previous: 'Exercices précédents',
+		next: 'Plus d’exercices'
+	},
+	/** The muscle and equipment filters at the head of the Exercise library and its hubs. */
+	filter: {
+		muscle: 'Muscle',
+		anyMuscle: 'Tous',
+		equipment: 'Matériel',
+		anyEquipment: 'Tout'
 	},
 	meta: {
 		title: '{name} : exécution et muscles sollicités — eassy',
@@ -78,6 +90,22 @@ export default {
 		by: 'Par matériel',
 		lead: 'Les exercices à faire avec ce matériel, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
 		more: 'Plus d’exercices avec ce matériel',
+		/** Each group's short name, for the equipment filter. */
+		names: {
+			dumbbell: 'Haltères',
+			barbell: 'Barre',
+			kettlebell: 'Kettlebell',
+			cable: 'Poulie',
+			machine: 'Machines',
+			'smith-machine': 'Machine Smith',
+			bands: 'Élastiques',
+			bodyweight: 'Poids du corps',
+			'suspension-trainer': 'TRX',
+			'ez-bar': 'Barre EZ',
+			'stability-ball': 'Swiss ball',
+			'medicine-ball': 'Médecine-ball',
+			plates: 'Disques'
+		},
 		/** Each Equipment hub's heading, by group ($lib/exercises/equipment.ts). */
 		titles: {
 			dumbbell: 'Exercices aux haltères',
@@ -151,8 +179,6 @@ export default {
 	combo: {
 		title: '{muscle} {equipment}',
 		lead: 'Les exercices de la bibliothèque d’eassy pour ce muscle avec ce matériel, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
-		/** On a Muscle hub, its list of combinations. */
-		by: 'Par matériel',
 		with: {
 			dumbbell: 'aux haltères',
 			barbell: 'à la barre',

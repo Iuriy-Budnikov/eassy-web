@@ -1,7 +1,6 @@
 <script lang="ts">
 	import ListHub from '$lib/exercises/ListHub.svelte';
 	import { musclePath } from '$lib/exercises';
-	import { combosFor } from '$lib/exercises/combo';
 	import { m } from '$lib/i18n';
 
 	/* A Muscle hub (GLOSSARY.md): the exercises whose main muscle this is. */
@@ -20,6 +19,7 @@
 		items={data.items}
 		english={data.english}
 		guide={data.guide}
-		links={[{ heading: t.combo.by, items: combosFor({ muscle: data.muscle }) }]}
+		filters={data.filters}
+		badge="level"
 	/>
 {/key}
