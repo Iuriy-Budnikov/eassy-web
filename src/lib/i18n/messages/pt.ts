@@ -26,6 +26,8 @@ const pt: Messages = {
 	programs,
 	common: {
 		download: 'Descarregar',
+		seeMore: 'Ver mais',
+		menu: { open: 'Menu', close: 'Fechar menu' },
 		home: 'Início',
 		footer: {
 			label: 'Rodapé',

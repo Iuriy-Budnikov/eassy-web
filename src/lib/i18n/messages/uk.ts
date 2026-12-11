@@ -26,6 +26,8 @@ const uk: Messages = {
 	programs,
 	common: {
 		download: 'Завантажити',
+		seeMore: 'Детальніше',
+		menu: { open: 'Меню', close: 'Закрити меню' },
 		home: 'Головна',
 		footer: {
 			label: 'Підвал сайту',

@@ -1,15 +1,18 @@
 /*
  * Design tokens.
  *
- * The visual language follows Apple's Watch Ultra product pages: a black page
+ * The structure follows Apple's Watch Ultra product pages: a black page
  * throughout (docs/adr/0001-black-only-site.md), very large tight headlines,
  * product shots on pure black, and copy that is mostly grey with the claim in
- * white. Type is the system stack, which is SF Pro on Apple devices — the
- * readers the app is for — and costs nothing to load. SF itself is never
- * embedded: Apple licenses it for its own platforms only.
+ * white. The details follow flatstudio.co (docs/adr/0004-apple-structure-
+ * flatstudio-details.md): 40px cards, split buttons, text that rolls on
+ * hover, one highlight sliding along a list, hairlines and dotted rules.
+ * Type is the system stack, which is SF Pro on Apple devices — the readers
+ * the app is for — and costs nothing to load. SF itself is never embedded:
+ * Apple licenses it for its own platforms only.
  *
  * eassy contributes its brand lime from the app icon, used sparingly: eyebrows,
- * the stat figures and the primary button.
+ * the stat figures, links, and the primary button on hover.
  */
 
 :root {
@@ -76,13 +79,23 @@
 	--radius-500: 0.5rem;
 	--radius-700: 0.75rem;
 	--radius-900: 1rem;
-	--radius-tile: clamp(1.25rem, 2.4vw, 1.75rem);
+	/* Cards, tiles, images and FAQ items; 32px on a phone (below). */
+	--radius-card: 2.5rem;
+	--radius-tile: var(--radius-card);
+	/* Buttons are rounded rectangles, not pills: 20px, 18px small. */
+	--radius-btn: 1.25rem;
+	--radius-btn-sm: 1.125rem;
+	/* Small plates: logos, the arrow box, menus. */
+	--radius-plate: 0.75rem;
 	--radius-round: 624.9375rem;
 
 	/* Containers */
 	--width-page: 80rem;
 	--width-copy: 61rem;
 	--width-prose: 48rem;
+
+	/* The header: a 3.5rem panel with 0.5rem above and below. */
+	--header-h: 4.5rem;
 
 	/* eassy brand, from the app icon. */
 	--brand-ink: #0e0e10;
@@ -96,8 +109,15 @@
 	--fg: #f5f5f7;
 	--fg-muted: #86868b;
 	--fg-3: #6e6e73;
-	--border: #262628;
-	--border-strong: #3a3a3d;
+	--fill-10: #161617;
+	--fill-20: #232325;
+	--border: #1c1c1e;
+	--border-strong: #2a2a2c;
+	/* The 1px line around badges, cards and split buttons. */
+	--hairline: rgb(245 245 247 / 6%);
+	--hairline-strong: rgb(245 245 247 / 12%);
+	/* A dotted rule: a row of 2.4px dots, 6px apart. */
+	--dots: radial-gradient(circle, #3a3a3d 1.2px, transparent 1.3px) 0 50% / 6px 4px repeat-x;
 
 	/* Accent and states */
 	--lime: var(--brand-lime);
@@ -107,8 +127,11 @@
 	--warn: #e2b146;
 	--fail: #ec6a6f;
 
-	--btn-bg: var(--brand-lime);
-	--btn-fg: var(--brand-ink);
+	/* Near-white at rest, lime on hover: Flatstudio's ink button turning blue. */
+	--btn-bg: var(--fg);
+	--btn-fg: #000;
+	--btn-bg-hover: var(--brand-lime);
+	--btn-fg-hover: var(--brand-ink);
 
 	/* Legacy names still used by the legal pages and the cookie banner. */
 	--fill: var(--bg);
@@ -124,9 +147,19 @@
 	--duration-fast: 260ms;
 	--duration-base: 420ms;
 	--duration-slow: 700ms;
+	/* Hover: colour and fills, and the text roll. */
+	--duration-hover: 280ms;
+	--ease-roll: cubic-bezier(0.76, 0, 0.24, 1);
+	--duration-roll: 350ms;
 
 	/* Lets `height: auto` participate in transitions (the FAQ accordion). */
 	interpolate-size: allow-keywords;
+}
+
+@media (max-width: 47.9375rem) {
+	:root {
+		--radius-card: 2rem;
+	}
 }
 
 body {
@@ -146,28 +179,47 @@ body {
 	background: var(--lime);
 	color: var(--brand-ink);
 }
-
-/* Buttons. Apple's are pills. */
+/*
+ * Buttons, after Flatstudio's: rounded rectangles, not pills. The primary is
+ * near-white and turns lime on hover. `.btn-sm` is 48px, `.btn-xs` the 36px
+ * one in the header.
+ */
 .btn {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	gap: 0.5rem;
+	gap: 0.625rem;
 	box-sizing: border-box;
-	height: 2.75rem;
-	padding: 0 1.375rem;
+	height: 3.5rem;
+	padding: 0 1.25rem;
 	border: 1px solid transparent;
-	border-radius: var(--radius-round);
+	border-radius: var(--radius-btn);
 	font: inherit;
 	font-size: 1.0625rem;
-	font-weight: var(--weight-regular);
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.01em;
 	line-height: 1;
 	white-space: nowrap;
 	text-decoration: none;
 	cursor: pointer;
 	transition:
-		opacity var(--duration-fast) var(--ease-out),
-		background-color var(--duration-fast) var(--ease-out);
+		background-color var(--duration-hover),
+		border-color var(--duration-hover),
+		color var(--duration-hover);
+}
+
+.btn-sm {
+	height: 3rem;
+	padding: 0 1.125rem;
+	border-radius: var(--radius-btn-sm);
+	font-size: 1rem;
+}
+
+.btn-xs {
+	height: 2.25rem;
+	padding: 0 0.875rem;
+	border-radius: var(--radius-plate);
+	font-size: 0.875rem;
 }
 
 .btn-primary {
@@ -176,39 +228,448 @@ body {
 }
 
 .btn-primary:hover {
-	opacity: 0.85;
+	background: var(--btn-bg-hover);
+	color: var(--btn-fg-hover);
 }
 
 .btn-ghost {
-	border-color: var(--fg);
+	border-color: var(--hairline-strong);
 	color: var(--fg);
 }
 
 .btn-ghost:hover {
+	border-color: var(--fg);
 	background: var(--fg);
-	color: var(--bg);
+	color: #000;
+}
+
+/*
+ * The split button: a text plate and a square arrow plate side by side. On
+ * hover both fill, the arrow plate slides under the text and the arrow turns
+ * to point the way.
+ *
+ *   <a class="split"><span class="split-text">…</span><span class="split-arrow"><Arrow /></span></a>
+ */
+.split {
+	display: inline-flex;
+	height: 3.5rem;
+	color: var(--fg);
+	font-size: 1.0625rem;
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.01em;
+	line-height: 1;
+	white-space: nowrap;
+	text-decoration: none;
+}
+
+.split-text,
+.split-arrow {
+	display: flex;
+	align-items: center;
+	box-sizing: border-box;
+	border: 1px solid var(--hairline-strong);
+	border-radius: var(--radius-btn);
+	background: var(--bg);
+	transition:
+		background-color var(--duration-hover),
+		border-color var(--duration-hover),
+		color var(--duration-hover),
+		transform var(--duration-hover);
+}
+
+.split-text {
+	position: relative;
+	z-index: 1;
+	padding: 0 1.25rem;
+}
+
+.split-arrow {
+	justify-content: center;
+	width: 3.5rem;
+}
+
+.split-arrow svg {
+	transition: transform var(--duration-hover);
+}
+
+.split.sm {
+	height: 3rem;
+	font-size: 1rem;
+}
+
+.split.sm .split-text,
+.split.sm .split-arrow {
+	border-radius: var(--radius-btn-sm);
+}
+
+.split.sm .split-text {
+	padding: 0 1.125rem;
+}
+
+.split.sm .split-arrow {
+	width: 3rem;
+}
+
+.split:hover .split-text,
+.split:hover .split-arrow {
+	border-color: var(--fg);
+	background: var(--fg);
+	color: #000;
+}
+
+.split:hover .split-arrow {
+	transform: translateX(-0.5rem);
+}
+
+.split:hover .split-arrow svg {
+	transform: rotate(45deg);
 }
 
 .btn:focus-visible,
+.split:focus-visible,
 .link:focus-visible {
 	outline: 2px solid var(--lime-ink);
 	outline-offset: 3px;
 }
 
-/* An inline text link with a chevron, Apple's "Learn more ›". */
+/*
+ * An inline text link with an arrow, Flatstudio's "See more": an underline
+ * draws in from the left on hover and the arrow turns to point the way.
+ */
 .link {
 	color: var(--lime-ink);
-	text-decoration: none;
 	font-size: var(--type-intro);
+	font-weight: var(--weight-semibold);
+	text-decoration: none;
+	background: linear-gradient(currentColor, currentColor) 0 100% / 0 0.08em no-repeat;
+	transition: background-size var(--duration-roll) var(--ease-roll);
 }
 
 .link::after {
-	content: ' ›';
+	content: '';
+	display: inline-block;
+	width: 0.8em;
+	height: 0.8em;
+	margin-inline-start: 0.3em;
+	vertical-align: -0.05em;
+	background: currentColor;
+	mask: var(--arrow) center / contain no-repeat;
+	transition: transform var(--duration-hover);
 }
 
-.link:hover {
-	text-decoration: underline;
-	text-underline-offset: 0.2em;
+.link:hover,
+a:hover .link {
+	background-size: 100% 0.08em;
+}
+
+.link:hover::after,
+a:hover .link::after {
+	transform: rotate(45deg);
+}
+
+/* The arrow, drawn once: a diagonal up and to the right. */
+:root {
+	--arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 14.5 14.5 5.5M7 5.5h7.5V13' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/*
+ * Text that rolls on hover: the label slides up and out as a copy of it
+ * slides in from below (Roll.svelte). Only with a mouse, and not with reduced
+ * motion; the copy is decoration, so screen readers don't hear it twice.
+ */
+.roll {
+	position: relative;
+	display: inline-block;
+	overflow: clip;
+	vertical-align: top;
+}
+
+.roll-in {
+	display: block;
+}
+
+.roll::after {
+	content: attr(data-text);
+	content: attr(data-text) / '';
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 100%;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+	.roll-in,
+	.roll::after {
+		transition: transform var(--duration-roll) var(--ease-roll);
+	}
+
+	:is(a, button, summary, .roll-host):hover .roll-in,
+	:is(a, button, summary, .roll-host):hover .roll::after {
+		transform: translateY(-100%);
+	}
+}
+
+/*
+ * The sliding highlight (highlight.ts): one plate that glides to whichever
+ * item of a list is under the pointer, in place of each item lighting up.
+ */
+.has-hl {
+	isolation: isolate;
+}
+
+.has-hl > :not(.hl) {
+	position: relative;
+	z-index: 1;
+}
+
+.hl {
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 0;
+	background: var(--hl-bg, var(--fill-10));
+	opacity: 0;
+	pointer-events: none;
+	transition:
+		transform 0.5s var(--ease-out),
+		width 0.5s var(--ease-out),
+		height 0.5s var(--ease-out),
+		border-radius 0.5s var(--ease-out),
+		opacity 0.3s;
+}
+
+.hl.on {
+	opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hl {
+		transition: opacity 0.2s;
+	}
+}
+
+/*
+ * The "See more" bubble (see-more.ts) that follows the pointer over a large
+ * linked card, inverting what's under it.
+ */
+.see-more {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 40;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.25rem;
+	width: 7.5rem;
+	height: 7.5rem;
+	margin: -5.25rem 0 0 -5.25rem;
+	border-radius: 50%;
+	background: var(--fg);
+	color: #000;
+	font-size: 1rem;
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.01em;
+	mix-blend-mode: difference;
+	opacity: 0;
+	scale: 0.5;
+	pointer-events: none;
+	transition:
+		opacity var(--duration-hover),
+		scale var(--duration-hover) var(--ease-out),
+		translate 0.12s var(--ease-out);
+}
+
+.see-more.on {
+	opacity: 1;
+	scale: 1;
+}
+
+.see-more::after {
+	content: '';
+	width: 1rem;
+	height: 1rem;
+	background: currentColor;
+	mask: var(--arrow) center / contain no-repeat;
+	rotate: 45deg;
+}
+
+/*
+ * A grid of large cards whose middle column sits lower, as Flatstudio staggers
+ * its cases: three across on a wide screen, two on a tablet, one on a phone.
+ */
+.card-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-8);
+	margin: 0 auto;
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 48rem) {
+	.card-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: var(--space-16);
+		padding-bottom: 2.5rem;
+	}
+
+	.card-grid > :nth-child(2n) {
+		translate: 0 2.5rem;
+	}
+}
+
+@media (min-width: 62rem) {
+	.card-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: var(--space-32);
+		padding-bottom: 5rem;
+	}
+
+	.card-grid > :nth-child(2n) {
+		translate: none;
+	}
+
+	.card-grid > :nth-child(3n + 2) {
+		translate: 0 5rem;
+	}
+}
+
+/* A pill badge with a hairline, for tags and lists of short links. */
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-8);
+	padding: 0.625rem 0.875rem;
+	border: 1px solid var(--hairline-strong);
+	border-radius: var(--radius-round);
+	color: var(--fg);
+	font-size: var(--font-size-150);
+	font-weight: var(--weight-semibold);
+	line-height: 1.1;
+	text-decoration: none;
+	transition:
+		background-color var(--duration-hover),
+		border-color var(--duration-hover),
+		color var(--duration-hover);
+}
+
+a.badge:hover {
+	border-color: var(--fill-20);
+	background: var(--fill-20);
+}
+
+/*
+ * The FAQ accordion, on the homepage and Search pages: native disclosure
+ * rows, the question set large. An open item becomes a grey card; on hover a
+ * closed one is lit by the sliding highlight. One open at a time, through
+ * the shared `name` on the details.
+ */
+.faq {
+	display: grid;
+	gap: 0.125rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.faq details {
+	border-radius: var(--radius-card);
+	transition: background-color var(--duration-hover);
+}
+
+.faq details[open],
+.faq:not(.has-hl) details:hover {
+	background: var(--fill-10);
+}
+
+.faq summary {
+	position: relative;
+	padding: var(--space-32) 5rem var(--space-32) var(--space-40);
+	border-radius: inherit;
+	font-size: clamp(1.1875rem, 1.9vw, 1.5rem);
+	font-weight: var(--weight-semibold);
+	letter-spacing: -0.015em;
+	line-height: 1.3;
+	list-style: none;
+	cursor: pointer;
+}
+
+.faq summary::-webkit-details-marker {
+	display: none;
+}
+
+/* A plus that turns into a cross when open. */
+.faq summary::after {
+	content: '+';
+	position: absolute;
+	top: 50%;
+	right: var(--space-40);
+	font-size: 2rem;
+	font-weight: var(--weight-regular);
+	line-height: 1;
+	color: var(--fg-muted);
+	transform: translateY(-50%);
+	transition: transform 0.3s var(--ease-out);
+}
+
+.faq details[open] summary::after {
+	transform: translateY(-50%) rotate(45deg);
+}
+
+.faq summary:focus-visible {
+	outline: 2px solid var(--lime-ink);
+	outline-offset: -2px;
+}
+
+.faq details::details-content {
+	height: 0;
+	overflow: clip;
+	transition:
+		height 0.4s var(--ease-out),
+		content-visibility 0.4s allow-discrete;
+}
+
+.faq details[open]::details-content {
+	height: auto;
+}
+
+.faq details p {
+	margin: 0;
+	padding: 0 5rem var(--space-32) var(--space-40);
+	font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+	font-weight: var(--weight-medium);
+	line-height: 1.45;
+	color: var(--fg-muted);
+}
+
+@media (max-width: 47.9375rem) {
+	.faq summary {
+		padding: var(--space-24) 3.75rem var(--space-24) var(--space-24);
+	}
+
+	.faq summary::after {
+		right: var(--space-24);
+	}
+
+	.faq details p {
+		padding: 0 var(--space-24) var(--space-24);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.faq details::details-content,
+	.faq summary::after {
+		transition: none;
+	}
+}
+
+/* A dotted rule between parts of a page. */
+.rule {
+	height: 4px;
+	margin: 0;
+	border: 0;
+	background: var(--dots);
 }
 
 /*
@@ -217,7 +678,7 @@ body {
  */
 .section {
 	padding: var(--section-gap) var(--gutter) 0;
-	scroll-margin-top: 3.25rem;
+	scroll-margin-top: var(--header-h);
 }
 
 .section-inner {
@@ -251,19 +712,25 @@ body {
 .h-hero {
 	font-size: var(--type-hero);
 	line-height: 1;
-	letter-spacing: -0.045em;
+	letter-spacing: -0.04em;
 }
 
 .h-xl {
 	font-size: var(--type-xl);
 	line-height: 1.04;
-	letter-spacing: -0.04em;
+	letter-spacing: -0.035em;
 }
 
 .h-section {
 	font-size: var(--type-section);
-	line-height: 1.08;
+	line-height: 1.12;
 	letter-spacing: -0.03em;
+}
+
+/* A heading's grey continuation: the claim in white runs on into a second
+   sentence in grey at the same size, as on Flatstudio ("Cases. Selected…"). */
+.h-more {
+	color: var(--fg-muted);
 }
 
 /* Grey copy; <strong> inside carries the claim in white. */
@@ -309,13 +776,19 @@ body {
 	color: var(--fg-3);
 }
 
-/* A dark rounded card: Highlights tiles, the stat grid, the FAQ. */
+/* A dark rounded card: Highlights tiles, the stat grid, hub cards. */
 .tile {
 	position: relative;
 	box-sizing: border-box;
 	border-radius: var(--radius-tile);
-	background: var(--p3);
+	background: var(--fill-10);
 	overflow: hidden;
+	transition: background-color var(--duration-hover);
+}
+
+/* A tile that is one big link lifts a shade on hover. */
+.tile:has(> a:hover) {
+	background: var(--fill-20);
 }
 
 /* Scroll-linked entrance for product shots, where the browser has

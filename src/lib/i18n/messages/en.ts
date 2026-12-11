@@ -35,6 +35,8 @@ const en = {
 	programs,
 	common: {
 		download: 'Download',
+		seeMore: 'See more',
+		menu: { open: 'Menu', close: 'Close menu' },
 		home: 'Home',
 		footer: {
 			label: 'Footer',

@@ -138,6 +138,10 @@ _Avoid_: Category, area, part
 The button floating at the foot of the screen that names the reader's page and opens onto every page in its Section, theirs marked, so they can see where they are and step sideways. In Exercises it lists the Muscle hubs and Equipment hubs, with the reader's own hub opened onto its exercises.
 _Avoid_: Sidebar, sidenav, menu, table of contents (that one lists a page's own headings)
 
+**Site menu**:
+The panel the header's menu button opens over the page: the same columns as the Footer directory, with the download button and the Language switcher, so every Section is one step away from anywhere.
+_Avoid_: Mega-menu, drawer, burger menu, nav
+
 **Footer directory**:
 The columns of links at the foot of every page, one per Section or part of the site, each under its own heading.
 _Avoid_: Sitemap (that one is `sitemap.xml`), footer menu, mega footer

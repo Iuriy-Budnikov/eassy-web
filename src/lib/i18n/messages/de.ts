@@ -26,6 +26,8 @@ const de: Messages = {
 	programs,
 	common: {
 		download: 'Laden',
+		seeMore: 'Mehr',
+		menu: { open: 'Menü', close: 'Menü schließen' },
 		home: 'Startseite',
 		footer: {
 			label: 'Fußzeile',

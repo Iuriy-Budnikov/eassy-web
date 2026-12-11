@@ -82,6 +82,19 @@ black (`docs/adr/0001-black-only-site.md`). Page vocabulary (Hero device,
 Highlights, Closer look, Real screen, Atmosphere shot/break) is in
 `GLOSSARY.md`.
 
+The structure is Apple's; the interface details follow flatstudio.co
+(`docs/adr/0004-apple-structure-flatstudio-details.md`): 40px cards
+(`--radius-card`), rounded-rectangle buttons (`.btn`, the split `.split`),
+`.link` with an arrow, `.badge` pills, `.card-grid` with its staggered middle
+column, the `.faq` accordion, and dotted rules (`--dots`), all in
+`src/app.css`. Hover effects live in `src/lib/ui/`: `Roll.svelte` (text that
+rolls), `highlight.ts` (one plate sliding along a list) and `see-more.ts` (the
+bubble over large linked cards). They run only with a fine pointer. Reuse
+them rather than inventing a new hover; don't add scroll animations, an
+animation library or magnetic hover. The header's menu button opens the Site
+menu (`SiteMenu.svelte`), which shares its columns with the Footer directory
+through `src/lib/directory.ts`.
+
 Device screens in `static/media/iphone/` are real
 captures of the app's demo persona, framed in Apple Design Resources bezels by
 the app repo (`sentiff`, `docs/web/`): `capture-watch.sh` for the watch,
