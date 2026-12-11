@@ -23,7 +23,7 @@
 
 <p class="dates">
 	<strong>Gültig ab:</strong> <time datetime="2026-08-12">12. August 2026</time><br />
-	<strong>Zuletzt aktualisiert:</strong> <time datetime="2026-12-10">10. Dezember 2026</time>
+	<strong>Zuletzt aktualisiert:</strong> <time datetime="2026-12-11">11. Dezember 2026</time>
 </p>
 
 <p>
@@ -621,7 +621,7 @@
 <h3>Webanalyse</h3>
 
 <p>
-	Mit deiner Einwilligung nutzt diese Website PostHog, um zu messen, wie die Website genutzt wird,
+	Mit deiner Einwilligung nutzt diese Website PostHog und Google Analytics, um zu messen, wie die Website genutzt wird,
 	zum Beispiel welche Seiten aufgerufen werden, von welcher Website du gekommen bist und ob jemand den
 	Link zum App Store antippt. So erfahren wir, ob die Website ihren Zweck erfüllt. Wir verwenden die
 	Daten nicht für Werbung und führen sie nicht mit den Trainingsdaten in der eassy-App zusammen.
@@ -639,10 +639,19 @@
 </p>
 
 <p>
-	PostHog verarbeitet diese Daten als unser Auftragsverarbeiter. Wie PostHog damit umgeht, steht in
-	der
+	PostHog und Google Analytics verarbeiten diese Daten als unsere Auftragsverarbeiter. Google
+	Analytics wird von Google Ireland Limited und Google LLC bereitgestellt. Es speichert in einem
+	Cookie eine zufällige Kennung, um Besuche auseinanderzuhalten; seine Werbefunktionen und Google
+	Signals haben wir ausgeschaltet.
+</p>
+
+<p>
+	Wie beide mit den Daten umgehen, steht in der
 	<a href="https://posthog.com/privacy" rel="noopener noreferrer" target="_blank"
 		>Datenschutzerklärung von PostHog</a
+	> und bei Google unter
+	<a href="https://policies.google.com/technologies/partner-sites?hl=de" rel="noopener noreferrer" target="_blank"
+		>Wie Google Daten von Websites verwendet, die Google-Dienste nutzen</a
 	>.
 </p>
 

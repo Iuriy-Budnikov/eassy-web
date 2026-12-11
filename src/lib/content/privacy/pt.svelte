@@ -22,7 +22,7 @@
 
 <p class="dates">
 	<strong>Data de entrada em vigor:</strong> <time datetime="2026-08-12">12 de agosto de 2026</time><br />
-	<strong>Última atualização:</strong> <time datetime="2026-12-10">10 de dezembro de 2026</time>
+	<strong>Última atualização:</strong> <time datetime="2026-12-11">11 de dezembro de 2026</time>
 </p>
 
 <p>
@@ -612,7 +612,7 @@
 <h3>Análise do website</h3>
 
 <p>
-	Com o teu consentimento, este website usa o PostHog para medir como o site é usado, por exemplo que
+	Com o teu consentimento, este website usa o PostHog e o Google Analytics para medir como o site é usado, por exemplo que
 	páginas são visitadas, que site te trouxe até cá e se a ligação para a App Store foi usada. Isto
 	diz-nos se o site está a cumprir a sua função. Não é usado para publicidade nem é combinado com os
 	dados de treino guardados na app eassy.
@@ -630,10 +630,20 @@
 </p>
 
 <p>
-	O PostHog atua como nosso subcontratante relativamente a estes dados. Consulta a
+	O PostHog e o Google Analytics atuam como nossos subcontratantes relativamente a estes dados. O
+	Google Analytics é fornecido pela Google Ireland Limited e pela Google LLC. Guarda num cookie um
+	identificador aleatório para distinguir as visitas; desativámos as suas funcionalidades de
+	publicidade e os Google Signals.
+</p>
+
+<p>
+	Consulta a
 	<a href="https://posthog.com/privacy" rel="noopener noreferrer" target="_blank"
 		>política de privacidade do PostHog</a
-	> para saberes como os trata.
+	> e
+	<a href="https://policies.google.com/technologies/partner-sites?hl=pt-PT" rel="noopener noreferrer" target="_blank"
+		>como a Google usa as informações dos sites que utilizam os seus serviços</a
+	> para saberes como as tratam.
 </p>
 
 <h2 id="20-changes-to-this-policy">20. Alterações a esta política</h2>

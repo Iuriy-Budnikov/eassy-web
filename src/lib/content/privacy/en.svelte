@@ -17,7 +17,7 @@
 
 <p class="dates">
 	<strong>Effective date:</strong> <time datetime="2026-08-12">August 12, 2026</time><br />
-	<strong>Last updated:</strong> <time datetime="2026-12-10">December 10, 2026</time>
+	<strong>Last updated:</strong> <time datetime="2026-12-11">December 11, 2026</time>
 </p>
 
 <p>
@@ -578,7 +578,7 @@
 <h3>Website analytics</h3>
 
 <p>
-	With your consent, this website uses PostHog to measure how the site is used — for example
+	With your consent, this website uses PostHog and Google Analytics to measure how the site is used — for example
 	which pages are visited, which site referred you, and whether the App Store link was used.
 	This tells us whether the site is doing its job; it is not used for advertising and is not
 	combined with the training data held in the eassy app.
@@ -596,9 +596,18 @@
 </p>
 
 <p>
-	PostHog acts as our processor for this data. See
+	PostHog and Google Analytics act as our processors for this data. Google Analytics is provided
+	by Google Ireland Limited and Google LLC. It keeps a random identifier in a cookie to tell visits
+	apart; we have turned off its advertising features and Google signals.
+</p>
+
+<p>
+	See
 	<a href="https://posthog.com/privacy" rel="noopener noreferrer" target="_blank"
 		>PostHog's privacy policy</a
+	> and
+	<a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener noreferrer" target="_blank"
+		>how Google uses information from sites that use its services</a
 	> for how they handle it.
 </p>
 

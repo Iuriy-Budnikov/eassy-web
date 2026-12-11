@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { captureFilterUsed } from '$lib/analytics';
+	import { lookup } from '$lib/i18n';
 	import { highlight } from '$lib/ui/highlight';
 
 	import type { ExerciseFilter } from './filter';
@@ -16,6 +18,9 @@
 	function close(except?: Element) {
 		for (const d of root.querySelectorAll('details[open]')) if (d !== except) d.removeAttribute('open');
 	}
+
+	/** Reports the hub a filter's link leads to, by its English path. */
+	const picked = (filter: string, path: string) => () => captureFilterUsed(filter, lookup(path)?.key ?? path);
 
 	function outside(event: MouseEvent) {
 		if (!root.contains(event.target as Node)) close();
@@ -47,9 +52,9 @@
 					>
 				</summary>
 				<ul class="menu" class:wide={f.options.length > 8} use:highlight={'a'}>
-					<li style:--i={0}><a href={f.any.path} aria-current={current ? undefined : 'page'}>{f.any.name}</a></li>
+					<li style:--i={0}><a href={f.any.path} onclick={picked(f.id, f.any.path)} aria-current={current ? undefined : 'page'}>{f.any.name}</a></li>
 					{#each f.options as o, i (o.path)}
-						<li style:--i={i + 1}><a href={o.path} aria-current={o.current ? 'page' : undefined}>{o.name}</a></li>
+						<li style:--i={i + 1}><a href={o.path} onclick={picked(f.id, o.path)} aria-current={o.current ? 'page' : undefined}>{o.name}</a></li>
 					{/each}
 				</ul>
 			</details>
