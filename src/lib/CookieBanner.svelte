@@ -41,10 +41,10 @@
 		margin-inline: auto;
 		padding: var(--space-16) var(--space-20);
 
-		background: var(--surface);
-		border: 1px solid var(--border-strong);
-		border-radius: var(--radius-700);
-		box-shadow: 0 12px 40px -12px rgb(0 0 0 / 35%);
+		background: var(--fill-10);
+		border: 1px solid var(--hairline);
+		border-radius: 1.5rem;
+		box-shadow: 0 4px 40px rgb(0 0 0 / 80%);
 	}
 
 	p {
@@ -68,11 +68,11 @@
 	}
 
 	button {
-		border-radius: var(--radius-round);
-		padding: var(--space-8) var(--space-20);
+		border-radius: var(--radius-plate);
+		padding: var(--space-8) var(--space-16);
 		font-family: inherit;
 		font-size: var(--font-size-100);
-		font-weight: var(--weight-medium);
+		font-weight: var(--weight-semibold);
 		cursor: pointer;
 		transition:
 			background-color var(--duration-fast) var(--ease-out),
@@ -82,13 +82,13 @@
 
 	.decline {
 		background: transparent;
-		border: 1px solid var(--border-strong);
-		color: var(--fg-muted);
+		border: 1px solid var(--hairline-strong);
+		color: var(--fg);
 	}
 
 	.decline:hover {
-		border-color: var(--fg-muted);
-		color: var(--fg);
+		border-color: var(--fill-20);
+		background: var(--fill-20);
 	}
 
 	.accept {
@@ -98,7 +98,9 @@
 	}
 
 	.accept:hover {
-		opacity: 0.85;
+		background: var(--btn-bg-hover);
+		border-color: var(--btn-bg-hover);
+		color: var(--btn-fg-hover);
 	}
 
 	@media (max-width: 40rem) {

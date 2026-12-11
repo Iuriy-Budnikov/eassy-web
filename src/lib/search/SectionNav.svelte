@@ -2,14 +2,17 @@
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 	import { href, m } from '$lib/i18n';
+	import Roll from '$lib/ui/Roll.svelte';
+	import { highlight } from '$lib/ui/highlight';
 
 	import { SECTION_HUBS, type GroupId, type NavLink, type SectionId, type SectionNav } from './section-nav';
 
 	/**
-	 * The Section nav (GLOSSARY.md): a pill floating at the foot of the screen
-	 * that names the reader's page and opens upward onto every page in its
-	 * Section, theirs marked, scrolled to where they are. The download button
-	 * rides beside it.
+	 * The Section nav (GLOSSARY.md): a bar floating at the foot of the screen,
+	 * after Flatstudio's, that names the reader's page and opens upward onto
+	 * every page in its Section, theirs marked, scrolled to where they are. The
+	 * download button rides in the bar. On a phone the open list and the bar
+	 * join into one bottom sheet.
 	 */
 	let {
 		nav,
@@ -122,6 +125,7 @@
 		id="section-nav-panel"
 		bind:this={panel}
 		onscroll={measure}
+		use:highlight={'a:not([aria-current])'}
 	>
 		<a class="hub" href={href(SECTION_HUBS[nav.section])}>{title}</a>
 		{#each nav.groups as group, i (group.id ?? i)}
@@ -157,7 +161,7 @@
 			<span>{name}</span>
 		</button>
 		<a class="download" href={APP_STORE_URL} onclick={() => captureAppStoreClick(`${placement}-nav`)}>
-			{m().common.download}
+			<Roll text={m().common.download} />
 			<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
 				<path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.5" fill="none" />
 			</svg>
@@ -183,10 +187,19 @@
 		pointer-events: none;
 	}
 
+	/* One floating panel: the page's name, then the download button. */
 	.bar {
 		pointer-events: auto;
 		display: flex;
-		gap: var(--space-8);
+		gap: var(--space-4);
+		padding: var(--space-4);
+		border: 1px solid var(--hairline-strong);
+		border-radius: 1.5rem;
+		background: rgb(22 22 23 / 86%);
+		backdrop-filter: blur(20px) saturate(1.8);
+		-webkit-backdrop-filter: blur(20px) saturate(1.8);
+		box-shadow: 0 4px 40px rgb(0 0 0 / 80%);
+		transition: border-radius 0.32s cubic-bezier(0.32, 0.72, 0, 1);
 	}
 
 	.pill,
@@ -196,22 +209,26 @@
 		gap: var(--space-8);
 		height: 2.75rem;
 		padding-inline: var(--space-16);
-		border-radius: var(--radius-round);
+		border-radius: 1.25rem;
 		font: inherit;
 		font-weight: var(--weight-semibold);
-		box-shadow: 0 8px 32px rgb(0 0 0 / 50%);
+		transition:
+			background-color var(--duration-hover),
+			color var(--duration-hover);
 	}
 
 	.pill {
 		flex: 1;
 		min-width: 0;
-		border: 1px solid var(--border-strong);
-		background: rgb(22 22 23 / 86%);
-		backdrop-filter: blur(20px) saturate(1.8);
-		-webkit-backdrop-filter: blur(20px) saturate(1.8);
+		border: 0;
+		background: transparent;
 		color: var(--fg);
 		text-align: start;
 		cursor: pointer;
+	}
+
+	.pill:hover {
+		background: var(--fill-20);
 	}
 
 	.pill span {
@@ -227,9 +244,22 @@
 	.download {
 		flex: none;
 		border: 0;
-		background: var(--fg);
-		color: #000;
+		background: var(--btn-bg);
+		color: var(--btn-fg);
 		text-decoration: none;
+	}
+
+	.download:hover {
+		background: var(--btn-bg-hover);
+		color: var(--btn-fg-hover);
+	}
+
+	.download svg {
+		transition: transform var(--duration-hover);
+	}
+
+	.download:hover svg {
+		transform: rotate(45deg);
 	}
 
 	.pill:focus-visible,
@@ -253,12 +283,12 @@
 			opacity 0.2s var(--ease-out),
 			transform 0.32s cubic-bezier(0.32, 0.72, 0, 1),
 			visibility 0s linear 0.32s;
-		border: 1px solid var(--border-strong);
-		border-radius: var(--radius-700);
+		border: 1px solid var(--hairline-strong);
+		border-radius: 2rem;
 		background: rgb(22 22 23 / 92%);
 		backdrop-filter: blur(20px) saturate(1.8);
 		-webkit-backdrop-filter: blur(20px) saturate(1.8);
-		box-shadow: 0 16px 48px rgb(0 0 0 / 60%);
+		box-shadow: 0 4px 40px rgb(0 0 0 / 80%);
 	}
 
 	.sheet.open {
@@ -314,9 +344,11 @@
 		max-height: min(60vh, 30rem);
 		overflow-y: auto;
 		overscroll-behavior: contain;
-		padding: var(--space-12) var(--space-20) var(--space-12) var(--space-12);
+		padding: var(--space-8) var(--space-20) var(--space-8) var(--space-8);
 		scrollbar-width: none;
 		--fade: 2.5rem;
+		/* The highlight a shade above the sheet. */
+		--hl-bg: var(--fill-20);
 	}
 
 	.panel::-webkit-scrollbar {
@@ -364,7 +396,7 @@
 
 	.hub {
 		display: block;
-		padding: var(--space-8) var(--space-12);
+		padding: var(--space-12) var(--space-16);
 		color: var(--fg);
 		font-weight: var(--weight-semibold);
 		text-decoration: none;
@@ -372,12 +404,10 @@
 
 	.heading {
 		margin: var(--space-16) 0 var(--space-4);
-		padding-inline: var(--space-12);
+		padding-inline: var(--space-16);
 		color: var(--fg-3);
 		font-size: var(--font-size-100);
 		font-weight: var(--weight-semibold);
-		letter-spacing: 0.02em;
-		text-transform: uppercase;
 	}
 
 	ul {
@@ -392,8 +422,8 @@
 
 	li a {
 		display: block;
-		padding: var(--space-8) var(--space-12);
-		border-radius: var(--radius-500);
+		padding: var(--space-12) var(--space-16);
+		border-radius: 1.125rem;
 		color: var(--fg-muted);
 		line-height: 1.3;
 		text-decoration: none;
@@ -403,8 +433,12 @@
 	}
 
 	li a:hover {
-		background: var(--border);
 		color: var(--fg);
+	}
+
+	/* Without the sliding highlight (touch), the link lights on its own. */
+	.panel:not(:global(.has-hl)) li a:hover {
+		background: var(--fill-20);
 	}
 
 	a.parent {
@@ -416,5 +450,30 @@
 		background: var(--fg);
 		color: #000;
 		font-weight: var(--weight-semibold);
+	}
+
+	/* A phone: the open list and the bar join into one bottom sheet. */
+	@media (max-width: 47.9375rem) {
+		.section-nav {
+			width: calc(100vw - 2 * var(--space-8));
+			bottom: max(var(--space-8), env(safe-area-inset-bottom));
+			gap: 0;
+		}
+
+		.sheet {
+			border-bottom: 0;
+			border-radius: 2rem 2rem 0 0;
+		}
+
+		.section-nav:has(.sheet.open) .bar {
+			border-top-color: transparent;
+			border-radius: 0 0 1.5rem 1.5rem;
+			background: rgb(22 22 23 / 92%);
+			box-shadow: none;
+		}
+
+		.panel {
+			max-height: min(70vh, 36rem);
+		}
 	}
 </style>

@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
 	import mark from '$lib/assets/eassy-mark.svg';
-	import { COMPARED, COMPETITOR_NAMES, ROUNDUP_IDS } from '$lib/compare/ids';
 	import { reopenConsent } from '$lib/consent.svelte';
+	import { chooseLanguage, directory, languageHref } from '$lib/directory';
 	import { FEATURES } from '$lib/features';
-	import { LANGS, LANGUAGES, fill, has, href, lang, localise, lookup, m } from '$lib/i18n';
+	import { LANGS, LANGUAGES, href, lang, lookup, m } from '$lib/i18n';
 	import type { Crumb } from '$lib/search/site';
-	import { TOOLS } from '$lib/tools';
+	import Roll from '$lib/ui/Roll.svelte';
+	import { highlight } from '$lib/ui/highlight';
 
 	/**
 	 * The footer, after Apple's: the page's breadcrumbs from the logo, the
@@ -23,14 +23,6 @@
 
 	const t = $derived(m().common.footer);
 	const key = $derived(lookup(page.url.pathname)?.key ?? '/');
-	/** The same page in a language, or its hub when it's English only (an unindexed exercise). */
-	const target = (l: typeof LANGS[number]) =>
-		localise(has(key, l) ? key : key.startsWith('/exercises/') ? '/exercises' : '/', l);
-
-	/** Remembered so the homepage stops redirecting by browser language. */
-	function choose(chosen: string) {
-		document.cookie = `eassy_lang=${chosen}; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
-	}
 
 	/** The crumbs after the logo: SearchPage's, or this page's own name. */
 	const trail = $derived.by((): Crumb[] => {
@@ -46,53 +38,7 @@
 		return key in names ? [{ name: names[key], path: href(key) }] : [];
 	});
 
-	type Link = { name: string; path: string; reload?: boolean; store?: boolean };
-
-	const columns = $derived.by((): { heading: string; links: Link[] }[] => {
-		const c = m();
-		return [
-			{
-				heading: 'eassy',
-				links: [
-					{ name: t.watch, path: href('/apple-watch') },
-					...FEATURES.map((f) => ({ name: c.features[f.id].name, path: href(f.path) })),
-					{ name: c.free.name, path: href('/free-workout-tracker') }
-				]
-			},
-			{
-				heading: t.training,
-				// Hubs with a server load: a full page load (scripts/strip-page-data.mjs).
-				links: [
-					{ name: c.exercises.hub.crumb, path: href('/exercises'), reload: true },
-					{ name: c.programs.hub.crumb, path: href('/programs'), reload: true },
-					{ name: c.guides.hub.crumb, path: href('/guides'), reload: true },
-					{ name: c.glossary.hub.crumb, path: href('/glossary'), reload: true }
-				]
-			},
-			{
-				heading: t.tools,
-				links: TOOLS.map((tool) => ({ name: c.tools[tool.id].name, path: href(tool.path) }))
-			},
-			{
-				heading: c.compare.hub.crumb,
-				links: [
-					{ name: c.compare.hub.heading.replace(/[.。]$/, ''), path: href('/compare') },
-					...COMPARED.map((id) => ({
-						name: fill(c.compare.hub.vs, { name: COMPETITOR_NAMES[id] }),
-						path: href(`/compare/${id}`)
-					})),
-					...ROUNDUP_IDS.map((id) => ({ name: c.roundups.items[id].crumb, path: href(`/best/${id}`) }))
-				]
-			},
-			{
-				heading: t.support,
-				links: [
-					{ name: t.support, path: href('/support') },
-					{ name: `${c.common.badge.kicker} ${c.common.badge.wordmark}`, path: APP_STORE_URL, store: true }
-				]
-			}
-		];
-	});
+	const columns = $derived(directory());
 
 	/** Which columns are open, on a narrow screen. */
 	let open = $state<Record<string, boolean>>({});
@@ -140,9 +86,11 @@
 						{#each col.links as link (link.path)}
 							<li>
 								{#if link.store}
-									<a href={link.path} onclick={() => captureAppStoreClick('footer')}>{link.name}</a>
+									<a href={link.path} onclick={() => captureAppStoreClick('footer')}><Roll text={link.name} /></a>
 								{:else}
-									<a href={link.path} data-sveltekit-reload={link.reload ? '' : undefined}>{link.name}</a>
+									<a href={link.path} data-sveltekit-reload={link.reload ? '' : undefined}
+										><Roll text={link.name} /></a
+									>
 								{/if}
 							</li>
 						{/each}
@@ -172,16 +120,16 @@
 					</svg>
 					{LANGUAGES[lang()].name}
 				</summary>
-				<ul>
+				<ul use:highlight={'a'}>
 					{#each LANGS as l (l)}
 						<li>
 							<a
-								href={target(l)}
+								href={languageHref(page.url.pathname, l)}
 								hreflang={LANGUAGES[l].tag}
 								lang={LANGUAGES[l].tag}
 								aria-current={l === lang() ? 'true' : undefined}
 								data-sveltekit-reload
-								onclick={() => choose(l)}>{LANGUAGES[l].name}</a
+								onclick={() => chooseLanguage(l)}>{LANGUAGES[l].name}</a
 							>
 						</li>
 					{/each}
@@ -193,15 +141,30 @@
 
 <style>
 	footer {
-		border-top: 1px solid var(--border);
 		font-size: var(--font-size-100);
 		color: var(--fg-muted);
+	}
+
+	/* Dotted rules between the crumbs, the directory and the small print. */
+	footer::before,
+	.crumbs::after,
+	.legal::before {
+		content: '';
+		display: block;
+		height: 4px;
+		background: var(--dots);
+	}
+
+	footer::before {
+		max-width: calc(var(--width-page) - 2 * var(--gutter));
+		margin-inline: auto;
+		width: calc(100% - 2 * var(--gutter));
 	}
 
 	.inner {
 		max-width: var(--width-page);
 		margin-inline: auto;
-		padding: var(--space-24) var(--gutter) var(--space-40);
+		padding: var(--space-32) var(--gutter) var(--space-40);
 	}
 
 	a,
@@ -243,20 +206,23 @@
 	}
 
 	/* The breadcrumbs, from the logo, as on Apple's footer. */
-	.crumbs {
-		padding-bottom: var(--space-20);
-		border-bottom: 1px solid var(--border);
-	}
-
 	.crumbs ol {
+		padding-bottom: var(--space-24);
 		display: flex;
 		flex-wrap: wrap;
 		align-items: baseline;
 		gap: var(--space-8);
 	}
 
+	/* Flatstudio's slash path: eassy / Exercises / Squat. */
+	.crumbs ol {
+		font-size: var(--font-size-300);
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.01em;
+	}
+
 	.crumbs li + li::before {
-		content: '›';
+		content: '/';
 		margin-inline-end: var(--space-8);
 		color: var(--fg-3);
 	}
@@ -270,9 +236,9 @@
 		display: inline-flex;
 		align-items: baseline;
 		gap: var(--space-8);
-		font-size: var(--font-size-150);
+		font-size: var(--font-size-350);
 		font-weight: var(--weight-bold);
-		letter-spacing: var(--tracking-300);
+		letter-spacing: -0.02em;
 		color: var(--fg);
 		text-decoration: none;
 	}
@@ -280,7 +246,7 @@
 	/* The eyes from the app icon, without its square (see SiteHeader). */
 	.logo img {
 		width: auto;
-		height: 10px;
+		height: 11px;
 	}
 
 	/* The Footer directory: a column per part of the site. */
@@ -288,12 +254,13 @@
 		display: grid;
 		grid-template-columns: repeat(5, minmax(0, 1fr));
 		gap: var(--space-24);
-		padding-block: var(--space-24) var(--space-32);
+		padding-block: var(--space-40) var(--space-48);
 	}
 
+	/* Grey headings over white links set large, as Flatstudio's columns. */
 	h2 {
-		margin: 0 0 var(--space-12);
-		font-size: inherit;
+		margin: 0 0 var(--space-16);
+		font-size: var(--font-size-100);
 		font-weight: var(--weight-semibold);
 	}
 
@@ -303,7 +270,7 @@
 		align-items: center;
 		justify-content: space-between;
 		width: 100%;
-		color: var(--fg);
+		color: var(--fg-3);
 		text-align: start;
 		text-decoration: none;
 		cursor: default;
@@ -315,8 +282,17 @@
 		transition: transform var(--duration-fast) var(--ease-out);
 	}
 
+	.column a {
+		color: var(--fg);
+		font-size: var(--font-size-200);
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.01em;
+		line-height: 1.25;
+		text-decoration: none;
+	}
+
 	.column li + li {
-		margin-top: var(--space-8);
+		margin-top: var(--space-12);
 	}
 
 	/* The small print: copyright, legal links, the Language switcher. */
@@ -325,8 +301,11 @@
 		flex-wrap: wrap;
 		align-items: center;
 		gap: var(--space-8) var(--space-24);
-		padding-top: var(--space-16);
-		border-top: 1px solid var(--border);
+	}
+
+	.legal::before {
+		flex-basis: 100%;
+		margin-bottom: var(--space-12);
 	}
 
 	.copyright {
@@ -375,22 +354,28 @@
 		display: grid;
 		gap: var(--space-4);
 		min-width: 11rem;
-		padding: var(--space-12);
-		border: 1px solid var(--border-strong);
-		border-radius: var(--radius-700);
-		background: var(--p3);
+		padding: var(--space-8);
+		border: 1px solid var(--hairline);
+		border-radius: 1.5rem;
+		background: var(--bg);
+		box-shadow: 0 4px 40px rgb(0 0 0 / 80%);
 		font-size: var(--font-size-150);
 	}
 
 	.languages a {
 		display: block;
-		padding: var(--space-8) var(--space-12);
-		border-radius: var(--radius-500);
+		padding: var(--space-12) var(--space-16);
+		border-radius: 1rem;
 		text-decoration: none;
 	}
 
 	.languages a:hover {
-		background: var(--border);
+		color: var(--fg);
+	}
+
+	/* Without the sliding highlight (touch), the item lights on its own. */
+	.languages ul:not(:global(.has-hl)) a:hover {
+		background: var(--fill-10);
 	}
 
 	.languages a[aria-current='true'] {
@@ -411,8 +396,11 @@
 			padding-block: var(--space-8) var(--space-24);
 		}
 
-		.column {
-			border-bottom: 1px solid var(--border);
+		.column::after {
+			content: '';
+			display: block;
+			height: 4px;
+			background: var(--dots);
 		}
 
 		h2 {
@@ -420,7 +408,9 @@
 		}
 
 		h2 button {
-			padding-block: var(--space-12);
+			padding-block: var(--space-16);
+			color: var(--fg);
+			font-size: var(--font-size-200);
 			cursor: pointer;
 			pointer-events: auto;
 		}
@@ -440,10 +430,6 @@
 
 		.column ul.open {
 			display: block;
-		}
-
-		.legal {
-			border-top: 0;
 		}
 
 		.languages {
