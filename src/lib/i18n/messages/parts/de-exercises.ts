@@ -93,5 +93,9 @@ export default {
 			plates: 'Übungen mit Hantelscheiben'
 		}
 	},
+	similar: 'Ähnliche Übungen',
+	oneRepMax: 'Berechne dein 1RM',
+	/** On a 1RM Lift variant, the link to its Exercise page. */
+	form: 'So geht’s: Ausführung, beanspruchte Muskeln und typische Fehler',
 	all: 'Alle Übungen'
 };

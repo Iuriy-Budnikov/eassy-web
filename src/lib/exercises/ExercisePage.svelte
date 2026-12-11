@@ -2,7 +2,8 @@
 	import { fill, href, m, num } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
-	import { image, MUSCLES, musclePath, type Exercise, type Muscle } from '.';
+	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
+	import { image, LIFT_EXERCISES, MUSCLES, musclePath, type Exercise, type Muscle } from '.';
 	import { groupPath, type Group } from './equipment';
 
 	/**
@@ -12,7 +13,10 @@
 	 * on white, so it sits in a white card on the black page (ADR 0001).
 	 * HowTo JSON-LD carries the steps.
 	 */
-	let { exercise: e }: { exercise: Exercise } = $props();
+	let {
+		exercise: e,
+		similar
+	}: { exercise: Exercise; similar: { slug: string; name: string }[] } = $props();
 
 	const t = $derived(m().exercises);
 	const path = $derived(href(`/exercises/${e.slug}`));
@@ -21,6 +25,13 @@
 	const hub = $derived(
 		e.indexed && MUSCLES.includes(e.main as Muscle) ? href(musclePath(e.main as Muscle)) : null
 	);
+
+	/** A barbell lift links to the 1RM calculator, set up for it when it's one of the three. */
+	const oneRepMax = $derived.by(() => {
+		if (!e.groups.includes('barbell')) return null;
+		const lift = Object.entries(LIFT_EXERCISES).find(([, slug]) => slug === e.slug)?.[0];
+		return href(lift ? `${ONE_REP_MAX_PATH}/${lift}` : ONE_REP_MAX_PATH);
+	});
 
 	/** A rest range in minutes when it's whole minutes, otherwise seconds. */
 	function rest(r: { min: number; max: number }): string {
@@ -176,7 +187,26 @@
 		</section>
 	{/if}
 
+	{#if similar.length}
+		<section class="block" aria-labelledby="similar-title">
+			<h2 class="h-section" id="similar-title">{t.similar}</h2>
+			<ul class="similar">
+				{#each similar as s (s.slug)}
+					<li>
+						<a href={href(`/exercises/${s.slug}`)}>
+							<span class="thumb"
+								><img src={image(s.slug, 480)} alt="" width="480" height="480" loading="lazy" /></span
+							>
+							<span>{s.name}</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+
 	<p class="all">
+		{#if oneRepMax}<a class="link" href={oneRepMax}>{t.oneRepMax}</a>{/if}
 		<a class="link" href={href('/exercises')}>{t.all}</a>
 	</p>
 </SearchPage>
@@ -349,7 +379,47 @@
 		color: var(--fg-muted);
 	}
 
+	.similar {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: var(--space-20);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.similar a {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-8);
+		color: var(--fg);
+		font-size: var(--font-size-150);
+		text-decoration: none;
+	}
+
+	.similar a:hover span:last-child {
+		text-decoration: underline;
+		text-underline-offset: 0.15em;
+	}
+
+	.thumb {
+		display: block;
+		overflow: hidden;
+		border-radius: var(--radius-card, 1.25rem);
+		background: #fff;
+	}
+
+	.thumb img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
 	.all {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: var(--space-24);
 		margin: var(--section-gap) 0 0;
 		text-align: center;
 	}
@@ -362,6 +432,10 @@
 
 		.muscles li {
 			grid-template-columns: minmax(6rem, 9rem) 1fr 2ch;
+		}
+
+		.similar {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 	}
 </style>

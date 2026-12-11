@@ -93,5 +93,9 @@ export default {
 			plates: 'Вправи з млинцями'
 		}
 	},
+	similar: 'Схожі вправи',
+	oneRepMax: 'Розрахуйте свій 1ПМ',
+	/** On a 1RM Lift variant, the link to its Exercise page. */
+	form: 'Як виконувати: техніка, робочі м’язи й типові помилки',
 	all: 'Усі вправи'
 };

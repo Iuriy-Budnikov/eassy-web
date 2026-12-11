@@ -95,5 +95,9 @@ export default {
 			plates: 'Weight plate exercises'
 		}
 	},
+	similar: 'Similar exercises',
+	oneRepMax: 'Work out your one rep max',
+	/** On a 1RM Lift variant, the link to its Exercise page. */
+	form: 'How to do it: form, muscles worked and common mistakes',
 	all: 'All exercises'
 };

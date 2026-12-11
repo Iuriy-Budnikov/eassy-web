@@ -5,5 +5,5 @@
 </script>
 
 {#key data.exercise.slug}
-	<ExercisePage exercise={data.exercise} />
+	<ExercisePage exercise={data.exercise} similar={data.similar} />
 {/key}

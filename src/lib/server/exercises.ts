@@ -167,3 +167,31 @@ export function equipmentHub(group: Group, lang: Lang): { indexed: Exercise[]; e
 		english: lang === 'en' ? mine.filter((e) => !e.indexed).map((e) => view(e, 'en')) : []
 	};
 }
+
+/**
+ * A few exercises like this one (same main muscle, sharing equipment, then
+ * most popular), indexed ones first; in other languages indexed ones only.
+ */
+export function similar(slug: string, lang: Lang, count = 6): { slug: string; name: string }[] {
+	const e = EXERCISES.find((x) => x.slug.en === slug);
+	const main = e?.muscles[0]?.muscle;
+	if (!e || !main) return [];
+	const groups = new Set(groupsOf(e.equipment));
+	const shared = (x: Raw) => groupsOf(x.equipment).filter((g) => groups.has(g)).length;
+	return EXERCISES.filter(
+		(x) => x !== e && x.muscles[0]?.muscle === main && (lang === 'en' || x.indexed)
+	)
+		.sort(
+			(a, b) =>
+				Number(b.indexed) - Number(a.indexed) ||
+				shared(b) - shared(a) ||
+				b.popularity - a.popularity
+		)
+		.slice(0, count)
+		.map((x) => ({ slug: x.slug.en, name: own(x, lang) }));
+}
+
+/** An exercise's name in a language, the site's own where it renamed one. */
+function own(e: Raw, lang: Lang): string {
+	return ours(e.slug.en, lang)?.name ?? e.name[lang] ?? e.name.en;
+}

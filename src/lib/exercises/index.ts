@@ -69,3 +69,10 @@ export const DIFFICULTIES = ['Beginner', 'Intermediate', 'Advanced', 'Expert'] a
 
 /** An exercise image's path at a width: the app's image, re-encoded. */
 export const image = (slug: string, width: 480 | 960) => `/media/exercises/${slug}-${width}.webp`;
+
+/** The Exercise page of each 1RM Lift variant's lift, and back. */
+export const LIFT_EXERCISES = {
+	bench: 'barbell-bench-press',
+	squat: 'barbell-back-squat',
+	deadlift: 'barbell-deadlift'
+} as const;

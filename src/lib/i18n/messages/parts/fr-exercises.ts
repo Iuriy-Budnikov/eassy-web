@@ -93,5 +93,9 @@ export default {
 			plates: 'Exercices avec disques'
 		}
 	},
+	similar: 'Exercices similaires',
+	oneRepMax: 'Calcule ton 1RM',
+	/** On a 1RM Lift variant, the link to its Exercise page. */
+	form: 'Exécution : technique, muscles sollicités et erreurs fréquentes',
 	all: 'Tous les exercices'
 };

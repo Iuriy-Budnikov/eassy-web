@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 
+	import { LIFT_EXERCISES } from '$lib/exercises';
 	import { href, m } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
@@ -83,6 +84,9 @@
 				{/each}
 			</ol>
 			<p class="more">{@html m().oneRepMax.variant.more.replace('{href}', href(ONE_REP_MAX_PATH))}</p>
+			<p class="more">
+				<a class="link" href={href(`/exercises/${LIFT_EXERCISES[lift.slug]}`)}>{m().exercises.form}</a>
+			</p>
 		</div>
 	</section>
 
