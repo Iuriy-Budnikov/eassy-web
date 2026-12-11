@@ -57,7 +57,9 @@
 		"links": [
 			"feature:progression",
 			"tool:oneRepMax",
-			"page:/exercises"
+			"page:/exercises",
+			"program:5x5",
+			"program:5-3-1"
 		],
 		"faq": [
 			{
@@ -128,7 +130,8 @@
 		],
 		"links": [
 			"feature:readiness",
-			"feature:balance"
+			"feature:balance",
+			"program:5-3-1"
 		],
 		"faq": [
 			{

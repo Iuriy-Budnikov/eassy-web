@@ -1,0 +1,333 @@
+{
+	"5x5": {
+		"slug": "5x5",
+		"title": "Das 5×5-Programm (StrongLifts 5×5)",
+		"description": "StrongLifts 5×5 für Einsteiger: zwei abwechselnde Langhanteltrainings an drei Tagen pro Woche, fünf Sätze à fünf Wiederholungen und mehr Gewicht in jeder Einheit.",
+		"lead": "Fünf Sätze à fünf Wiederholungen bei ein paar Langhantelübungen, dreimal pro Woche, mit etwas mehr Gewicht in jedem Training. Für Einsteiger ist das einer der einfachsten Wege, schnell deutlich stärker zu werden.",
+		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B: in der einen Woche A, B, A, in der nächsten B, A, B.",
+		"days": [
+			{
+				"name": "Training A"
+			},
+			{
+				"name": "Training B"
+			}
+		],
+		"progression": [
+			"Fang leicht an, bei den meisten Übungen mit der leeren Stange, und leg 2,5 kg (5 lb) drauf, sobald du alle fünf Sätze à fünf geschafft hast. Beim Kreuzheben sind es 5 kg (10 lb).",
+			"Schaffst du nicht alle Wiederholungen, bleibst du beim nächsten Mal beim selben Gewicht. Scheiterst du dreimal hintereinander am selben Gewicht, nimm 10 % runter und arbeite dich wieder hoch."
+		],
+		"faq": [
+			{
+				"q": "Wie lange kann ich 5×5 machen?",
+				"a": "Meist einige Monate. Wenn du auch nach dem Zurücksetzen immer wieder Wiederholungen verpasst, ist es Zeit für ein Programm, das langsamer steigert, etwa von Woche zu Woche oder von Monat zu Monat."
+			},
+			{
+				"q": "Kann ich weitere Übungen dazunehmen?",
+				"a": "Ein paar, etwa Klimmzüge oder Curls am Ende. Das Programm funktioniert aber gerade, weil es kurz ist. Zusätzliches Training kann die Erholung zwischen den Einheiten bremsen."
+			},
+			{
+				"q": "Ist 5×5 gut für den Muskelaufbau?",
+				"a": "Bei Einsteigern baut es Muskeln auf, vor allem weil sie deutlich stärker werden. Direkte Arbeit für Arme und Schultern gibt es kaum; die nehmen viele später dazu."
+			}
+		]
+	},
+	"starting-strength": {
+		"slug": "starting-strength",
+		"title": "Starting Strength: lineare Progression für Einsteiger",
+		"description": "Das Einsteigerprogramm Starting Strength von Mark Rippetoe: Kniebeugen in jedem Training, abwechselnd Schulterdrücken und Bankdrücken, drei Sätze à fünf und mehr Gewicht in jeder Einheit.",
+		"lead": "Mark Rippetoes Programm für Neueinsteiger baut auf wenigen Langhantelübungen auf: dreimal pro Woche, drei Sätze à fünf und jedes Training etwas schwerer, so lange das geht.",
+		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B.",
+		"days": [
+			{
+				"name": "Training A"
+			},
+			{
+				"name": "Training B"
+			}
+		],
+		"progression": [
+			"Leg bei jeder Übung in jedem Training Gewicht drauf, anfangs in größeren Schritten, später in kleineren, wenn es schwer wird. Aufwärmsätze zählen nicht; alle Arbeitssätze laufen mit demselben Gewicht.",
+			"Nach den ersten Wochen wechselst du laut Buch in einem der beiden Trainings Kreuzheben und Power Clean (5 Sätze à 3) ab und nimmst Klimmzüge dazu."
+		],
+		"faq": [
+			{
+				"q": "Was ist der Unterschied zwischen Starting Strength und 5×5?",
+				"a": "Beides sind Langhantelprogramme für Einsteiger mit drei Tagen pro Woche. Starting Strength setzt auf drei Sätze à fünf, bringt später den Power Clean dazu und hat kein Langhantelrudern."
+			},
+			{
+				"q": "Warum in jedem Training Kniebeugen?",
+				"a": "Die Kniebeuge trainiert die meiste Muskulatur mit dem schwersten Gewicht. Deshalb baut das Programm die Kraft von Einsteigern darüber auf, denn sie erholen sich schnell genug, um dreimal pro Woche zu beugen."
+			},
+			{
+				"q": "Was kommt nach Starting Strength?",
+				"a": "Wenn mehr Gewicht in jeder Einheit nicht mehr klappt, steigen viele auf Programme mit wöchentlicher Steigerung um, etwa 5/3/1 oder die Texas Method."
+			}
+		]
+	},
+	"5-3-1": {
+		"slug": "5-3-1",
+		"title": "5/3/1 von Jim Wendler",
+		"description": "Jim Wendlers Kraftprogramm 5/3/1: vier Hauptübungen, ein monatlicher Zyklus aus Fünfern, Dreiern und 5/3/1 auf Basis eines Trainingsmax und die Hilfsübungen nach Triumvirate.",
+		"lead": "5/3/1 tauscht schnelle Fortschritte gegen stetige auf lange Sicht. Jeden Monat arbeitest du dich bei vier Hauptübungen über Sätze mit fünf, drei und einer Wiederholung nach oben, ausgehend von einem Trainingsmax, das etwas unter deinem echten Maximum liegt.",
+		"schedule": "Vier Trainings pro Woche, eins pro Hauptübung. Ein Zyklus dauert vier Wochen.",
+		"days": [
+			{
+				"name": "Schulterdrücken-Tag"
+			},
+			{
+				"name": "Kreuzheben-Tag"
+			},
+			{
+				"name": "Bankdrücken-Tag"
+			},
+			{
+				"name": "Kniebeugen-Tag"
+			}
+		],
+		"progression": [
+			"Dein Trainingsmax liegt bei 90 % deines One Rep Max. Die drei Arbeitssätze der Hauptübung in Prozent davon: Woche 1 je 5 Wiederholungen mit 65 %, 75 % und 85 %; Woche 2 je 3 Wiederholungen mit 70 %, 80 % und 90 %; Woche 3 5 Wiederholungen mit 75 %, 3 mit 85 % und 1 mit 95 %; Woche 4 ist ein Deload mit 40 %, 50 % und 60 %. Im letzten Satz der Wochen 1 bis 3 machst du so viele saubere Wiederholungen wie möglich.",
+			"Nach jedem Zyklus kommen beim Schulterdrücken und Bankdrücken 2,5 kg (5 lb) aufs Trainingsmax, bei Kniebeugen und Kreuzheben 5 kg (10 lb). Die gezeigten Hilfsübungen sind die Vorlage Triumvirate aus dem Buch: zwei Übungen nach jeder Hauptübung."
+		],
+		"faq": [
+			{
+				"q": "Warum ein Trainingsmax statt meines echten Maximums?",
+				"a": "Mit 90 % deines Maximums bleiben die Hauptsätze submaximal, du hast Luft, jeden Monat deine Wiederholungsrekorde zu brechen, und der Fortschritt hält länger an."
+			},
+			{
+				"q": "Ist 5/3/1 gut für Einsteiger?",
+				"a": "Es funktioniert auch für Einsteiger, steigert aber nur monatlich. Als Neuling wirst du meist schneller stärker, wenn du zuerst ein Programm machst, das in jeder Einheit Gewicht draufpackt."
+			},
+			{
+				"q": "Kann ich die Hilfsübungen ändern?",
+				"a": "Ja. Das Buch bietet mehrere Vorlagen für Hilfsübungen, darunter Boring But Big. Was 5/3/1 ausmacht, sind die Hauptübungen und die Prozentsätze."
+			}
+		]
+	},
+	"gzclp": {
+		"slug": "gzclp",
+		"title": "GZCLP: die lineare Progression von Cody Lefever",
+		"description": "GZCLP, das Einsteigerprogramm von Cody Lefever: schwere Tier-1-Übungen, mittelschwere Tier-2-Übungen und leichte Tier-3-Arbeit, mit einem klaren Plan für den Fall, dass du stagnierst.",
+		"lead": "GZCLP teilt jedes Training in drei Stufen, die Tiers: eine schwere Hauptübung, eine leichtere zweite Übung für Volumen und Hilfsübungen mit mehr Wiederholungen. Seine Stärke zeigt sich, wenn du stagnierst: Dann ändern sich die Sätze, statt dass das Programm endet.",
+		"schedule": "Vier Trainings im Wechsel, A1, B1, A2, B2, an drei oder vier Tagen pro Woche.",
+		"days": [
+			{
+				"name": "A1"
+			},
+			{
+				"name": "B1"
+			},
+			{
+				"name": "A2"
+			},
+			{
+				"name": "B2"
+			}
+		],
+		"progression": [
+			"Tier 1: Leg in jeder Einheit Gewicht drauf. Schaffst du 5 × 3 nicht mehr, wechsle zu 6 × 2, dann zu 10 × 1; klappt auch das nicht, teste ein neues 5-Wiederholungs-Maximum und fang mit 85 % davon neu an. Im letzten Satz machst du jeweils so viele Wiederholungen wie möglich.",
+			"Tier 2: Leg in jeder Einheit Gewicht drauf. Scheiterst du an 3 × 10, geh auf 3 × 8, dann auf 3 × 6 und danach mit leichterem Gewicht zurück auf 3 × 10. Tier 3: Mehr Gewicht, sobald du im letzten Satz 25 Wiederholungen schaffst."
+		],
+		"faq": [
+			{
+				"q": "Was bedeuten T1, T2 und T3?",
+				"a": "Das sind die drei Stufen: T1 ist die schwere Hauptübung, T2 eine leichtere Übung für mehr Volumen, T3 Hilfsarbeit mit mehr Wiederholungen."
+			},
+			{
+				"q": "Soll ich drei oder vier Tage pro Woche trainieren?",
+				"a": "Beides geht. Mit vier Tagen schaffst du alle vier Trainings in jeder Woche; mit drei Tagen dauert ein Durchlauf etwas länger."
+			},
+			{
+				"q": "Kann ich mehr Tier-3-Übungen dazunehmen?",
+				"a": "Ja. Das Programm ist zum Anpassen gedacht, und viele nehmen ein oder zwei Tier-3-Übungen für die Arme oder für Schwachstellen dazu."
+			}
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"title": "Push/Pull/Legs-Trainingsplan",
+		"description": "Ein Push/Pull/Legs-Plan für den Muskelaufbau: ein Tag für Brust, Schultern und Trizeps, einer für Rücken und Bizeps, einer für die Beine, an drei oder sechs Tagen pro Woche.",
+		"lead": "Push/Pull/Legs teilt das Training nach Bewegungen auf: an einem Tag die drückenden Muskeln, am nächsten die ziehenden, am dritten die Beine. Jede Einheit trainiert eine Muskelgruppe komplett, und der Split läuft ein- oder zweimal pro Woche durch.",
+		"schedule": "Push, Pull, Beine, dann ein Ruhetag oder direkt die nächste Runde. An drei Tagen pro Woche trainierst du jeden Muskel einmal, an sechs Tagen zweimal.",
+		"days": [
+			{
+				"name": "Push"
+			},
+			{
+				"name": "Pull"
+			},
+			{
+				"name": "Beine"
+			}
+		],
+		"progression": [
+			"Arbeite mit doppelter Progression: Bleib bei einem Gewicht, bis du in jedem Satz das obere Ende des Wiederholungsbereichs erreichst, dann leg Gewicht drauf und fang wieder unten an. Bei der ersten Übung jedes Tages kannst du schon mehr Gewicht nehmen, sobald du das obere Ende ihres Bereichs erreichst."
+		],
+		"faq": [
+			{
+				"q": "Ist PPL an drei oder an sechs Tagen pro Woche besser?",
+				"a": "Mit sechs Tagen trainierst du jeden Muskel zweimal pro Woche. Das kommt dem Muskelaufbau entgegen, wenn du dich davon erholst. Drei Tage sind ein guter Einstieg und passen in eine volle Woche."
+			},
+			{
+				"q": "Wo kommen Bauch und Waden hin?",
+				"a": "Bauch ans Ende eines beliebigen Tages, Waden an den Beintag oder über die Woche verteilt."
+			},
+			{
+				"q": "Kann ich Übungen austauschen?",
+				"a": "Ja. Behalt das Muster bei, erst eine schwere Grundübung, dann Zusatzübungen, und nimm Varianten, die zu deiner Ausrüstung passen."
+			}
+		]
+	},
+	"upper-lower": {
+		"slug": "oberkoerper-unterkoerper-split",
+		"title": "Oberkörper/Unterkörper-Split",
+		"description": "Ein Oberkörper/Unterkörper-Split an vier Tagen: pro Woche zwei Trainings für den Oberkörper und zwei für den Unterkörper, eins schwerer, eins mit mehr Wiederholungen, jeder Muskel zweimal pro Woche.",
+		"lead": "Ein Oberkörper/Unterkörper-Split wechselt Oberkörper- und Unterkörpertage ab, viermal pro Woche, sodass jeder Muskel zweimal trainiert wird. Nach dem Ganzkörpertraining ist das der naheliegende nächste Schritt.",
+		"schedule": "Vier Trainings pro Woche, etwa Montag Oberkörper, Dienstag Unterkörper, Donnerstag Oberkörper, Freitag Unterkörper.",
+		"days": [
+			{
+				"name": "Oberkörper 1"
+			},
+			{
+				"name": "Unterkörper 1"
+			},
+			{
+				"name": "Oberkörper 2"
+			},
+			{
+				"name": "Unterkörper 2"
+			}
+		],
+		"progression": [
+			"Arbeite bei jeder Übung mit doppelter Progression: Steigere die Wiederholungen, bis du in allen Sätzen das obere Ende des Bereichs erreichst, dann das Gewicht. Die erste Übung jedes Tages läuft schwerer, die übrigen in höheren Wiederholungsbereichen."
+		],
+		"faq": [
+			{
+				"q": "Für wen ist ein Oberkörper/Unterkörper-Split?",
+				"a": "Für alle, die vier Tage pro Woche trainieren können und mehr Volumen pro Muskel wollen als mit einem Ganzkörperplan, dabei aber jeden Muskel weiter zweimal pro Woche trainieren."
+			},
+			{
+				"q": "Kann ich ihn an drei Tagen pro Woche machen?",
+				"a": "Ja, im Wechsel: in einer Woche Oberkörper, Unterkörper, Oberkörper, in der nächsten Unterkörper, Oberkörper, Unterkörper. Jeder Muskel kommt dann in zwei Wochen auf drei Einheiten."
+			},
+			{
+				"q": "Was, wenn ich noch keine Klimmzüge schaffe?",
+				"a": "Mach stattdessen Latzug oder Klimmzüge mit Unterstützung und arbeite weiter auf Klimmzüge mit dem eigenen Körpergewicht hin."
+			}
+		]
+	},
+	"pplul": {
+		"slug": "pplul",
+		"title": "PPLUL: ein Fünf-Tage-Split aus Push/Pull/Legs und Oberkörper/Unterkörper",
+		"description": "Ein PPLUL-Split an fünf Tagen: Push-, Pull- und Beintag, danach ein Oberkörper- und ein Unterkörpertag, sodass jeder Muskel in fünf Einheiten etwa zweimal pro Woche drankommt.",
+		"lead": "PPLUL verbindet einen Push/Pull/Legs-Block mit einem Oberkörper/Unterkörper-Block. Fünf Einheiten pro Woche trainieren jeden Muskel etwa zweimal, mit einem Tag weniger im Studio als bei PPL an sechs Tagen.",
+		"schedule": "Push, Pull, Beine, Ruhetag, Oberkörper, Unterkörper, Ruhetag.",
+		"days": [
+			{
+				"name": "Push"
+			},
+			{
+				"name": "Pull"
+			},
+			{
+				"name": "Beine"
+			},
+			{
+				"name": "Oberkörper"
+			},
+			{
+				"name": "Unterkörper"
+			}
+		],
+		"progression": [
+			"Arbeite mit doppelter Progression: Steigere die Wiederholungen, bis du in jedem Satz das obere Ende des Bereichs erreichst, dann leg Gewicht drauf und geh zurück ans untere Ende."
+		],
+		"faq": [
+			{
+				"q": "Warum PPLUL statt PPL?",
+				"a": "Es bringt den Großteil des Volumens von PPL an sechs Tagen in fünf Einheiten unter, und die Oberkörper- und Unterkörpertage geben jedem Muskel einen zweiten, leichteren Reiz."
+			},
+			{
+				"q": "Kann ich die Ruhetage verschieben?",
+				"a": "Ja. Viele trainieren Montag bis Freitag und haben am Wochenende frei. Vermeide nur zwei beinlastige Tage hintereinander, wenn sich deine Beine nicht erholen."
+			},
+			{
+				"q": "Ist PPLUL gut für Einsteiger?",
+				"a": "Für Neulinge ist das viel Volumen. Ein Ganzkörper- oder Oberkörper/Unterkörper-Plan ist meist der bessere Start."
+			}
+		]
+	},
+	"full-body-3-day": {
+		"slug": "ganzkoerper-trainingsplan-3-tage",
+		"title": "Ganzkörper-Trainingsplan für drei Tage",
+		"description": "Ein Ganzkörper-Trainingsplan an drei Tagen für Einsteiger und alle mit wenig Zeit: zwei abwechselnde Einheiten, jedes Mal mit Kniebeuge, Hip Hinge, einer Drück- und einer Zugübung.",
+		"lead": "Drei Ganzkörpereinheiten pro Woche trainieren jeden Muskel dreimal, mit nur drei Besuchen im Studio. Jedes Training deckt die Basics ab: Kniebeuge oder Hip Hinge, eine Drück- und eine Zugübung.",
+		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B.",
+		"days": [
+			{
+				"name": "Training A"
+			},
+			{
+				"name": "Training B"
+			}
+		],
+		"progression": [
+			"Leg bei den ersten Übungen jedes Trainings etwas Gewicht drauf, sobald du alle Sätze am oberen Ende des Bereichs schaffst; bei den übrigen arbeitest du mit doppelter Progression."
+		],
+		"faq": [
+			{
+				"q": "Reicht Ganzkörpertraining an drei Tagen pro Woche für den Muskelaufbau?",
+				"a": "Ja, gerade für Einsteiger. Jeder Muskel wird dreimal pro Woche trainiert, das ist Frequenz genug."
+			},
+			{
+				"q": "Kann ich an aufeinanderfolgenden Tagen trainieren?",
+				"a": "Besser mit einem Ruhetag zwischen den Einheiten, weil jedes Training den ganzen Körper beansprucht."
+			},
+			{
+				"q": "Wann sollte ich auf einen Split umsteigen?",
+				"a": "Wenn du mehr Volumen pro Muskel willst, als in eine Ganzkörpereinheit passt, oder an vier oder mehr Tagen pro Woche trainieren kannst."
+			}
+		]
+	},
+	"bro-split": {
+		"slug": "bro-split",
+		"title": "Der Bro-Split: eine Muskelgruppe pro Tag",
+		"description": "Der klassische Bro-Split aus dem Bodybuilding: Brust, Rücken, Schultern, Arme und Beine, jeweils an einem eigenen Tag, fünf Tage pro Woche und mit viel Volumen pro Einheit.",
+		"lead": "Beim Bro-Split bekommt jede Muskelgruppe ihren eigenen Wochentag. Jede Einheit nimmt sich einen Bereich mit vielen Sätzen vor, danach hat der Muskel eine volle Woche Pause.",
+		"schedule": "Fünf Trainings pro Woche: Brust, Rücken, Schultern, Arme, Beine, das Wochenende ist frei.",
+		"days": [
+			{
+				"name": "Brust"
+			},
+			{
+				"name": "Rücken"
+			},
+			{
+				"name": "Schultern"
+			},
+			{
+				"name": "Arme"
+			},
+			{
+				"name": "Beine"
+			}
+		],
+		"progression": [
+			"Arbeite mit doppelter Progression: Steigere die Wiederholungen, bis du in jedem Satz das obere Ende des Bereichs erreichst, dann leg Gewicht drauf."
+		],
+		"faq": [
+			{
+				"q": "Funktioniert ein Bro-Split?",
+				"a": "Ja, wenn das Wochenvolumen stimmt. Viele merken aber, dass es besser läuft, jeden Muskel zweimal pro Woche zu trainieren. Deshalb sind Splits wie Oberkörper/Unterkörper und PPL so beliebt."
+			},
+			{
+				"q": "Warum jeden Muskel nur einmal pro Woche?",
+				"a": "So kann sich jede Einheit mit vielen Sätzen auf einen Bereich konzentrieren. Der Preis ist eine lange Pause, bis dieser Muskel wieder drankommt."
+			},
+			{
+				"q": "Können Einsteiger einen Bro-Split machen?",
+				"a": "Können sie, aber Einsteiger kommen meist schneller voran mit Ganzkörper- oder Oberkörper/Unterkörper-Plänen, bei denen sie die Hauptübungen öfter üben."
+			}
+		]
+	}
+}

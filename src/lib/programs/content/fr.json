@@ -1,0 +1,333 @@
+{
+	"5x5": {
+		"slug": "5x5",
+		"title": "Le programme 5×5 (StrongLifts 5×5)",
+		"description": "Le StrongLifts 5×5 pour débutants : deux séances à la barre en alternance, trois jours par semaine, cinq séries de cinq et un peu plus de charge à chaque séance.",
+		"lead": "Cinq séries de cinq sur quelques mouvements à la barre, trois fois par semaine, avec un peu plus de charge à chaque séance. C’est l’un des moyens les plus simples pour un débutant de prendre beaucoup de force rapidement.",
+		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B : A, B, A une semaine, puis B, A, B la suivante.",
+		"days": [
+			{
+				"name": "Séance A"
+			},
+			{
+				"name": "Séance B"
+			}
+		],
+		"progression": [
+			"Commence léger, avec la barre à vide sur la plupart des mouvements, et ajoute 2,5 kg (5 lb) chaque fois que tu réussis les cinq séries de cinq. Le soulevé de terre monte de 5 kg (10 lb).",
+			"Si tu rates des répétitions, garde la même charge la fois suivante. Après trois échecs de suite à la même charge, retire 10 % et remonte progressivement."
+		],
+		"faq": [
+			{
+				"q": "Combien de temps peut-on suivre le 5×5 ?",
+				"a": "En général plusieurs mois. Quand tu continues à rater des répétitions même après avoir baissé la charge, il est temps de passer à un programme qui progresse plus lentement, à la semaine ou au mois."
+			},
+			{
+				"q": "Est-ce que je peux ajouter d’autres exercices ?",
+				"a": "Un peu, comme des tractions ou des curls en fin de séance, mais le programme marche justement parce qu’il est court. Du travail en plus peut freiner ta récupération entre les séances."
+			},
+			{
+				"q": "Le 5×5 est-il bon pour prendre du muscle ?",
+				"a": "Il fait prendre du muscle aux débutants, surtout parce qu’ils deviennent beaucoup plus forts. Il comporte peu de travail direct pour les bras et les épaules, que beaucoup ajoutent plus tard."
+			}
+		]
+	},
+	"starting-strength": {
+		"slug": "starting-strength",
+		"title": "Starting Strength : la progression linéaire du débutant",
+		"description": "Le programme débutant Starting Strength de Mark Rippetoe : squat à chaque séance, développé militaire et développé couché en alternance, trois séries de cinq et plus lourd à chaque fois.",
+		"lead": "Le programme de Mark Rippetoe pour les nouveaux pratiquants repose sur quelques mouvements à la barre, trois fois par semaine, en trois séries de cinq, avec une charge qui monte à chaque séance aussi longtemps que ça dure.",
+		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B.",
+		"days": [
+			{
+				"name": "Séance A"
+			},
+			{
+				"name": "Séance B"
+			}
+		],
+		"progression": [
+			"Ajoute de la charge sur chaque mouvement à chaque séance, avec de gros paliers au début et des plus petits quand ça devient lourd. Les séries d’échauffement ne comptent pas ; les séries de travail se font toutes à la même charge.",
+			"Après les premières semaines, le livre fait alterner le soulevé de terre avec l’épaulé (power clean, 5 séries de 3) sur l’une des séances, et ajoute des tractions en supination."
+		],
+		"faq": [
+			{
+				"q": "Quelle différence entre Starting Strength et le 5×5 ?",
+				"a": "Ce sont deux programmes débutants à la barre sur trois jours. Starting Strength utilise trois séries de cinq, intègre l’épaulé plus tard et n’a pas de rowing barre."
+			},
+			{
+				"q": "Pourquoi faire du squat à chaque séance ?",
+				"a": "Le squat fait travailler le plus de muscles avec la charge la plus lourde. Le programme s’en sert pour faire progresser les débutants en force, qui récupèrent assez vite pour en faire trois fois par semaine."
+			},
+			{
+				"q": "Que faire après Starting Strength ?",
+				"a": "Quand ajouter de la charge à chaque séance ne marche plus, on passe à des programmes qui progressent à la semaine, comme le 5/3/1 ou la Texas Method."
+			}
+		]
+	},
+	"5-3-1": {
+		"slug": "5-3-1",
+		"title": "Le 5/3/1 de Jim Wendler",
+		"description": "Le programme de force 5/3/1 de Jim Wendler : quatre mouvements principaux, un cycle mensuel de 5, de 3 et de 5/3/1 calculé sur un training max, et l’assistance Triumvirate.",
+		"lead": "Le 5/3/1 échange une progression rapide contre des gains réguliers sur le long terme. Chaque mois, tu enchaînes des séries de cinq, de trois puis d’une répétition sur quatre mouvements principaux, à partir d’un training max fixé un peu sous ton vrai max.",
+		"schedule": "Quatre séances par semaine, une par mouvement principal. Un cycle dure quatre semaines.",
+		"days": [
+			{
+				"name": "Jour développé militaire"
+			},
+			{
+				"name": "Jour soulevé de terre"
+			},
+			{
+				"name": "Jour développé couché"
+			},
+			{
+				"name": "Jour squat"
+			}
+		],
+		"progression": [
+			"Ton training max vaut 90 % de ton 1RM. Les trois séries de travail du mouvement principal se font, en pourcentage de ce training max : semaine 1, 5 répétitions à 65 %, 75 % et 85 % ; semaine 2, 3 répétitions à 70 %, 80 % et 90 % ; semaine 3, 5 répétitions à 75 %, 3 à 85 % et 1 à 95 % ; la semaine 4 est un deload à 40 %, 50 % et 60 %. Sur la dernière série des semaines 1 à 3, fais autant de bonnes répétitions que possible.",
+			"Après chaque cycle, ajoute 2,5 kg (5 lb) au training max du développé militaire et du développé couché, et 5 kg (10 lb) à celui du squat et du soulevé de terre. L’assistance indiquée est le modèle Triumvirate du livre : deux exercices après chaque mouvement principal."
+		],
+		"faq": [
+			{
+				"q": "Pourquoi un training max plutôt que mon vrai max ?",
+				"a": "Partir de 90 % de ton max garde les séries principales sous-maximales, te laisse de la marge pour battre tes records de répétitions chaque mois et fait durer la progression."
+			},
+			{
+				"q": "Le 5/3/1 convient-il aux débutants ?",
+				"a": "Il fonctionne pour un débutant, mais il progresse au mois. Un nouveau pratiquant gagne en général de la force plus vite en commençant par un programme qui ajoute de la charge à chaque séance."
+			},
+			{
+				"q": "Est-ce que je peux changer les exercices d’assistance ?",
+				"a": "Oui. Le livre propose plusieurs modèles d’assistance, dont Boring But Big ; ce qui fait le 5/3/1, ce sont les mouvements principaux et les pourcentages."
+			}
+		]
+	},
+	"gzclp": {
+		"slug": "gzclp",
+		"title": "GZCLP : la progression linéaire de Cody Lefever",
+		"description": "GZCLP, le programme débutant de Cody Lefever : des mouvements tier 1 lourds, des tier 2 modérés et du travail tier 3 léger, avec un plan clair pour quand tu stagnes.",
+		"lead": "GZCLP répartit chaque séance en trois niveaux : un mouvement principal lourd, un second plus léger pour le volume et de l’assistance à plus de répétitions. Son point fort, c’est ce qui se passe quand tu stagnes : les séries changent au lieu que le programme s’arrête.",
+		"schedule": "Enchaîne quatre séances, A1, B1, A2, B2, trois ou quatre jours par semaine.",
+		"days": [
+			{
+				"name": "A1"
+			},
+			{
+				"name": "B1"
+			},
+			{
+				"name": "A2"
+			},
+			{
+				"name": "B2"
+			}
+		],
+		"progression": [
+			"Tier 1 : ajoute de la charge à chaque séance. Quand tu n’arrives plus à faire 5 × 3, passe à 6 × 2, puis à 10 × 1 ; quand ça échoue aussi, teste un nouveau max sur 5 répétitions et repars à 85 % de celui-ci. La dernière série de chaque schéma se fait en AMRAP.",
+			"Tier 2 : ajoute de la charge à chaque séance. Quand tu rates 3 × 10, passe à 3 × 8, puis à 3 × 6, puis reviens à 3 × 10 avec une charge plus légère. Tier 3 : augmente la charge quand tu atteins 25 répétitions sur la dernière série."
+		],
+		"faq": [
+			{
+				"q": "Que veulent dire T1, T2 et T3 ?",
+				"a": "Ce sont les trois niveaux : T1 est le mouvement principal lourd, T2 un mouvement plus léger pour davantage de volume, T3 de l’assistance à plus de répétitions."
+			},
+			{
+				"q": "Je m’entraîne trois ou quatre jours par semaine ?",
+				"a": "Les deux marchent. Sur quatre jours, tu fais les quatre séances chaque semaine ; sur trois jours, il faut un peu plus de temps pour en faire le tour."
+			},
+			{
+				"q": "Est-ce que je peux ajouter des exercices tier 3 ?",
+				"a": "Oui. Le programme est fait pour être ajusté, et beaucoup ajoutent un ou deux exercices tier 3 pour les bras ou les points faibles."
+			}
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"title": "Programme push/pull/legs",
+		"description": "Un programme push/pull/legs pour prendre du muscle : un jour pour les pectoraux, les épaules et les triceps, un pour le dos et les biceps, un pour les jambes, sur trois ou six jours par semaine.",
+		"lead": "Le push/pull/legs répartit l’entraînement par type de mouvement : les muscles de poussée un jour, ceux de tirage le lendemain, les jambes le troisième. Chaque séance travaille complètement un groupe de muscles, et le cycle revient une ou deux fois par semaine.",
+		"schedule": "Push, pull, legs, puis un jour de repos ou directement le tour suivant. Sur trois jours par semaine, chaque muscle est travaillé une fois ; sur six jours, deux fois.",
+		"days": [
+			{
+				"name": "Push"
+			},
+			{
+				"name": "Pull"
+			},
+			{
+				"name": "Legs"
+			}
+		],
+		"progression": [
+			"Utilise la double progression : garde une charge jusqu’à atteindre le haut de la fourchette de répétitions sur toutes les séries, puis augmente la charge et repars du bas. Sur le premier mouvement de chaque jour, tu peux augmenter dès que tu touches le haut de sa fourchette."
+		],
+		"faq": [
+			{
+				"q": "Vaut-il mieux faire le PPL sur trois ou six jours ?",
+				"a": "Six jours font travailler chaque muscle deux fois par semaine, ce qui favorise la prise de muscle si tu récupères bien. Trois jours, c’est un bon début qui tient dans une semaine chargée."
+			},
+			{
+				"q": "Où placer les abdos et les mollets ?",
+				"a": "Les abdos en fin de n’importe quelle séance, les mollets le jour legs ou répartis sur la semaine."
+			},
+			{
+				"q": "Est-ce que je peux changer d’exercices ?",
+				"a": "Oui. Garde la structure, un gros polyarticulaire lourd d’abord puis les accessoires, et choisis des variantes adaptées à ton matériel."
+			}
+		]
+	},
+	"upper-lower": {
+		"slug": "haut-bas",
+		"title": "Split haut/bas",
+		"description": "Un split haut/bas sur quatre jours : deux séances haut du corps et deux séances bas du corps par semaine, une plus lourde et une à plus de répétitions, pour travailler chaque muscle deux fois.",
+		"lead": "Le split haut/bas alterne des jours haut du corps et bas du corps, quatre fois par semaine, pour travailler chaque muscle deux fois. C’est l’étape logique après le full body.",
+		"schedule": "Quatre séances par semaine, par exemple haut le lundi, bas le mardi, haut le jeudi, bas le vendredi.",
+		"days": [
+			{
+				"name": "Haut 1"
+			},
+			{
+				"name": "Bas 1"
+			},
+			{
+				"name": "Haut 2"
+			},
+			{
+				"name": "Bas 2"
+			}
+		],
+		"progression": [
+			"Utilise la double progression sur tous les exercices : ajoute des répétitions jusqu’au haut de la fourchette sur toutes les séries, puis ajoute de la charge. Le premier mouvement de chaque jour se fait plus lourd, les autres sur des fourchettes plus hautes."
+		],
+		"faq": [
+			{
+				"q": "À qui s’adresse le split haut/bas ?",
+				"a": "À ceux qui peuvent s’entraîner quatre jours par semaine et veulent plus de volume par muscle qu’en full body, tout en travaillant chaque muscle deux fois par semaine."
+			},
+			{
+				"q": "Est-ce que je peux le faire sur trois jours ?",
+				"a": "Oui, en alternant : haut, bas, haut une semaine, puis bas, haut, bas la suivante. Chaque muscle a alors trois séances toutes les deux semaines."
+			},
+			{
+				"q": "Et si je n’arrive pas encore à faire de tractions ?",
+				"a": "Remplace-les par du tirage vertical ou des tractions assistées, et continue à travailler pour en faire au poids du corps."
+			}
+		]
+	},
+	"pplul": {
+		"slug": "pplul",
+		"title": "PPLUL : un split push/pull/legs/haut/bas sur cinq jours",
+		"description": "Un split PPLUL sur cinq jours : push, pull et legs, puis un jour haut et un jour bas, pour travailler chaque muscle environ deux fois par semaine en cinq séances.",
+		"lead": "Le PPLUL combine un bloc push/pull/legs et un bloc haut/bas. Cinq séances par semaine travaillent chaque muscle environ deux fois, avec un jour de salle de moins qu’un PPL sur six jours.",
+		"schedule": "Push, pull, legs, repos, haut, bas, repos.",
+		"days": [
+			{
+				"name": "Push"
+			},
+			{
+				"name": "Pull"
+			},
+			{
+				"name": "Legs"
+			},
+			{
+				"name": "Haut"
+			},
+			{
+				"name": "Bas"
+			}
+		],
+		"progression": [
+			"Utilise la double progression : ajoute des répétitions jusqu’au haut de la fourchette sur toutes les séries, puis ajoute de la charge et redescends au bas de la fourchette."
+		],
+		"faq": [
+			{
+				"q": "Pourquoi le PPLUL plutôt que le PPL ?",
+				"a": "Il garde l’essentiel du volume d’un PPL sur six jours en cinq séances, et les jours haut et bas ajoutent un second passage, plus léger, sur chaque muscle."
+			},
+			{
+				"q": "Est-ce que je peux déplacer les jours de repos ?",
+				"a": "Oui. Beaucoup s’entraînent du lundi au vendredi et se reposent le week-end ; évite seulement deux jours chargés en jambes d’affilée si elles ne récupèrent pas."
+			},
+			{
+				"q": "Le PPLUL convient-il aux débutants ?",
+				"a": "Ça fait beaucoup de volume pour quelqu’un qui débute. Un programme full body ou haut/bas est en général un meilleur point de départ."
+			}
+		]
+	},
+	"full-body-3-day": {
+		"slug": "full-body-3-jours",
+		"title": "Programme full body sur trois jours",
+		"description": "Un programme full body sur trois jours pour les débutants et ceux qui ont peu de temps : deux séances en alternance, avec un squat, une charnière, un développé et un tirage à chaque fois.",
+		"lead": "Trois séances full body par semaine font travailler chaque muscle trois fois en seulement trois passages à la salle. Chaque séance couvre l’essentiel : un squat ou une charnière de hanche, un développé et un tirage.",
+		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B.",
+		"days": [
+			{
+				"name": "Séance A"
+			},
+			{
+				"name": "Séance B"
+			}
+		],
+		"progression": [
+			"Ajoute un peu de charge sur les premiers mouvements de chaque séance quand tu réussis toutes les séries en haut de la fourchette ; utilise la double progression pour le reste."
+		],
+		"faq": [
+			{
+				"q": "Le full body trois fois par semaine suffit-il pour prendre du muscle ?",
+				"a": "Oui, surtout pour un débutant. Chaque muscle est travaillé trois fois par semaine, ce qui est largement suffisant comme fréquence."
+			},
+			{
+				"q": "Est-ce que je peux le faire sur des jours consécutifs ?",
+				"a": "Mieux vaut garder un jour de repos entre les séances, puisque chacune fait travailler tout le corps."
+			},
+			{
+				"q": "Quand passer à un split ?",
+				"a": "Quand tu veux plus de volume par muscle que ce qui tient dans une séance full body, ou que tu peux t’entraîner quatre jours ou plus par semaine."
+			}
+		]
+	},
+	"bro-split": {
+		"slug": "split-classique",
+		"title": "Le split classique : un groupe musculaire par jour",
+		"description": "Le split classique du bodybuilding, ou bro split : pectoraux, dos, épaules, bras et jambes, chacun son jour, cinq jours par semaine, avec beaucoup de volume par séance.",
+		"lead": "Le split classique donne à chaque groupe musculaire son jour dans la semaine. Chaque séance cible une zone avec beaucoup de séries, puis le muscle se repose une semaine entière.",
+		"schedule": "Cinq séances par semaine : pectoraux, dos, épaules, bras, jambes, et repos le week-end.",
+		"days": [
+			{
+				"name": "Pectoraux"
+			},
+			{
+				"name": "Dos"
+			},
+			{
+				"name": "Épaules"
+			},
+			{
+				"name": "Bras"
+			},
+			{
+				"name": "Jambes"
+			}
+		],
+		"progression": [
+			"Utilise la double progression : ajoute des répétitions jusqu’au haut de la fourchette sur toutes les séries, puis ajoute de la charge."
+		],
+		"faq": [
+			{
+				"q": "Est-ce que le split classique fonctionne ?",
+				"a": "Oui, si le volume total de la semaine est bon. Beaucoup trouvent pourtant que travailler chaque muscle deux fois par semaine marche mieux, d’où la popularité de splits comme le haut/bas et le PPL."
+			},
+			{
+				"q": "Pourquoi ne travailler chaque muscle qu’une fois par semaine ?",
+				"a": "Ça permet à chaque séance de se concentrer sur une zone avec beaucoup de séries. La contrepartie, c’est la longue attente avant de retravailler ce muscle."
+			},
+			{
+				"q": "Un débutant peut-il suivre un split classique ?",
+				"a": "Il peut, mais un débutant progresse en général plus vite en full body ou en haut/bas, qui font pratiquer les mouvements principaux plus souvent."
+			}
+		]
+	}
+}

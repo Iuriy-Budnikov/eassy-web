@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const LANGS = ['uk', 'de', 'es', 'fr', 'pt'];
 
-for (const kind of ['glossary', 'guides']) {
+for (const kind of ['glossary', 'guides', 'programs']) {
 	const dir = join(ROOT, 'src/lib', kind);
 	const read = (lang) => JSON.parse(readFileSync(join(dir, 'content', `${lang}.json`), 'utf8'));
 	if (!existsSync(join(dir, 'content', 'en.json'))) continue;

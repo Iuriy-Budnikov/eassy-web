@@ -9,6 +9,7 @@ import roundups from './parts/de-roundups';
 import exercises from './parts/de-exercises';
 import glossary from './parts/de-glossary';
 import guides from './parts/de-guides';
+import programs from './parts/de-programs';
 
 /** The site's copy in German, translated from en.ts (docs/translation.md). */
 const de: Messages = {
@@ -22,6 +23,7 @@ const de: Messages = {
 	exercises,
 	glossary,
 	guides,
+	programs,
 	common: {
 		download: 'Laden',
 		home: 'Startseite',

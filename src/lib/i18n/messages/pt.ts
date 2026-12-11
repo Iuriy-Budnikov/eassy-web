@@ -9,6 +9,7 @@ import roundups from './parts/pt-roundups';
 import exercises from './parts/pt-exercises';
 import glossary from './parts/pt-glossary';
 import guides from './parts/pt-guides';
+import programs from './parts/pt-programs';
 
 /** The site's copy in European Portuguese (pt-PT), translated from en.ts (docs/translation.md). */
 const pt: Messages = {
@@ -22,6 +23,7 @@ const pt: Messages = {
 	exercises,
 	glossary,
 	guides,
+	programs,
 	common: {
 		download: 'Descarregar',
 		home: 'Início',

@@ -6,6 +6,8 @@ import GLOSSARY_SLUGS from '../glossary/slugs.json';
 import { GUIDES } from '../guides';
 import GUIDE_SLUGS from '../guides/slugs.json';
 import MUSCLE_GUIDE_SLUGS from '../guides/muscles/slugs.json';
+import { PROGRAMS } from '../programs';
+import PROGRAM_SLUGS from '../programs/slugs.json';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -289,6 +291,14 @@ for (const [id, slugs] of Object.entries(GUIDE_SLUGS.pages)) {
 for (const [en, ...slugs] of Object.values(MUSCLE_GUIDE_SLUGS.pages)) {
 	SLUGS[`/guides/${en}`] = Object.fromEntries(
 		MUSCLE_GUIDE_SLUGS.languages.map((lang, i) => [lang, `${GUIDES[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`])
+	);
+}
+
+// The Program pages.
+SLUGS['/programs'] = PROGRAMS;
+for (const [id, slugs] of Object.entries(PROGRAM_SLUGS.pages)) {
+	SLUGS[`/programs/${id}`] = Object.fromEntries(
+		PROGRAM_SLUGS.languages.map((lang, i) => [lang, `${PROGRAMS[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`])
 	);
 }
 

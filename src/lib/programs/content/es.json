@@ -1,0 +1,333 @@
+{
+	"5x5": {
+		"slug": "5x5",
+		"title": "El programa 5×5 (StrongLifts 5×5)",
+		"description": "El programa StrongLifts 5×5 para principiantes: dos entrenamientos con barra que se alternan tres días por semana, cinco series de cinco y más peso en cada sesión.",
+		"lead": "Cinco series de cinco en unos pocos ejercicios con barra, tres veces por semana, sumando un poco de peso en cada entrenamiento. Es una de las formas más sencillas de que un principiante gane mucha fuerza en poco tiempo.",
+		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B: A, B, A una semana y B, A, B la siguiente.",
+		"days": [
+			{
+				"name": "Entrenamiento A"
+			},
+			{
+				"name": "Entrenamiento B"
+			}
+		],
+		"progression": [
+			"Empieza ligero, con la barra vacía en casi todos los ejercicios, y suma 2,5 kg (5 lb) cada vez que completes las cinco series de cinco. En el peso muerto, el salto es de 5 kg (10 lb).",
+			"Si fallas repeticiones, repite el mismo peso la próxima vez. Si fallas con el mismo peso tres entrenamientos seguidos, quítale un 10 % y vuelve a subir."
+		],
+		"faq": [
+			{
+				"q": "¿Cuánto tiempo puedo seguir con el 5×5?",
+				"a": "Normalmente varios meses. Cuando sigues fallando repeticiones incluso después de bajar el peso, toca pasar a un programa que progrese más despacio, con subidas semanales o mensuales."
+			},
+			{
+				"q": "¿Puedo añadir otros ejercicios?",
+				"a": "Alguno, como dominadas supinas o curl al final, pero el programa funciona porque es corto. El trabajo extra puede frenar tu recuperación entre sesiones."
+			},
+			{
+				"q": "¿Sirve el 5×5 para ganar músculo?",
+				"a": "En principiantes sí, sobre todo porque ganan mucha fuerza. Tiene poco trabajo directo de brazos y hombros, y muchos lo añaden más adelante."
+			}
+		]
+	},
+	"starting-strength": {
+		"slug": "starting-strength",
+		"title": "Starting Strength: la progresión lineal para novatos",
+		"description": "El programa para novatos Starting Strength de Mark Rippetoe: sentadilla en cada entrenamiento, press militar y press de banca alternos, tres series de cinco y más peso en cada sesión.",
+		"lead": "El programa de Mark Rippetoe para quien empieza con la barra se basa en unos pocos ejercicios hechos tres veces por semana, a tres series de cinco, con más peso en cada entrenamiento mientras se pueda.",
+		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B.",
+		"days": [
+			{
+				"name": "Entrenamiento A"
+			},
+			{
+				"name": "Entrenamiento B"
+			}
+		],
+		"progression": [
+			"Sube el peso de todos los ejercicios en cada entrenamiento, con saltos más grandes al principio y más pequeños cuando las cargas se ponen serias. Las series de calentamiento no cuentan; las series efectivas van todas con el mismo peso.",
+			"Pasadas las primeras semanas, el libro alterna el peso muerto con la cargada de potencia (5 series de 3) en uno de los entrenamientos y añade dominadas supinas."
+		],
+		"faq": [
+			{
+				"q": "¿Qué diferencia hay entre Starting Strength y el 5×5?",
+				"a": "Los dos son programas con barra para principiantes de tres días. Starting Strength usa tres series de cinco, incluye la cargada de potencia más adelante y no tiene remo con barra."
+			},
+			{
+				"q": "¿Por qué sentadilla en cada entrenamiento?",
+				"a": "La sentadilla trabaja más músculo con más peso que ningún otro ejercicio, así que el programa la usa para que el principiante gane fuerza; a esa altura se recupera lo bastante rápido para hacerla tres veces por semana."
+			},
+			{
+				"q": "¿Qué viene después de Starting Strength?",
+				"a": "Cuando ya no puedes sumar peso en cada sesión, se pasa a programas que lo suben cada semana, como 5/3/1 o el Texas Method."
+			}
+		]
+	},
+	"5-3-1": {
+		"slug": "5-3-1",
+		"title": "5/3/1 de Jim Wendler",
+		"description": "El programa de fuerza 5/3/1 de Jim Wendler: cuatro ejercicios principales, una ola mensual de 5, 3 y 5/3/1 a partir de un máximo de entrenamiento y los accesorios de la plantilla Triumvirate.",
+		"lead": "5/3/1 cambia el progreso rápido por avances constantes a largo plazo. Cada mes vas subiendo por series de cinco, tres y una en cuatro ejercicios principales, a partir de un máximo de entrenamiento algo por debajo de tu máximo real.",
+		"schedule": "Cuatro entrenamientos por semana, uno por ejercicio principal. Cada ciclo dura cuatro semanas.",
+		"days": [
+			{
+				"name": "Día de press militar"
+			},
+			{
+				"name": "Día de peso muerto"
+			},
+			{
+				"name": "Día de banca"
+			},
+			{
+				"name": "Día de sentadilla"
+			}
+		],
+		"progression": [
+			"Tu máximo de entrenamiento es el 90 % de tu 1RM. Las tres series efectivas del ejercicio principal, en porcentaje de ese máximo, son: semana 1, 5 repeticiones al 65 %, 75 % y 85 %; semana 2, 3 repeticiones al 70 %, 80 % y 90 %; semana 3, 5 repeticiones al 75 %, 3 al 85 % y 1 al 95 %; la semana 4 es de descarga, al 40 %, 50 % y 60 %. En la última serie de las semanas 1 a 3, haz todas las repeticiones buenas que puedas.",
+			"Al terminar cada ciclo, suma 2,5 kg (5 lb) al máximo de entrenamiento del press militar y del press de banca, y 5 kg (10 lb) al de la sentadilla y el peso muerto. Los accesorios que aparecen son la plantilla Triumvirate del libro: dos ejercicios después de cada ejercicio principal."
+		],
+		"faq": [
+			{
+				"q": "¿Por qué un máximo de entrenamiento y no mi máximo real?",
+				"a": "Trabajar a partir del 90 % de tu máximo deja las series principales por debajo del máximo, te da margen para batir tus récords de repeticiones cada mes y hace que el progreso dure más."
+			},
+			{
+				"q": "¿Sirve 5/3/1 para principiantes?",
+				"a": "Funciona, pero progresa cada mes, así que quien empieza suele ganar fuerza más rápido primero con un programa que sube el peso en cada sesión."
+			},
+			{
+				"q": "¿Puedo cambiar los accesorios?",
+				"a": "Sí. El libro propone varias plantillas de accesorios, entre ellas Boring But Big; lo que hace que sea 5/3/1 son los ejercicios principales y los porcentajes."
+			}
+		]
+	},
+	"gzclp": {
+		"slug": "gzclp",
+		"title": "GZCLP: la progresión lineal de Cody Lefever",
+		"description": "GZCLP, el programa para principiantes de Cody Lefever: ejercicios de nivel 1 pesados, de nivel 2 moderados y trabajo ligero de nivel 3, con un plan claro para cuando te estancas.",
+		"lead": "GZCLP ordena cada entrenamiento en tres niveles: un ejercicio principal pesado, un segundo ejercicio más ligero para sumar volumen y accesorios a más repeticiones. Su punto fuerte es qué pasa cuando te estancas: cambian las series en vez de acabarse el programa.",
+		"schedule": "Rota cuatro entrenamientos, A1, B1, A2 y B2, tres o cuatro días por semana.",
+		"days": [
+			{
+				"name": "A1"
+			},
+			{
+				"name": "B1"
+			},
+			{
+				"name": "A2"
+			},
+			{
+				"name": "B2"
+			}
+		],
+		"progression": [
+			"Nivel 1: sube el peso en cada sesión. Cuando no completes el 5 × 3, pasa a 6 × 2 y luego a 10 × 1; cuando eso también falle, prueba un nuevo máximo a 5 repeticiones y vuelve a empezar con el 85 % de ese peso. La última serie de cada esquema es a tantas repeticiones como puedas.",
+			"Nivel 2: sube el peso en cada sesión. Cuando falle el 3 × 10, pasa a 3 × 8, luego a 3 × 6, y después vuelve al 3 × 10 con menos peso. Nivel 3: sube el peso cuando llegues a 25 repeticiones en la última serie."
+		],
+		"faq": [
+			{
+				"q": "¿Qué significan T1, T2 y T3?",
+				"a": "Son los tres niveles: T1 es el ejercicio principal pesado, T2 un ejercicio más ligero para hacer más volumen y T3 accesorios a más repeticiones."
+			},
+			{
+				"q": "¿Mejor tres o cuatro días por semana?",
+				"a": "Las dos opciones funcionan. Con cuatro días haces los cuatro entrenamientos cada semana; con tres tardas un poco más en completar la rotación."
+			},
+			{
+				"q": "¿Puedo añadir más ejercicios de nivel 3?",
+				"a": "Sí. El programa está pensado para ajustarse, y muchos añaden uno o dos ejercicios de nivel 3 para los brazos o los puntos débiles."
+			}
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"title": "Rutina push/pull/legs",
+		"description": "Una rutina push/pull/legs para ganar músculo: un día de pecho, hombros y tríceps, otro de espalda y bíceps y otro de pierna, tres o seis días por semana.",
+		"lead": "La push/pull/legs reparte el entrenamiento por movimientos: un día los músculos de empuje, al siguiente los de tirón y el tercero la pierna. Cada sesión trabaja a fondo un grupo de músculos, y la rotación se repite una o dos veces por semana.",
+		"schedule": "Empuje, tirón y pierna, y después un día de descanso o directamente la siguiente vuelta. Hazla tres días por semana para trabajar cada músculo una vez, o seis para trabajarlo dos.",
+		"days": [
+			{
+				"name": "Empuje"
+			},
+			{
+				"name": "Tirón"
+			},
+			{
+				"name": "Pierna"
+			}
+		],
+		"progression": [
+			"Usa la doble progresión: mantén el peso hasta llegar al tope del rango de repeticiones en todas las series, y entonces sube el peso y vuelve a empezar por abajo. En el primer ejercicio de cada día puedes subir el peso en cuanto llegues al tope de su rango."
+		],
+		"faq": [
+			{
+				"q": "¿Es mejor hacer PPL tres o seis días por semana?",
+				"a": "Con seis días trabajas cada músculo dos veces por semana, lo que va bien para ganar músculo si te recuperas. Con tres empiezas bien y encaja en una semana apretada."
+			},
+			{
+				"q": "¿Dónde meto el abdomen y los gemelos?",
+				"a": "El abdomen, al final de cualquier día; los gemelos, el día de pierna o repartidos por la semana."
+			},
+			{
+				"q": "¿Puedo cambiar ejercicios?",
+				"a": "Sí. Mantén el esquema, primero un multiarticular pesado y después accesorios, y usa las variantes que encajen con tu material."
+			}
+		]
+	},
+	"upper-lower": {
+		"slug": "rutina-torso-pierna",
+		"title": "Rutina torso/pierna",
+		"description": "Una rutina torso/pierna de cuatro días: dos entrenamientos de torso y dos de pierna por semana, uno más pesado y otro a más repeticiones, con cada músculo dos veces por semana.",
+		"lead": "Una rutina torso/pierna alterna días de tren superior y de tren inferior, cuatro veces por semana, así que cada músculo se trabaja dos veces. Es el paso natural después de la full body.",
+		"schedule": "Cuatro entrenamientos por semana, por ejemplo torso el lunes, pierna el martes, torso el jueves y pierna el viernes.",
+		"days": [
+			{
+				"name": "Torso 1"
+			},
+			{
+				"name": "Pierna 1"
+			},
+			{
+				"name": "Torso 2"
+			},
+			{
+				"name": "Pierna 2"
+			}
+		],
+		"progression": [
+			"Usa la doble progresión en todos los ejercicios: suma repeticiones hasta llegar al tope del rango en todas las series y luego sube el peso. El primer ejercicio de cada día va más pesado; el resto, en rangos de más repeticiones."
+		],
+		"faq": [
+			{
+				"q": "¿Para quién es una rutina torso/pierna?",
+				"a": "Para quien puede entrenar cuatro días por semana y quiere más volumen por músculo que con una full body, sin dejar de trabajar cada músculo dos veces por semana."
+			},
+			{
+				"q": "¿Puedo hacerla tres días por semana?",
+				"a": "Sí, alternando: torso, pierna y torso una semana, y pierna, torso y pierna la siguiente. Así cada músculo tiene tres sesiones cada dos semanas."
+			},
+			{
+				"q": "¿Y si todavía no hago dominadas?",
+				"a": "Haz jalón al pecho o dominadas asistidas, y sigue trabajando para hacerlas con tu peso corporal."
+			}
+		]
+	},
+	"pplul": {
+		"slug": "pplul",
+		"title": "PPLUL: rutina de cinco días push/pull/legs/torso/pierna",
+		"description": "Una rutina PPLUL de cinco días: empuje, tirón y pierna, seguidos de un día de torso y otro de tren inferior, para trabajar cada músculo unas dos veces por semana en cinco sesiones.",
+		"lead": "La PPLUL une un bloque push/pull/legs con un bloque torso/pierna. Con cinco sesiones por semana trabajas cada músculo unas dos veces, con un día menos de gimnasio que una PPL de seis días.",
+		"schedule": "Empuje, tirón, pierna, descanso, torso, tren inferior, descanso.",
+		"days": [
+			{
+				"name": "Empuje"
+			},
+			{
+				"name": "Tirón"
+			},
+			{
+				"name": "Pierna"
+			},
+			{
+				"name": "Torso"
+			},
+			{
+				"name": "Tren inferior"
+			}
+		],
+		"progression": [
+			"Usa la doble progresión: suma repeticiones hasta llegar al tope del rango en todas las series, y entonces sube el peso y vuelve a la parte baja del rango."
+		],
+		"faq": [
+			{
+				"q": "¿Por qué PPLUL y no PPL?",
+				"a": "Mantiene casi todo el volumen de una PPL de seis días en cinco sesiones, y los días de torso y tren inferior dan a cada músculo un segundo estímulo, más ligero."
+			},
+			{
+				"q": "¿Puedo mover los días de descanso?",
+				"a": "Sí. Muchos entrenan de lunes a viernes y descansan el fin de semana; solo evita dos días seguidos con mucha pierna si no te recuperas."
+			},
+			{
+				"q": "¿Sirve la PPLUL para principiantes?",
+				"a": "Es mucho volumen para alguien que empieza. Una full body o una torso/pierna suelen ser mejor punto de partida."
+			}
+		]
+	},
+	"full-body-3-day": {
+		"slug": "rutina-full-body-3-dias",
+		"title": "Rutina full body de tres días",
+		"description": "Una rutina full body de tres días para principiantes y para quien va justo de tiempo: dos sesiones que se alternan, con una sentadilla, una bisagra, un empuje y un tirón cada vez.",
+		"lead": "Tres sesiones full body por semana trabajan cada músculo tres veces yendo solo tres días al gimnasio. Cada entrenamiento cubre lo básico: una sentadilla o una bisagra, un empuje y un tirón.",
+		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B.",
+		"days": [
+			{
+				"name": "Entrenamiento A"
+			},
+			{
+				"name": "Entrenamiento B"
+			}
+		],
+		"progression": [
+			"Sube un poco el peso de los primeros ejercicios de cada entrenamiento cuando completes todas las series en el tope del rango; en el resto, usa la doble progresión."
+		],
+		"faq": [
+			{
+				"q": "¿Basta una full body tres días por semana para ganar músculo?",
+				"a": "Sí, sobre todo si estás empezando. Cada músculo se trabaja tres veces por semana, que es frecuencia de sobra."
+			},
+			{
+				"q": "¿Puedo hacerla en días seguidos?",
+				"a": "Mejor con un día de descanso entre sesiones, porque cada entrenamiento trabaja todo el cuerpo."
+			},
+			{
+				"q": "¿Cuándo debería pasar a una rutina dividida?",
+				"a": "Cuando quieras más volumen por músculo del que cabe en una sesión full body, o puedas entrenar cuatro días o más por semana."
+			}
+		]
+	},
+	"bro-split": {
+		"slug": "rutina-weider",
+		"title": "La rutina Weider: un grupo muscular al día",
+		"description": "La clásica rutina Weider de culturismo: pecho, espalda, hombros, brazos y pierna, cada uno en su día, cinco días por semana y con mucho volumen en cada sesión.",
+		"lead": "La rutina Weider dedica a cada grupo muscular su propio día de la semana. Cada sesión machaca una zona con muchas series, y luego ese músculo descansa una semana entera.",
+		"schedule": "Cinco entrenamientos por semana: pecho, espalda, hombros, brazos y pierna, con el fin de semana libre.",
+		"days": [
+			{
+				"name": "Pecho"
+			},
+			{
+				"name": "Espalda"
+			},
+			{
+				"name": "Hombros"
+			},
+			{
+				"name": "Brazos"
+			},
+			{
+				"name": "Pierna"
+			}
+		],
+		"progression": [
+			"Usa la doble progresión: suma repeticiones hasta llegar al tope del rango en todas las series y luego sube el peso."
+		],
+		"faq": [
+			{
+				"q": "¿Funciona la rutina Weider?",
+				"a": "Sí, si el volumen semanal total es el adecuado. A muchos les va mejor trabajar cada músculo dos veces por semana, y por eso son tan populares rutinas como la torso/pierna o la PPL."
+			},
+			{
+				"q": "¿Por qué trabajar cada músculo solo una vez por semana?",
+				"a": "Así cada sesión se centra en una zona con muchas series. La contrapartida es que pasa mucho tiempo hasta que vuelves a trabajar ese músculo."
+			},
+			{
+				"q": "¿Puede un principiante hacer una rutina Weider?",
+				"a": "Puede, pero quien empieza suele progresar más rápido con rutinas full body o torso/pierna, que practican más a menudo los ejercicios principales."
+			}
+		]
+	}
+}

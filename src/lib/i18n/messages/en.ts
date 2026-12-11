@@ -8,6 +8,7 @@ import roundups from './parts/en-roundups';
 import exercises from './parts/en-exercises';
 import glossary from './parts/en-glossary';
 import guides from './parts/en-guides';
+import programs from './parts/en-programs';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -31,6 +32,7 @@ const en = {
 	exercises,
 	glossary,
 	guides,
+	programs,
 	common: {
 		download: 'Download',
 		home: 'Home',

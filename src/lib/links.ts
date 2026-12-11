@@ -11,6 +11,7 @@ export type ContentLink =
 	| { kind: 'tool'; key: string }
 	| { kind: 'feature'; key: string }
 	| { kind: 'exercise'; key: string; name: string }
+	| { kind: 'program'; key: string; name: string }
 	| { kind: 'page'; key: string };
 
 /** The tools content can link to, by their key in `m().tools`. */
@@ -34,5 +35,6 @@ export function resolveLink(l: ContentLink): { path: string; name: string } {
 		return { path: href(featurePath(l.key as FeatureId)), name: m().features[l.key as FeatureId].name };
 	}
 	if (l.kind === 'exercise') return { path: href(`/exercises/${l.key}`), name: l.name };
+	if (l.kind === 'program') return { path: href(`/programs/${l.key}`), name: l.name };
 	return { path: href(l.key), name: m().exercises.hub.crumb };
 }

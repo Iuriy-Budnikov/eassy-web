@@ -1,0 +1,464 @@
+{
+	"5x5": {
+		"title": "The 5×5 program (StrongLifts 5×5)",
+		"description": "The StrongLifts 5×5 beginner program: two alternating barbell workouts three days a week, five sets of five, and adding weight every session.",
+		"lead": "Five sets of five on a handful of barbell lifts, three times a week, adding a little weight every workout. It is one of the simplest ways for a beginner to get much stronger fast.",
+		"schedule": "Three workouts a week on non-consecutive days, alternating A and B: A, B, A one week, then B, A, B the next.",
+		"days": [
+			{
+				"name": "Workout A",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "5 × 5" },
+					{ "slug": "barbell-bench-press", "sets": "5 × 5" },
+					{ "slug": "barbell-bent-over-row", "sets": "5 × 5" }
+				]
+			},
+			{
+				"name": "Workout B",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "5 × 5" },
+					{ "slug": "barbell-overhead-press", "sets": "5 × 5" },
+					{ "slug": "barbell-deadlift", "sets": "1 × 5" }
+				]
+			}
+		],
+		"progression": [
+			"Start light, with the empty bar on most lifts, and add 2.5 kg (5 lb) every time you complete all five sets of five. The deadlift goes up by 5 kg (10 lb).",
+			"If you miss reps, keep the same weight next time. After failing the same weight three workouts in a row, take 10% off and build back up."
+		],
+		"faq": [
+			{ "q": "How long can I run 5×5?", "a": "Usually several months. When you keep missing reps even after resetting, it’s time for a program that progresses more slowly, like a weekly or monthly plan." },
+			{ "q": "Can I add other exercises?", "a": "A little, such as chin-ups or curls at the end, but the program works because it is short. Extra work can slow your recovery between sessions." },
+			{ "q": "Is 5×5 good for building muscle?", "a": "It builds muscle in beginners, mostly because they get much stronger. It has little direct work for arms and shoulders, which many lifters add later." }
+		],
+		"author": "Mehdi Hadim",
+		"source": "Hadim M. <em>StrongLifts 5×5.</em> stronglifts.com.",
+		"daysPerWeek": 3,
+		"level": "Beginner"
+	},
+	"starting-strength": {
+		"title": "Starting Strength: the novice linear progression",
+		"description": "Mark Rippetoe’s Starting Strength novice program: squat every workout, alternating press and bench, three sets of five, and more weight every session.",
+		"lead": "Mark Rippetoe’s program for new lifters is built on a few barbell lifts done three times a week for three sets of five, getting heavier every single workout for as long as that lasts.",
+		"schedule": "Three workouts a week on non-consecutive days, alternating A and B.",
+		"days": [
+			{
+				"name": "Workout A",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "3 × 5" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 5" },
+					{ "slug": "barbell-deadlift", "sets": "1 × 5" }
+				]
+			},
+			{
+				"name": "Workout B",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "3 × 5" },
+					{ "slug": "barbell-bench-press", "sets": "3 × 5" },
+					{ "slug": "barbell-deadlift", "sets": "1 × 5" }
+				]
+			}
+		],
+		"progression": [
+			"Add weight to every lift every workout, with bigger jumps early on and smaller ones as the lifts get heavy. Warm-up sets don’t count; the work sets are all at the same weight.",
+			"After the first weeks, the book has you alternate the deadlift with the power clean (5 sets of 3) on one of the workouts, and add chin-ups."
+		],
+		"faq": [
+			{ "q": "What is the difference between Starting Strength and 5×5?", "a": "Both are three-day beginner barbell programs. Starting Strength uses three sets of five, includes the power clean later on, and has no barbell row." },
+			{ "q": "Why squat every workout?", "a": "The squat trains the most muscle with the heaviest weight, so the program uses it to drive strength in beginners, who recover fast enough to do it three times a week." },
+			{ "q": "What comes after Starting Strength?", "a": "When adding weight every session stops working, lifters move to programs that add weight weekly, like 5/3/1 or the Texas Method." }
+		],
+		"author": "Mark Rippetoe",
+		"source": "Rippetoe M. <em>Starting Strength: Basic Barbell Training.</em> 3rd ed. Wichita Falls, TX: The Aasgaard Company; 2011.",
+		"daysPerWeek": 3,
+		"level": "Beginner"
+	},
+	"5-3-1": {
+		"title": "Jim Wendler’s 5/3/1",
+		"description": "Jim Wendler’s 5/3/1 strength program: four main lifts, a monthly wave of 5s, 3s and 5/3/1 based on a training max, and the Triumvirate assistance work.",
+		"lead": "5/3/1 trades fast progress for steady, long-term gains. Each month you work up through sets of five, three and one on four main lifts, based on a training max set a little below your real max.",
+		"schedule": "Four workouts a week, one for each main lift. A cycle lasts four weeks.",
+		"days": [
+			{
+				"name": "Press day",
+				"exercises": [
+					{ "slug": "barbell-overhead-press", "sets": "5/3/1" },
+					{ "slug": "dips", "sets": "5 × 15" },
+					{ "slug": "chin-up", "sets": "5 × 10" }
+				]
+			},
+			{
+				"name": "Deadlift day",
+				"exercises": [
+					{ "slug": "barbell-deadlift", "sets": "5/3/1" },
+					{ "slug": "barbell-good-morning", "sets": "5 × 12" },
+					{ "slug": "hanging-leg-raise", "sets": "5 × 15" }
+				]
+			},
+			{
+				"name": "Bench day",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "5/3/1" },
+					{ "slug": "dumbbell-bench-press", "sets": "5 × 15" },
+					{ "slug": "dumbbell-single-arm-row", "sets": "5 × 10" }
+				]
+			},
+			{
+				"name": "Squat day",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "5/3/1" },
+					{ "slug": "seated-leg-press", "sets": "5 × 15" },
+					{ "slug": "machine-leg-hamstring-curl-prone", "sets": "5 × 10" }
+				]
+			}
+		],
+		"progression": [
+			"Your training max is 90% of your one rep max. The main lift’s three working sets are, as percentages of it: week 1, 5 reps at 65%, 75% and 85%; week 2, 3 reps at 70%, 80% and 90%; week 3, 5 reps at 75%, 3 at 85% and 1 at 95%; week 4 is a deload at 40%, 50% and 60%. On the last set of weeks 1 to 3, do as many good reps as you can.",
+			"After each cycle, add 2.5 kg (5 lb) to the training max for the press and bench press and 5 kg (10 lb) for the squat and deadlift. The assistance work shown is the book’s Triumvirate template: two exercises after each main lift."
+		],
+		"faq": [
+			{ "q": "Why use a training max instead of my real max?", "a": "Working from 90% of your max keeps the main sets submaximal, leaves room to beat your rep records each month and makes progress last longer." },
+			{ "q": "Is 5/3/1 good for beginners?", "a": "It works for beginners, but it progresses monthly, so a new lifter usually gets stronger faster on a program that adds weight every session first." },
+			{ "q": "Can I change the assistance exercises?", "a": "Yes. The book offers several assistance templates, including Boring But Big; the main lifts and the percentages are what make it 5/3/1." }
+		],
+		"author": "Jim Wendler",
+		"source": "Wendler J. <em>5/3/1: The Simplest and Most Effective Training System for Raw Strength.</em> 2nd ed. Jim Wendler LLC; 2011.",
+		"daysPerWeek": 4,
+		"level": "Intermediate"
+	},
+	"gzclp": {
+		"title": "GZCLP: Cody Lefever’s linear progression",
+		"description": "GZCLP, Cody Lefever’s beginner program: heavy tier 1 lifts, moderate tier 2 lifts and light tier 3 work, with a clear plan for what to do when you stall.",
+		"lead": "GZCLP sorts each workout into three tiers: a heavy main lift, a lighter second lift for volume, and higher-rep assistance work. Its strength is what happens when you stall: the sets change instead of the program ending.",
+		"schedule": "Rotate four workouts, A1, B1, A2, B2, three or four days a week.",
+		"days": [
+			{
+				"name": "A1",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "5 × 3+", "note": "T1" },
+					{ "slug": "barbell-bench-press", "sets": "3 × 10", "note": "T2" },
+					{ "slug": "cable-lat-pull-down-wide-grip", "sets": "3 × 15+", "note": "T3" }
+				]
+			},
+			{
+				"name": "B1",
+				"exercises": [
+					{ "slug": "barbell-overhead-press", "sets": "5 × 3+", "note": "T1" },
+					{ "slug": "barbell-deadlift", "sets": "3 × 10", "note": "T2" },
+					{ "slug": "dumbbell-single-arm-row", "sets": "3 × 15+", "note": "T3" }
+				]
+			},
+			{
+				"name": "A2",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "5 × 3+", "note": "T1" },
+					{ "slug": "barbell-back-squat", "sets": "3 × 10", "note": "T2" },
+					{ "slug": "cable-lat-pull-down-wide-grip", "sets": "3 × 15+", "note": "T3" }
+				]
+			},
+			{
+				"name": "B2",
+				"exercises": [
+					{ "slug": "barbell-deadlift", "sets": "5 × 3+", "note": "T1" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 10", "note": "T2" },
+					{ "slug": "dumbbell-single-arm-row", "sets": "3 × 15+", "note": "T3" }
+				]
+			}
+		],
+		"progression": [
+			"Tier 1: add weight each session. When you can’t complete 5 × 3, switch to 6 × 2, then 10 × 1; when that fails too, test a new 5-rep max and start again at 85% of it. The last set of each is as many reps as possible.",
+			"Tier 2: add weight each session. When 3 × 10 fails, move to 3 × 8, then 3 × 6, then go back to 3 × 10 with a lighter weight. Tier 3: add weight when you reach 25 reps on the last set."
+		],
+		"faq": [
+			{ "q": "What do T1, T2 and T3 mean?", "a": "The three tiers: T1 is the heavy main lift, T2 a lighter lift for more volume, T3 higher-rep assistance work." },
+			{ "q": "Should I train three or four days a week?", "a": "Either works. Four days runs through the four workouts every week; three days takes a little longer to cycle through them." },
+			{ "q": "Can I add more tier 3 exercises?", "a": "Yes. The program is meant to be adjusted, and many lifters add one or two tier 3 exercises for the arms or weak points." }
+		],
+		"author": "Cody Lefever",
+		"source": "Lefever C. <em>The GZCLP.</em> Swole at Every Height (blog); 2016.",
+		"daysPerWeek": 4,
+		"level": "Beginner"
+	},
+	"push-pull-legs": {
+		"title": "Push/pull/legs routine",
+		"description": "A push/pull/legs routine for building muscle: one day for chest, shoulders and triceps, one for back and biceps, one for legs, run three or six days a week.",
+		"lead": "Push/pull/legs splits training by movement: pushing muscles one day, pulling muscles the next, legs the third. Each session trains a group of muscles fully, and the split repeats once or twice a week.",
+		"schedule": "Push, pull, legs, then a rest day or straight into the next round. Run it three days a week for once a week per muscle, or six days for twice.",
+		"days": [
+			{
+				"name": "Push",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "4 × 5–8" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-incline-bench-press", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "3 × 12–20" },
+					{ "slug": "cable-rope-tricep-pushdown-extension", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Pull",
+				"exercises": [
+					{ "slug": "barbell-bent-over-row", "sets": "4 × 5–8" },
+					{ "slug": "pull-up", "sets": "3 × 6–10" },
+					{ "slug": "cable-v-handle-seated-row", "sets": "3 × 8–12" },
+					{ "slug": "cable-face-pull", "sets": "3 × 12–20" },
+					{ "slug": "dumbbell-bicep-curl", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Legs",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "4 × 5–8" },
+					{ "slug": "barbell-romanian-deadlift", "sets": "3 × 8–12" },
+					{ "slug": "seated-leg-press", "sets": "3 × 10–15" },
+					{ "slug": "machine-leg-hamstring-curl-prone", "sets": "3 × 10–15" },
+					{ "slug": "barbell-standing-calf-raise", "sets": "4 × 10–15" }
+				]
+			}
+		],
+		"progression": [
+			"Use double progression: keep a weight until you reach the top of the rep range on every set, then add weight and start again at the bottom. On the first lift of each day you can add weight as soon as you hit the top of its range."
+		],
+		"faq": [
+			{ "q": "Is it better to run PPL three or six days a week?", "a": "Six days trains each muscle twice a week, which suits muscle growth if you can recover from it. Three days is a good start and fits a busy week." },
+			{ "q": "Where do abs and calves go?", "a": "Add abs at the end of any day, and calves on leg day or spread across the week." },
+			{ "q": "Can I swap exercises?", "a": "Yes. Keep the pattern, a heavy compound lift first and then accessories, and swap in variations that suit your equipment." }
+		],
+		"author": null,
+		"source": null,
+		"daysPerWeek": 6,
+		"level": "Intermediate"
+	},
+	"upper-lower": {
+		"title": "Upper/lower split",
+		"description": "A four-day upper/lower split: two upper-body and two lower-body workouts a week, one heavier and one higher-rep, training every muscle twice a week.",
+		"lead": "An upper/lower split alternates upper-body and lower-body days, four times a week, so every muscle is trained twice. It’s a natural next step from full-body training.",
+		"schedule": "Four workouts a week, such as Monday upper, Tuesday lower, Thursday upper, Friday lower.",
+		"days": [
+			{
+				"name": "Upper 1",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "4 × 4–6" },
+					{ "slug": "barbell-bent-over-row", "sets": "4 × 6–8" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 6–10" },
+					{ "slug": "cable-lat-pull-down-wide-grip", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-bicep-curl", "sets": "2 × 10–15" },
+					{ "slug": "cable-rope-tricep-pushdown-extension", "sets": "2 × 10–15" }
+				]
+			},
+			{
+				"name": "Lower 1",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "4 × 4–6" },
+					{ "slug": "barbell-romanian-deadlift", "sets": "3 × 6–10" },
+					{ "slug": "seated-leg-press", "sets": "3 × 10–12" },
+					{ "slug": "barbell-standing-calf-raise", "sets": "4 × 8–12" }
+				]
+			},
+			{
+				"name": "Upper 2",
+				"exercises": [
+					{ "slug": "dumbbell-incline-bench-press", "sets": "3 × 8–12" },
+					{ "slug": "pull-up", "sets": "3 × 6–10" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "3 × 12–20" },
+					{ "slug": "cable-v-handle-seated-row", "sets": "3 × 10–12" },
+					{ "slug": "dumbbell-hammer-curl", "sets": "2 × 10–15" },
+					{ "slug": "dumbbell-overhead-triceps-extension", "sets": "2 × 10–15" }
+				]
+			},
+			{
+				"name": "Lower 2",
+				"exercises": [
+					{ "slug": "barbell-deadlift", "sets": "3 × 3–5" },
+					{ "slug": "barbell-front-squat", "sets": "3 × 6–10" },
+					{ "slug": "dumbbell-lunge", "sets": "3 × 10–12" },
+					{ "slug": "machine-leg-hamstring-curl-prone", "sets": "3 × 10–15" }
+				]
+			}
+		],
+		"progression": [
+			"Use double progression on every exercise: add reps until you reach the top of the range on all sets, then add weight. The first lift of each day runs heavier, the rest in higher rep ranges."
+		],
+		"faq": [
+			{ "q": "Who is an upper/lower split for?", "a": "Lifters who can train four days a week and want more volume per muscle than a full-body plan, while still training each muscle twice a week." },
+			{ "q": "Can I run it three days a week?", "a": "Yes, by alternating: upper, lower, upper one week and lower, upper, lower the next. Each muscle then gets three sessions every two weeks." },
+			{ "q": "What if I can’t do pull-ups yet?", "a": "Use a lat pulldown or an assisted pull-up instead, and keep working toward bodyweight reps." }
+		],
+		"author": null,
+		"source": null,
+		"daysPerWeek": 4,
+		"level": "Intermediate"
+	},
+	"pplul": {
+		"title": "PPLUL: a five-day push/pull/legs/upper/lower split",
+		"description": "A five-day PPLUL split: push, pull and legs days followed by an upper and a lower day, so every muscle is trained about twice a week in five sessions.",
+		"lead": "PPLUL combines a push/pull/legs block with an upper/lower block. Five sessions a week train every muscle about twice, with one fewer gym day than a six-day PPL.",
+		"schedule": "Push, pull, legs, rest, upper, lower, rest.",
+		"days": [
+			{
+				"name": "Push",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "4 × 5–8" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "3 × 12–20" },
+					{ "slug": "cable-rope-tricep-pushdown-extension", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Pull",
+				"exercises": [
+					{ "slug": "pull-up", "sets": "4 × 6–10" },
+					{ "slug": "cable-v-handle-seated-row", "sets": "3 × 8–12" },
+					{ "slug": "cable-face-pull", "sets": "3 × 12–20" },
+					{ "slug": "dumbbell-bicep-curl", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Legs",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "4 × 5–8" },
+					{ "slug": "barbell-romanian-deadlift", "sets": "3 × 8–12" },
+					{ "slug": "machine-leg-extension", "sets": "3 × 10–15" },
+					{ "slug": "barbell-standing-calf-raise", "sets": "4 × 10–15" }
+				]
+			},
+			{
+				"name": "Upper",
+				"exercises": [
+					{ "slug": "dumbbell-incline-bench-press", "sets": "3 × 8–12" },
+					{ "slug": "barbell-bent-over-row", "sets": "3 × 6–10" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "3 × 12–20" },
+					{ "slug": "dumbbell-hammer-curl", "sets": "2 × 10–15" },
+					{ "slug": "dumbbell-overhead-triceps-extension", "sets": "2 × 10–15" }
+				]
+			},
+			{
+				"name": "Lower",
+				"exercises": [
+					{ "slug": "barbell-deadlift", "sets": "3 × 3–5" },
+					{ "slug": "seated-leg-press", "sets": "3 × 10–15" },
+					{ "slug": "machine-leg-hamstring-curl-prone", "sets": "3 × 10–15" },
+					{ "slug": "dumbbell-standing-calf-raise", "sets": "3 × 12–15" }
+				]
+			}
+		],
+		"progression": [
+			"Use double progression: add reps until you reach the top of the range on every set, then add weight and drop back to the bottom of the range."
+		],
+		"faq": [
+			{ "q": "Why PPLUL instead of PPL?", "a": "It keeps most of the volume of a six-day PPL in five sessions, and the upper and lower days add a second, lighter exposure for each muscle." },
+			{ "q": "Can I move the rest days?", "a": "Yes. Many lifters train Monday to Friday and rest at the weekend; just avoid two leg-heavy days back to back if your legs don’t recover." },
+			{ "q": "Is PPLUL good for beginners?", "a": "It’s a lot of volume for someone new. A full-body or upper/lower plan is usually a better start." }
+		],
+		"author": null,
+		"source": null,
+		"daysPerWeek": 5,
+		"level": "Intermediate"
+	},
+	"full-body-3-day": {
+		"title": "Three-day full-body workout plan",
+		"description": "A three-day full-body workout plan for beginners and busy lifters: two alternating sessions with a squat, a hinge, a press and a pull each time.",
+		"lead": "Three full-body sessions a week train every muscle three times with only three gym visits. Each workout covers the basics: a squat or hinge, a press and a pull.",
+		"schedule": "Three workouts a week on non-consecutive days, alternating A and B.",
+		"days": [
+			{
+				"name": "Workout A",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "3 × 5–8" },
+					{ "slug": "barbell-bench-press", "sets": "3 × 5–8" },
+					{ "slug": "barbell-bent-over-row", "sets": "3 × 6–10" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "2 × 12–15" },
+					{ "slug": "plank", "sets": "3 × 30–60 s" }
+				]
+			},
+			{
+				"name": "Workout B",
+				"exercises": [
+					{ "slug": "barbell-romanian-deadlift", "sets": "3 × 6–10" },
+					{ "slug": "barbell-overhead-press", "sets": "3 × 5–8" },
+					{ "slug": "cable-lat-pull-down-wide-grip", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-lunge", "sets": "2 × 10–12" },
+					{ "slug": "dumbbell-bicep-curl", "sets": "2 × 10–15" }
+				]
+			}
+		],
+		"progression": [
+			"Add a little weight to the first lifts of each workout when you complete every set at the top of the range; use double progression on the rest."
+		],
+		"faq": [
+			{ "q": "Is full-body three days a week enough to build muscle?", "a": "Yes, especially for beginners. Each muscle is trained three times a week, which is plenty of frequency." },
+			{ "q": "Can I do it on consecutive days?", "a": "It’s better with a rest day between sessions, since every workout trains the whole body." },
+			{ "q": "When should I switch to a split?", "a": "When you want more volume per muscle than fits in a full-body session, or can train four or more days a week." }
+		],
+		"author": null,
+		"source": null,
+		"daysPerWeek": 3,
+		"level": "Beginner"
+	},
+	"bro-split": {
+		"title": "The bro split: one muscle group a day",
+		"description": "The classic bodybuilding bro split: chest, back, shoulders, arms and legs, each on its own day, five days a week, with plenty of volume per session.",
+		"lead": "The bro split gives each muscle group its own day of the week. Every session hits one area with a lot of sets, and the muscle then rests for a full week.",
+		"schedule": "Five workouts a week: chest, back, shoulders, arms, legs, with the weekend off.",
+		"days": [
+			{
+				"name": "Chest",
+				"exercises": [
+					{ "slug": "barbell-bench-press", "sets": "4 × 6–10" },
+					{ "slug": "dumbbell-incline-bench-press", "sets": "3 × 8–12" },
+					{ "slug": "dumbbell-fly", "sets": "3 × 10–15" },
+					{ "slug": "dips", "sets": "3 × 8–12" }
+				]
+			},
+			{
+				"name": "Back",
+				"exercises": [
+					{ "slug": "barbell-deadlift", "sets": "3 × 5" },
+					{ "slug": "pull-up", "sets": "3 × 6–10" },
+					{ "slug": "barbell-bent-over-row", "sets": "3 × 8–10" },
+					{ "slug": "cable-v-handle-seated-row", "sets": "3 × 10–12" }
+				]
+			},
+			{
+				"name": "Shoulders",
+				"exercises": [
+					{ "slug": "barbell-overhead-press", "sets": "4 × 6–10" },
+					{ "slug": "dumbbell-lateral-raise", "sets": "4 × 12–20" },
+					{ "slug": "cable-face-pull", "sets": "3 × 12–20" },
+					{ "slug": "barbell-shrug", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Arms",
+				"exercises": [
+					{ "slug": "barbell-bicep-curl", "sets": "3 × 8–12" },
+					{ "slug": "barbell-close-grip-bench-press", "sets": "3 × 6–10" },
+					{ "slug": "dumbbell-hammer-curl", "sets": "3 × 10–15" },
+					{ "slug": "cable-rope-tricep-pushdown-extension", "sets": "3 × 10–15" }
+				]
+			},
+			{
+				"name": "Legs",
+				"exercises": [
+					{ "slug": "barbell-back-squat", "sets": "4 × 6–10" },
+					{ "slug": "barbell-romanian-deadlift", "sets": "3 × 8–12" },
+					{ "slug": "seated-leg-press", "sets": "3 × 10–15" },
+					{ "slug": "machine-leg-hamstring-curl-prone", "sets": "3 × 10–15" },
+					{ "slug": "barbell-standing-calf-raise", "sets": "4 × 10–15" }
+				]
+			}
+		],
+		"progression": [
+			"Use double progression: add reps until you reach the top of the range on every set, then add weight."
+		],
+		"faq": [
+			{ "q": "Does a bro split work?", "a": "Yes, if the total weekly volume is right. Many lifters find training each muscle twice a week works better, which is why splits like upper/lower and PPL are popular." },
+			{ "q": "Why train each muscle only once a week?", "a": "It lets each session focus on one area with a lot of sets. The trade-off is a long wait before that muscle is trained again." },
+			{ "q": "Can beginners use a bro split?", "a": "They can, but beginners usually progress faster on full-body or upper/lower plans that practise the main lifts more often." }
+		],
+		"author": null,
+		"source": null,
+		"daysPerWeek": 5,
+		"level": "Intermediate"
+	}
+}

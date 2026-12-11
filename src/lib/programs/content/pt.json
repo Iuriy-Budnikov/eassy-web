@@ -1,0 +1,333 @@
+{
+	"5x5": {
+		"slug": "5x5",
+		"title": "O programa 5×5 (StrongLifts 5×5)",
+		"description": "O programa de iniciação StrongLifts 5×5: dois treinos de barra alternados, três dias por semana, cinco séries de cinco e mais peso em cada sessão.",
+		"lead": "Cinco séries de cinco em poucos exercícios com barra, três vezes por semana, com um pouco mais de peso em cada treino. Para um iniciante, é uma das formas mais simples de ganhar muita força depressa.",
+		"schedule": "Três treinos por semana em dias não seguidos, alternando A e B: A, B, A numa semana e B, A, B na seguinte.",
+		"days": [
+			{
+				"name": "Treino A"
+			},
+			{
+				"name": "Treino B"
+			}
+		],
+		"progression": [
+			"Começa leve, com a barra vazia na maioria dos exercícios, e acrescenta 2,5 kg (5 lb) sempre que completares as cinco séries de cinco. No peso morto, o salto é de 5 kg (10 lb).",
+			"Se falhares repetições, repete o mesmo peso no treino seguinte. Se falhares o mesmo peso três treinos seguidos, tira 10 % e volta a subir."
+		],
+		"faq": [
+			{
+				"q": "Durante quanto tempo posso fazer o 5×5?",
+				"a": "Normalmente vários meses. Quando continuas a falhar repetições mesmo depois de baixar o peso, está na altura de passar para um programa que progride mais devagar, com um plano semanal ou mensal."
+			},
+			{
+				"q": "Posso juntar outros exercícios?",
+				"a": "Alguns, como elevações supinadas ou curls no fim, mas o programa resulta por ser curto. Trabalho a mais pode atrasar a recuperação entre sessões."
+			},
+			{
+				"q": "O 5×5 serve para ganhar massa muscular?",
+				"a": "Nos iniciantes, sim, sobretudo porque ficam muito mais fortes. Tem pouco trabalho direto para braços e ombros, que muitos acabam por acrescentar mais tarde."
+			}
+		]
+	},
+	"starting-strength": {
+		"slug": "starting-strength",
+		"title": "Starting Strength: a progressão linear para iniciantes",
+		"description": "O programa Starting Strength de Mark Rippetoe para iniciantes: agachamento em todos os treinos, press e supino alternados, três séries de cinco e mais peso em cada sessão.",
+		"lead": "O programa de Mark Rippetoe para quem começa assenta em poucos exercícios com barra, feitos três vezes por semana em três séries de cinco, com mais peso em todos os treinos enquanto isso durar.",
+		"schedule": "Três treinos por semana em dias não seguidos, alternando A e B.",
+		"days": [
+			{
+				"name": "Treino A"
+			},
+			{
+				"name": "Treino B"
+			}
+		],
+		"progression": [
+			"Acrescenta peso a todos os exercícios em todos os treinos, com saltos maiores no início e mais pequenos quando as cargas ficam pesadas. As séries de aquecimento não contam; as séries de trabalho são todas com o mesmo peso.",
+			"Passadas as primeiras semanas, o livro manda alternar o peso morto com o power clean (5 séries de 3) num dos treinos e juntar elevações supinadas."
+		],
+		"faq": [
+			{
+				"q": "Qual é a diferença entre o Starting Strength e o 5×5?",
+				"a": "Ambos são programas de barra para iniciantes, em três dias. O Starting Strength usa três séries de cinco, inclui o power clean mais tarde e não tem remada com barra."
+			},
+			{
+				"q": "Porquê agachar em todos os treinos?",
+				"a": "O agachamento trabalha mais músculo com mais peso, por isso o programa usa-o para puxar pela força dos iniciantes, que recuperam depressa o suficiente para o fazer três vezes por semana."
+			},
+			{
+				"q": "O que vem depois do Starting Strength?",
+				"a": "Quando acrescentar peso em cada sessão deixa de resultar, passa-se para programas que sobem o peso todas as semanas, como o 5/3/1 ou o Texas Method."
+			}
+		]
+	},
+	"5-3-1": {
+		"slug": "5-3-1",
+		"title": "O 5/3/1 de Jim Wendler",
+		"description": "O programa de força 5/3/1 de Jim Wendler: quatro exercícios principais, uma onda mensal de 5, 3 e 5/3/1 calculada a partir de um training max e o trabalho acessório Triumvirate.",
+		"lead": "O 5/3/1 troca o progresso rápido por ganhos constantes a longo prazo. Todos os meses vais subindo por séries de cinco, três e uma em quatro exercícios principais, a partir de um training max um pouco abaixo do teu máximo real.",
+		"schedule": "Quatro treinos por semana, um para cada exercício principal. Cada ciclo dura quatro semanas.",
+		"days": [
+			{
+				"name": "Dia de press"
+			},
+			{
+				"name": "Dia de peso morto"
+			},
+			{
+				"name": "Dia de supino"
+			},
+			{
+				"name": "Dia de agachamento"
+			}
+		],
+		"progression": [
+			"O teu training max é 90 % da tua repetição máxima. As três séries de trabalho do exercício principal são, em percentagem dele: semana 1, 5 repetições a 65 %, 75 % e 85 %; semana 2, 3 repetições a 70 %, 80 % e 90 %; semana 3, 5 repetições a 75 %, 3 a 85 % e 1 a 95 %; a semana 4 é de deload, a 40 %, 50 % e 60 %. Na última série das semanas 1 a 3, faz tantas repetições boas quanto conseguires.",
+			"No fim de cada ciclo, sobe o training max 2,5 kg (5 lb) no press e no supino e 5 kg (10 lb) no agachamento e no peso morto. O trabalho acessório indicado é o modelo Triumvirate do livro: dois exercícios depois de cada exercício principal."
+		],
+		"faq": [
+			{
+				"q": "Porquê usar um training max em vez do meu máximo real?",
+				"a": "Trabalhar a partir de 90 % do máximo mantém as séries principais abaixo do limite, deixa margem para bater os teus recordes de repetições todos os meses e faz o progresso durar mais."
+			},
+			{
+				"q": "O 5/3/1 é bom para iniciantes?",
+				"a": "Funciona, mas progride de mês a mês, por isso quem começa costuma ganhar força mais depressa se fizer primeiro um programa que sobe o peso em cada sessão."
+			},
+			{
+				"q": "Posso mudar os exercícios acessórios?",
+				"a": "Sim. O livro propõe vários modelos de trabalho acessório, entre eles o Boring But Big; o que faz do programa um 5/3/1 são os exercícios principais e as percentagens."
+			}
+		]
+	},
+	"gzclp": {
+		"slug": "gzclp",
+		"title": "GZCLP: a progressão linear de Cody Lefever",
+		"description": "O GZCLP, o programa de Cody Lefever para iniciantes: exercícios de nível 1 pesados, de nível 2 moderados e trabalho leve de nível 3, com um plano claro para quando estagnas.",
+		"lead": "O GZCLP organiza cada treino em três níveis: um exercício principal pesado, um segundo mais leve para fazer volume e trabalho acessório com mais repetições. O seu ponto forte é o que acontece quando estagnas: mudam as séries, em vez de o programa acabar.",
+		"schedule": "Roda quatro treinos, A1, B1, A2, B2, três ou quatro dias por semana.",
+		"days": [
+			{
+				"name": "A1"
+			},
+			{
+				"name": "B1"
+			},
+			{
+				"name": "A2"
+			},
+			{
+				"name": "B2"
+			}
+		],
+		"progression": [
+			"Nível 1: acrescenta peso em cada sessão. Quando não conseguires completar 5 × 3, passa para 6 × 2 e depois para 10 × 1; quando isso também falhar, testa um novo máximo a 5 repetições e recomeça a 85 % dele. A última série de cada esquema é feita com o máximo de repetições possível.",
+			"Nível 2: acrescenta peso em cada sessão. Quando o 3 × 10 falhar, passa para 3 × 8, depois 3 × 6, e volta ao 3 × 10 com um peso mais leve. Nível 3: acrescenta peso quando chegares às 25 repetições na última série."
+		],
+		"faq": [
+			{
+				"q": "O que significam T1, T2 e T3?",
+				"a": "São os três níveis: T1 é o exercício principal pesado, T2 um exercício mais leve para mais volume e T3 o trabalho acessório com mais repetições."
+			},
+			{
+				"q": "Devo treinar três ou quatro dias por semana?",
+				"a": "Ambos funcionam. Com quatro dias fazes os quatro treinos todas as semanas; com três, demoras um pouco mais a passar por todos."
+			},
+			{
+				"q": "Posso juntar mais exercícios de nível 3?",
+				"a": "Sim. O programa foi pensado para ser ajustado, e muitos juntam um ou dois exercícios de nível 3 para os braços ou para pontos fracos."
+			}
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"title": "Rotina push/pull/legs",
+		"description": "Uma rotina push/pull/legs para ganhar massa muscular: um dia para peito, ombros e tríceps, outro para costas e bíceps e outro para pernas, três ou seis dias por semana.",
+		"lead": "O push/pull/legs divide o treino por movimento: os músculos de empurrar num dia, os de puxar no seguinte e as pernas no terceiro. Cada sessão trabalha a fundo um grupo de músculos, e a divisão repete-se uma ou duas vezes por semana.",
+		"schedule": "Empurrar, puxar, pernas e depois um dia de descanso ou logo a volta seguinte. Três dias por semana trabalham cada músculo uma vez; seis dias, duas.",
+		"days": [
+			{
+				"name": "Empurrar"
+			},
+			{
+				"name": "Puxar"
+			},
+			{
+				"name": "Pernas"
+			}
+		],
+		"progression": [
+			"Usa a dupla progressão: mantém o peso até chegares ao topo do intervalo de repetições em todas as séries, depois sobe o peso e recomeça no fundo do intervalo. No primeiro exercício de cada dia, podes subir o peso assim que chegares ao topo do intervalo."
+		],
+		"faq": [
+			{
+				"q": "É melhor fazer PPL três ou seis dias por semana?",
+				"a": "Com seis dias treinas cada músculo duas vezes por semana, o que favorece a hipertrofia se conseguires recuperar. Três dias são um bom começo e cabem numa semana cheia."
+			},
+			{
+				"q": "Onde entram os abdominais e os gémeos?",
+				"a": "Os abdominais podem ir no fim de qualquer dia; os gémeos, no dia de pernas ou espalhados pela semana."
+			},
+			{
+				"q": "Posso trocar exercícios?",
+				"a": "Sim. Mantém a estrutura, primeiro um exercício composto pesado e depois os acessórios, e troca por variantes que se adaptem ao material que tens."
+			}
+		]
+	},
+	"upper-lower": {
+		"slug": "superior-inferior",
+		"title": "Divisão superior/inferior",
+		"description": "Uma divisão superior/inferior em quatro dias: dois treinos de parte superior e dois de parte inferior por semana, um mais pesado e outro com mais repetições, com cada músculo trabalhado duas vezes por semana.",
+		"lead": "A divisão superior/inferior alterna dias de parte superior e de parte inferior do corpo, quatro vezes por semana, para treinar cada músculo duas vezes. É o passo natural depois dos treinos de corpo inteiro.",
+		"schedule": "Quatro treinos por semana, por exemplo superior na segunda, inferior na terça, superior na quinta e inferior na sexta.",
+		"days": [
+			{
+				"name": "Superior 1"
+			},
+			{
+				"name": "Inferior 1"
+			},
+			{
+				"name": "Superior 2"
+			},
+			{
+				"name": "Inferior 2"
+			}
+		],
+		"progression": [
+			"Usa a dupla progressão em todos os exercícios: acrescenta repetições até chegares ao topo do intervalo em todas as séries e depois sobe o peso. O primeiro exercício de cada dia é mais pesado; os restantes ficam em intervalos de repetições mais altos."
+		],
+		"faq": [
+			{
+				"q": "Para quem é a divisão superior/inferior?",
+				"a": "Para quem pode treinar quatro dias por semana e quer mais volume por músculo do que num plano de corpo inteiro, sem deixar de treinar cada músculo duas vezes por semana."
+			},
+			{
+				"q": "Posso fazê-la em três dias por semana?",
+				"a": "Sim, alternando: superior, inferior, superior numa semana e inferior, superior, inferior na seguinte. Assim cada músculo tem três sessões a cada duas semanas."
+			},
+			{
+				"q": "E se ainda não consigo fazer elevações?",
+				"a": "Faz puxada na polia ou elevações assistidas, e continua a trabalhar para conseguir fazê-las só com o peso do corpo."
+			}
+		]
+	},
+	"pplul": {
+		"slug": "pplul",
+		"title": "PPLUL: uma divisão push/pull/legs/superior/inferior em cinco dias",
+		"description": "Uma divisão PPLUL em cinco dias: dias de empurrar, puxar e pernas seguidos de um dia de parte superior e outro de parte inferior, para treinar cada músculo cerca de duas vezes por semana em cinco sessões.",
+		"lead": "O PPLUL junta um bloco push/pull/legs com um bloco superior/inferior. Cinco sessões por semana treinam cada músculo cerca de duas vezes, com menos um dia de ginásio do que um PPL de seis dias.",
+		"schedule": "Empurrar, puxar, pernas, descanso, superior, inferior, descanso.",
+		"days": [
+			{
+				"name": "Empurrar"
+			},
+			{
+				"name": "Puxar"
+			},
+			{
+				"name": "Pernas"
+			},
+			{
+				"name": "Superior"
+			},
+			{
+				"name": "Inferior"
+			}
+		],
+		"progression": [
+			"Usa a dupla progressão: acrescenta repetições até chegares ao topo do intervalo em todas as séries, depois sobe o peso e volta ao fundo do intervalo."
+		],
+		"faq": [
+			{
+				"q": "Porquê PPLUL em vez de PPL?",
+				"a": "Mantém quase todo o volume de um PPL de seis dias em cinco sessões, e os dias de superior e inferior dão a cada músculo um segundo estímulo, mais leve."
+			},
+			{
+				"q": "Posso mudar os dias de descanso?",
+				"a": "Sim. Muitos treinam de segunda a sexta e descansam ao fim de semana; só evita dois dias seguidos pesados para as pernas se elas não recuperarem."
+			},
+			{
+				"q": "O PPLUL é bom para iniciantes?",
+				"a": "É muito volume para quem está a começar. Um plano de corpo inteiro ou superior/inferior costuma ser um melhor ponto de partida."
+			}
+		]
+	},
+	"full-body-3-day": {
+		"slug": "corpo-inteiro-3-dias",
+		"title": "Plano de treino de corpo inteiro em três dias",
+		"description": "Um plano de treino de corpo inteiro em três dias para iniciantes e para quem tem pouco tempo: duas sessões alternadas, cada uma com um agachamento, uma dobradiça da anca, um press e uma puxada.",
+		"lead": "Três sessões de corpo inteiro por semana treinam cada músculo três vezes com apenas três idas ao ginásio. Cada treino cobre o essencial: um agachamento ou uma dobradiça da anca, um press e uma puxada.",
+		"schedule": "Três treinos por semana em dias não seguidos, alternando A e B.",
+		"days": [
+			{
+				"name": "Treino A"
+			},
+			{
+				"name": "Treino B"
+			}
+		],
+		"progression": [
+			"Acrescenta um pouco de peso aos primeiros exercícios de cada treino quando completares todas as séries no topo do intervalo; nos restantes, usa a dupla progressão."
+		],
+		"faq": [
+			{
+				"q": "Corpo inteiro três dias por semana chega para ganhar massa muscular?",
+				"a": "Sim, sobretudo para iniciantes. Cada músculo é treinado três vezes por semana, o que é frequência mais do que suficiente."
+			},
+			{
+				"q": "Posso fazê-lo em dias seguidos?",
+				"a": "É melhor ter um dia de descanso entre sessões, já que cada treino trabalha o corpo todo."
+			},
+			{
+				"q": "Quando devo passar para uma divisão?",
+				"a": "Quando quiseres mais volume por músculo do que cabe numa sessão de corpo inteiro, ou puderes treinar quatro ou mais dias por semana."
+			}
+		]
+	},
+	"bro-split": {
+		"slug": "bro-split",
+		"title": "O bro split: um grupo muscular por dia",
+		"description": "O clássico bro split do culturismo: peito, costas, ombros, braços e pernas, cada um no seu dia, cinco dias por semana, com muito volume em cada sessão.",
+		"lead": "O bro split dá a cada grupo muscular o seu dia da semana. Cada sessão ataca uma zona com muitas séries, e esse músculo descansa depois uma semana inteira.",
+		"schedule": "Cinco treinos por semana: peito, costas, ombros, braços e pernas, com o fim de semana livre.",
+		"days": [
+			{
+				"name": "Peito"
+			},
+			{
+				"name": "Costas"
+			},
+			{
+				"name": "Ombros"
+			},
+			{
+				"name": "Braços"
+			},
+			{
+				"name": "Pernas"
+			}
+		],
+		"progression": [
+			"Usa a dupla progressão: acrescenta repetições até chegares ao topo do intervalo em todas as séries e depois sobe o peso."
+		],
+		"faq": [
+			{
+				"q": "O bro split funciona?",
+				"a": "Sim, se o volume semanal total for o certo. Muitos acham que treinar cada músculo duas vezes por semana resulta melhor, e é por isso que divisões como superior/inferior e PPL são tão populares."
+			},
+			{
+				"q": "Porquê treinar cada músculo só uma vez por semana?",
+				"a": "Permite que cada sessão se concentre numa zona com muitas séries. O preço é uma longa espera até esse músculo voltar a ser treinado."
+			},
+			{
+				"q": "Os iniciantes podem fazer um bro split?",
+				"a": "Podem, mas costumam progredir mais depressa com planos de corpo inteiro ou superior/inferior, que praticam os exercícios principais mais vezes."
+			}
+		]
+	}
+}
