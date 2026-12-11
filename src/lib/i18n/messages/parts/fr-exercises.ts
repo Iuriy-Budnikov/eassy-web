@@ -97,5 +97,29 @@ export default {
 	oneRepMax: 'Calcule ton 1RM',
 	/** On a 1RM Lift variant, the link to its Exercise page. */
 	form: 'Exécution : technique, muscles sollicités et erreurs fréquentes',
+	/**
+	 * The questions on every Exercise page, filled from its data: `{name}`,
+	 * `{main}` and `{n}` (its main muscle and how hard, out of 10), `{others}`,
+	 * `{reps}`, `{rest}` and `{list}` (equipment), and an answer per level.
+	 */
+	faq: {
+		muscleQ: 'Quels muscles l’exercice « {name} » sollicite-t-il ?',
+		muscleA: 'Muscle principal : {main} ({n}/10). Sollicite aussi : {others}.',
+		muscleOnly: 'Muscle principal : {main} ({n}/10).',
+		setsQ: 'Combien de séries et de répétitions faire ?',
+		setsA: 'La bibliothèque d’exercices d’eassy conseille {reps} répétitions par série et {rest} de repos entre les séries.',
+		repsOnly: 'La bibliothèque d’exercices d’eassy conseille {reps} répétitions par série.',
+		equipQ: 'De quel matériel ai-je besoin ?',
+		equipA: 'Il te faut : {list}.',
+		equipNone: 'Aucun : c’est un exercice au poids du corps.',
+		levelQ: 'L’exercice « {name} » convient-il aux débutants ?',
+		mistakesQ: 'Quelles sont les erreurs les plus fréquentes ?',
+		level: {
+			Beginner: 'Oui. Dans la bibliothèque d’exercices d’eassy, c’est un exercice de niveau débutant.',
+			Intermediate: 'C’est un exercice de niveau intermédiaire. Si tu débutes, apprends d’abord le mouvement avec une charge légère.',
+			Advanced: 'C’est un exercice de niveau avancé. Commence par des variantes plus simples avant de charger lourd.',
+			Expert: 'C’est un exercice de niveau expert, pour les pratiquants à la technique solide.'
+		}
+	},
 	all: 'Tous les exercices'
 };

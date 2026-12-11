@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { fill, href, m, num } from '$lib/i18n';
+	import { fill, href, lang, LANGUAGES, m, num } from '$lib/i18n';
+	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
@@ -41,6 +42,55 @@
 			: fill(t.seconds, { min: num(r.min), max: num(r.max) });
 	}
 
+	/** A list as the language writes it: "a, b and c". */
+	const list = (items: string[]) =>
+		new Intl.ListFormat(LANGUAGES[lang()].numbers, { type: 'conjunction' }).format(items);
+
+	/** Questions filled from the exercise's own data, the same five on every page. */
+	const faq = $derived.by(() => {
+		const f = t.faq;
+		const out: { q: string; a: string }[] = [];
+		const [first, ...secondary] = e.muscles;
+		if (first) {
+			const others = secondary.filter((x) => x.activation >= 4).slice(0, 4).map((x) => x.name);
+			out.push({
+				q: fill(f.muscleQ, { name: e.name }),
+				a: fill(others.length ? f.muscleA : f.muscleOnly, {
+					main: first.name,
+					n: num(first.activation),
+					others: list(others)
+				})
+			});
+		}
+		if (e.reps) {
+			const reps =
+				e.reps.min === e.reps.max ? num(e.reps.min) : `${num(e.reps.min)}–${num(e.reps.max)}`;
+			out.push({
+				q: f.setsQ,
+				a: e.rest ? fill(f.setsA, { reps, rest: rest(e.rest) }) : fill(f.repsOnly, { reps })
+			});
+		}
+		out.push({
+			q: f.equipQ,
+			a: e.equipment.length ? fill(f.equipA, { list: list(e.equipment) }) : f.equipNone
+		});
+		if (e.difficulty && e.difficulty in f.level) {
+			out.push({
+				q: fill(f.levelQ, { name: e.name }),
+				a: f.level[e.difficulty as keyof typeof f.level]
+			});
+		}
+		if (e.mistakes.length) {
+			const keepCase = lang() === 'de';
+			const items = e.mistakes
+				.slice(0, 3)
+				.map((x) => x.replace(/\.$/, ''))
+				.map((x, i) => (i === 0 || keepCase ? x : x.charAt(0).toLocaleLowerCase() + x.slice(1)));
+			out.push({ q: f.mistakesQ, a: `${list(items)}.` });
+		}
+		return out;
+	});
+
 	const jsonLd = $derived([
 		{
 			'@context': 'https://schema.org',
@@ -50,6 +100,15 @@
 			image: absolute(image(e.slug, 960)),
 			tool: e.equipment.map((name) => ({ '@type': 'HowToTool', name })),
 			step: e.steps.map((text, i) => ({ '@type': 'HowToStep', position: i + 1, text }))
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'FAQPage',
+			mainEntity: faq.map((f) => ({
+				'@type': 'Question',
+				name: f.q,
+				acceptedAnswer: { '@type': 'Answer', text: f.a }
+			}))
 		}
 	]);
 </script>
@@ -186,6 +245,10 @@
 			</ul>
 		</section>
 	{/if}
+
+	<div class="faq">
+		<Questions items={faq} />
+	</div>
 
 	{#if similar.length}
 		<section class="block" aria-labelledby="similar-title">
@@ -377,6 +440,11 @@
 		font-size: var(--type-intro);
 		line-height: 1.5;
 		color: var(--fg-muted);
+	}
+
+	.faq {
+		max-width: 44rem;
+		margin: clamp(3.5rem, 7vw, 5.5rem) auto 0;
 	}
 
 	.similar {

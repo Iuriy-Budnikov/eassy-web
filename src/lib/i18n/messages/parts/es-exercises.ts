@@ -97,5 +97,29 @@ export default {
 	oneRepMax: 'Calcula tu 1RM',
 	/** On a 1RM Lift variant, the link to its Exercise page. */
 	form: 'Cómo hacerlo: técnica, músculos trabajados y errores frecuentes',
+	/**
+	 * The questions on every Exercise page, filled from its data: `{name}`,
+	 * `{main}` and `{n}` (its main muscle and how hard, out of 10), `{others}`,
+	 * `{reps}`, `{rest}` and `{list}` (equipment), and an answer per level.
+	 */
+	faq: {
+		muscleQ: '¿Qué músculos trabaja el ejercicio «{name}»?',
+		muscleA: 'Músculo principal: {main} ({n}/10). También trabaja: {others}.',
+		muscleOnly: 'Músculo principal: {main} ({n}/10).',
+		setsQ: '¿Cuántas series y repeticiones debo hacer?',
+		setsA: 'La biblioteca de ejercicios de eassy recomienda {reps} repeticiones por serie y {rest} de descanso entre series.',
+		repsOnly: 'La biblioteca de ejercicios de eassy recomienda {reps} repeticiones por serie.',
+		equipQ: '¿Qué material necesito?',
+		equipA: 'Necesitas: {list}.',
+		equipNone: 'Ninguno: es un ejercicio con tu peso corporal.',
+		levelQ: '¿Es el ejercicio «{name}» adecuado para principiantes?',
+		mistakesQ: '¿Cuáles son los errores más frecuentes?',
+		level: {
+			Beginner: 'Sí. En la biblioteca de ejercicios de eassy es de nivel principiante.',
+			Intermediate: 'Es de nivel intermedio. Si estás empezando, aprende el movimiento con poco peso antes de cargarlo.',
+			Advanced: 'Es de nivel avanzado. Coge base con variantes más sencillas antes de cargarlo con mucho peso.',
+			Expert: 'Es de nivel experto, para quienes ya tienen una técnica sólida.'
+		}
+	},
 	all: 'Todos los ejercicios'
 };

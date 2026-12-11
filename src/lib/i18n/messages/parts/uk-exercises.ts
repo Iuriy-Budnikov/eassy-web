@@ -97,5 +97,29 @@ export default {
 	oneRepMax: 'Розрахуйте свій 1ПМ',
 	/** On a 1RM Lift variant, the link to its Exercise page. */
 	form: 'Як виконувати: техніка, робочі м’язи й типові помилки',
+	/**
+	 * The questions on every Exercise page, filled from its data: `{name}`,
+	 * `{main}` and `{n}` (its main muscle and how hard, out of 10), `{others}`,
+	 * `{reps}`, `{rest}` and `{list}` (equipment), and an answer per level.
+	 */
+	faq: {
+		muscleQ: 'Які м’язи працюють у вправі «{name}»?',
+		muscleA: 'Основний м’яз: {main} ({n}/10). Також працюють: {others}.',
+		muscleOnly: 'Основний м’яз: {main} ({n}/10).',
+		setsQ: 'Скільки підходів і повторень робити?',
+		setsA: 'Бібліотека вправ eassy радить {reps} повторень у підході та {rest} відпочинку між підходами.',
+		repsOnly: 'Бібліотека вправ eassy радить {reps} повторень у підході.',
+		equipQ: 'Яке обладнання потрібне?',
+		equipA: 'Знадобиться: {list}.',
+		equipNone: 'Ніякого: це вправа з власною вагою.',
+		levelQ: 'Чи підходить вправа «{name}» новачкам?',
+		mistakesQ: 'Які помилки трапляються найчастіше?',
+		level: {
+			Beginner: 'Так. У бібліотеці вправ eassy це вправа початкового рівня.',
+			Intermediate: 'Це вправа середнього рівня. Якщо ви новачок, спершу освойте рух із легкою вагою.',
+			Advanced: 'Це вправа просунутого рівня. Спершу наберіться досвіду на простіших варіантах, а вже потім беріть велику вагу.',
+			Expert: 'Це вправа експертного рівня, для досвідчених атлетів із надійною технікою.'
+		}
+	},
 	all: 'Усі вправи'
 };

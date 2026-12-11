@@ -97,5 +97,29 @@ export default {
 	oneRepMax: 'Berechne dein 1RM',
 	/** On a 1RM Lift variant, the link to its Exercise page. */
 	form: 'So geht’s: Ausführung, beanspruchte Muskeln und typische Fehler',
+	/**
+	 * The questions on every Exercise page, filled from its data: `{name}`,
+	 * `{main}` and `{n}` (its main muscle and how hard, out of 10), `{others}`,
+	 * `{reps}`, `{rest}` and `{list}` (equipment), and an answer per level.
+	 */
+	faq: {
+		muscleQ: 'Welche Muskeln trainiert die Übung „{name}“?',
+		muscleA: 'Hauptmuskel: {main} ({n}/10). Außerdem beansprucht: {others}.',
+		muscleOnly: 'Hauptmuskel: {main} ({n}/10).',
+		setsQ: 'Wie viele Sätze und Wiederholungen sollte ich machen?',
+		setsA: 'Die Übungsbibliothek von eassy empfiehlt {reps} Wiederholungen pro Satz und {rest} Pause zwischen den Sätzen.',
+		repsOnly: 'Die Übungsbibliothek von eassy empfiehlt {reps} Wiederholungen pro Satz.',
+		equipQ: 'Welches Equipment brauche ich?',
+		equipA: 'Du brauchst: {list}.',
+		equipNone: 'Keins: Die Übung machst du mit deinem Körpergewicht.',
+		levelQ: 'Ist die Übung „{name}“ für Anfänger geeignet?',
+		mistakesQ: 'Was sind die häufigsten Fehler?',
+		level: {
+			Beginner: 'Ja. In der Übungsbibliothek von eassy gilt sie als Anfängerübung.',
+			Intermediate: 'Sie gilt als Übung für Fortgeschrittene. Wenn du neu bist, lern die Bewegung zuerst mit wenig Gewicht.',
+			Advanced: 'Sie gilt als Übung für Erfahrene. Bau zuerst mit einfacheren Varianten eine Grundlage auf, bevor du schwer belastest.',
+			Expert: 'Sie gilt als Profi-Übung, für Sportler mit sicherer Technik.'
+		}
+	},
 	all: 'Alle Übungen'
 };

@@ -99,5 +99,29 @@ export default {
 	oneRepMax: 'Work out your one rep max',
 	/** On a 1RM Lift variant, the link to its Exercise page. */
 	form: 'How to do it: form, muscles worked and common mistakes',
+	/**
+	 * The questions on every Exercise page, filled from its data: `{name}`,
+	 * `{main}` and `{n}` (its main muscle and how hard, out of 10), `{others}`,
+	 * `{reps}`, `{rest}` and `{list}` (equipment), and an answer per level.
+	 */
+	faq: {
+		muscleQ: 'What muscles does the {name} work?',
+		muscleA: 'Main muscle: {main} ({n}/10). Also worked: {others}.',
+		muscleOnly: 'Main muscle: {main} ({n}/10).',
+		setsQ: 'How many sets and reps should I do?',
+		setsA: 'eassy’s exercise library suggests {reps} reps per set and {rest} of rest between sets.',
+		repsOnly: 'eassy’s exercise library suggests {reps} reps per set.',
+		equipQ: 'What equipment do I need?',
+		equipA: 'You need: {list}.',
+		equipNone: 'None: it’s a bodyweight exercise.',
+		levelQ: 'Is the {name} good for beginners?',
+		mistakesQ: 'What are the most common mistakes?',
+		level: {
+			Beginner: 'Yes. eassy’s exercise library rates it a beginner exercise.',
+			Intermediate: 'It’s rated intermediate. If you’re new, learn the movement with a light weight first.',
+			Advanced: 'It’s rated advanced. Build a base with simpler variations before you load it heavily.',
+			Expert: 'It’s rated expert, for lifters with solid technique.'
+		}
+	},
 	all: 'All exercises'
 };
