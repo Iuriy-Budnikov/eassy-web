@@ -164,7 +164,10 @@
 		width: calc(100% - 2 * var(--gutter));
 	}
 
+	/* Border-box: the padding comes out of the page width, so the footer's
+	   content lines up with the header's panel and the sections above. */
 	.inner {
+		box-sizing: border-box;
 		max-width: var(--width-page);
 		margin-inline: auto;
 		padding: var(--space-32) var(--gutter) var(--space-40);
