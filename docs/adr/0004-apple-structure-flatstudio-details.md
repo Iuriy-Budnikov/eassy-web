@@ -6,6 +6,8 @@ What we took: 40px corners on cards, tiles, images and FAQ items, with smaller r
 
 On the homepage the sections themselves were then rebuilt in Flatstudio's manner too, keeping what the Real screens need from Apple's: the Hero's headline is set left with a badge over it, the 3D watch still under it; Readiness, Progress and Privacy open with a badge, the claim and grey copy set left, the signals and the Progress rows in grey cards while the phones stay on black; the Stat grid is four staggered tiles; the FAQ puts its heading in a left column; and the close is a giant "Get eassy" link to the App Store that swaps to "It's free" on hover. Highlights, Closer look and the Atmosphere breaks are Apple's as before.
 
+The Exercise pages follow Flatstudio's case pages: badges, the name set large and left, the facts as columns between dotted rules, the image in a wide white card, then each part as a row with its heading on the left, and similar exercises as related cards with a tilted thumbnail. Questions on every Search page put the heading in a left column, as the homepage FAQ does.
+
 What we did not take, on purpose:
 
 - **Light theme and blue accent.** The site stays black. The primary button is near-white and turns lime on hover, the way Flatstudio's ink button turns blue. Lime is still the brand.

@@ -216,9 +216,10 @@
 		margin: var(--space-32) 0 0;
 	}
 
+	/* The page column's full width: Questions sets its heading beside the
+	   questions when there's room. */
 	.faq {
-		max-width: 44rem;
-		margin: clamp(4rem, 8vw, 6rem) auto 0;
+		margin: clamp(4rem, 8vw, 6rem) 0 0;
 	}
 
 	.all {
