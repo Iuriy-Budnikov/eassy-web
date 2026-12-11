@@ -1,0 +1,2251 @@
+{
+	"goblet-lateral-lunge": {
+		"description": "Zancada lateral unilateral con una mancuerna o una kettlebell sujeta a la altura del pecho; trabaja cuádriceps, glúteos y aductores para ganar estabilidad de cadera y fuerza lateral en movimientos funcionales.",
+		"breathing": "Inspira mientras bajas a la zancada y suelta el aire al empujar para volver de pie. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Apóyate en algo si te cuesta mantener el equilibrio",
+			"Mantén el talón de la pierna que flexiona en el suelo",
+			"Si eres principiante, empieza sin peso"
+		],
+		"steps": [
+			"Da un paso lateral con un pie, con la otra pierna estirada.",
+			"Dobla la rodilla de la pierna que avanza y lleva la cadera atrás para bajar a la zancada.",
+			"Mantén el pecho erguido y la rodilla alineada con la punta del pie.",
+			"Baja hasta que el muslo de la pierna flexionada quede paralelo al suelo.",
+			"Haz una breve pausa abajo.",
+			"Empuja con el talón para volver a la posición inicial.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodilla en línea con el pie",
+			"Cadera atrás",
+			"Vuelve empujando con el talón"
+		],
+		"mistakes": [
+			"Rodilla hacia dentro",
+			"Inclinarse hacia delante",
+			"Paso lateral demasiado corto",
+			"Bajar con prisa"
+		]
+	},
+	"goblet-step-up": {
+		"description": "Ejercicio unilateral de tren inferior con una mancuerna o una kettlebell a la altura del pecho que trabaja cuádriceps y glúteos para ganar fuerza, equilibrio y coordinación; imita subir escaleras con la carga delante, lo que exige mantener la postura.",
+		"breathing": "Inspira al bajar; tensa el core y suelta el aire al subir.",
+		"safety": [
+			"Usa un cajón estable para no resbalar",
+			"Si no has hecho ejercicios unilaterales, empieza sin peso",
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Mantén la rodilla alineada con la punta del pie",
+			"Calienta antes las articulaciones",
+			"Consulta a un profesional si tienes alguna lesión previa"
+		],
+		"steps": [
+			"Apoya un pie entero en el centro del cajón.",
+			"Empuja con el talón para subir al cajón, con el torso erguido.",
+			"Ponte de pie y bien recto sobre el cajón con los dos pies.",
+			"Baja con control empezando por el pie contrario.",
+			"Vuelve a la posición inicial.",
+			"Alterna las piernas o haz todas las repeticiones de un lado."
+		],
+		"cues": [
+			"Empuja con el talón",
+			"Torso erguido",
+			"Rodilla en línea con el pie",
+			"Core tenso",
+			"Aprieta glúteos arriba"
+		],
+		"mistakes": [
+			"Impulsarse con la pierna de atrás",
+			"Inclinarse hacia delante",
+			"Rodilla hacia dentro",
+			"Bajar el peso sin control"
+		]
+	},
+	"half-kneeling-psoas-stretch": {
+		"description": "Estiramiento con el peso corporal que trabaja el psoas y los flexores de cadera para mejorar la movilidad de cadera y aliviar la tensión lumbar de pasar mucho tiempo sentado; mantén 30–60 segundos por lado.",
+		"breathing": "Inspira para prepararte y suelta el aire para profundizar en el estiramiento sin dejar de tensar el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda o de rodilla.",
+			"Pon algo acolchado bajo la rodilla.",
+			"Para si notas un dolor punzante.",
+			"Consulta a un profesional si tienes alguna lesión previa."
+		],
+		"steps": [
+			"Lleva el peso hacia delante despacio hasta que la cadera quede sobre la rodilla apoyada.",
+			"Nota el estiramiento en la parte delantera de la cadera de la pierna apoyada, sin arquear la espalda.",
+			"Mantén la posición con el pecho arriba y los hombros relajados.",
+			"Respira hondo y relájate en el estiramiento.",
+			"Vuelve atrás para soltar y cambia de lado."
+		],
+		"cues": [
+			"Mete la pelvis.",
+			"Aprieta el glúteo de la pierna apoyada.",
+			"Muévete desde la cadera.",
+			"Pecho arriba."
+		],
+		"mistakes": [
+			"Arquear la zona lumbar.",
+			"La rodilla delantera se va hacia dentro.",
+			"Forzar demasiado pronto.",
+			"Inclinar el torso hacia delante."
+		]
+	},
+	"hammer-grip-pull-up": {
+		"description": "Variante de la dominada con agarre neutro que trabaja dorsales, bíceps y braquial para ganar fuerza y masa muscular en el tren superior; carga menos hombros y codos que la dominada clásica.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o codo.",
+			"Baja con control para no castigar las articulaciones.",
+			"Tensa el core para balancearte lo menos posible."
+		],
+		"steps": [
+			"Lleva los hombros abajo y atrás.",
+			"Lleva los codos hacia la cadera para subir el cuerpo.",
+			"Sigue hasta que la barbilla pase la barra.",
+			"Haz una breve pausa arriba, en la máxima contracción.",
+			"Baja despacio hasta extender del todo los brazos.",
+			"Repite hasta completar las repeticiones."
+		],
+		"cues": [
+			"Junta las escápulas.",
+			"Tira con los codos, no con las manos.",
+			"Core tenso, sin balanceo."
+		],
+		"mistakes": [
+			"Coger impulso con las piernas.",
+			"Encoger los hombros.",
+			"Recorrido incompleto."
+		]
+	},
+	"hamstring-sweeps": {
+		"description": "Ejercicio de movilidad dinámico, en desplazamiento, que combina una bisagra de cadera controlada con un barrido de brazos para estirar de forma activa y calentar isquiotibiales y glúteos; se suele hacer antes de correr.",
+		"breathing": "Suelta el aire al hacer la bisagra y barrer hacia el pie; inspira al incorporarte y pasar al siguiente paso.",
+		"safety": [
+			"Para en cuanto notes un dolor punzante en la rodilla o la zona lumbar.",
+			"No pierdas el equilibrio mientras te desplazas."
+		],
+		"steps": [
+			"Da un paso adelante con un pie, con la rodilla un poco flexionada.",
+			"Haz una bisagra de cadera: lleva los glúteos atrás y baja el torso.",
+			"Barre con las dos manos hacia la punta del pie adelantado.",
+			"Nota el estiramiento en el isquiotibial de la pierna de delante.",
+			"Incorpórate, da el siguiente paso y repite el barrido con la otra pierna."
+		],
+		"cues": [
+			"Bisagra de cadera",
+			"Espalda recta",
+			"Barre hacia la punta del pie",
+			"Rodilla un poco flexionada"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Bloquear la rodilla de delante",
+			"Ir con prisa",
+			"Doblar demasiado la rodilla"
+		]
+	},
+	"hanging-leg-raise": {
+		"description": "Ejercicio de core con el peso corporal, colgado de una barra de dominadas, que trabaja abdominales y flexores de cadera para ganar fuerza en el core; se suele facilitar doblando las rodillas.",
+		"breathing": "Suelta el aire al subir las piernas e inspira al bajarlas.",
+		"safety": [
+			"Comprueba que la barra es estable y está bien sujeta",
+			"Para si notas un dolor punzante en la zona lumbar",
+			"Agárrate con firmeza para no resbalar"
+		],
+		"steps": [
+			"Tensa el core y lleva la pelvis a retroversión.",
+			"Sube las piernas estiradas hasta que queden paralelas al suelo.",
+			"Haz una breve pausa arriba para contraer al máximo.",
+			"Baja las piernas despacio a la posición inicial.",
+			"Mantente estable y sin balancearte durante todo el movimiento."
+		],
+		"cues": [
+			"Costillas abajo",
+			"Aprieta la barra",
+			"Sin balanceo",
+			"Pelvis en retroversión"
+		],
+		"mistakes": [
+			"Balancearse para subir las piernas",
+			"Arquear la zona lumbar",
+			"Doblar demasiado las rodillas",
+			"Encoger los hombros hacia las orejas"
+		]
+	},
+	"heel-taps": {
+		"description": "Ejercicio de core con el peso corporal que trabaja los oblicuos para ganar fuerza de rotación y estabilidad; se hace tumbado bocarriba, llevando la mano hacia el talón de cada lado de forma alterna.",
+		"breathing": "Inspira al volver al centro; suelta el aire en cada inclinación lateral mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"No arquees la zona lumbar",
+			"Mete la barbilla para no forzar el cuello",
+			"Hazlo despacio para mantener el control",
+			"Consulta a un profesional si tienes alguna lesión previa"
+		],
+		"steps": [
+			"Tensa el core y despega un poco la cabeza y los hombros del suelo.",
+			"Suelta el aire e inclínate a la derecha para llevar la mano derecha hacia el talón derecho.",
+			"Inspira y vuelve al centro sin bajar los hombros.",
+			"Suelta el aire e inclínate a la izquierda para llevar la mano izquierda hacia el talón izquierdo.",
+			"Inspira y vuelve al centro.",
+			"Alterna los lados con control."
+		],
+		"cues": [
+			"Zona lumbar pegada al suelo",
+			"Barbilla hacia el pecho",
+			"Llega contrayendo el oblicuo",
+			"Despacio, sin impulso",
+			"Mirada al techo"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Tirar del cuello",
+			"Coger impulso",
+			"Dejar caer los hombros",
+			"Aguantar la respiración"
+		]
+	},
+	"held-squat": {
+		"description": "Ejercicio isométrico con el peso corporal en el que se mantiene una sentadilla profunda. Trabaja cuádriceps y glúteos para ganar resistencia muscular, estabilidad y fuerza en la posición, y a menudo mejora la movilidad de cadera.",
+		"breathing": "Respira hondo y con control durante toda la pausa; no aguantes la respiración para gestionar la fatiga.",
+		"safety": [
+			"Ten cuidado si ya tienes problemas de rodilla o de cadera.",
+			"Céntrate en mantener una buena técnica",
+			"la profundidad no debe comprometer la posición de la zona lumbar."
+		],
+		"steps": [
+			"Inspira y lleva la cadera atrás para bajar a una sentadilla profunda.",
+			"Para de bajar cuando los muslos queden paralelos al suelo o por debajo.",
+			"Empuja las rodillas hacia fuera, alineadas con el medio pie.",
+			"Mantén esa posición profunda el tiempo indicado, con la máxima tensión.",
+			"Mantén el pecho alto y la mirada al frente durante toda la pausa.",
+			"Al terminar, empuja con los pies para ponerte de pie."
+		],
+		"cues": [
+			"Pecho arriba, hombros atrás",
+			"Rodillas en línea con los pies",
+			"Mantén la tensión abajo",
+			"Pies bien plantados",
+			"Core bien tenso"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar abajo",
+			"Dejar que las rodillas se vayan hacia dentro",
+			"Cargar demasiado el peso en las puntas o en los talones",
+			"Aguantar la respiración durante la contracción isométrica"
+		]
+	},
+	"high-knees-jump-rope": {
+		"description": "Ejercicio dinámico de comba que combina el salto con elevaciones alternas de rodilla y trabaja cuádriceps, gemelos, flexores de cadera y core para mejorar la resistencia cardiovascular, la coordinación y la agilidad.",
+		"breathing": "Respira de forma regular por la nariz y la boca: suelta el aire al subir la rodilla e inspira al caer.",
+		"safety": [
+			"Salta sobre una superficie que amortigüe para reducir el impacto en las articulaciones",
+			"Usa zapatillas que sujeten bien",
+			"Para si notas dolor en la rodilla o la espinilla",
+			"Progresa poco a poco desde el salto básico",
+			"Evítalo si tienes problemas articulares agudos"
+		],
+		"steps": [
+			"Pasa la comba por encima de la cabeza girando las muñecas.",
+			"Da un pequeño salto cuando la comba llegue a los pies y sube una rodilla hacia el pecho.",
+			"Cae suave sobre la parte delantera del pie, con la rodilla un poco flexionada.",
+			"Alterna las piernas en cada vuelta de comba.",
+			"Mantén la postura erguida y un ritmo constante."
+		],
+		"cues": [
+			"Gira la comba solo con las muñecas",
+			"Rodilla alta, hacia el pecho",
+			"Cae sobre la parte delantera del pie",
+			"Core tenso",
+			"Mirada al frente"
+		],
+		"mistakes": [
+			"Saltar demasiado alto",
+			"Girar la comba con los brazos",
+			"Echarse hacia atrás",
+			"Caer con las piernas rígidas",
+			"Perder el ritmo"
+		]
+	},
+	"hip-circles": {
+		"description": "Ejercicio de movilidad dinámico con rotaciones circulares de cadera que trabaja flexores de cadera, glúteos y aductores para mejorar el rango de movimiento y la flexibilidad; se suele usar en el calentamiento antes de trabajar el tren inferior.",
+		"breathing": "Respira hondo y de forma regular durante todo el círculo; suelta el aire al llevar la cadera hacia delante.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de cadera",
+			"Para si notas una molestia punzante",
+			"Consulta a un profesional si tienes alguna lesión"
+		],
+		"steps": [
+			"Lleva la cadera despacio hacia un lado.",
+			"Llévala hacia delante en un arco suave.",
+			"Haz el círculo hacia el lado contrario.",
+			"Vuelve atrás a la posición inicial para cerrar el círculo.",
+			"Cambia de sentido tras 5–10 repeticiones por lado."
+		],
+		"cues": [
+			"Mueve solo la cadera",
+			"Core activo",
+			"Movimiento fluido",
+			"Rodillas sin bloquear"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Moverse con el impulso del torso",
+			"Movimientos bruscos",
+			"Bloquear las rodillas"
+		]
+	},
+	"hollow-hold": {
+		"description": "Ejercicio isométrico de core con el peso corporal que trabaja recto abdominal, transverso y oblicuos para ganar fuerza estática y tensión corporal, y mejorar la postura y el rendimiento en movimientos complejos.",
+		"breathing": "Respira hondo y de forma regular; suelta el aire para tensar más el core sin perder la posición.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"No arquees la espalda",
+			"si no puedes, usa una variante más fácil",
+			"Cuello neutro para no forzarlo",
+			"Para si notas molestias en la cadera o los hombros",
+			"Progresa poco a poco desde variantes más fáciles"
+		],
+		"steps": [
+			"Tensa el core para pegar bien la zona lumbar al suelo.",
+			"Despega del suelo la cabeza, el cuello y las escápulas unos 2–5 cm.",
+			"Levanta las piernas estiradas unos 5–15 cm del suelo.",
+			"Aprieta los glúteos y mantén todo el cuerpo en tensión.",
+			"Aguanta la posición sin arquear la espalda."
+		],
+		"cues": [
+			"Espalda pegada al suelo",
+			"Aprieta fuerte el abdomen",
+			"Puntas de los pies estiradas",
+			"Barbilla neutra",
+			"Tensión en todo el cuerpo"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Forzar el cuello",
+			"Dejar caer las piernas",
+			"No tensar del todo el core",
+			"Rebotar o temblar"
+		]
+	},
+	"jackknife-sit-up": {
+		"description": "Ejercicio de core con el peso corporal que trabaja recto abdominal, flexores de cadera y oblicuos para ganar fuerza y estabilidad; se usa en acondicionamiento y calistenia para marcar el abdomen.",
+		"breathing": "Suelta el aire al subir para activar el core; inspira al volver a la posición inicial.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar.",
+			"Mantén el cuello neutro para no forzarlo.",
+			"Tensa el core para proteger la columna.",
+			"Si eres principiante, empieza con las rodillas dobladas."
+		],
+		"steps": [
+			"Tensa el core y, soltando el aire, despega del suelo a la vez el tronco y las piernas estiradas.",
+			"Sigue subiendo hasta llevar las manos hacia los pies, formando una V con el cuerpo.",
+			"Haz una breve pausa arriba apretando el abdomen.",
+			"Inspira y baja despacio brazos y piernas hacia la posición inicial, con control.",
+			"Deja pies y manos un poco por encima del suelo para no perder la tensión.",
+			"Repite hasta completar las repeticiones."
+		],
+		"cues": [
+			"Piernas estiradas.",
+			"Manos hacia los pies.",
+			"Aprieta el abdomen arriba.",
+			"Controla la bajada.",
+			"Columna neutra."
+		],
+		"mistakes": [
+			"Subir con impulso en vez de con el core.",
+			"Arquear la zona lumbar.",
+			"Pegar la barbilla al pecho.",
+			"Doblar demasiado las piernas.",
+			"Apoyar brazos y piernas en el suelo entre repeticiones."
+		]
+	},
+	"jump-squat": {
+		"description": "Variante pliométrica de la sentadilla que trabaja cuádriceps, glúteos y gemelos para ganar potencia explosiva; muy habitual en HIIT y en la preparación física deportiva.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al saltar.",
+		"safety": [
+			"Si puedes, cae sobre una superficie que amortigüe",
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Domina la técnica de la sentadilla antes de saltar"
+		],
+		"steps": [
+			"Lleva la cadera atrás y dobla las rodillas para bajar a la sentadilla.",
+			"Lleva los brazos atrás al bajar para cargar el movimiento.",
+			"Empuja con fuerza con los pies para saltar lo más alto posible.",
+			"Extiende del todo cadera, rodillas y tobillos en el aire.",
+			"Cae suave sobre la parte delantera del pie y amortigua bajando a la siguiente sentadilla."
+		],
+		"cues": [
+			"Cae suave",
+			"Sube explosivo",
+			"Rodillas hacia fuera",
+			"Pecho arriba",
+			"Ayúdate con los brazos"
+		],
+		"mistakes": [
+			"Caer con las piernas rígidas",
+			"Rodillas hacia dentro",
+			"No bajar lo suficiente",
+			"Redondear la espalda"
+		]
+	},
+	"jumping-mountain-climber": {
+		"description": "Ejercicio pliométrico de cuerpo entero que, desde plancha alta, lleva las rodillas al pecho de forma alterna y explosiva con un salto para mejorar la resistencia cardiovascular, la estabilidad del core y la potencia del tren inferior; muy habitual en HIIT.",
+		"breathing": "Suelta el aire al llevar la rodilla adelante; inspira al cambiar de pierna.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de muñeca u hombro",
+			"Para si notas molestias en la zona lumbar",
+			"Si eres principiante, usa variantes adaptadas",
+			"Hazlo sobre una superficie estable",
+			"Controla las caídas para proteger las rodillas",
+			"Consulta a un médico si tienes problemas crónicos"
+		],
+		"steps": [
+			"Lleva un pie adelante de un salto explosivo, con la rodilla hacia el pecho.",
+			"A la vez, lleva de un salto el otro pie atrás, a la plancha.",
+			"Alterna las piernas rápido, como si corrieras.",
+			"Mantén la cadera nivelada y el core tenso todo el tiempo.",
+			"Cae suave sobre la parte delantera del pie.",
+			"Mantén los hombros estables y la columna neutra."
+		],
+		"cues": [
+			"Rodillas adelante con fuerza",
+			"Cadera baja",
+			"Core siempre tenso",
+			"Cae suave",
+			"Hombros estables",
+			"Cambia rápido"
+		],
+		"mistakes": [
+			"Cadera hundida o demasiado alta",
+			"Redondear la zona lumbar",
+			"Rebotar demasiado",
+			"Muñecas hundidas",
+			"Una pierna empuja más que la otra",
+			"Mirar hacia arriba"
+		]
+	},
+	"kettlebell-alternating-row": {
+		"description": "Remo alterno a una mano con kettlebells, con el torso inclinado en bisagra, que trabaja dorsales, romboides y trapecios para ganar fuerza en la parte alta de la espalda, mejorar la postura y la estabilidad del core.",
+		"breathing": "Inspira al bajar la kettlebell; suelta el aire al tirar de ella, tensando el core en cada respiración.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar.",
+			"Usa menos peso si te cuesta mantener el equilibrio.",
+			"Para si pierdes la técnica para no lesionarte.",
+			"Consulta a un profesional si tienes alguna lesión previa de hombro.",
+			"Apoya bien los pies para no resbalar.",
+			"Progresa poco a poco para no sobrecargarte."
+		],
+		"steps": [
+			"Tira de la kettlebell derecha hacia las costillas llevando el codo atrás y retrayendo la escápula.",
+			"Aprieta la espalda arriba y aguanta un momento.",
+			"Baja la kettlebell derecha con control mientras subes la izquierda.",
+			"Alterna los lados sin mover el torso.",
+			"Mantén la columna neutra todo el tiempo.",
+			"Sigue hasta completar las repeticiones de cada lado."
+		],
+		"cues": [
+			"Codo atrás.",
+			"Junta las escápulas.",
+			"Espalda recta.",
+			"Core tenso.",
+			"Sin girar el torso.",
+			"Controla la bajada."
+		],
+		"mistakes": [
+			"Redondear la espalda en la bisagra.",
+			"Dar tirones con el brazo en vez de tirar con la espalda.",
+			"Girar el torso al alternar.",
+			"Dejar que el brazo libre se balancee.",
+			"Usar impulso en vez de control.",
+			"Hacer mal la bisagra y acabar doblando las rodillas."
+		]
+	},
+	"kettlebell-american-swing": {
+		"description": "Swing balístico con kettlebell que va de entre las piernas hasta por encima de la cabeza y trabaja glúteos, isquiotibiales y hombros para ganar potencia, resistencia y forma física; exige buena movilidad de hombro para hacerlo con seguridad.",
+		"breathing": "Inspira hondo en la fase de retroceso para tensar el core; suelta el aire con fuerza al empujar con la cadera y al bloquear arriba.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar o no dominas la bisagra de cadera",
+			"Comprueba que tu flexión de hombro te permite llegar arriba sin arquear la espalda",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Calienta cadera y hombros",
+			"Para si te falla el agarre o pierdes la técnica",
+			"Al principio, usa menos peso que en el swing clásico"
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas con una bisagra de cadera, con los brazos estirados y relajados.",
+			"Lleva la cadera adelante con fuerza y aprieta los glúteos para impulsar la kettlebell hacia arriba.",
+			"Deja que la inercia lleve la kettlebell por encima de la cabeza hasta bloquear con los brazos extendidos.",
+			"Arriba, mantén el cuerpo en línea recta de la cabeza a los talones, con el core tenso.",
+			"Lleva la cadera atrás de forma activa para guiar la kettlebell hacia abajo entre las piernas.",
+			"Repite con un ritmo fluido, generando la fuerza siempre con la cadera."
+		],
+		"cues": [
+			"La cadera empuja, los brazos guían",
+			"Columna siempre neutra",
+			"Aprieta glúteos arriba",
+			"Bíceps junto a las orejas arriba",
+			"Baja la kettlebell de forma activa",
+			"La fuerza sale de la cadena posterior"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar en la bisagra",
+			"Subir con los brazos en vez de con la cadera",
+			"Arquear demasiado arriba",
+			"Hacer una sentadilla en vez de una bisagra",
+			"Dejar caer la kettlebell sin control",
+			"Compensar por falta de movilidad de hombro"
+		]
+	},
+	"kettlebell-arnold-press": {
+		"description": "Press por encima de la cabeza con rotación que trabaja las tres porciones del deltoides, los tríceps y la parte alta del pecho para ganar fuerza, estabilidad y equilibrio muscular en los hombros; ideal para la forma física y la hipertrofia del tren superior.",
+		"breathing": "Inspira al bajar y suelta el aire al empujar y girar hacia arriba, con el core tenso.",
+		"safety": [
+			"Empieza con poco peso hasta dominar el giro",
+			"Mantén la columna neutra para no cargar la zona lumbar",
+			"Para si te duele el hombro",
+			"Mantén las muñecas alineadas para no forzarlas",
+			"Al principio, usa menos peso que con mancuernas"
+		],
+		"steps": [
+			"Empuja las kettlebells hacia arriba mientras giras las muñecas hacia fuera.",
+			"Extiende del todo los brazos por encima de la cabeza, con las palmas hacia delante.",
+			"Tensa el core arriba para estabilizarte.",
+			"Baja las kettlebells despacio mientras giras las muñecas hacia dentro.",
+			"Vuelve a la posición inicial con las palmas hacia ti.",
+			"Haz una breve pausa antes de la siguiente repetición."
+		],
+		"cues": [
+			"Gira las muñecas con suavidad",
+			"Codos adelante",
+			"Core bien tenso",
+			"Sin arquear la espalda",
+			"Empuja en vertical"
+		],
+		"mistakes": [
+			"Coger impulso con las piernas",
+			"Dejar que la espalda se arquee",
+			"No completar el giro",
+			"Codos abiertos abajo",
+			"Agarrar las kettlebells sin firmeza"
+		]
+	},
+	"kettlebell-bench-press": {
+		"description": "Press de banca con kettlebells que trabaja pecho, hombros y tríceps para ganar fuerza y estabilidad en el tren superior; la carga descentrada implica al core y mejora la coordinación.",
+		"breathing": "Inspira al bajar las kettlebells y suelta el aire al empujar. Tensa el core antes de cada repetición.",
+		"safety": [
+			"Empieza con poco peso hasta dominar la técnica",
+			"No dobles las muñecas para no forzarlas",
+			"Tensa el core para proteger la zona lumbar",
+			"Usa a alguien que te asista con cargas pesadas",
+			"Calienta los hombros antes de empezar"
+		],
+		"steps": [
+			"Túmbate en el banco con las kettlebells a la altura del pecho y los pies planos en el suelo.",
+			"Tensa el core y aprieta los glúteos contra el banco.",
+			"Empuja las kettlebells hacia el techo hasta extender los brazos, sin bloquear los codos.",
+			"Aprieta el pecho arriba.",
+			"Baja las kettlebells despacio a la posición inicial, junto al pecho.",
+			"Mantén los codos a 45 grados todo el tiempo."
+		],
+		"cues": [
+			"Muñecas rectas sobre los codos",
+			"Codos cerrados a 45 grados",
+			"Empuja con los talones",
+			"Aprieta el pecho arriba",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Doblar las muñecas hacia atrás",
+			"Arquear demasiado la espalda",
+			"Empujar con impulso",
+			"Bloquear los codos arriba"
+		]
+	},
+	"kettlebell-bent-over-row": {
+		"description": "Tirón horizontal con kettlebells que trabaja dorsales, trapecios y romboides para ganar fuerza en la parte alta de la espalda y mejorar la postura; se suele hacer a una o a dos manos en el entrenamiento funcional.",
+		"breathing": "Inspira al bajar las kettlebells; suelta el aire al tirar y apretar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Usa menos peso si la movilidad de cadera no te deja mantener la espalda recta",
+			"Para si te mareas o notas un dolor punzante",
+			"Apoya bien los pies en una superficie plana"
+		],
+		"steps": [
+			"Tensa el core y junta las escápulas.",
+			"Lleva los codos atrás, pegados al cuerpo, para tirar de las kettlebells hacia las costillas bajas.",
+			"Aprieta la espalda al final del tirón.",
+			"Baja las kettlebells despacio hasta extender del todo los brazos.",
+			"Mantén la espalda recta y la bisagra estable todo el tiempo."
+		],
+		"cues": [
+			"Espalda recta",
+			"Codos pegados al cuerpo",
+			"Junta las escápulas",
+			"Tira con la espalda, no con los brazos",
+			"Core siempre tenso"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Balancearse para coger impulso",
+			"Abrir los codos",
+			"Dejar caer la cabeza",
+			"No juntar del todo las escápulas"
+		]
+	},
+	"kettlebell-bent-over-single-arm-row": {
+		"description": "Tirón horizontal unilateral con kettlebell que trabaja dorsales, romboides y trapecios para ganar fuerza en la parte alta de la espalda, corregir descompensaciones y mejorar la postura y la estabilidad del core.",
+		"breathing": "Inspira al bajar la kettlebell y suelta el aire al tirar de ella, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar.",
+			"Usa menos peso si te falla el agarre.",
+			"Para si notas molestias en el hombro.",
+			"Tensa el core para no redondear la espalda.",
+			"Empieza con la mano libre apoyada."
+		],
+		"steps": [
+			"Retrae la escápula para iniciar el tirón.",
+			"Lleva el codo atrás hacia la cadera, pegado al cuerpo.",
+			"Aprieta la espalda arriba.",
+			"Baja la kettlebell despacio hasta extender del todo el brazo.",
+			"Mantén el torso estable, sin girarlo.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Junta las escápulas.",
+			"Codo atrás.",
+			"Espalda recta.",
+			"Core tenso.",
+			"Sin girar el torso."
+		],
+		"mistakes": [
+			"Redondear la zona lumbar.",
+			"Balancearse para coger impulso.",
+			"Abrir el codo.",
+			"Bajar la kettlebell demasiado rápido.",
+			"Girar la cadera."
+		]
+	},
+	"kettlebell-bicep-curl": {
+		"description": "Curl de bíceps con kettlebell que aísla el bíceps; la carga descentrada exige más agarre y alarga el tiempo bajo tensión, para ganar fuerza y masa muscular en los brazos.",
+		"breathing": "Inspira al bajar la kettlebell y suelta el aire al subirla. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Empieza con poco peso",
+			"No dobles las muñecas",
+			"Para si te duele el codo",
+			"Agarra bien la kettlebell para que no se resbale"
+		],
+		"steps": [
+			"Mantén los codos pegados a los costados.",
+			"Sube la kettlebell hacia los hombros doblando los codos.",
+			"Aprieta los bíceps arriba.",
+			"Baja la kettlebell despacio hasta extender del todo el brazo.",
+			"Mantén el torso estable."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Aprieta arriba",
+			"Controla la bajada",
+			"Sin balanceos",
+			"Agarra el asa por el centro"
+		],
+		"mistakes": [
+			"Coger impulso con el torso",
+			"Abrir los codos",
+			"Bajar el peso demasiado rápido",
+			"No extender del todo abajo"
+		]
+	},
+	"kettlebell-bulgarian-split-squat": {
+		"name": "Sentadilla búlgara con kettlebell",
+		"description": "Ejercicio unilateral de tren inferior con el pie de atrás elevado en un banco y una kettlebell sujeta en posición goblet. Trabaja cuádriceps y glúteos para ganar fuerza y estabilidad y corregir descompensaciones; muy habitual para hipertrofia y entrenamiento funcional.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Empieza sin peso",
+			"Usa un banco estable",
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Necesitas buena movilidad de cadera",
+			"Reparte el apoyo sobre el medio pie"
+		],
+		"steps": [
+			"Tensa el core y mantén el torso erguido.",
+			"Dobla la rodilla de delante para bajar la cadera hasta que el muslo quede paralelo al suelo.",
+			"Empuja con el talón de delante para extender rodilla y cadera y volver arriba.",
+			"Aprieta los glúteos arriba.",
+			"Cambia de pierna al terminar las repeticiones."
+		],
+		"cues": [
+			"Rodilla sobre el pie",
+			"Empuja con el talón",
+			"Core tenso",
+			"Torso erguido",
+			"Aprieta glúteos"
+		],
+		"mistakes": [
+			"La rodilla de delante se va hacia dentro",
+			"Inclinarse demasiado hacia delante",
+			"Levantar el talón del suelo",
+			"Repartir mal el peso"
+		]
+	},
+	"kettlebell-clean": {
+		"description": "Movimiento explosivo de cuerpo entero que lleva la kettlebell del suelo a la posición de rack, a la altura del pecho; trabaja glúteos, isquiotibiales y cuádriceps para ganar potencia, fuerza y coordinación.",
+		"breathing": "Inspira en el retroceso y tensa el core; suelta el aire con fuerza al empujar con la cadera y al recibir.",
+		"safety": [
+			"Evítalo si tienes problemas agudos en la zona lumbar o las muñecas",
+			"Agarra el asa en gancho para que la kettlebell no golpee el antebrazo",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Mantén la columna neutra para proteger la espalda",
+			"Baja con control para no dar tirones"
+		],
+		"steps": [
+			"Lleva la cadera atrás y pasa la kettlebell entre las piernas para cargar isquiotibiales y glúteos.",
+			"Lleva la cadera adelante con fuerza y extiende las rodillas para impulsar la kettlebell hacia arriba.",
+			"Mantén la kettlebell cerca del cuerpo en una trayectoria vertical, con el codo pegado.",
+			"Gira la muñeca y mete la mano por el asa cuando la kettlebell llegue al pecho.",
+			"Recíbela suave en la posición de rack, con el codo abajo y la muñeca neutra.",
+			"Lleva la cadera atrás para dejar caer la kettlebell entre las piernas y empezar la siguiente repetición."
+		],
+		"cues": [
+			"Empuja con la cadera",
+			"Kettlebell cerca del cuerpo",
+			"Mete la mano arriba",
+			"Recepción suave en rack",
+			"Columna siempre neutra"
+		],
+		"mistakes": [
+			"Tirar con el brazo en vez de empujar con la cadera",
+			"Golpe en la muñeca por una trayectoria abierta",
+			"Redondear la espalda en la bisagra",
+			"Subirla haciendo curl con el bíceps",
+			"Dejar que la kettlebell se aleje del cuerpo"
+		]
+	},
+	"kettlebell-clean-and-jerk": {
+		"description": "Levantamiento dinámico de cuerpo entero con kettlebell que combina un clean hasta el rack y un jerk por encima de la cabeza; trabaja piernas, glúteos, hombros y core para ganar potencia, fuerza y coordinación. Un básico del CrossFit y del entrenamiento funcional.",
+		"breathing": "Inspira en el retroceso y en la flexión, tensa el core y suelta el aire con fuerza al empujar con la cadera y al bloquear.",
+		"safety": [
+			"Domina antes el swing y el clean con kettlebell",
+			"Empieza con poco peso hasta pulir la técnica",
+			"Gira bien el brazo para que la kettlebell no golpee la muñeca",
+			"Mantén la columna neutra para proteger la zona lumbar",
+			"Baja con control para no forzar",
+			"Si eres principiante, pide a un entrenador que te corrija la técnica"
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas con el brazo estirado.",
+			"Lleva la cadera adelante con fuerza y extiende las piernas para impulsar la kettlebell hacia arriba.",
+			"Mantén la kettlebell cerca del cuerpo y gira la mano para recibirla en rack, a la altura del hombro.",
+			"Desde el rack, flexiona un poco las rodillas.",
+			"Extiende las piernas con fuerza y métete debajo de la kettlebell.",
+			"Bloquea el brazo arriba, con el bíceps junto a la oreja y el cuerpo alineado.",
+			"Baja la kettlebell con control al rack y luego entre las piernas para la siguiente repetición."
+		],
+		"cues": [
+			"La cadera genera la fuerza",
+			"Kettlebell cerca del cuerpo",
+			"Métete debajo del peso",
+			"Core tenso todo el tiempo",
+			"Columna siempre neutra",
+			"Recepción suave en rack"
+		],
+		"mistakes": [
+			"La kettlebell golpea el antebrazo",
+			"Redondear la espalda en la bisagra",
+			"Tirar con los brazos",
+			"Flexionar tarde en el jerk",
+			"Arquear arriba sin llegar a bloquear",
+			"Mala coordinación entre las fases"
+		]
+	},
+	"kettlebell-clean-and-push-press": {
+		"description": "Movimiento explosivo de cuerpo entero que combina un clean con kettlebell hasta el rack y un push press por encima de la cabeza; trabaja glúteos, cuádriceps, hombros y core para ganar potencia, fuerza y forma física.",
+		"breathing": "Inspira en el retroceso y en la flexión; tensa el core y suelta el aire con fuerza al empujar con la cadera y al hacer el press.",
+		"safety": [
+			"Domina antes el swing y el clean con kettlebell",
+			"Empieza con poco peso para trabajar la técnica",
+			"Evita que las kettlebells golpeen las muñecas en el rack",
+			"Mantén siempre la columna neutra",
+			"Asegúrate de tener movilidad de hombro suficiente para trabajar por encima de la cabeza",
+			"Baja con control para proteger las articulaciones"
+		],
+		"steps": [
+			"Lleva las kettlebells atrás entre las piernas con decisión.",
+			"Lleva la cadera adelante de forma explosiva para subir las kettlebells al rack, girando las muñecas.",
+			"Estabilízate en el rack con los codos pegados y el core tenso.",
+			"Flexiona un poco las rodillas sin inclinar el torso.",
+			"Empuja con los talones y la cadera para subir las dos kettlebells a la vez por encima de la cabeza.",
+			"Bloquea del todo los brazos con las kettlebells sobre los hombros.",
+			"Baja con control al rack y, si terminas, hasta el suelo."
+		],
+		"cues": [
+			"La cadera impulsa el clean",
+			"Kettlebells cerca del cuerpo",
+			"Codos pegados en el rack",
+			"Sal explosivo de la flexión",
+			"Core tenso todo el tiempo",
+			"Bloqueo firme arriba"
+		],
+		"mistakes": [
+			"Redondear la espalda en el clean",
+			"Las kettlebells golpean los antebrazos",
+			"Arquear demasiado en el press",
+			"No extender del todo la cadera",
+			"Agarre o muñeca flojos",
+			"Echarse atrás al bloquear"
+		]
+	},
+	"kettlebell-clean-press": {
+		"description": "Ejercicio compuesto de cuerpo entero que combina un clean con kettlebell del suelo al rack y un press por encima de la cabeza; trabaja glúteos, hombros y core para ganar potencia, fuerza y coordinación. Se suele hacer a una mano.",
+		"breathing": "Inspira en la bisagra y la preparación, y suelta el aire con fuerza al empujar con la cadera y al hacer el press; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o muñeca.",
+			"Empieza con poco peso hasta dominar la técnica.",
+			"Mantén siempre la columna neutra.",
+			"Asegúrate de tener espacio libre alrededor."
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas y luego la cadera adelante con fuerza para subirla.",
+			"Lleva el codo atrás para guiar la kettlebell cerca del cuerpo hasta el rack, apoyada en el antebrazo.",
+			"Estabilízate en el rack con el core tenso, la muñeca recta y el codo pegado.",
+			"Empuja la kettlebell por encima de la cabeza hasta extender del todo el brazo, con el bíceps junto a la oreja.",
+			"Baja con control a la posición de rack.",
+			"Guía la kettlebell hasta el suelo o entre las piernas para la siguiente repetición."
+		],
+		"cues": [
+			"Empuja con la cadera, no con los brazos.",
+			"Recibe suave sobre el antebrazo.",
+			"Press vertical sobre el hombro.",
+			"Aprieta glúteos al bloquear.",
+			"Codo pegado."
+		],
+		"mistakes": [
+			"Tirar con el brazo en vez de con la cadera.",
+			"La kettlebell golpea el antebrazo.",
+			"Arquear la zona lumbar en el press.",
+			"Doblar la muñeca en el rack.",
+			"Apartarse de la kettlebell."
+		]
+	},
+	"kettlebell-clean-squat-and-press": {
+		"description": "Complejo de cuerpo entero con kettlebell que combina clean, sentadilla y press por encima de la cabeza para ganar fuerza, potencia y coordinación; trabaja cuádriceps, glúteos, hombros y core.",
+		"breathing": "Inspira en el clean y al bajar en la sentadilla; suelta el aire con fuerza al subir y hacer el press.",
+		"safety": [
+			"Tensa el core para proteger la espalda",
+			"Evita que la kettlebell golpee la muñeca en el rack",
+			"Calienta hombros y cadera",
+			"Al principio, usa poco peso",
+			"Para si te duele el hombro o la espalda",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Empuja con fuerza con los talones para llevar la kettlebell al rack, a la altura del pecho, con el antebrazo vertical.",
+			"Desde el rack, lleva la cadera atrás y dobla las rodillas hasta que los muslos queden paralelos al suelo.",
+			"Sube empujando con los talones mientras empujas la kettlebell por encima de la cabeza hasta extender del todo el brazo.",
+			"Baja la kettlebell con control al rack.",
+			"Deshaz el clean para devolver la kettlebell al suelo."
+		],
+		"cues": [
+			"Kettlebell cerca del cuerpo",
+			"Core tenso todo el tiempo",
+			"Codo bajo la kettlebell en el rack",
+			"Cadera explosiva",
+			"Columna siempre neutra",
+			"Press vertical"
+		],
+		"mistakes": [
+			"La kettlebell golpea la muñeca",
+			"Redondear la espalda en el clean",
+			"Rodillas hacia dentro en la sentadilla",
+			"Empujar con la muñeca doblada",
+			"Arquear demasiado la zona lumbar",
+			"Mala transición entre fases"
+		]
+	},
+	"kettlebell-curtsy-lunge": {
+		"description": "Variante unilateral de la zancada en la que la pierna de atrás se cruza por detrás de la de delante, con una kettlebell; trabaja glúteos y cuádriceps para ganar fuerza en el tren inferior, estabilidad de cadera y equilibrio.",
+		"breathing": "Inspira al bajar a la zancada y suelta el aire al subir empujando con el talón de delante, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Baja menos si tienes poca movilidad de cadera",
+			"Muévete con control para no forzar las articulaciones",
+			"Consulta a un profesional si tienes problemas de rodilla"
+		],
+		"steps": [
+			"Lleva un pie atrás en diagonal, por detrás del otro, cruzándolo como en una reverencia.",
+			"Dobla las dos rodillas hasta que el muslo de delante quede paralelo al suelo y la rodilla de atrás casi lo roce.",
+			"Mantén la rodilla de delante sobre el tobillo y la cadera de frente.",
+			"Empuja con el talón de delante para subir y junta los pies.",
+			"Cambia de lado o alterna según lo indicado."
+		],
+		"cues": [
+			"Torso erguido",
+			"Cadera de frente",
+			"Rodilla en línea con el pie",
+			"Empuja con el talón de delante",
+			"Core activo"
+		],
+		"mistakes": [
+			"Inclinar el torso hacia delante",
+			"La rodilla de delante se va hacia dentro",
+			"Girar la cadera",
+			"Dar el paso demasiado atrás",
+			"Dejar caer el talón de atrás"
+		]
+	},
+	"kettlebell-deadlift": {
+		"description": "Bisagra de cadera con kettlebell que trabaja glúteos, isquiotibiales y zona lumbar para fortalecer la cadena posterior y ganar fuerza funcional para levantar cosas en el día a día.",
+		"breathing": "Inspira hondo para tensar el core antes de levantar y suelta el aire al pasar el punto más difícil de la subida.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Usa menos peso para aprender la técnica",
+			"Asegúrate de tener espacio libre alrededor",
+			"Practica antes la bisagra sin peso",
+			"Consulta a un médico si tienes antecedentes de lesiones"
+		],
+		"steps": [
+			"Lleva la cadera atrás en bisagra, con las rodillas un poco flexionadas y el pecho arriba.",
+			"Agarra el asa de la kettlebell con las dos manos y los brazos estirados.",
+			"Tensa el core y los dorsales y empuja el suelo con los talones.",
+			"Extiende cadera y rodillas para ponerte de pie, con la kettlebell cerca del cuerpo.",
+			"Aprieta los glúteos arriba, con los hombros sobre la cadera.",
+			"Lleva la cadera atrás para bajar la kettlebell al suelo con control."
+		],
+		"cues": [
+			"Primero la cadera atrás",
+			"Columna siempre neutra",
+			"Empuja con los talones",
+			"Peso cerca del cuerpo",
+			"Aprieta glúteos",
+			"Core bien tenso"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Hacer una sentadilla en vez de una bisagra",
+			"Dejar que la kettlebell se aleje",
+			"Hiperextender arriba",
+			"Agarre flojo",
+			"Levantar los talones del suelo"
+		]
+	},
+	"kettlebell-farmers-walk": {
+		"description": "Acarreo con una kettlebell en cada mano, a los lados, que trabaja antebrazos, trapecios y core para ganar fuerza de agarre y estabilidad en todo el cuerpo; se suele ajustar con el peso o la distancia.",
+		"breathing": "Inspira y tensa el core antes de levantar; al caminar, respira por la nariz de forma corta y rítmica.",
+		"safety": [
+			"Mantén la espalda recta al coger y al dejar las pesas",
+			"Para si te falla el agarre para que no te caigan en los pies",
+			"Asegúrate de que el recorrido está libre de obstáculos"
+		],
+		"steps": [
+			"Empuja el suelo para ponerte de pie y levanta las kettlebells con la espalda recta.",
+			"Retrae un poco las escápulas y tensa el core.",
+			"Camina con pasos cortos y controlados, moviendo el torso lo menos posible.",
+			"Mantén la postura erguida y la mirada al frente durante todo el recorrido.",
+			"Para y haz una bisagra de cadera para dejar las pesas con seguridad."
+		],
+		"cues": [
+			"Agarre fuerte",
+			"Costillas abajo",
+			"Pasos cortos",
+			"Columna larga",
+			"Hombros atrás"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Balancear las pesas",
+			"Dar pasos demasiado largos",
+			"Encoger los hombros",
+			"Inclinarse hacia un lado"
+		]
+	},
+	"kettlebell-floor-press": {
+		"description": "Empuje horizontal tumbado en el suelo que trabaja pecho y tríceps para ganar fuerza y masa muscular en el tren superior; el recorrido limitado ayuda a la estabilidad del hombro.",
+		"breathing": "Inspira al bajar las kettlebells, suelta el aire al empujar y mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes una lesión aguda de hombro",
+			"Empieza con poco peso",
+			"Deja espacio libre alrededor del cuerpo",
+			"Consulta a un profesional si tienes problemas de muñeca"
+		],
+		"steps": [
+			"Tensa el core para pegar la zona lumbar al suelo.",
+			"Empuja las kettlebells hacia arriba hasta extender del todo los brazos.",
+			"Mantén los antebrazos verticales y las escápulas apoyadas en el suelo.",
+			"Haz una breve pausa arriba sin bloquear los codos.",
+			"Baja las kettlebells con control hasta que los brazos toquen el suelo.",
+			"Repite hasta completar las repeticiones, sin perder la tensión."
+		],
+		"cues": [
+			"Codos a 45 grados",
+			"Escápulas abajo y atrás",
+			"Core tenso, espalda pegada",
+			"Agarre firme, muñecas rectas"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Arquear la zona lumbar",
+			"Rebotar los codos en el suelo",
+			"Bloquear los codos arriba"
+		]
+	},
+	"kettlebell-front-raise": {
+		"description": "Ejercicio que aísla la parte delantera del deltoides para ganar fuerza, resistencia y definición en el hombro; eficaz para la hipertrofia y la estabilidad si se sube con control.",
+		"breathing": "Inspira al bajar; suelta el aire al subir la kettlebell, con el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"Usa poco peso y prioriza la técnica",
+			"No balancees el cuerpo para subir",
+			"Mantén los codos un poco flexionados para proteger las articulaciones",
+			"Para si notas tensión en la zona lumbar"
+		],
+		"steps": [
+			"Suelta el aire y sube la kettlebell recta hacia delante desde los hombros, con los brazos casi estirados.",
+			"Sube hasta que los brazos queden paralelos al suelo o un poco más arriba.",
+			"Haz una breve pausa arriba apretando la parte delantera del hombro.",
+			"Inspira y baja la kettlebell despacio a la posición inicial.",
+			"Repite hasta completar las repeticiones, con control."
+		],
+		"cues": [
+			"Sube desde los hombros",
+			"Codos un poco flexionados",
+			"Core bien tenso",
+			"Sin balancear el cuerpo",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Coger impulso con el torso",
+			"Bloquear del todo los codos",
+			"Subir por encima de los hombros",
+			"No tensar el core",
+			"Bajar el peso demasiado rápido"
+		]
+	},
+	"kettlebell-goblet-bulgarian-split-squat": {
+		"description": "Variante unilateral de la zancada con una kettlebell a la altura del pecho y el pie de atrás elevado; trabaja cuádriceps y glúteos para ganar fuerza y estabilidad a una pierna.",
+		"breathing": "Inspira al bajar, tensa abajo y suelta el aire al volver a subir.",
+		"safety": [
+			"Usa un banco estable",
+			"Empieza con menos peso hasta dominar el equilibrio"
+		],
+		"steps": [
+			"Tensa el core y mantén el torso erguido.",
+			"Baja la cadera hasta que el muslo de delante quede paralelo al suelo.",
+			"Mantén la rodilla de delante en línea con la punta del pie.",
+			"Empuja con el pie de delante para volver a la posición inicial."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Codos pegados",
+			"Empuja con el talón",
+			"Costillas abajo"
+		],
+		"mistakes": [
+			"Levantar el talón de delante",
+			"Inclinarse demasiado hacia delante",
+			"Rodilla hacia dentro",
+			"Hacer el trabajo con la pierna de atrás"
+		]
+	},
+	"kettlebell-goblet-carry": {
+		"description": "Acarreo con una kettlebell sujeta a la altura del pecho que trabaja core, agarre y parte alta de la espalda para ganar fuerza, mejorar la postura y la capacidad funcional; se camina una distancia o un tiempo fijados.",
+		"breathing": "Respira por la nariz de forma natural y continua; tensa el core en cada espiración sin aguantar la respiración.",
+		"safety": [
+			"Empieza con poco peso hasta dominar la técnica",
+			"Asegúrate de tener espacio libre para caminar",
+			"Usa una superficie estable y que no resbale",
+			"Evítalo si tienes dolor agudo de espalda",
+			"Progresa poco a poco, como mucho un 10 % por semana",
+			"Para si pierdes la técnica o notas dolor"
+		],
+		"steps": [
+			"Agarra firme la kettlebell por los laterales del asa, a la altura del pecho.",
+			"Tensa el core, baja las costillas y aprieta los glúteos.",
+			"Camina con pasos cortos y controlados, apoyando primero el talón.",
+			"Mantén la postura erguida, sin dejar que el torso se incline ni gire.",
+			"Mantén las rodillas un poco flexionadas y un ritmo constante.",
+			"Al terminar, baja la kettlebell al suelo con control."
+		],
+		"cues": [
+			"Core bien tenso",
+			"Hombros atrás y abajo",
+			"Camina con intención",
+			"Que el peso no te venza",
+			"Mantén la tensión"
+		],
+		"mistakes": [
+			"Inclinarse hacia delante",
+			"Redondear o arquear la espalda",
+			"Encoger los hombros",
+			"Pasos con prisa",
+			"Apretar demasiado el agarre",
+			"Respirar mal"
+		]
+	},
+	"kettlebell-goblet-curtsy-lunge": {
+		"description": "Ejercicio unilateral de tren inferior con una kettlebell a la altura del pecho que trabaja glúteos y cuádriceps para ganar fuerza y estabilidad de cadera con un movimiento en diagonal.",
+		"breathing": "Inspira al dar el paso atrás y bajar a la zancada; suelta el aire al subir de nuevo.",
+		"safety": [
+			"Apoya bien los pies antes de bajar",
+			"Para si notas un dolor punzante en la rodilla",
+			"Mantén la columna neutra todo el tiempo"
+		],
+		"steps": [
+			"Pasa el peso a un pie y lleva la otra pierna atrás en diagonal.",
+			"Baja la cadera hasta que el muslo de delante quede paralelo al suelo y la rodilla de atrás quede justo encima del suelo.",
+			"Mantén el torso erguido y la rodilla de delante en línea con la punta del pie.",
+			"Empuja con el talón de delante para volver a la posición inicial.",
+			"Haz todas las repeticiones de un lado o alterna las piernas, según lo programado."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Paso en diagonal",
+			"Cadera de frente",
+			"Peso en el talón de delante",
+			"Aprieta el asa"
+		],
+		"mistakes": [
+			"Girar la cadera",
+			"Golpear el suelo con la rodilla de atrás",
+			"La rodilla de delante se va hacia dentro",
+			"Inclinarse demasiado hacia delante"
+		]
+	},
+	"kettlebell-goblet-pulse-squat": {
+		"description": "Variante de la sentadilla con kettlebell que añade pequeños rebotes abajo para alargar el tiempo bajo tensión; trabaja cuádriceps y glúteos para ganar masa muscular y resistencia.",
+		"breathing": "Inspira para tensar el core antes de bajar, aguanta el aire o respira corto durante los rebotes y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Agarra bien la kettlebell por los laterales del asa.",
+			"Mantén la columna neutra durante todo el movimiento."
+		],
+		"steps": [
+			"Inspira y baja doblando rodillas y cadera, con el pecho erguido.",
+			"Baja hasta que los muslos queden al menos paralelos al suelo.",
+			"Haz 1–3 pequeños rebotes abajo, subiendo un poco y volviendo a bajar.",
+			"Suelta el aire y empuja el suelo para volver a la posición inicial."
+		],
+		"cues": [
+			"Aprieta el asa",
+			"Codos por dentro de las rodillas",
+			"Pecho arriba",
+			"Empuja el suelo"
+		],
+		"mistakes": [
+			"Hundir el pecho",
+			"Levantar los talones",
+			"Rebotar sin control",
+			"Rodillas hacia dentro"
+		]
+	},
+	"kettlebell-goblet-reverse-lunge": {
+		"description": "Ejercicio unilateral de tren inferior con una kettlebell a la altura del pecho en el que se da un paso atrás a la zancada; trabaja cuádriceps y glúteos para ganar fuerza en las piernas, equilibrio y estabilidad del core. Una variante de zancada que cuida las rodillas.",
+		"breathing": "Inspira al bajar a la zancada; suelta el aire al volver a ponerte de pie, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Usa menos peso si te cuesta mantener el equilibrio",
+			"Mantén la rodilla de delante en línea con la punta del pie",
+			"Empieza sin peso para aprender la técnica",
+			"Consulta a un profesional si tienes problemas de espalda"
+		],
+		"steps": [
+			"Da un paso atrás con un pie y apóyalo entero.",
+			"Dobla las dos rodillas hasta que el muslo de delante quede paralelo al suelo y la rodilla de atrás casi lo roce.",
+			"Mantén el torso erguido y la rodilla de delante sobre el tobillo.",
+			"Empuja con el talón de delante para extender rodillas y cadera y devuelve el pie de atrás a la posición inicial.",
+			"Cambia de pierna o haz todas las repeticiones de un lado."
+		],
+		"cues": [
+			"Torso alto",
+			"Rodilla de delante en línea con el pie",
+			"Empuja con el talón de delante",
+			"Core tenso",
+			"Codos pegados"
+		],
+		"mistakes": [
+			"Inclinarse hacia delante",
+			"Rodilla hacia dentro",
+			"Bajar con prisa",
+			"Pies demasiado juntos",
+			"Agarrar mal la kettlebell"
+		]
+	},
+	"kettlebell-goblet-squat-to-lunge": {
+		"description": "Combina una sentadilla goblet con kettlebell y una zancada unilateral para trabajar cuádriceps, glúteos y core, y ganar fuerza en el tren inferior, equilibrio y coordinación.",
+		"breathing": "Inspira al bajar en la sentadilla y en la zancada, y suelta el aire al subir, tensando el core para estabilizar la columna.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla o de espalda",
+			"Usa menos peso si te cuesta mantener el equilibrio",
+			"Apoya bien los pies",
+			"Para si pierdes la técnica",
+			"Consulta a un profesional para adaptar el ejercicio"
+		],
+		"steps": [
+			"Inspira y baja a la sentadilla llevando la cadera atrás, con las rodillas en línea con los pies, hasta que los muslos queden paralelos al suelo.",
+			"Suelta el aire y empuja con los talones hasta ponerte de pie del todo.",
+			"Inspira y da un paso atrás con un pie a una zancada inversa, bajando hasta que la rodilla de atrás casi toque el suelo y la de delante quede sobre el tobillo.",
+			"Suelta el aire y empuja con el talón de delante para volver de pie.",
+			"Repite la zancada con la otra pierna.",
+			"Alterna sentadilla y zancadas hasta completar las repeticiones.",
+			"Mantén el torso erguido y el core tenso todo el tiempo."
+		],
+		"cues": [
+			"Pecho alto",
+			"Rodillas en línea con los pies",
+			"Core tenso",
+			"Empuja con los talones",
+			"Torso erguido",
+			"Transiciones con control"
+		],
+		"mistakes": [
+			"Rodillas hacia dentro",
+			"Inclinarse hacia delante",
+			"Golpear el suelo con la rodilla de atrás",
+			"Core flojo",
+			"Pasos desiguales",
+			"Transiciones con prisa"
+		]
+	},
+	"kettlebell-high-pull": {
+		"description": "Tirón explosivo con kettlebell que trabaja glúteos, isquiotibiales, trapecios y deltoides para ganar potencia y forma física; es el paso intermedio entre el swing y el snatch.",
+		"breathing": "Inspira en el retroceso y suelta el aire con fuerza al empujar con la cadera y tirar.",
+		"safety": [
+			"Domina el swing a una mano antes de intentarlo",
+			"Empieza con poco peso",
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Mantén el codo alto para no forzar el hombro",
+			"Baja con control para no dar tirones",
+			"Mantén la muñeca recta"
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas mientras inspiras.",
+			"Lleva la cadera adelante con fuerza, empujando con los talones, para subir la kettlebell.",
+			"Cuando la kettlebell llegue a la altura del pecho, tira del codo alto y abierto hacia el hombro.",
+			"Mantén la muñeca recta y la kettlebell cerca del cuerpo.",
+			"Devuelve la kettlebell por la misma trayectoria para bajarla con control.",
+			"Encadena el siguiente swing desde entre las piernas sin pausa.",
+			"Cambia de brazo al terminar la serie."
+		],
+		"cues": [
+			"Primero la cadera",
+			"Codo por encima de la muñeca",
+			"Kettlebell cerca del cuerpo",
+			"Core bien tenso",
+			"Columna siempre neutra"
+		],
+		"mistakes": [
+			"Redondear la espalda en la bisagra",
+			"Tirar con el brazo en vez de con la cadera",
+			"Dejar que la kettlebell se aleje del cuerpo",
+			"Encoger los hombros",
+			"Dejar caer la kettlebell sin control"
+		]
+	},
+	"kettlebell-hip-thrust": {
+		"description": "Extensión de cadera con kettlebell, con la parte alta de la espalda apoyada en un banco, que trabaja glúteos e isquiotibiales para ganar fuerza y potencia en la cadena posterior.",
+		"breathing": "Inspira al bajar la cadera; suelta el aire con fuerza al subirla.",
+		"safety": [
+			"Asegúrate de que el banco está apoyado contra una pared o algo pesado",
+			"Pon una almohadilla o una toalla bajo la kettlebell si te molesta",
+			"Para si notas un dolor punzante en la zona lumbar"
+		],
+		"steps": [
+			"Tensa el core y sujeta bien la kettlebell con las manos.",
+			"Empuja con los talones para subir la cadera hasta extenderla del todo.",
+			"Aprieta fuerte los glúteos arriba, con la barbilla metida.",
+			"Comprueba que hombros, cadera y rodillas forman una línea recta.",
+			"Baja la cadera con control hasta que los glúteos queden justo por encima del suelo."
+		],
+		"cues": [
+			"Barbilla metida",
+			"Costillas abajo",
+			"Empuja con los talones",
+			"Aprieta glúteos",
+			"Espinillas verticales arriba"
+		],
+		"mistakes": [
+			"Hiperextender la zona lumbar",
+			"Echar la cabeza atrás",
+			"Levantar los talones del suelo",
+			"No extender del todo la cadera",
+			"El banco se desliza hacia atrás"
+		]
+	},
+	"kettlebell-incline-bench-press": {
+		"description": "Press inclinado con kettlebells que trabaja la parte alta del pecho, la parte delantera del hombro y los tríceps para ganar fuerza y masa muscular en el tren superior; con agarre neutro en banco regulable, pone el foco en la porción clavicular.",
+		"breathing": "Inspira al bajar; suelta el aire con fuerza al empujar, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro",
+			"Comprueba que el banco está bien fijado",
+			"Usa menos peso si el agarre no es estable",
+			"Para si notas molestias en el manguito rotador",
+			"Mantén los pies apoyados en el suelo para tener estabilidad"
+		],
+		"steps": [
+			"Inspira y tensa el core.",
+			"Empuja las kettlebells hacia el techo hasta extender los brazos.",
+			"Aprieta el pecho arriba sin bloquear los codos.",
+			"Suelta el aire y baja las kettlebells con control hasta el pecho.",
+			"Repite hasta completar las repeticiones.",
+			"Incorpórate con cuidado para dejar las kettlebells."
+		],
+		"cues": [
+			"Codos a 45 grados del torso",
+			"Escápulas abajo",
+			"Empuja con los talones",
+			"Muñecas neutras",
+			"Empuja en arco"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Arquear demasiado la zona lumbar",
+			"Rebotar el peso en el pecho",
+			"Despegar la cadera del banco",
+			"Bloquear los codos arriba"
+		]
+	},
+	"kettlebell-kneeling-wood-chop": {
+		"description": "Ejercicio de core con rotación, con una rodilla en el suelo y una kettlebell, que trabaja oblicuos y abdominales para ganar fuerza funcional, estabilidad y coordinación; imita los movimientos en diagonal de muchos deportes.",
+		"breathing": "Suelta el aire al subir en diagonal; inspira al bajar la kettlebell a la posición inicial. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Empieza con poco peso",
+			"Consulta a un profesional si tienes problemas de cadera o de hombro",
+			"Mantén la columna neutra para proteger la espalda",
+			"Para si notas un dolor punzante"
+		],
+		"steps": [
+			"Suelta el aire y gira el torso para subir la kettlebell en diagonal, cruzando el cuerpo hacia el hombro contrario.",
+			"Mantén los brazos extendidos, con los codos un poco flexionados, y sigue la kettlebell con la mirada.",
+			"Llega a la máxima extensión arriba sin perder la columna neutra.",
+			"Inspira y baja la kettlebell con control hasta la cadera, a la posición inicial.",
+			"No te dejes llevar por la inercia al volver."
+		],
+		"cues": [
+			"Gira desde el core",
+			"Cadera de frente",
+			"La mirada sigue a la kettlebell",
+			"Postura alta",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Girar desde la zona lumbar",
+			"Balancear con los brazos",
+			"Inclinar el torso",
+			"Volver con inercia",
+			"Girar demasiado la cadera"
+		]
+	},
+	"kettlebell-lateral-raise": {
+		"description": "Ejercicio de aislamiento que trabaja la parte lateral del deltoides para ganar anchura y estabilidad en los hombros; la carga descentrada de la kettlebell lo hace más exigente. Ideal para hipertrofia y resistencia.",
+		"breathing": "Inspira al bajar y suelta el aire al subir; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"No uses tanto peso que pierdas la técnica",
+			"Para si te duele el hombro",
+			"Calienta antes los hombros",
+			"Si eres principiante, usa poco peso"
+		],
+		"steps": [
+			"Suelta el aire y sube los brazos hacia los lados hasta que los codos lleguen a la altura de los hombros.",
+			"Mantén los codos un poco flexionados y sube guiando con ellos.",
+			"Haz una breve pausa arriba y aprieta los hombros.",
+			"Inspira y baja las kettlebells despacio a la posición inicial.",
+			"Mantén la columna neutra y no encojas los hombros."
+		],
+		"cues": [
+			"Sube con los codos",
+			"Codos un poco flexionados",
+			"Columna neutra",
+			"Aprieta arriba",
+			"Bajada controlada"
+		],
+		"mistakes": [
+			"Balancearse para coger impulso",
+			"Subir por encima de los hombros",
+			"Encoger los hombros",
+			"Bloquear los codos",
+			"Inclinar el torso"
+		]
+	},
+	"kettlebell-lunge-and-press": {
+		"description": "Ejercicio compuesto de cuerpo entero que combina una zancada hacia delante con un press por encima de la cabeza con kettlebell; trabaja cuádriceps, glúteos, hombros y core para ganar fuerza, equilibrio y forma física.",
+		"breathing": "Inspira al bajar a la zancada y suelta el aire al subir y empujar por encima de la cabeza, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes una lesión aguda de rodilla o de hombro",
+			"Empieza con poco peso",
+			"Mantén la columna neutra",
+			"Asegúrate de tener espacio para dar el paso adelante",
+			"Para si te duelen las articulaciones",
+			"Avanza con la pierna contraria para mantener el equilibrio"
+		],
+		"steps": [
+			"Da un paso adelante con la pierna contraria al brazo que lleva la kettlebell.",
+			"Dobla las dos rodillas hasta que el muslo de delante quede paralelo al suelo y la rodilla de atrás quede justo encima del suelo.",
+			"Empuja con el talón de delante para subir mientras empujas la kettlebell por encima de la cabeza.",
+			"Extiende del todo el brazo arriba con el hombro estable.",
+			"Baja la kettlebell con control a la posición de rack.",
+			"Vuelve con la pierna de delante a la posición inicial."
+		],
+		"cues": [
+			"Torso erguido",
+			"Rodilla en línea con el pie",
+			"Empuja con el talón",
+			"Core tenso todo el tiempo",
+			"Press vertical",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Rodilla hacia dentro",
+			"Inclinarse hacia delante",
+			"Hacer el press a tirones",
+			"Arquear la espalda",
+			"No bajar lo suficiente en la zancada",
+			"Bloquear los codos"
+		]
+	},
+	"kettlebell-overhead-tricep-extension": {
+		"description": "Extensión por encima de la cabeza con kettlebell que aísla el tríceps, sobre todo la cabeza larga, para ganar fuerza y masa muscular en los brazos; la carga descentrada obliga a estabilizar con los hombros y el core.",
+		"breathing": "Inspira al bajar la kettlebell y suelta el aire al extender los brazos.",
+		"safety": [
+			"Empieza con poco peso hasta dominar la técnica",
+			"Evítalo si tienes dolor de hombro o de codo",
+			"Asegúrate de tener espacio libre por encima",
+			"Tensa el core para no hiperextender la espalda"
+		],
+		"steps": [
+			"Dobla los codos para bajar la kettlebell por detrás de la cabeza, sin mover los brazos.",
+			"Baja hasta que los antebrazos toquen los bíceps o hasta donde te deje la movilidad, notando el estiramiento en el tríceps.",
+			"Contrae el tríceps para extender los codos y volver a subir la kettlebell.",
+			"Estira del todo los brazos arriba apretando el tríceps.",
+			"Repite hasta completar las repeticiones, sin dejar de tensar el core."
+		],
+		"cues": [
+			"Codos cerca de las orejas",
+			"Core bien tenso",
+			"Aprieta el tríceps arriba",
+			"Brazos fijos",
+			"Muñeca recta y firme"
+		],
+		"mistakes": [
+			"Abrir los codos",
+			"Arquear la zona lumbar",
+			"Subir con impulso",
+			"Recorrido incompleto",
+			"Agarre demasiado flojo"
+		]
+	},
+	"kettlebell-push-press": {
+		"description": "Press explosivo de cuerpo entero con kettlebell e impulso de piernas que trabaja hombros, tríceps, cuádriceps y glúteos para ganar potencia y resistencia de fuerza; se suele hacer con una o con dos kettlebells.",
+		"breathing": "Inspira en la flexión y suelta el aire con fuerza al impulsar y empujar, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro o dolor lumbar.",
+			"Asegúrate de tener movilidad de hombro suficiente antes de usar cargas pesadas.",
+			"Empieza con poco peso hasta dominar la técnica.",
+			"Mantén los talones en el suelo para no desequilibrarte.",
+			"No pases de tu 5RM si no puedes soltar el peso con seguridad.",
+			"Consulta a un profesional si tienes dudas con la técnica."
+		],
+		"steps": [
+			"Flexiona un poco las rodillas, con los talones en el suelo y el torso erguido.",
+			"Extiende cadera y piernas de forma explosiva para generar impulso.",
+			"Empuja la kettlebell por encima de la cabeza cuando empiece a frenar y extiende del todo el brazo.",
+			"Bloquea el codo con la kettlebell sobre el hombro y el bíceps junto a la oreja.",
+			"Baja con control a la posición de rack, flexionando un poco las rodillas para amortiguar.",
+			"Repite hasta completar las repeticiones con la columna neutra."
+		],
+		"cues": [
+			"Empuja con las piernas, no con los brazos.",
+			"Codos pegados.",
+			"Talones en el suelo.",
+			"Core tenso todo el tiempo.",
+			"Hombros abajo, lejos de las orejas.",
+			"Empuja en línea recta."
+		],
+		"mistakes": [
+			"Usar solo la fuerza del brazo, sin impulso de piernas.",
+			"Arquear la espalda al bloquear.",
+			"Encoger los hombros.",
+			"Rodillas hacia dentro.",
+			"No extender del todo arriba.",
+			"Dejar caer el peso sin control al bajar."
+		]
+	},
+	"kettlebell-rear-delt-row": {
+		"description": "Remo con kettlebells y el torso inclinado que trabaja la parte posterior del deltoides y la parte alta de la espalda para ganar estabilidad en los hombros y mejorar la postura; se usa para ganar fuerza y masa muscular en el tren superior.",
+		"breathing": "Inspira al bajar y suelta el aire al tirar y apretar.",
+		"safety": [
+			"No hagas movimientos bruscos",
+			"Empieza con poco peso",
+			"Mantén el cuello neutro",
+			"Haz bien la bisagra de cadera",
+			"Consulta a un médico si tienes problemas de hombro"
+		],
+		"steps": [
+			"Tensa el core y tira de las kettlebells hacia las costillas bajas.",
+			"Lleva los codos hacia arriba y hacia fuera, a 45–60 grados.",
+			"Junta las escápulas arriba.",
+			"Aguanta la contracción un segundo.",
+			"Baja las kettlebells despacio a la posición inicial.",
+			"Repite hasta completar las repeticiones."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Codos un poco abiertos",
+			"Espalda recta",
+			"Tira con la parte posterior del hombro",
+			"Columna neutra"
+		],
+		"mistakes": [
+			"Balancearse para coger impulso",
+			"Redondear la espalda",
+			"Tirar solo con los bíceps",
+			"Abrir demasiado los codos",
+			"Dejar caer la cabeza"
+		]
+	},
+	"kettlebell-renegade-row": {
+		"description": "Ejercicio compuesto de estabilidad que combina una plancha alta con remos alternos a una mano con kettlebells; trabaja dorsales y core para ganar fuerza antirrotación.",
+		"breathing": "Suelta el aire al tirar del peso, con el core muy tenso; inspira al bajarlo al suelo.",
+		"safety": [
+			"Usa kettlebells de base plana para que no rueden",
+			"Evítalo si te duelen las muñecas",
+			"Mantén la columna neutra todo el tiempo"
+		],
+		"steps": [
+			"Tensa el core y los glúteos para mantener la espalda recta y firme.",
+			"Empuja el suelo con fuerza con un brazo mientras tiras de la otra kettlebell hacia la cadera.",
+			"Mantén la cadera paralela al suelo, sin dejar que gire.",
+			"Baja el peso con control a la posición inicial.",
+			"Repite con el otro lado, alternando los brazos hasta completar las repeticiones."
+		],
+		"cues": [
+			"Cadera nivelada",
+			"Aprieta el asa",
+			"Empuja el suelo",
+			"Sin girar",
+			"Glúteos apretados"
+		],
+		"mistakes": [
+			"Girar la cadera para subir el peso",
+			"Zona lumbar hundida",
+			"Pies demasiado juntos",
+			"Muñecas hundidas"
+		]
+	},
+	"kettlebell-reverse-lunge-and-press": {
+		"description": "Zancada inversa con kettlebell combinada con un press por encima de la cabeza que trabaja cuádriceps, glúteos y deltoides para ganar fuerza en todo el cuerpo, estabilidad y coordinación; se suele hacer a un lado para exigir más equilibrio.",
+		"breathing": "Inspira al bajar a la zancada y suelta el aire con fuerza al subir y empujar por encima de la cabeza, con el core tenso.",
+		"safety": [
+			"Usa un peso que puedas controlar",
+			"Mantén la columna neutra para no cargar la zona lumbar",
+			"Para si te duele el hombro o la rodilla",
+			"Apoya bien los pies para no caerte"
+		],
+		"steps": [
+			"Da un paso atrás con la pierna del mismo lado que la kettlebell y dobla las dos rodillas hasta que el muslo de delante quede paralelo al suelo.",
+			"Mantén el torso erguido y la rodilla de delante sobre el tobillo, con la rodilla de atrás justo encima del suelo.",
+			"Empuja con el talón de delante para ponerte de pie y, a la vez, empuja la kettlebell por encima de la cabeza hasta extender del todo el brazo.",
+			"Baja la kettlebell a la posición de rack mientras te preparas para el siguiente paso atrás.",
+			"Haz todas las repeticiones de un lado y luego pasa la kettlebell al otro brazo y repite con la otra pierna."
+		],
+		"cues": [
+			"Empuja con el talón de delante",
+			"Torso erguido",
+			"Press vertical",
+			"Codo pegado en el rack",
+			"Core tenso todo el tiempo"
+		],
+		"mistakes": [
+			"Inclinarse hacia delante en la zancada",
+			"Encoger los hombros en el press",
+			"La rodilla de delante se va hacia dentro",
+			"Bajar con prisa",
+			"Perder el equilibrio al dar el paso atrás"
+		]
+	},
+	"kettlebell-romanian-deadlift": {
+		"description": "Bisagra de cadera con kettlebell que trabaja isquiotibiales y glúteos para fortalecer la cadena posterior y mejorar la mecánica de cadera; se usa para ganar estabilidad y prevenir lesiones.",
+		"breathing": "Inspira al hacer la bisagra y bajar la kettlebell; suelta el aire al llevar la cadera adelante para subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar.",
+			"Empieza con poco peso hasta dominar la técnica.",
+			"Calienta antes cadera e isquiotibiales.",
+			"Para si notas un dolor punzante en la espalda o los isquiotibiales."
+		],
+		"steps": [
+			"Lleva la cadera atrás para iniciar la bisagra, con las espinillas verticales.",
+			"Baja la kettlebell pegada a las piernas hasta notar el estiramiento en los isquiotibiales o hasta que el torso quede paralelo al suelo.",
+			"Mantén la kettlebell cerca del cuerpo durante toda la bajada.",
+			"Lleva la cadera adelante empujando con los talones para subir y aprieta los glúteos arriba.",
+			"No hiperextiendas la zona lumbar arriba."
+		],
+		"cues": [
+			"Bisagra de cadera, no sentadilla.",
+			"Espalda recta y neutra.",
+			"Aprieta glúteos para subir.",
+			"Kettlebell pegada a las piernas.",
+			"Cadera atrás, como si cerraras una puerta."
+		],
+		"mistakes": [
+			"Redondear la espalda en la bisagra.",
+			"Doblar demasiado las rodillas, como en una sentadilla.",
+			"Dejar que la kettlebell se aleje del cuerpo.",
+			"Hiperextender la zona lumbar arriba.",
+			"No tensar el core para estabilizar."
+		]
+	},
+	"kettlebell-shoulder-press": {
+		"description": "Press por encima de la cabeza con kettlebells que trabaja deltoides y tríceps para ganar fuerza y estabilidad en los hombros; la carga descentrada exige tensar el core y mantener el equilibrio, lo que da fuerza funcional.",
+		"breathing": "Inspira al bajar; suelta el aire al empujar por encima de la cabeza, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro",
+			"Usa menos peso si tienes poca movilidad",
+			"Mantén la columna neutra para no cargar la zona lumbar",
+			"Coloca bien la kettlebell en el rack para no forzar la muñeca",
+			"Para si te mareas o pierdes la estabilidad"
+		],
+		"steps": [
+			"Tensa el core y los glúteos y agarra el suelo con los dedos de los pies.",
+			"Empuja las kettlebells por encima de la cabeza extendiendo los codos, con un ligero arco para no darte en la cabeza.",
+			"Bloquea del todo los brazos con las kettlebells justo encima de los hombros.",
+			"Haz una breve pausa arriba para estabilizarte.",
+			"Baja las kettlebells con control a la posición de rack, activando los dorsales.",
+			"Repite hasta completar las repeticiones, con todo el cuerpo en tensión."
+		],
+		"cues": [
+			"Hombros abajo",
+			"Empuja con los talones",
+			"Core tenso",
+			"Codos adelante",
+			"Columna neutra",
+			"Bíceps junto a las orejas"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Encoger los hombros",
+			"Abrir demasiado los codos",
+			"Dejar caer el peso sin control",
+			"Hiperextender la muñeca",
+			"Inclinarse a los lados"
+		]
+	},
+	"kettlebell-shrug": {
+		"description": "Encogimiento de hombros con kettlebells que trabaja la parte superior del trapecio para ganar fuerza y tamaño y mejorar la postura; habitual en rutinas de hipertrofia del tren superior.",
+		"breathing": "Inspira al bajar; suelta el aire al subir los hombros, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o de cuello",
+			"Empieza con poco peso",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Sube los hombros rectos hacia las orejas sin doblar los codos.",
+			"Haz una pausa arriba y aprieta el trapecio.",
+			"Baja los hombros despacio a la posición inicial."
+		],
+		"cues": [
+			"Brazos estirados",
+			"Sin girar los hombros",
+			"Aprieta fuerte el trapecio",
+			"Mirada al frente"
+		],
+		"mistakes": [
+			"Girar los hombros",
+			"Doblar los codos",
+			"Coger impulso"
+		]
+	},
+	"kettlebell-single-arm-push-press": {
+		"description": "Press unilateral por encima de la cabeza con kettlebell e impulso de piernas que trabaja hombros, cuádriceps y glúteos para ganar potencia explosiva, fuerza en el tren superior y estabilidad del core; habitual en el entrenamiento funcional y de acondicionamiento.",
+		"breathing": "Inspira en la flexión, tensa el core y suelta el aire al impulsar y empujar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro",
+			"Empieza con poco peso",
+			"Controla todas las fases",
+			"Tensa el core para no inclinarte",
+			"No arquees demasiado la espalda"
+		],
+		"steps": [
+			"Flexiona las rodillas en un cuarto de sentadilla, con el pecho arriba.",
+			"Extiende cadera y piernas de forma explosiva.",
+			"A la vez, empuja la kettlebell por encima de la cabeza girando la muñeca hacia delante.",
+			"Bloquea del todo el brazo arriba, con la kettlebell sobre el hombro.",
+			"Baja la kettlebell con control a la posición de rack.",
+			"Haz todas las repeticiones de un lado y cambia de brazo."
+		],
+		"cues": [
+			"Empuja con los talones",
+			"Core tenso",
+			"El codo sigue su arco natural",
+			"Mirada al frente",
+			"Columna neutra"
+		],
+		"mistakes": [
+			"Apartarse del peso",
+			"Flexionar demasiado las rodillas",
+			"Bajar con prisa",
+			"Muñeca mal alineada",
+			"Girar el torso"
+		]
+	},
+	"kettlebell-single-arm-swing": {
+		"description": "Bisagra de cadera balística a una mano con kettlebell que trabaja glúteos, isquiotibiales y core para ganar potencia explosiva, forma física y estabilidad antirrotación.",
+		"breathing": "Inspira en el retroceso entre las piernas y suelta el aire con fuerza al empujar con la cadera.",
+		"safety": [
+			"Domina antes el swing a dos manos",
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Al principio, usa menos peso",
+			"Mantén la columna neutra",
+			"Controla la trayectoria de la kettlebell"
+		],
+		"steps": [
+			"Haz una bisagra de cadera para agarrar la kettlebell con una mano, con el otro brazo extendido para equilibrarte.",
+			"Lleva la kettlebell atrás entre las piernas con el core tenso.",
+			"Lleva la cadera adelante con fuerza para subir la kettlebell a la altura del pecho.",
+			"Deja que la kettlebell flote un instante arriba, con el brazo estirado.",
+			"Controla la bajada llevando la cadera atrás y guiando la kettlebell.",
+			"Haz todas las repeticiones y cambia de lado."
+		],
+		"cues": [
+			"La fuerza sale de la cadera",
+			"Hombro abajo",
+			"Core bien tenso",
+			"No dejes que te gire",
+			"Brazo recto, como un péndulo"
+		],
+		"mistakes": [
+			"Hacer una sentadilla en vez de una bisagra",
+			"Redondear la espalda",
+			"Encoger el hombro",
+			"Apretar demasiado el agarre",
+			"Dejar que el torso gire"
+		]
+	},
+	"kettlebell-single-leg-deadlift": {
+		"description": "Bisagra de cadera unilateral con kettlebell que trabaja isquiotibiales y glúteos para ganar fuerza en el tren inferior, equilibrio y estabilidad; útil para corregir descompensaciones y mejorar la forma física funcional.",
+		"breathing": "Inspira al bajar en la bisagra; suelta el aire al llevar la cadera adelante para subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Empieza con poco peso hasta dominar el equilibrio",
+			"Si eres principiante, apóyate en algo",
+			"Muévete con control",
+			"Para si notas un dolor punzante",
+			"Consulta a un profesional si tienes alguna lesión previa"
+		],
+		"steps": [
+			"Haz una bisagra de cadera llevando la cadera atrás.",
+			"Estira la pierna libre hacia atrás.",
+			"Baja la kettlebell hacia el suelo, cerca de la pierna de apoyo.",
+			"Mantén la columna neutra y la cadera nivelada.",
+			"Empuja con el talón de la pierna de apoyo para extender la cadera.",
+			"Aprieta los glúteos arriba para quedar erguido.",
+			"Cambia de pierna al terminar las repeticiones."
+		],
+		"cues": [
+			"Bisagra de cadera",
+			"Espalda neutra",
+			"Cadera atrás",
+			"Cadera paralela al suelo",
+			"Empuja con el talón",
+			"Aprieta glúteos arriba"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Girar la cadera",
+			"Bloquear la rodilla",
+			"Dejar que la kettlebell se aleje",
+			"Doblarse demasiado por la cintura",
+			"Perder el equilibrio por ir con prisa"
+		]
+	},
+	"kettlebell-single-leg-romanian-deadlift": {
+		"description": "Bisagra de cadera unilateral con kettlebell que trabaja isquiotibiales y glúteos para fortalecer la cadena posterior y ganar equilibrio y estabilidad; corrige descompensaciones y mejora la coordinación.",
+		"breathing": "Inspira al bajar en la bisagra, tensa el core y suelta el aire al subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda",
+			"Empieza con poco peso para ganar equilibrio",
+			"Apóyate en algo si te desequilibras",
+			"Para si notas un dolor punzante"
+		],
+		"steps": [
+			"Haz una bisagra de cadera llevando los glúteos atrás.",
+			"Estira la pierna libre hacia atrás para equilibrarte.",
+			"Baja la kettlebell hacia el suelo, cerca de la pierna de apoyo.",
+			"Mantén la columna neutra y la cadera nivelada.",
+			"Empuja con el talón para volver a la posición inicial.",
+			"Aprieta los glúteos arriba."
+		],
+		"cues": [
+			"Bisagra de cadera",
+			"Espalda recta",
+			"Cadera nivelada",
+			"Empuja con el talón",
+			"Mirada abajo"
+		],
+		"mistakes": [
+			"Redondear la columna",
+			"Girar la cadera",
+			"Bloquear la rodilla",
+			"Bajar con prisa",
+			"Cadera desnivelada"
+		]
+	},
+	"kettlebell-split-squat": {
+		"name": "Zancada estática con kettlebell",
+		"description": "Ejercicio unilateral de tren inferior con kettlebell que trabaja cuádriceps y glúteos para ganar fuerza, estabilidad y equilibrio a una pierna; se usa para corregir descompensaciones musculares y mejorar la movilidad de cadera.",
+		"breathing": "Inspira al bajar para tensar el core y suelta el aire al subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Apoya bien los pies para no resbalar",
+			"Usa menos peso si te cuesta mantener el equilibrio",
+			"Consulta a un profesional si tienes alguna lesión previa de cadera o de rodilla",
+			"Calienta antes tobillos y cadera"
+		],
+		"steps": [
+			"Inspira y dobla las dos rodillas para bajar hasta que el muslo de delante quede paralelo al suelo.",
+			"Mantén la rodilla de delante en línea con la punta del pie y baja la de atrás hacia el suelo.",
+			"Haz una breve pausa abajo.",
+			"Suelta el aire y empuja con el talón de delante para extender las rodillas y volver arriba.",
+			"Mantén el torso erguido y el core activo todo el tiempo.",
+			"Cambia de lado al terminar las repeticiones con una pierna."
+		],
+		"cues": [
+			"Empuja con el talón de delante",
+			"Torso erguido",
+			"Rodillas en línea con los pies",
+			"Core bien tenso",
+			"Rodilla de delante sobre el tobillo"
+		],
+		"mistakes": [
+			"Inclinarse demasiado hacia delante",
+			"La rodilla de delante se va hacia dentro",
+			"Dejar caer el talón de atrás",
+			"No bajar lo suficiente",
+			"Pies a distinta anchura"
+		]
+	},
+	"kettlebell-squat-to-curl": {
+		"description": "Sentadilla goblet con kettlebell combinada con un curl de bíceps que trabaja cuádriceps, glúteos y bíceps para ganar fuerza y masa muscular en todo el cuerpo; el curl se hace abajo de la sentadilla, lo que mejora la estabilidad del core y la movilidad.",
+		"breathing": "Inspira al bajar en la sentadilla y al extender los brazos en el curl; suelta el aire al subir y al contraer en el curl, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Mantén la columna neutra todo el tiempo",
+			"Elige un peso que te permita controlar la técnica",
+			"No fuerces la profundidad más allá de tu movilidad"
+		],
+		"steps": [
+			"Lleva la cadera atrás y dobla las rodillas para bajar a una sentadilla profunda, con el pecho arriba.",
+			"Abajo, extiende los brazos para bajar del todo la kettlebell.",
+			"Sube la kettlebell al pecho doblando los codos, pegados al cuerpo.",
+			"Empuja con los talones para ponerte de pie y aprieta los glúteos arriba.",
+			"Repite hasta completar las repeticiones, con la columna neutra."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodillas en línea con los pies",
+			"Core tenso",
+			"Codos pegados",
+			"Talones en el suelo"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Rodillas hacia dentro",
+			"Coger impulso en el curl",
+			"No bajar lo suficiente en la sentadilla"
+		]
+	},
+	"kettlebell-squat-to-upright-row": {
+		"description": "Movimiento compuesto de cuerpo entero que combina una sentadilla con un remo al cuello con una kettlebell; trabaja cuádriceps, glúteos, hombros y trapecios para ganar fuerza, resistencia y coordinación.",
+		"breathing": "Inspira al bajar en la sentadilla; suelta el aire al subir y hacer el remo.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"No tires por encima de la altura de los hombros para evitar pinzamientos",
+			"Al principio, usa poco peso para trabajar la técnica",
+			"Mantén la columna neutra para proteger la zona lumbar"
+		],
+		"steps": [
+			"Lleva la cadera atrás y dobla las rodillas para bajar hasta que los muslos queden paralelos al suelo, con la kettlebell cerca del cuerpo.",
+			"Empuja con los talones para extender las piernas y ponerte de pie.",
+			"A la vez, tira de los codos hacia arriba y hacia fuera para subir la kettlebell a la altura del pecho.",
+			"Mantén los codos por encima de las muñecas durante todo el tirón.",
+			"Baja la kettlebell con control a la posición inicial.",
+			"Encadena la siguiente repetición con fluidez."
+		],
+		"cues": [
+			"Rodillas en línea con los pies",
+			"Tira con los codos",
+			"Espalda neutra",
+			"Core siempre tenso",
+			"Peso cerca del cuerpo"
+		],
+		"mistakes": [
+			"Rodillas hacia dentro",
+			"Tirar demasiado alto y forzar el hombro",
+			"Redondear la espalda en la sentadilla",
+			"Encoger demasiado los hombros",
+			"Ir solo con impulso, sin control"
+		]
+	},
+	"kettlebell-step-up": {
+		"description": "Ejercicio unilateral de tren inferior en el que se sube a un cajón con kettlebells en las manos; trabaja cuádriceps y glúteos para ganar fuerza, resistencia y estabilidad, y corrige descompensaciones subiendo y bajando con control.",
+		"breathing": "Inspira al bajar y suelta el aire al subir, con el core tenso.",
+		"safety": [
+			"Usa un cajón estable que no vuelque",
+			"Si eres principiante, empieza sin peso",
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Apoya el pie entero",
+			"Calienta cadera y tobillos",
+			"Para si pierdes el equilibrio"
+		],
+		"steps": [
+			"Apoya el pie de delante entero y plano en el centro del cajón.",
+			"Empuja con el talón para extender cadera y rodilla y subir al cajón.",
+			"Lleva el pie de atrás arriba, sin apoyarlo o apoyándolo del todo, y aprieta el glúteo.",
+			"Baja el pie de atrás al suelo con control.",
+			"Baja el pie de delante para volver a la posición inicial.",
+			"Cambia de pierna al terminar las repeticiones.",
+			"Mantén el torso erguido."
+		],
+		"cues": [
+			"Empuja con el talón",
+			"Torso erguido",
+			"Core tenso",
+			"Rodilla en línea con el pie",
+			"Bajada controlada",
+			"Aprieta el glúteo arriba"
+		],
+		"mistakes": [
+			"Impulsarse con el pie de atrás",
+			"Inclinarse hacia delante",
+			"Apoyar solo parte del pie en el cajón",
+			"Bajar con prisa",
+			"Rodilla hacia dentro",
+			"Core flojo"
+		]
+	},
+	"kettlebell-sumo-deadlift": {
+		"description": "Peso muerto con kettlebell y los pies muy abiertos que trabaja glúteos, isquiotibiales y aductores para ganar fuerza en el tren inferior y estabilidad de cadera; pone el foco en la bisagra de cadera y carga menos la zona lumbar.",
+		"breathing": "Inspira al bajar para tensar el core; suelta el aire con fuerza al subir empujando con la cadera.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Usa menos peso para aprender la técnica",
+			"Usa calzado de suela plana para tener estabilidad",
+			"Tensa el core para proteger la columna"
+		],
+		"steps": [
+			"Empuja con los talones para extender rodillas y cadera a la vez, con la kettlebell cerca del cuerpo.",
+			"Ponte bien erguido, con cadera y rodillas extendidas del todo y los glúteos apretados.",
+			"Lleva primero la cadera atrás y luego dobla las rodillas para bajar la kettlebell con control.",
+			"Mantén la columna neutra y el core activo todo el tiempo.",
+			"Deja que la kettlebell toque el suelo entre repeticiones."
+		],
+		"cues": [
+			"Primero la cadera atrás",
+			"Rodillas en línea con los pies",
+			"Trayectoria vertical",
+			"Aprieta glúteos arriba",
+			"Pecho arriba, mirada al frente"
+		],
+		"mistakes": [
+			"Redondear la espalda al subir",
+			"Rodillas hacia dentro",
+			"Doblar demasiado las rodillas en vez de hacer bisagra",
+			"Hiperextender arriba"
+		]
+	},
+	"kettlebell-sumo-deadlift-to-high-pull": {
+		"description": "Ejercicio compuesto y dinámico de cuerpo entero que combina un peso muerto sumo con un high pull con kettlebell; trabaja glúteos, isquiotibiales, cuádriceps, trapecios y hombros para ganar potencia, fuerza y forma física.",
+		"breathing": "Inspira al bajar la kettlebell, tensa el core y suelta el aire con fuerza en el tirón explosivo.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro o una lesión lumbar",
+			"Usa menos peso si no has hecho levantamientos explosivos",
+			"Calienta bien cadera y hombros",
+			"Para si te duelen los hombros o la espalda",
+			"Asegúrate de tener espacio libre alrededor para mover la kettlebell"
+		],
+		"steps": [
+			"Empuja el suelo con los pies para extender cadera y rodillas, con la kettlebell cerca del cuerpo.",
+			"Al llegar a la extensión completa, encoge los hombros de forma explosiva.",
+			"Tira de los codos alto y abiertos para subir la kettlebell a la altura de la barbilla.",
+			"Deshaz el movimiento llevando la cadera atrás y doblando las rodillas para bajar la kettlebell con control.",
+			"Toca el suelo con suavidad con la kettlebell y recoloca la postura.",
+			"Encadena la siguiente repetición sin pausa."
+		],
+		"cues": [
+			"Empuja el suelo",
+			"Encoge antes de tirar",
+			"Codos altos y abiertos",
+			"Peso cerca del cuerpo",
+			"Columna siempre neutra",
+			"Explota con la cadera"
+		],
+		"mistakes": [
+			"Redondear la espalda en la bisagra",
+			"Tirar primero con los brazos",
+			"Rodillas hacia dentro",
+			"Encoger los hombros hacia delante",
+			"Dejar caer la kettlebell sin control",
+			"No extender del todo la cadera"
+		]
+	},
+	"kettlebell-sumo-squat": {
+		"description": "Variante de la sentadilla con los pies muy abiertos que trabaja glúteos, cuádriceps y aductores para ganar fuerza en el tren inferior, movilidad de cadera y estabilidad.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla o de cadera",
+			"Calienta cadera y tobillos",
+			"Usa menos peso si pierdes la técnica",
+			"Para si notas molestias en la zona lumbar",
+			"Apoya bien los pies"
+		],
+		"steps": [
+			"Inspira y lleva la cadera atrás mientras doblas las rodillas.",
+			"Baja hasta que los muslos queden paralelos al suelo, con las rodillas en línea con los pies.",
+			"Haz una breve pausa abajo, con la espalda recta.",
+			"Suelta el aire y empuja con los talones para ponerte de pie.",
+			"Aprieta los glúteos arriba.",
+			"Repite hasta completar las repeticiones, con el torso erguido."
+		],
+		"cues": [
+			"Rodillas hacia fuera, como los pies",
+			"Pecho arriba, espalda recta",
+			"Empuja con los talones",
+			"Aprieta glúteos arriba",
+			"Core siempre tenso"
+		],
+		"mistakes": [
+			"Rodillas hacia dentro",
+			"Redondear la zona lumbar",
+			"No bajar lo suficiente",
+			"Inclinarse demasiado hacia delante",
+			"Agarre demasiado flojo"
+		]
+	},
+	"kettlebell-swing-clean": {
+		"description": "Bisagra de cadera explosiva que lleva la kettlebell del swing a la posición de rack; trabaja glúteos, isquiotibiales y core para ganar potencia, fuerza y forma física. Parte del swing básico y añade control.",
+		"breathing": "Inspira en el retroceso y tensa el core; suelta el aire con fuerza al empujar con la cadera y extender.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Domina antes el swing básico",
+			"Usa poco peso para aprender la técnica",
+			"Asegúrate de tener espacio libre para el movimiento balístico",
+			"Tensa el core para no arquear la espalda"
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas con una bisagra de cadera profunda y la columna neutra.",
+			"Lleva la cadera adelante con fuerza y extiende las rodillas para subir la kettlebell; el brazo solo la guía.",
+			"Lleva el codo atrás, pegado al cuerpo, mientras la kettlebell sube a la altura del pecho.",
+			"Gira la mano y métela por el asa para recibir la kettlebell en rack, apoyada en el antebrazo y el bíceps.",
+			"Suelta la kettlebell hacia delante con suavidad para bajar al siguiente retroceso."
+		],
+		"cues": [
+			"Empuja con la cadera, no con los brazos.",
+			"Kettlebell cerca del cuerpo.",
+			"Mete la mano para recibir en rack.",
+			"Columna neutra.",
+			"Aprieta glúteos arriba."
+		],
+		"mistakes": [
+			"La kettlebell golpea el antebrazo",
+			"Balancear con los brazos en vez de con la cadera",
+			"Redondear la espalda en la bisagra",
+			"Trayectoria demasiado lejos del cuerpo",
+			"Hiperextender la columna arriba"
+		]
+	},
+	"kettlebell-turkish-get-up": {
+		"description": "Ejercicio complejo de cuerpo entero que pasa de tumbado bocarriba a de pie con una kettlebell por encima de la cabeza; trabaja hombros, core y glúteos para mejorar la estabilidad y la coordinación.",
+		"breathing": "Inspira antes de empezar, suelta el aire al incorporarte, respira con normalidad en las transiciones y mantén el core firme.",
+		"safety": [
+			"Domínalo primero sin peso",
+			"Mantén la muñeca recta",
+			"Para si te duele el hombro",
+			"Asegúrate de tener espacio suficiente"
+		],
+		"steps": [
+			"Apóyate en el codo contrario sin dejar de mantener el peso bloqueado arriba.",
+			"Empuja hasta apoyarte en la mano y sube bien el pecho.",
+			"Levanta la cadera y pasa la pierna estirada hacia atrás hasta quedar de rodillas.",
+			"Endereza la cadera hasta quedar de rodillas con el torso erguido.",
+			"Ponte de pie empujando con el pie de delante.",
+			"Deshaz el movimiento despacio para volver a la posición inicial."
+		],
+		"cues": [
+			"Mirada en la kettlebell",
+			"Brazo vertical",
+			"Hombros alineados",
+			"Muévete con intención",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Doblar el codo",
+			"Ir con prisa",
+			"Levantar el talón del suelo",
+			"Perder la tensión del core",
+			"Dejar de mirar el peso"
+		]
+	},
+	"kettlebell-upright-row": {
+		"description": "Remo al cuello con kettlebell que sube el peso de los muslos al pecho y trabaja deltoides, trapecio y romboides para ganar fuerza y masa muscular en el tren superior; un tirón vertical controlado para ganar anchura de hombros.",
+		"breathing": "Inspira al bajar; suelta el aire al tirar hacia arriba, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento de hombro",
+			"Mantén los codos por debajo de los hombros para evitar la compresión",
+			"Usa poco peso hasta dominar la técnica",
+			"Consulta a un profesional si tienes alguna lesión previa"
+		],
+		"steps": [
+			"Tira de la kettlebell hacia arriba guiando con los codos, cerca del cuerpo.",
+			"Lleva los codos hacia fuera y hacia arriba hasta que la kettlebell llegue a la altura del pecho.",
+			"Aprieta las escápulas arriba.",
+			"Baja la kettlebell despacio y con control a la posición inicial.",
+			"Mantén la columna neutra todo el tiempo."
+		],
+		"cues": [
+			"Tira con los codos",
+			"Peso cerca del cuerpo",
+			"Aprieta las escápulas",
+			"Controla la bajada",
+			"Hombros relajados"
+		],
+		"mistakes": [
+			"Subir demasiado los codos",
+			"Coger impulso",
+			"Redondear los hombros",
+			"No tensar el core",
+			"Usar demasiado peso"
+		]
+	},
+	"kettlebell-walking-lunge": {
+		"description": "Ejercicio compuesto y unilateral de tren inferior que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza, estabilidad y equilibrio; mejora el movimiento funcional en el día a día y el rendimiento deportivo.",
+		"breathing": "Inspira al bajar a la zancada; suelta el aire al subir empujando con el talón de delante.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Al principio, usa menos peso para mantener el equilibrio",
+			"Camina sobre una superficie estable",
+			"Para si pierdes la técnica",
+			"Calienta antes cadera y tobillos"
+		],
+		"steps": [
+			"Da un paso adelante con la pierna derecha, apoyando del talón a la punta.",
+			"Dobla las dos rodillas para bajar hasta que la rodilla de atrás quede justo encima del suelo.",
+			"Mantén la rodilla de delante sobre el tobillo y el torso erguido.",
+			"Empuja con el talón de delante para subir y lleva la pierna de atrás adelante.",
+			"Sin parar, da un paso adelante con la pierna izquierda a la siguiente zancada.",
+			"Alterna las piernas sin parar, con control y equilibrio."
+		],
+		"cues": [
+			"Core tenso",
+			"Rodilla sobre el tobillo",
+			"Empuja con el talón",
+			"Torso erguido",
+			"Pasos controlados"
+		],
+		"mistakes": [
+			"Rodilla hacia dentro",
+			"Inclinarse demasiado hacia delante",
+			"Pasos cortos que limitan la bajada",
+			"Golpear el suelo con la rodilla de atrás",
+			"Perder el equilibrio por ir con prisa"
+		]
+	},
+	"kettlebell-wood-chop": {
+		"description": "Swing dinámico con kettlebell cruzando el cuerpo que trabaja oblicuos, abdominales y dorsales para ganar potencia de rotación y estabilidad del core; habitual en el entrenamiento funcional para deportes como el golf.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire con fuerza en el corte, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Empieza con poco peso",
+			"Mantén la columna neutra",
+			"Asegúrate de tener espacio alrededor",
+			"Para si pierdes la técnica"
+		],
+		"steps": [
+			"Tensa el core y gira desde la cadera.",
+			"Gira el torso con fuerza y lleva la kettlebell en diagonal, cruzando el cuerpo hacia el hombro contrario.",
+			"Empuja con glúteos y cadera mientras pivotas el pie de atrás.",
+			"Extiende del todo arriba, con los brazos estirados.",
+			"Vuelve con control a la posición inicial.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Gira desde la cadera",
+			"La mirada sigue a la kettlebell",
+			"Core bien tenso",
+			"Pivota el pie de atrás",
+			"Aprieta glúteos arriba"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Ir con impulso en vez de con control",
+			"Girar desde las rodillas",
+			"Apretar demasiado el agarre",
+			"No pivotar el pie"
+		]
+	},
+	"kipping-pull-up": {
+		"description": "Tirón vertical dinámico que usa el impulso de la cadera y el core para ayudar a dorsales y tren superior; trabaja espalda, brazos y core para hacer muchas repeticiones y ganar potencia en los WOD de CrossFit.",
+		"breathing": "Inspira al bajar y en la fase de arco; suelta el aire con fuerza al empujar con la cadera y tirar.",
+		"safety": [
+			"Evítalo si tienes pinzamiento o inestabilidad de hombro",
+			"Domina antes 1–3 dominadas estrictas",
+			"Agarra la barra rodeándola con los pulgares",
+			"Controla el balanceo para no castigar las articulaciones",
+			"Limita el volumen para evitar sobrecargas",
+			"Pide a un entrenador que te corrija la técnica"
+		],
+		"steps": [
+			"Empieza el balanceo en posición hollow: empuja la barra, pies adelante y core tenso.",
+			"Pasa a la posición de arco: pecho adelante y pies por detrás de la barra.",
+			"Lleva la cadera adelante con una extensión explosiva y sube un poco las rodillas mientras el cuerpo vuelve a hollow.",
+			"Tira de la barra con fuerza, doblando los codos para pasar la barbilla por encima.",
+			"En cuanto la barbilla pase la barra, empuja el cuerpo hacia atrás para reiniciar el balanceo.",
+			"Controla la bajada pasando de arco a hollow, sin perder la tensión para la siguiente repetición."
+		],
+		"cues": [
+			"Los hombros inician el tirón",
+			"Core tenso todo el tiempo",
+			"Explota con la cadera",
+			"Codos a las costillas",
+			"Empuja la barra arriba",
+			"Cuerpo en tensión"
+		],
+		"mistakes": [
+			"Balanceo descontrolado",
+			"Core flojo",
+			"Falta de fuerza en dominadas estrictas",
+			"Depender demasiado del impulso",
+			"Recorrido incompleto arriba",
+			"Agarre demasiado estrecho"
+		]
+	},
+	"landmine-romanian-deadlift": {
+		"description": "Bisagra de cadera con una barra en landmine que trabaja isquiotibiales y glúteos para fortalecer la cadena posterior y ganar estabilidad; ideal para hipertrofia y prevención de lesiones.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire con fuerza al llevar la cadera adelante.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Usa poco peso hasta dominar la técnica",
+			"Para si la falta de flexibilidad en los isquiotibiales te hace redondear la espalda",
+			"Asegúrate de que el landmine está bien fijado para que no se mueva"
+		],
+		"steps": [
+			"Haz una bisagra de cadera para agarrar el extremo de la barra con las dos manos en prono y ponte de pie con la barra contra los muslos.",
+			"Lleva la cadera atrás con las rodillas un poco flexionadas y la columna neutra.",
+			"Baja la barra en arco, cerca de las piernas, hasta notar un buen estiramiento en los isquiotibiales.",
+			"Lleva la cadera adelante con glúteos e isquiotibiales para volver a la posición inicial.",
+			"Aprieta los glúteos arriba sin hiperextender la espalda."
+		],
+		"cues": [
+			"Primero la cadera atrás",
+			"Barra cerca de las piernas",
+			"Columna siempre neutra",
+			"Aprieta glúteos para subir",
+			"Nota el estiramiento en los isquiotibiales"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Doblar demasiado las rodillas",
+			"Dejar que la barra se adelante",
+			"Hiperextender arriba"
+		]
+	}
+}

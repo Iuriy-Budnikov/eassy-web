@@ -44,7 +44,12 @@ Machine and cable exercises rank well for every competitor.
   `scripts/exercises.json`, `fitness/images/<id>/`).
 - An Exercise page is indexed if its popularityScore is ≥ 7 **or** its name or
   an alias has search volume in Ahrefs Keywords Explorer (one-off export). Every
-  other Exercise page is `noindex` and left out of `sitemap.xml`.
+  other Exercise page is `noindex` and left out of `sitemap.xml`, and is in
+  English only: only indexed exercises are translated (the Ahrefs rule is still
+  to come).
+- Where the app gives two exercises the same name in a language, the site's
+  translation names each one itself, and the slug follows that name. A
+  published exercise slug never changes (scripts/sync-exercises.mjs keeps them).
 - Exercise images are the app's own, on white; they sit in a white card on the
   black page rather than being cut out.
 - Exercise names, muscles and equipment use the app's own terms in each

@@ -24,6 +24,8 @@ export interface Exercise {
 	breathing: string;
 	safety: string[];
 	popularity: number;
+	/** popularityScore ≥ 7: in every language and in sitemap.xml; else English only and noindex. */
+	indexed: boolean;
 }
 
 /** The app's difficulty levels, in its order. */

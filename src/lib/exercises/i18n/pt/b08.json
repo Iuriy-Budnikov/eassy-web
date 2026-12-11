@@ -1,0 +1,2249 @@
+{
+	"goblet-lateral-lunge": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com um haltere ou uma kettlebell junto ao peito, que trabalha quadríceps, glúteos e adutores para melhorar a estabilidade da anca e a força lateral nos movimentos funcionais.",
+		"breathing": "Inspira ao descer para o afundo; expira ao empurrar para voltar a ficar de pé. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Usa um apoio se tiveres problemas de equilíbrio",
+			"Mantém o calcanhar da perna que avança no chão",
+			"Começa só com o peso do corpo se estiveres a começar"
+		],
+		"steps": [
+			"Dá um passo para o lado com um pé, mantendo a outra perna esticada.",
+			"Dobra o joelho da perna que avançou e leva a anca atrás para descer para o afundo.",
+			"Mantém o peito direito e o joelho alinhado com a ponta do pé.",
+			"Desce até a coxa da perna que avançou ficar paralela ao chão.",
+			"Faz uma pausa curta em baixo.",
+			"Empurra com o calcanhar para voltar ao início.",
+			"No fim das repetições, troca de lado."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelho segue o pé",
+			"Anca atrás",
+			"Empurra com o calcanhar"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Inclinar o tronco para a frente",
+			"Passo lateral curto",
+			"Descer à pressa"
+		]
+	},
+	"goblet-step-up": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com um haltere ou uma kettlebell à altura do peito, que trabalha quadríceps e glúteos para ganhar força, equilíbrio e coordenação; imita subir escadas, e o peso à frente põe a postura à prova.",
+		"breathing": "Inspira na descida; contrai os abdominais e expira na subida.",
+		"safety": [
+			"Usa um caixote estável para não escorregar",
+			"Começa só com o peso do corpo se nunca fizeste exercícios unilaterais",
+			"Evita se tiveres dor aguda no joelho",
+			"Mantém o joelho alinhado com a ponta do pé",
+			"Aquece as articulações antes",
+			"Consulta um profissional se tiveres problemas de saúde prévios"
+		],
+		"steps": [
+			"Põe um pé inteiro no centro do caixote.",
+			"Empurra com o calcanhar para subir para o caixote, com o tronco direito.",
+			"Fica bem direito em cima do caixote, com os dois pés.",
+			"Desce com controlo, primeiro com o outro pé.",
+			"Volta à posição inicial.",
+			"Alterna as pernas ou faz as repetições todas de um lado."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Tronco direito",
+			"Joelho segue o pé",
+			"Abdominais contraídos",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Dar impulso com a perna de trás",
+			"Inclinar o tronco para a frente",
+			"Joelho a cair para dentro",
+			"Deixar cair o peso sem controlo"
+		]
+	},
+	"half-kneeling-psoas-stretch": {
+		"description": "Alongamento com o peso do corpo que trabalha o psoas e os flexores da anca para melhorar a mobilidade da anca e aliviar a tensão lombar de passar muito tempo sentado; mantém 30–60 segundos de cada lado.",
+		"breathing": "Inspira para preparar e expira para aprofundar o alongamento, sem largar a contração dos abdominais.",
+		"safety": [
+			"Evita se tiveres dor aguda nas costas ou no joelho.",
+			"Põe algo macio debaixo do joelho.",
+			"Interrompe se sentires dor aguda.",
+			"Consulta um profissional se tiveres problemas de saúde prévios."
+		],
+		"steps": [
+			"Passa o peso devagar para a frente até a anca ficar por cima do joelho que está no chão.",
+			"Sente o alongamento na frente da anca desse lado, sem arquear as costas.",
+			"Mantém a posição com o peito para cima e os ombros relaxados.",
+			"Respira fundo e deixa-te relaxar no alongamento.",
+			"Volta atrás para sair da posição e troca de lado."
+		],
+		"cues": [
+			"Encaixa a bacia.",
+			"Contrai o glúteo da perna de trás.",
+			"Avança a partir da anca.",
+			"Peito sempre levantado."
+		],
+		"mistakes": [
+			"Arquear a lombar.",
+			"Joelho da frente a fugir para dentro.",
+			"Forçar demasiado cedo.",
+			"Deixar o tronco inclinar para a frente."
+		]
+	},
+	"hammer-grip-pull-up": {
+		"description": "Variante da elevação na barra com pega neutra, que trabalha dorsais, bíceps e braquial para ganhar força e massa na parte superior do corpo; poupa mais os ombros e os cotovelos do que a elevação clássica.",
+		"breathing": "Inspira ao descer e expira com força ao subir; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou no cotovelo.",
+			"Controla a descida para não sobrecarregar as articulações.",
+			"Contrai os abdominais para reduzir o balanço."
+		],
+		"steps": [
+			"Puxa os ombros para baixo e para trás.",
+			"Leva os cotovelos em direção à anca para subir o corpo.",
+			"Continua até o queixo passar o topo da barra.",
+			"Faz uma pausa curta na contração máxima.",
+			"Desce devagar até os braços ficarem totalmente estendidos.",
+			"Faz as repetições previstas."
+		],
+		"cues": [
+			"Junta as omoplatas.",
+			"Puxa com os cotovelos, não com as mãos.",
+			"Abdominais contraídos, sem balanço."
+		],
+		"mistakes": [
+			"Dar impulso com as pernas.",
+			"Encolher os ombros.",
+			"Amplitude incompleta."
+		]
+	},
+	"hamstring-sweeps": {
+		"description": "Exercício de mobilidade dinâmico, em deslocamento, que usa uma dobradiça da anca controlada e um movimento de varrer com os braços para alongar e aquecer ativamente os isquiotibiais e os glúteos; muito usado antes de correr.",
+		"breathing": "Expira ao dobrar a anca e varrer em direção ao pé; inspira ao voltar a subir e passar para o passo seguinte.",
+		"safety": [
+			"Para de imediato se sentires dor aguda no joelho ou na lombar.",
+			"Mantém o equilíbrio enquanto te deslocas."
+		],
+		"steps": [
+			"Dá um passo à frente com um pé, com o joelho ligeiramente fletido.",
+			"Dobra a anca, levando os glúteos para trás e baixando o tronco.",
+			"Varre com as duas mãos para baixo, em direção à ponta do pé da frente.",
+			"Sente o alongamento nos isquiotibiais da perna da frente.",
+			"Levanta-te, avança e repete logo o movimento com a outra perna."
+		],
+		"cues": [
+			"Dobra a anca",
+			"Costas direitas",
+			"Varre até aos pés",
+			"Joelho ligeiramente fletido"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Bloquear o joelho da frente",
+			"Fazer o movimento à pressa",
+			"Fletir demasiado o joelho"
+		]
+	},
+	"hanging-leg-raise": {
+		"description": "Exercício de abdominais com o peso do corpo, numa barra de elevações, que trabalha os abdominais e os flexores da anca para fortalecer o tronco; costuma facilitar-se dobrando os joelhos.",
+		"breathing": "Expira ao subir as pernas; inspira ao descê-las.",
+		"safety": [
+			"Verifica se a barra está firme e segura",
+			"Interrompe se sentires dor aguda na lombar",
+			"Agarra bem a barra para não escorregar"
+		],
+		"steps": [
+			"Contrai os abdominais e faz retroversão da bacia.",
+			"Sobe as pernas esticadas até ficarem paralelas ao chão.",
+			"Faz uma pausa curta em cima para contrair ao máximo.",
+			"Desce as pernas devagar até à posição inicial.",
+			"Mantém o corpo estável e evita balançar durante todo o movimento."
+		],
+		"cues": [
+			"Costelas para baixo",
+			"Aperta bem a barra",
+			"Sem balanço",
+			"Bacia em retroversão"
+		],
+		"mistakes": [
+			"Balançar as pernas para ganhar impulso",
+			"Arquear a lombar",
+			"Fletir demasiado os joelhos",
+			"Encolher os ombros até às orelhas"
+		]
+	},
+	"heel-taps": {
+		"description": "Exercício de abdominais com o peso do corpo que trabalha os oblíquos para ganhar força e estabilidade na rotação; faz-se deitado de costas, levando a mão a um calcanhar e ao outro, à vez.",
+		"breathing": "Inspira ao voltar ao centro; expira em cada inclinação lateral, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Não arqueies a lombar",
+			"Recolhe o queixo para não forçar o pescoço",
+			"Faz devagar para manter o controlo",
+			"Consulta um profissional se tiveres problemas de saúde prévios"
+		],
+		"steps": [
+			"Contrai os abdominais e levanta ligeiramente a cabeça e os ombros do chão.",
+			"Expira e inclina-te para a direita para levar a mão direita ao calcanhar direito.",
+			"Inspira e volta ao centro, com os ombros levantados.",
+			"Expira e inclina-te para a esquerda para levar a mão esquerda ao calcanhar esquerdo.",
+			"Inspira e volta ao centro.",
+			"Alterna os lados com controlo."
+		],
+		"cues": [
+			"Lombar colada ao chão",
+			"Queixo ao peito",
+			"Chega lá com os oblíquos",
+			"Devagar, sem impulso",
+			"Olhar para o teto"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Puxar com o pescoço",
+			"Usar o impulso",
+			"Deixar cair os ombros",
+			"Suster a respiração"
+		]
+	},
+	"held-squat": {
+		"description": "Exercício isométrico com o peso do corpo em que se mantém a posição de agachamento profundo. Trabalha quadríceps e glúteos para ganhar resistência muscular, estabilidade e força na posição, e costuma melhorar a mobilidade da anca.",
+		"breathing": "Respira fundo e com controlo durante toda a pausa; não sustenhas a respiração, para gerir a fadiga.",
+		"safety": [
+			"Tem cuidado se já tiveres problemas nas articulações dos joelhos ou da anca.",
+			"Concentra-te em manter uma boa técnica",
+			"a profundidade não deve comprometer a posição da lombar."
+		],
+		"steps": [
+			"Inspira e leva a anca atrás, descendo para um agachamento profundo.",
+			"Para a descida quando as coxas ficarem paralelas ao chão ou mais abaixo.",
+			"Empurra ativamente os joelhos para fora, alinhados com o meio do pé.",
+			"Mantém esta posição profunda e parada durante o tempo previsto, com a máxima tensão.",
+			"Mantém o peito alto e o olhar em frente durante toda a pausa.",
+			"No fim, empurra com os pés para voltar a ficar de pé."
+		],
+		"cues": [
+			"Peito para cima, ombros atrás",
+			"Joelhos seguem os pés",
+			"Mantém a tensão em baixo",
+			"Pés bem assentes no chão",
+			"Abdominais bem contraídos"
+		],
+		"mistakes": [
+			"Arredondar a lombar em baixo",
+			"Deixar os joelhos cair para dentro",
+			"Passar demasiado peso para as pontas dos pés ou para os calcanhares",
+			"Suster a respiração durante a contração isométrica"
+		]
+	},
+	"high-knees-jump-rope": {
+		"description": "Exercício dinâmico de corda que junta os saltos à corda com a subida alternada dos joelhos para trabalhar quadríceps, gémeos, flexores da anca e abdominais, melhorando a resistência cardiovascular, a coordenação e a agilidade.",
+		"breathing": "Respira de forma regular pelo nariz e pela boca: expira ao subir o joelho e inspira ao aterrar.",
+		"safety": [
+			"Usa uma superfície amortecida para reduzir o impacto nas articulações",
+			"Usa sapatilhas com bom apoio",
+			"Interrompe se sentires dor no joelho ou na canela",
+			"Progride aos poucos a partir dos saltos básicos",
+			"Evita se tiveres problemas articulares agudos"
+		],
+		"steps": [
+			"Roda a corda por cima da cabeça com os pulsos.",
+			"Salta um pouco quando a corda chegar aos pés e leva um joelho em direção ao peito.",
+			"Aterra com suavidade na parte da frente do pé, com os joelhos ligeiramente fletidos.",
+			"Alterna as pernas a cada volta da corda.",
+			"Mantém a postura direita e um ritmo constante."
+		],
+		"cues": [
+			"Roda a corda só com os pulsos",
+			"Joelho alto, ao peito",
+			"Aterra na parte da frente do pé",
+			"Abdominais contraídos",
+			"Olhar em frente"
+		],
+		"mistakes": [
+			"Saltar demasiado alto",
+			"Rodar a corda com os braços",
+			"Inclinar para trás",
+			"Aterrar com as pernas rígidas",
+			"Ritmo irregular"
+		]
+	},
+	"hip-circles": {
+		"description": "Exercício de mobilidade dinâmico com rotações circulares da anca que trabalha flexores da anca, glúteos e adutores para melhorar a amplitude de movimento e a flexibilidade; muito usado no aquecimento para treinos de pernas.",
+		"breathing": "Respira fundo e de forma regular durante o círculo, expirando quando a anca vai para a frente.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca",
+			"Para se sentires um desconforto agudo",
+			"Consulta um profissional se tiveres lesões"
+		],
+		"steps": [
+			"Leva a anca devagar para um lado.",
+			"Leva a anca para a frente num arco suave.",
+			"Continua o círculo até ao outro lado.",
+			"Leva a anca atrás até ao início, fechando o círculo.",
+			"Muda de sentido ao fim de 5–10 repetições para cada lado."
+		],
+		"cues": [
+			"Mexe só a anca",
+			"Abdominais ativos",
+			"Movimento fluido",
+			"Joelhos soltos"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Dar balanço com o tronco",
+			"Movimentos aos solavancos",
+			"Bloquear os joelhos"
+		]
+	},
+	"hollow-hold": {
+		"description": "Exercício isométrico de abdominais com o peso do corpo que trabalha o reto abdominal, o transverso e os oblíquos para ganhar força estática e tensão corporal e melhorar a postura e o rendimento em movimentos complexos.",
+		"breathing": "Respira de forma regular e profunda, expirando para contrair ainda mais os abdominais enquanto manténs a posição.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Não arqueies a coluna",
+			"se não conseguires, usa uma variante mais fácil",
+			"Pescoço neutro para não o forçar",
+			"Para se sentires desconforto na anca ou nos ombros",
+			"Progride aos poucos a partir de variantes mais fáceis"
+		],
+		"steps": [
+			"Contrai os abdominais para colar bem a lombar ao chão.",
+			"Levanta a cabeça, o pescoço e as omoplatas 3–5 cm do chão.",
+			"Levanta as pernas 5–15 cm do chão, sempre esticadas.",
+			"Contrai os glúteos e mantém o corpo todo em tensão.",
+			"Mantém a posição estável, sem arquear as costas."
+		],
+		"cues": [
+			"Lombar colada ao chão",
+			"Abdominais bem apertados",
+			"Pontas dos pés esticadas",
+			"Queixo neutro",
+			"Tensão no corpo todo"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Forçar o pescoço",
+			"Deixar descer as pernas",
+			"Abdominais mal contraídos",
+			"Ressaltar ou tremer"
+		]
+	},
+	"jackknife-sit-up": {
+		"description": "Exercício de abdominais com o peso do corpo que trabalha o reto abdominal, os flexores da anca e os oblíquos para ganhar força e estabilidade; usado no condicionamento físico e na calistenia para definir os abdominais.",
+		"breathing": "Expira na subida para contrair os abdominais; inspira ao voltar a descer.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Mantém o pescoço neutro para não o forçar.",
+			"Contrai os abdominais para proteger a coluna.",
+			"Se estiveres a começar, faz primeiro com os joelhos fletidos."
+		],
+		"steps": [
+			"Contrai os abdominais e expira enquanto levantas do chão, ao mesmo tempo, o tronco e as pernas esticadas.",
+			"Continua a subir até as mãos irem ao encontro dos pés, com o corpo em V.",
+			"Faz uma pausa curta em cima, a contrair os abdominais.",
+			"Inspira e desce os braços e as pernas devagar, com controlo, em direção à posição inicial.",
+			"Mantém os pés e as mãos ligeiramente acima do chão para não perder a tensão.",
+			"Faz as repetições previstas."
+		],
+		"cues": [
+			"Pernas esticadas.",
+			"Mãos aos pés.",
+			"Contrai os abdominais em cima.",
+			"Controla a descida.",
+			"Coluna neutra."
+		],
+		"mistakes": [
+			"Usar o impulso em vez dos abdominais.",
+			"Arquear a lombar.",
+			"Encostar o queixo ao peito.",
+			"Dobrar demasiado as pernas.",
+			"Pousar braços e pernas entre repetições."
+		]
+	},
+	"jump-squat": {
+		"description": "Variante pliométrica do agachamento que trabalha quadríceps, glúteos e gémeos para ganhar potência explosiva; muito usada no HIIT e na preparação atlética.",
+		"breathing": "Inspira na descida e expira com força ao saltar.",
+		"safety": [
+			"Aterra numa superfície amortecida, se possível",
+			"Evita se tiveres dor aguda no joelho",
+			"Domina bem o agachamento antes de saltar"
+		],
+		"steps": [
+			"Leva a anca atrás e dobra os joelhos para descer para o agachamento.",
+			"Leva os braços atrás durante a descida para ganhar balanço.",
+			"Empurra o chão com força para saltar o mais alto possível.",
+			"Estende por completo a anca, os joelhos e os tornozelos no ar.",
+			"Aterra com suavidade na parte da frente dos pés e absorve o impacto já no agachamento seguinte."
+		],
+		"cues": [
+			"Aterra com suavidade",
+			"Explode para cima",
+			"Joelhos para fora",
+			"Peito para cima",
+			"Usa os braços"
+		],
+		"mistakes": [
+			"Aterrar com as pernas rígidas",
+			"Joelhos a cair para dentro",
+			"Não descer o suficiente",
+			"Arredondar as costas"
+		]
+	},
+	"jumping-mountain-climber": {
+		"description": "Exercício pliométrico para o corpo todo, a partir da prancha alta, em que se levam os joelhos ao peito à vez, a saltar e com explosão, para melhorar a resistência cardiovascular, a estabilidade do tronco e a potência das pernas; muito usado no HIIT para condicionamento.",
+		"breathing": "Expira ao levar o joelho à frente; inspira na troca de pernas.",
+		"safety": [
+			"Evita se tiveres dor aguda no pulso ou no ombro",
+			"Interrompe se sentires desconforto na lombar",
+			"Usa variantes mais fáceis se estiveres a começar",
+			"Garante uma superfície estável",
+			"Controla as aterragens para proteger os joelhos",
+			"Consulta um médico se tiveres problemas crónicos"
+		],
+		"steps": [
+			"Salta com explosão e leva um pé à frente, com o joelho em direção ao peito.",
+			"Ao mesmo tempo, salta com o outro pé para trás, para a prancha.",
+			"Alterna as pernas depressa, como se estivesses a correr.",
+			"Mantém a anca nivelada e os abdominais contraídos o tempo todo.",
+			"Aterra com suavidade na parte da frente dos pés.",
+			"Mantém os ombros estáveis e a coluna neutra."
+		],
+		"cues": [
+			"Joelhos à frente com explosão",
+			"Anca baixa",
+			"Abdominais sempre contraídos",
+			"Aterra com suavidade",
+			"Ombros estáveis",
+			"Troca depressa"
+		],
+		"mistakes": [
+			"Anca a descair ou a subir demasiado",
+			"Arredondar a lombar",
+			"Saltitar demasiado",
+			"Pulsos a ceder",
+			"Pernas desiguais",
+			"Levantar a cabeça"
+		]
+	},
+	"kettlebell-alternating-row": {
+		"description": "Remada unilateral alternada com kettlebells, com o tronco inclinado, que trabalha dorsais, romboides e trapézios para fortalecer a parte superior das costas e melhorar a postura e a estabilidade do tronco.",
+		"breathing": "Inspira ao descer a kettlebell; expira ao puxá-la, com os abdominais contraídos em cada respiração.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Usa menos peso se tiveres dificuldades de equilíbrio.",
+			"Para se a técnica se perder, para não te lesionares.",
+			"Consulta um profissional se já tiveres problemas no ombro.",
+			"Garante que os pés estão bem assentes para não escorregares.",
+			"Progride aos poucos para evitar sobrecarga."
+		],
+		"steps": [
+			"Puxa a kettlebell direita até às costelas, levando o cotovelo atrás e retraindo a omoplata.",
+			"Contrai as costas em cima e mantém um instante.",
+			"Desce a kettlebell direita com controlo enquanto puxas a esquerda.",
+			"Alterna os lados, com o tronco estável.",
+			"Mantém a coluna neutra o tempo todo.",
+			"Continua até fazeres as repetições de cada lado."
+		],
+		"cues": [
+			"Cotovelo atrás.",
+			"Junta as omoplatas.",
+			"Costas direitas.",
+			"Abdominais contraídos.",
+			"Tronco sem rodar.",
+			"Controla a descida."
+		],
+		"mistakes": [
+			"Arredondar as costas na inclinação.",
+			"Puxar com o braço em vez das costas.",
+			"Rodar o tronco ao alternar.",
+			"Deixar o braço livre balançar.",
+			"Usar o impulso em vez do controlo.",
+			"Dobrar mal a anca e acabar a fletir os joelhos."
+		]
+	},
+	"kettlebell-american-swing": {
+		"description": "Swing balístico com kettlebell, de entre as pernas até acima da cabeça, que trabalha glúteos, isquiotibiais e ombros para ganhar potência, resistência e condição física; exige mobilidade dos ombros para ser feito em segurança.",
+		"breathing": "Inspira fundo na fase de trás para contrair os abdominais; expira com força ao empurrar a anca e no bloqueio acima da cabeça.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda ou se ainda não dominares a dobradiça da anca",
+			"Garante que a flexão do ombro te deixa chegar acima da cabeça sem arquear as costas",
+			"Começa leve para dominar a técnica",
+			"Aquece a anca e os ombros",
+			"Para se a pega falhar ou a técnica se perder",
+			"Ao início, usa menos peso do que no swing normal"
+		],
+		"steps": [
+			"Leva a kettlebell atrás, entre as pernas, dobrando a anca, com os braços esticados e soltos.",
+			"Empurra a anca para a frente com explosão, contraindo os glúteos para projetar a kettlebell para cima.",
+			"Deixa o balanço levar a kettlebell até acima da cabeça, com os braços estendidos e bloqueados.",
+			"Em cima, mantém o corpo em linha reta da cabeça aos calcanhares, com os abdominais contraídos.",
+			"Leva ativamente a anca atrás para guiar a kettlebell de volta para entre as pernas.",
+			"Repete com um ritmo fluido, sempre com a força a vir da anca."
+		],
+		"cues": [
+			"A anca empurra, os braços guiam",
+			"Coluna sempre neutra",
+			"Contrai os glúteos em cima",
+			"Bíceps junto às orelhas",
+			"Puxa ativamente para baixo",
+			"Força da cadeia posterior"
+		],
+		"mistakes": [
+			"Arredondar a lombar na dobradiça",
+			"Levantar com os braços em vez da anca",
+			"Arquear demasiado acima da cabeça",
+			"Agachar em vez de dobrar a anca",
+			"Deixar cair a kettlebell sem controlo",
+			"Compensar a falta de mobilidade dos ombros"
+		]
+	},
+	"kettlebell-arnold-press": {
+		"description": "O Arnold press com kettlebell é um press acima da cabeça com rotação que trabalha as três porções do deltoide, os tríceps e a parte superior do peito para ganhar força, estabilidade e equilíbrio muscular nos ombros; ótimo para o condicionamento e a hipertrofia da parte superior do corpo.",
+		"breathing": "Inspira na descida e expira ao empurrar e rodar para cima, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar a rotação",
+			"Mantém a coluna neutra para não forçar a lombar",
+			"Interrompe se sentires dor no ombro",
+			"Mantém os pulsos alinhados para não os forçar",
+			"Ao início, usa menos carga do que na versão com halteres"
+		],
+		"steps": [
+			"Empurra as kettlebells para cima enquanto rodas os pulsos para fora.",
+			"Estende os braços por completo acima da cabeça, com as palmas viradas para a frente.",
+			"Contrai os abdominais em cima para estabilizar.",
+			"Desce as kettlebells devagar enquanto rodas os pulsos para dentro.",
+			"Volta à posição inicial, com as palmas viradas para ti.",
+			"Faz uma pausa curta antes da repetição seguinte."
+		],
+		"cues": [
+			"Roda os pulsos com fluidez",
+			"Cotovelos à frente",
+			"Abdominais bem contraídos",
+			"Não arqueies as costas",
+			"Empurra a direito para cima"
+		],
+		"mistakes": [
+			"Dar impulso com as pernas",
+			"Deixar as costas arquear",
+			"Rotação incompleta",
+			"Cotovelos abertos em baixo",
+			"Pega frouxa nas kettlebells"
+		]
+	},
+	"kettlebell-bench-press": {
+		"description": "Supino com kettlebells que trabalha peito, ombros e tríceps para ganhar força e estabilidade na parte superior do corpo; a carga descentrada obriga o tronco a trabalhar e melhora a coordenação.",
+		"breathing": "Inspira ao descer as kettlebells; expira ao empurrar. Contrai os abdominais antes de cada repetição.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Não dobres os pulsos, para não os forçar",
+			"Contrai os abdominais para proteger a lombar",
+			"Pede a alguém que te ajude com cargas pesadas",
+			"Aquece os ombros antes de começar"
+		],
+		"steps": [
+			"Deita-te no banco com as kettlebells à altura do peito e os pés bem assentes no chão.",
+			"Contrai os abdominais e aperta os glúteos contra o banco.",
+			"Empurra as kettlebells em direção ao teto, estendendo os braços sem bloquear os cotovelos.",
+			"Contrai o peito em cima.",
+			"Desce as kettlebells devagar até à posição inicial, junto ao peito.",
+			"Mantém os cotovelos a 45 graus durante todo o movimento."
+		],
+		"cues": [
+			"Pulsos direitos sobre os cotovelos",
+			"Cotovelos fechados a 45 graus",
+			"Empurra com os calcanhares",
+			"Contrai o peito em cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Dobrar os pulsos para trás",
+			"Arquear demasiado as costas",
+			"Empurrar com balanço",
+			"Bloquear os cotovelos em cima"
+		]
+	},
+	"kettlebell-bent-over-row": {
+		"description": "A remada inclinada com kettlebell é uma puxada horizontal que trabalha dorsais, trapézios e romboides para fortalecer a parte superior das costas e melhorar a postura; no treino funcional faz-se com um ou com os dois braços.",
+		"breathing": "Inspira ao descer as kettlebells; expira ao puxar e contrair.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa menos peso se a mobilidade da anca não te deixar manter as costas direitas",
+			"Para se sentires tonturas ou dor aguda",
+			"Garante que os pés estão bem assentes numa superfície plana"
+		],
+		"steps": [
+			"Contrai os abdominais e junta as omoplatas.",
+			"Leva os cotovelos atrás, junto ao corpo, para puxar as kettlebells em direção às últimas costelas.",
+			"Contrai os músculos das costas no fim da puxada.",
+			"Desce as kettlebells devagar até os braços ficarem totalmente estendidos.",
+			"Mantém as costas direitas e a inclinação estável o tempo todo."
+		],
+		"cues": [
+			"Costas direitas",
+			"Cotovelos junto ao corpo",
+			"Junta as omoplatas",
+			"Puxa com as costas, não com os braços",
+			"Abdominais sempre contraídos"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Balançar para ganhar impulso",
+			"Abrir os cotovelos",
+			"Deixar a cabeça cair para a frente",
+			"Não juntar bem as omoplatas"
+		]
+	},
+	"kettlebell-bent-over-single-arm-row": {
+		"description": "Puxada horizontal unilateral com kettlebell que trabalha dorsais, romboides e trapézios para fortalecer a parte superior das costas, corrigir desequilíbrios e melhorar a postura e a estabilidade do tronco.",
+		"breathing": "Inspira ao descer a kettlebell e expira ao puxá-la, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Usa menos peso se a pega falhar.",
+			"Para se sentires desconforto no ombro.",
+			"Contrai os abdominais para não arredondar as costas.",
+			"Começa com a versão com apoio."
+		],
+		"steps": [
+			"Retrai a omoplata para iniciar a puxada.",
+			"Leva o cotovelo atrás em direção à anca, junto ao corpo.",
+			"Contrai os músculos das costas no topo do movimento.",
+			"Desce a kettlebell devagar até o braço ficar totalmente estendido.",
+			"Mantém o tronco estável, sem rodar.",
+			"No fim das repetições, troca de lado."
+		],
+		"cues": [
+			"Junta as omoplatas.",
+			"Cotovelo atrás.",
+			"Costas direitas.",
+			"Abdominais contraídos.",
+			"Tronco sem rodar."
+		],
+		"mistakes": [
+			"Arredondar a lombar.",
+			"Balançar para ganhar impulso.",
+			"Abrir o cotovelo.",
+			"Deixar cair a kettlebell depressa.",
+			"Rodar a anca."
+		]
+	},
+	"kettlebell-bicep-curl": {
+		"description": "O curl de bíceps com kettlebell isola o bíceps e, com a carga descentrada, exige mais da pega e aumenta o tempo sob tensão, para ganhar força e massa nos braços.",
+		"breathing": "Inspira ao descer a kettlebell; expira ao subir. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pouco peso",
+			"Não dobres os pulsos",
+			"Interrompe se sentires dor no cotovelo",
+			"Agarra bem para a kettlebell não escorregar"
+		],
+		"steps": [
+			"Mantém os cotovelos junto ao tronco.",
+			"Sobe a kettlebell em direção aos ombros, dobrando os cotovelos.",
+			"Contrai os bíceps em cima.",
+			"Desce a kettlebell devagar até o braço ficar totalmente estendido.",
+			"Mantém o tronco estável."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Contrai em cima",
+			"Controla a descida",
+			"Sem balanço",
+			"Pega a meio da asa"
+		],
+		"mistakes": [
+			"Dar balanço com o tronco",
+			"Abrir os cotovelos",
+			"Deixar cair o peso depressa",
+			"Não estender por completo"
+		]
+	},
+	"kettlebell-bulgarian-split-squat": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com o pé de trás elevado num banco e uma kettlebell junto ao peito, à goblet. Trabalha quadríceps e glúteos para ganhar força e estabilidade e corrigir desequilíbrios; muito usado para hipertrofia e treino funcional.",
+		"breathing": "Inspira na descida; expira com força ao subir.",
+		"safety": [
+			"Começa só com o peso do corpo",
+			"Garante que o banco está estável",
+			"Evita se tiveres dor aguda no joelho",
+			"Precisas de boa mobilidade da anca",
+			"Distribui o peso pelo meio do pé"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Dobra o joelho da frente para baixar a anca até a coxa da frente ficar paralela ao chão.",
+			"Empurra com o calcanhar da frente para estender o joelho e a anca e voltar ao início.",
+			"Contrai os glúteos em cima.",
+			"No fim das repetições, troca de perna."
+		],
+		"cues": [
+			"Joelho sobre os dedos",
+			"Empurra com o calcanhar",
+			"Abdominais contraídos",
+			"Tronco direito",
+			"Contrai os glúteos"
+		],
+		"mistakes": [
+			"Joelho da frente a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Calcanhar a levantar do chão",
+			"Peso mal distribuído"
+		]
+	},
+	"kettlebell-clean": {
+		"description": "Movimento explosivo para o corpo todo que leva a kettlebell do chão até à posição de rack, à altura do peito, e trabalha glúteos, isquiotibiais e quadríceps para ganhar potência, força e coordenação.",
+		"breathing": "Inspira na fase de trás e contrai os abdominais; expira com força ao empurrar a anca e ao receber a kettlebell.",
+		"safety": [
+			"Evita se tiveres problemas agudos na lombar ou nos pulsos",
+			"Usa a pega em gancho para a kettlebell não bater no antebraço",
+			"Começa leve para dominar a técnica",
+			"Mantém a coluna neutra para proteger as costas",
+			"Controla a descida para evitar esticões"
+		],
+		"steps": [
+			"Leva a anca atrás e balança a kettlebell entre as pernas para carregar isquiotibiais e glúteos.",
+			"Empurra a anca para a frente com explosão e estende os joelhos para projetar a kettlebell para cima.",
+			"Mantém a kettlebell junto ao corpo, numa trajetória vertical, com o cotovelo fechado.",
+			"Roda o pulso e enfia a mão pela asa quando a kettlebell chegar ao peito.",
+			"Recebe-a com suavidade na posição de rack, com o cotovelo para baixo e o pulso neutro.",
+			"Leva a anca atrás para deixar a kettlebell voltar para entre as pernas e fazer a repetição seguinte."
+		],
+		"cues": [
+			"Força da anca",
+			"Kettlebell junto ao corpo",
+			"Enfia a mão em cima",
+			"Rack suave",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Puxar com o braço em vez de empurrar com a anca",
+			"Kettlebell a bater no pulso por a trajetória estar solta",
+			"Arredondar as costas na dobradiça",
+			"Fazer curl com os bíceps",
+			"Deixar a kettlebell afastar-se do corpo"
+		]
+	},
+	"kettlebell-clean-and-jerk": {
+		"description": "Levantamento dinâmico com kettlebell para o corpo todo, que junta o clean até ao rack e o jerk acima da cabeça e trabalha pernas, glúteos, ombros e abdominais para ganhar potência, força e coordenação; um básico do CrossFit e do treino funcional.",
+		"breathing": "Inspira na fase de trás e na flexão dos joelhos, contrai os abdominais e expira com força ao empurrar a anca e no bloqueio.",
+		"safety": [
+			"Domina primeiro o swing e o clean com kettlebell",
+			"Começa com pouco peso para aperfeiçoar a técnica",
+			"Roda bem o braço para a kettlebell não bater no pulso",
+			"Mantém a coluna neutra para proteger a lombar",
+			"Controla a descida para não te lesionares",
+			"Se estiveres a começar, pede ajuda a um treinador com a técnica"
+		],
+		"steps": [
+			"Balança a kettlebell para trás, entre as pernas, com o braço esticado.",
+			"Empurra a anca para a frente com explosão e estende as pernas para projetar a kettlebell para cima.",
+			"Mantém a kettlebell junto ao corpo e roda a mão para a receber em rack, no ombro.",
+			"A partir do rack, faz uma pequena flexão dos joelhos.",
+			"Empurra com explosão com as pernas e mete-te por baixo da kettlebell.",
+			"Bloqueia o braço acima da cabeça, com o bíceps junto à orelha e o corpo alinhado.",
+			"Volta a levar a kettlebell ao rack com controlo e depois deixa-a descer em balanço para a repetição seguinte."
+		],
+		"cues": [
+			"A anca dá a força",
+			"Kettlebell junto ao corpo",
+			"Mete-te por baixo do peso",
+			"Abdominais sempre contraídos",
+			"Coluna sempre neutra",
+			"Rack suave"
+		],
+		"mistakes": [
+			"Deixar a kettlebell bater no antebraço",
+			"Arredondar as costas na dobradiça",
+			"Puxar com os braços",
+			"Fletir os joelhos tarde no jerk",
+			"Arquear em cima sem bloquear",
+			"Mau tempo entre as fases"
+		]
+	},
+	"kettlebell-clean-and-push-press": {
+		"description": "Movimento explosivo para o corpo todo que junta o clean com kettlebell até ao rack e o push press acima da cabeça e trabalha glúteos, quadríceps, ombros e abdominais para ganhar potência, força e condição física.",
+		"breathing": "Inspira ao levar as kettlebells atrás e na flexão dos joelhos, contrai os abdominais e expira com força ao empurrar a anca e no press.",
+		"safety": [
+			"Domina primeiro o swing e o clean com kettlebell",
+			"Começa com pouco peso para trabalhar a técnica",
+			"Evita que a kettlebell bata no pulso no rack",
+			"Mantém sempre a coluna neutra",
+			"Garante mobilidade dos ombros para trabalhar acima da cabeça em segurança",
+			"Controla a descida para proteger as articulações"
+		],
+		"steps": [
+			"Leva as kettlebells atrás, entre as pernas, com energia.",
+			"Empurra a anca para a frente com explosão para puxar as kettlebells até ao rack, rodando os pulsos.",
+			"Estabiliza no rack, com os cotovelos fechados e os abdominais contraídos.",
+			"Flete um pouco os joelhos, com o tronco direito.",
+			"Empurra com os calcanhares e a anca para levar as duas kettlebells acima da cabeça ao mesmo tempo.",
+			"Bloqueia os braços por completo, com as kettlebells por cima dos ombros.",
+			"Desce com controlo até ao rack e depois até ao chão, se for a última repetição."
+		],
+		"cues": [
+			"A anca faz o clean",
+			"Kettlebells junto ao corpo",
+			"Cotovelos fechados no rack",
+			"Explode depois da flexão",
+			"Abdominais sempre contraídos",
+			"Bloqueio firme em cima"
+		],
+		"mistakes": [
+			"Arredondar as costas no clean",
+			"Kettlebells a bater nos antebraços",
+			"Arquear demasiado no press",
+			"Não estender a anca por completo",
+			"Pega ou pulsos soltos",
+			"Inclinar para trás no bloqueio"
+		]
+	},
+	"kettlebell-clean-press": {
+		"description": "Exercício composto para o corpo todo que junta o clean com kettlebell, do chão até ao rack, e o press acima da cabeça e trabalha glúteos, ombros e abdominais para ganhar potência, força e coordenação; costuma fazer-se com um braço de cada vez.",
+		"breathing": "Inspira ao dobrar a anca e ao preparar, expira com força ao empurrar a anca e no press; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou no pulso.",
+			"Começa leve para dominar a técnica.",
+			"Mantém sempre a coluna neutra.",
+			"Garante espaço livre à tua volta."
+		],
+		"steps": [
+			"Leva a kettlebell atrás, entre as pernas, e depois empurra a anca para a frente com explosão para a fazer subir.",
+			"Puxa o cotovelo atrás para guiar a kettlebell junto ao corpo até ao rack, no antebraço.",
+			"Estabiliza no rack, com os abdominais contraídos, o pulso direito e o cotovelo fechado.",
+			"Empurra a kettlebell acima da cabeça até o braço ficar totalmente estendido, com o bíceps junto à orelha.",
+			"Desce com controlo até ao rack.",
+			"Leva a kettlebell até ao chão ou para entre as pernas para a repetição seguinte."
+		],
+		"cues": [
+			"Força da anca, não dos braços.",
+			"Rack suave no antebraço.",
+			"Empurra a direito sobre o ombro.",
+			"Contrai os glúteos no bloqueio.",
+			"Cotovelo fechado."
+		],
+		"mistakes": [
+			"Puxar com o braço em vez da anca.",
+			"Deixar a kettlebell bater no antebraço.",
+			"Arquear a lombar no press.",
+			"Pulso dobrado no rack.",
+			"Inclinar o corpo para longe da kettlebell."
+		]
+	},
+	"kettlebell-clean-squat-and-press": {
+		"description": "Complexo com kettlebell para o corpo todo que junta clean, agachamento e press acima da cabeça para ganhar força, potência e coordenação, e trabalha quadríceps, glúteos, ombros e abdominais.",
+		"breathing": "Inspira no clean e na descida do agachamento; expira com força no press e ao subir.",
+		"safety": [
+			"Contrai os abdominais para proteger as costas",
+			"Evita que a kettlebell bata no pulso no rack",
+			"Aquece os ombros e a anca",
+			"Ao início, usa pouco peso",
+			"Interrompe se sentires dor no ombro ou nas costas",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Empurra com os calcanhares, com explosão, para fazer o clean da kettlebell até ao rack, no peito, com o antebraço na vertical.",
+			"A partir do rack, leva a anca atrás e dobra os joelhos até as coxas ficarem paralelas ao chão.",
+			"Sobe a empurrar com os calcanhares enquanto levas a kettlebell acima da cabeça até o braço ficar totalmente estendido.",
+			"Desce a kettlebell com controlo até ao rack.",
+			"Faz o clean ao contrário para pousar a kettlebell no chão."
+		],
+		"cues": [
+			"Kettlebell junto ao corpo",
+			"Abdominais sempre contraídos",
+			"Cotovelo por baixo da kettlebell no rack",
+			"Anca explosiva",
+			"Coluna sempre neutra",
+			"Empurra a direito para cima"
+		],
+		"mistakes": [
+			"Deixar a kettlebell bater no pulso",
+			"Arredondar as costas no clean",
+			"Joelhos a cair para dentro no agachamento",
+			"Empurrar com o pulso dobrado",
+			"Arquear demasiado a lombar",
+			"Má transição entre as fases"
+		]
+	},
+	"kettlebell-curtsy-lunge": {
+		"description": "Variante unilateral do afundo em que a perna de trás cruza por trás da da frente, com uma kettlebell, para trabalhar glúteos e quadríceps e melhorar a força das pernas, a estabilidade da anca e o equilíbrio.",
+		"breathing": "Inspira ao descer para o afundo e expira ao subir a empurrar com o calcanhar da frente, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Desce menos se tiveres pouca mobilidade da anca",
+			"Faz o movimento com controlo para não forçar as articulações",
+			"Consulta um profissional se tiveres problemas nos joelhos"
+		],
+		"steps": [
+			"Leva um pé atrás, na diagonal, por trás do outro, cruzando como numa vénia.",
+			"Dobra os dois joelhos até a coxa da frente ficar paralela ao chão e o joelho de trás ficar perto do chão.",
+			"Mantém o joelho da frente sobre o tornozelo e a anca virada para a frente.",
+			"Empurra com o calcanhar da frente para subir e juntar os pés.",
+			"Troca de lado ou alterna, conforme o plano."
+		],
+		"cues": [
+			"Tronco direito",
+			"Anca virada para a frente",
+			"Joelho segue o pé",
+			"Empurra com o calcanhar da frente",
+			"Abdominais ativos"
+		],
+		"mistakes": [
+			"Inclinar o tronco para a frente",
+			"Joelho da frente a cair para dentro",
+			"Rodar a anca",
+			"Passo demasiado atrás",
+			"Deixar cair o calcanhar de trás"
+		]
+	},
+	"kettlebell-deadlift": {
+		"description": "O peso morto com kettlebell é uma dobradiça da anca que trabalha glúteos, isquiotibiais e lombar para ganhar força na cadeia posterior e potência funcional para levantar coisas no dia a dia.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de levantar e expira ao passar o ponto mais difícil da subida.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa pouco peso para aprender a técnica",
+			"Garante espaço livre à tua volta",
+			"Começa por treinar a dobradiça da anca sem peso",
+			"Consulta um médico se tiveres historial de lesões"
+		],
+		"steps": [
+			"Leva a anca atrás para dobrar o corpo, com os joelhos ligeiramente fletidos e o peito para cima.",
+			"Agarra a asa da kettlebell com as duas mãos, com os braços esticados.",
+			"Contrai os abdominais e os dorsais e empurra o chão com os calcanhares.",
+			"Estende a anca e os joelhos para ficar de pé, com a kettlebell junto ao corpo.",
+			"Contrai os glúteos em cima, com os ombros por cima da anca.",
+			"Leva a anca atrás para pousar a kettlebell no chão com controlo."
+		],
+		"cues": [
+			"Primeiro a anca atrás",
+			"Coluna sempre neutra",
+			"Empurra com os calcanhares",
+			"Peso junto ao corpo",
+			"Contrai os glúteos",
+			"Abdominais bem contraídos"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Agachar em vez de dobrar a anca",
+			"Deixar a kettlebell afastar-se",
+			"Hiperestender em cima",
+			"Pega fraca a falhar",
+			"Calcanhares a levantar do chão"
+		]
+	},
+	"kettlebell-farmers-walk": {
+		"description": "Transporte de carga com kettlebells ao lado do corpo que trabalha antebraços, trapézios e abdominais para ganhar força de pega e estabilidade no corpo todo; costuma ajustar-se com o peso ou a distância.",
+		"breathing": "Inspira e contrai os abdominais antes de levantar; ao caminhar, respira de forma curta e ritmada pelo nariz.",
+		"safety": [
+			"Mantém as costas direitas ao levantar e pousar os pesos",
+			"Para se a pega falhar, para não deixares cair os pesos nos pés",
+			"Garante que o caminho está livre de obstáculos"
+		],
+		"steps": [
+			"Empurra o chão para ficar bem direito, levantando as kettlebells com as costas direitas.",
+			"Retrai ligeiramente as omoplatas e contrai os abdominais.",
+			"Caminha para a frente com passos curtos e controlados, abanando o tronco o menos possível.",
+			"Mantém a postura alta e o olhar em frente durante todo o percurso.",
+			"Para e dobra a anca para pousar os pesos em segurança."
+		],
+		"cues": [
+			"Aperta bem",
+			"Costelas para baixo",
+			"Passos curtos",
+			"Coluna alta",
+			"Ombros atrás"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Deixar os pesos balançar",
+			"Passos demasiado largos",
+			"Encolher os ombros",
+			"Inclinar para o lado"
+		]
+	},
+	"kettlebell-floor-press": {
+		"description": "O press no chão com kettlebell é um exercício de empurrar na horizontal, deitado no chão, que trabalha peito e tríceps para ganhar força e massa na parte superior do corpo; a amplitude reduzida ajuda a estabilidade dos ombros.",
+		"breathing": "Inspira ao descer as kettlebells, expira ao empurrar e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda no ombro",
+			"Começa com pouco peso",
+			"Mantém espaço livre à volta do corpo",
+			"Consulta um profissional se tiveres problemas nos pulsos"
+		],
+		"steps": [
+			"Contrai os abdominais para colar a lombar ao chão.",
+			"Empurra as kettlebells para cima, estendendo os braços por completo.",
+			"Mantém os antebraços na vertical e as omoplatas encostadas ao chão.",
+			"Faz uma pausa curta em cima, sem bloquear os cotovelos.",
+			"Desce as kettlebells com controlo até os braços tocarem no chão.",
+			"Faz as repetições sem perder a tensão."
+		],
+		"cues": [
+			"Cotovelos a 45 graus",
+			"Omoplatas para baixo e para trás",
+			"Abdominais contraídos, costas no chão",
+			"Pega firme, pulsos direitos"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Arquear a lombar",
+			"Fazer ressaltar os cotovelos no chão",
+			"Bloquear os cotovelos em cima"
+		]
+	},
+	"kettlebell-front-raise": {
+		"description": "As elevações frontais com kettlebell isolam a parte da frente dos deltoides para ganhar força, resistência e definição nos ombros; eficazes para hipertrofia e estabilidade, com subidas controladas.",
+		"breathing": "Inspira na descida; expira ao subir a kettlebell, com os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Usa pouco peso para dar prioridade à técnica",
+			"Não balances o corpo para levantar",
+			"Mantém os cotovelos ligeiramente fletidos para proteger as articulações",
+			"Para se sentires a lombar a ressentir-se"
+		],
+		"steps": [
+			"Expira e sobe a kettlebell a direito à frente, a partir dos ombros, com os braços quase esticados.",
+			"Sobe até os braços ficarem paralelos ao chão ou um pouco acima.",
+			"Faz uma pausa curta em cima, contraindo a parte da frente dos ombros.",
+			"Inspira e desce a kettlebell devagar até à posição inicial.",
+			"Faz as repetições sempre com controlo."
+		],
+		"cues": [
+			"Sobe com os ombros",
+			"Cotovelos ligeiramente fletidos",
+			"Abdominais bem contraídos",
+			"Sem balançar o corpo",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Dar balanço com o tronco",
+			"Bloquear os cotovelos",
+			"Subir acima da altura dos ombros",
+			"Esquecer de contrair os abdominais",
+			"Deixar cair o peso depressa"
+		]
+	},
+	"kettlebell-goblet-bulgarian-split-squat": {
+		"description": "Variante unilateral do afundo com uma kettlebell à altura do peito e o pé de trás elevado, que trabalha quadríceps e glúteos para ganhar força e estabilidade numa só perna.",
+		"breathing": "Inspira ao descer, mantém os abdominais contraídos em baixo e expira ao voltar a subir.",
+		"safety": [
+			"Garante que o banco está estável",
+			"Começa com menos peso para dominar o equilíbrio"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Baixa a anca até a coxa da frente ficar paralela ao chão.",
+			"Garante que o joelho da frente segue a linha dos dedos dos pés.",
+			"Empurra com o pé da frente para voltar à posição inicial."
+		],
+		"cues": [
+			"Peito para cima",
+			"Cotovelos fechados",
+			"Empurra com o calcanhar",
+			"Costelas para baixo"
+		],
+		"mistakes": [
+			"Calcanhar da frente a levantar",
+			"Inclinar demasiado para a frente",
+			"Joelho a cair para dentro",
+			"Perna de trás a fazer o trabalho"
+		]
+	},
+	"kettlebell-goblet-carry": {
+		"description": "Transporte de carga com uma kettlebell junto ao peito que trabalha abdominais, pega e parte superior das costas para ganhar força e melhorar a postura e a capacidade funcional; faz-se a caminhar durante uma distância ou um tempo definidos.",
+		"breathing": "Respira de forma natural e contínua pelo nariz; contrai os abdominais em cada expiração, sem suster a respiração.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Garante espaço livre para caminhar",
+			"Usa uma superfície estável e antiderrapante",
+			"Evita se tiveres dor aguda nas costas",
+			"Progride aos poucos, no máximo 10% por semana",
+			"Para se a técnica se perder ou sentires dor"
+		],
+		"steps": [
+			"Agarra bem a kettlebell pelos lados da asa, à altura do peito.",
+			"Contrai os abdominais, leva as costelas para baixo e aperta os glúteos.",
+			"Caminha para a frente com passos pequenos e controlados, do calcanhar para a ponta do pé.",
+			"Mantém a postura direita e não deixes o tronco inclinar ou rodar.",
+			"Mantém os joelhos ligeiramente fletidos e um ritmo constante.",
+			"No fim, pousa a kettlebell no chão com controlo."
+		],
+		"cues": [
+			"Abdominais bem contraídos",
+			"Ombros para trás e para baixo",
+			"Passos deliberados",
+			"Resiste ao peso",
+			"Mantém a tensão"
+		],
+		"mistakes": [
+			"Inclinar para a frente",
+			"Arredondar ou arquear as costas",
+			"Encolher os ombros",
+			"Passos apressados",
+			"Apertar demasiado",
+			"Respirar mal"
+		]
+	},
+	"kettlebell-goblet-curtsy-lunge": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com uma kettlebell à altura do peito, que trabalha glúteos e quadríceps para ganhar força e estabilidade na anca com um movimento na diagonal.",
+		"breathing": "Inspira ao levar a perna atrás e descer para o afundo; expira ao subir para voltar a ficar de pé.",
+		"safety": [
+			"Garante que os pés estão bem assentes antes de descer",
+			"Interrompe se sentires dor aguda no joelho",
+			"Mantém a coluna neutra o tempo todo"
+		],
+		"steps": [
+			"Passa o peso para um pé e leva a outra perna atrás, na diagonal.",
+			"Baixa a anca até a coxa da frente ficar paralela ao chão e o joelho de trás ficar logo acima do chão.",
+			"Mantém o tronco direito e o joelho da frente alinhado com os dedos dos pés.",
+			"Empurra com o calcanhar da frente para voltar à posição inicial.",
+			"Faz as repetições de um lado ou alterna as pernas, conforme o plano."
+		],
+		"cues": [
+			"Peito para cima",
+			"Passo na diagonal",
+			"Anca virada para a frente",
+			"Peso no calcanhar da frente",
+			"Aperta bem a asa"
+		],
+		"mistakes": [
+			"Rodar a anca",
+			"Joelho de trás a bater no chão",
+			"Joelho da frente a cair para dentro",
+			"Inclinar demasiado para a frente"
+		]
+	},
+	"kettlebell-goblet-pulse-squat": {
+		"description": "Variante do agachamento com kettlebell com pequenos impulsos em baixo para aumentar o tempo sob tensão, que trabalha quadríceps e glúteos para hipertrofia e resistência.",
+		"breathing": "Inspira e contrai os abdominais antes de descer, sustém a respiração ou respira de forma curta durante os impulsos e expira com força na subida.",
+		"safety": [
+			"Agarra bem a kettlebell pelos lados da asa.",
+			"Mantém a coluna neutra durante todo o movimento."
+		],
+		"steps": [
+			"Inspira e desce dobrando os joelhos e a anca, com o peito direito.",
+			"Desce até as coxas ficarem pelo menos paralelas ao chão.",
+			"Faz 1–3 pequenos impulsos em baixo, subindo um pouco e voltando a descer.",
+			"Expira e empurra o chão para voltar à posição inicial."
+		],
+		"cues": [
+			"Aperta bem a asa",
+			"Cotovelos por dentro dos joelhos",
+			"Peito para cima",
+			"Empurra o chão"
+		],
+		"mistakes": [
+			"Peito a cair",
+			"Calcanhares a levantar",
+			"Ressaltar sem controlo",
+			"Joelhos a cair para dentro"
+		]
+	},
+	"kettlebell-goblet-reverse-lunge": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com uma kettlebell junto ao peito e um passo atrás para o afundo, que trabalha quadríceps e glúteos para ganhar força nas pernas, equilíbrio e estabilidade no tronco; uma variante do afundo que poupa os joelhos.",
+		"breathing": "Inspira ao descer para o afundo; expira ao voltar a ficar de pé, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Usa menos peso se tiveres problemas de equilíbrio",
+			"Mantém o joelho da frente alinhado com os dedos dos pés",
+			"Começa só com o peso do corpo para aprender a técnica",
+			"Consulta um profissional se tiveres problemas nas costas"
+		],
+		"steps": [
+			"Dá um passo atrás com um pé e apoia-o bem.",
+			"Dobra os dois joelhos até a coxa da frente ficar paralela ao chão e o joelho de trás ficar perto do chão.",
+			"Mantém o tronco direito e o joelho da frente sobre o tornozelo.",
+			"Empurra com o calcanhar da frente para estender os joelhos e a anca e trazer o pé de trás de volta.",
+			"Troca de perna ou faz as repetições todas de um lado."
+		],
+		"cues": [
+			"Tronco alto",
+			"Joelho da frente segue o pé",
+			"Empurra com o calcanhar da frente",
+			"Abdominais contraídos",
+			"Cotovelos fechados"
+		],
+		"mistakes": [
+			"Inclinar para a frente",
+			"Joelho a cair para dentro",
+			"Descer à pressa",
+			"Pés demasiado juntos",
+			"Pega fraca na kettlebell"
+		]
+	},
+	"kettlebell-goblet-squat-to-lunge": {
+		"description": "O agachamento goblet para afundo com kettlebell junta um agachamento bilateral e um afundo unilateral para trabalhar quadríceps, glúteos e abdominais, ganhando força nas pernas, equilíbrio e coordenação.",
+		"breathing": "Inspira na descida do agachamento e do afundo e expira na subida, com os abdominais contraídos para estabilizar a coluna.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho ou nas costas",
+			"Usa menos peso se tiveres problemas de equilíbrio",
+			"Garante que os pés estão bem assentes",
+			"Para se a técnica se perder",
+			"Consulta um profissional para adaptar o exercício"
+		],
+		"steps": [
+			"Inspira e agacha levando a anca atrás, com os joelhos alinhados com os pés, até as coxas ficarem paralelas ao chão.",
+			"Expira e empurra com os calcanhares até ficares totalmente de pé.",
+			"Inspira e dá um passo atrás para um afundo invertido, descendo até o joelho de trás quase tocar no chão e o joelho da frente ficar sobre o tornozelo.",
+			"Expira e empurra com o calcanhar da frente para voltar a ficar de pé.",
+			"Repete o afundo com a outra perna.",
+			"Alterna o agachamento e os afundos até completares as repetições.",
+			"Mantém o tronco direito e os abdominais contraídos o tempo todo."
+		],
+		"cues": [
+			"Peito alto",
+			"Joelhos seguem os pés",
+			"Abdominais contraídos",
+			"Empurra com os calcanhares",
+			"Tronco direito",
+			"Transições controladas"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Inclinar para a frente",
+			"Bater com o joelho de trás no chão",
+			"Abdominais soltos",
+			"Passos desiguais",
+			"Transições à pressa"
+		]
+	},
+	"kettlebell-high-pull": {
+		"description": "Puxada explosiva com kettlebell que trabalha glúteos, isquiotibiais, trapézios e deltoides para ganhar potência e condição física; é o passo entre o swing e o snatch.",
+		"breathing": "Inspira ao levar a kettlebell atrás e expira com força ao empurrar a anca e puxar.",
+		"safety": [
+			"Domina o swing com um braço antes de tentar",
+			"Começa com pouco peso",
+			"Evita se tiveres dor lombar aguda",
+			"Mantém o cotovelo alto para não forçar o ombro",
+			"Controla a descida para evitar esticões",
+			"Mantém o pulso direito"
+		],
+		"steps": [
+			"Leva a kettlebell atrás, entre as pernas, enquanto inspiras.",
+			"Empurra a anca para a frente com explosão, com força nos calcanhares, para a kettlebell subir.",
+			"Quando a kettlebell chegar à altura do peito, puxa o cotovelo alto e aberto até ao ombro.",
+			"Mantém o pulso direito e a kettlebell junto ao corpo.",
+			"Empurra a kettlebell para baixo pelo mesmo caminho, numa descida controlada.",
+			"Volta a fazer o swing entre as pernas sem parar.",
+			"No fim da série, troca de braço."
+		],
+		"cues": [
+			"Primeiro a anca",
+			"Cotovelo acima do pulso",
+			"Kettlebell junto ao corpo",
+			"Abdominais bem contraídos",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Arredondar as costas na dobradiça",
+			"Puxar com o braço em vez da anca",
+			"Deixar a kettlebell afastar-se do corpo",
+			"Encolher os ombros",
+			"Deixar cair a kettlebell sem controlo"
+		]
+	},
+	"kettlebell-hip-thrust": {
+		"description": "Extensão da anca com kettlebell, com a parte de cima das costas apoiada num banco, que trabalha glúteos e isquiotibiais para ganhar força e potência na cadeia posterior.",
+		"breathing": "Inspira ao baixar a anca; expira com força ao empurrá-la para cima.",
+		"safety": [
+			"Encosta o banco a uma parede ou a algo pesado",
+			"Põe uma almofada ou uma toalha debaixo da kettlebell se te incomodar",
+			"Interrompe se sentires dor aguda na lombar"
+		],
+		"steps": [
+			"Contrai os abdominais e segura bem a kettlebell com as mãos.",
+			"Empurra com os calcanhares para subir a anca até estar totalmente estendida.",
+			"Contrai bem os glúteos em cima, com o queixo recolhido.",
+			"Garante que os ombros, a anca e os joelhos ficam em linha reta.",
+			"Baixa a anca com controlo até os glúteos ficarem logo acima do chão."
+		],
+		"cues": [
+			"Queixo recolhido",
+			"Costelas para baixo",
+			"Empurra com os calcanhares",
+			"Contrai os glúteos",
+			"Canelas na vertical em cima"
+		],
+		"mistakes": [
+			"Hiperestender a lombar",
+			"Atirar a cabeça para trás",
+			"Levantar os calcanhares do chão",
+			"Não estender a anca por completo",
+			"Banco a deslizar para trás"
+		]
+	},
+	"kettlebell-incline-bench-press": {
+		"description": "Supino inclinado com kettlebells que trabalha a parte superior do peito, a frente dos ombros e os tríceps para ganhar força e massa na parte superior do corpo; com pega neutra num banco ajustável, dá ênfase à porção clavicular.",
+		"breathing": "Inspira na descida; expira com força ao empurrar, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Garante que o banco está bem preso",
+			"Usa menos peso se a pega não estiver estável",
+			"Interrompe se sentires desconforto na coifa dos rotadores",
+			"Mantém os pés bem assentes para teres estabilidade"
+		],
+		"steps": [
+			"Inspira e contrai os abdominais.",
+			"Empurra as kettlebells em direção ao teto, estendendo os braços.",
+			"Contrai o peito em cima, sem bloquear os cotovelos.",
+			"Expira e desce as kettlebells com controlo até ao peito.",
+			"Faz as repetições previstas.",
+			"Senta-te com cuidado para pousar as kettlebells."
+		],
+		"cues": [
+			"Cotovelos a 45 graus do tronco",
+			"Omoplatas para baixo",
+			"Empurra com os calcanhares",
+			"Pulsos neutros",
+			"Empurra em arco"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Arquear demasiado a lombar",
+			"Fazer ressaltar os pesos no peito",
+			"Levantar a anca do banco",
+			"Bloquear os cotovelos em cima"
+		]
+	},
+	"kettlebell-kneeling-wood-chop": {
+		"description": "Exercício de rotação para os abdominais, em semi-ajoelhado, com kettlebell, que trabalha oblíquos e abdominais para ganhar força funcional, estabilidade e coordenação; imita os movimentos diagonais do desporto.",
+		"breathing": "Expira na fase de subida; inspira ao descer a kettlebell até ao início. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso",
+			"Consulta um profissional se tiveres problemas na anca ou no ombro",
+			"Mantém a coluna neutra para proteger as costas",
+			"Interrompe se sentires dor aguda"
+		],
+		"steps": [
+			"Expira e roda o tronco para levar a kettlebell na diagonal, à frente do corpo, em direção ao ombro oposto.",
+			"Mantém os braços estendidos, com os cotovelos ligeiramente fletidos, e segue a kettlebell com os olhos.",
+			"Chega à extensão total em cima, com a coluna neutra.",
+			"Inspira e leva a kettlebell com controlo de volta à anca, ao ponto de partida.",
+			"Não deixes o balanço levar o peso na volta."
+		],
+		"cues": [
+			"A rotação vem dos abdominais",
+			"Anca virada para a frente",
+			"Olhos na kettlebell",
+			"Postura alta",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Rodar com a lombar",
+			"Balançar com os braços",
+			"Inclinar o tronco",
+			"Balanço na volta",
+			"Rodar demasiado a anca"
+		]
+	},
+	"kettlebell-lateral-raise": {
+		"description": "As elevações laterais com kettlebell são um exercício de isolamento que trabalha a porção lateral dos deltoides para ganhar largura e estabilidade nos ombros; a carga descentrada da kettlebell torna-as mais exigentes. Ideais para hipertrofia e resistência.",
+		"breathing": "Inspira na descida e expira na subida; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita pesos que estraguem a técnica",
+			"Interrompe se sentires dor no ombro",
+			"Aquece os ombros antes",
+			"Usa cargas mais leves se estiveres a começar"
+		],
+		"steps": [
+			"Expira e sobe os braços para os lados até os cotovelos chegarem à altura dos ombros.",
+			"Mantém os cotovelos ligeiramente fletidos e deixa que sejam eles a guiar a subida.",
+			"Faz uma pausa curta em cima e contrai os ombros.",
+			"Inspira e desce as kettlebells devagar até à posição inicial.",
+			"Mantém a coluna neutra e não encolhas os ombros."
+		],
+		"cues": [
+			"Sobe com os cotovelos",
+			"Cotovelos ligeiramente fletidos",
+			"Coluna neutra",
+			"Contrai em cima",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Dar balanço",
+			"Subir acima da altura dos ombros",
+			"Encolher os ombros",
+			"Bloquear os cotovelos",
+			"Inclinar o tronco"
+		]
+	},
+	"kettlebell-lunge-and-press": {
+		"description": "Exercício composto para o corpo todo que junta um afundo à frente com um press acima da cabeça com kettlebell e trabalha quadríceps, glúteos, ombros e abdominais para ganhar força, equilíbrio e condição física.",
+		"breathing": "Inspira ao descer para o afundo e expira ao subir e empurrar acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda no joelho ou no ombro",
+			"Começa com pouco peso",
+			"Mantém a coluna neutra",
+			"Garante espaço para dar o passo à frente",
+			"Interrompe se sentires dor nas articulações",
+			"Avança com a perna oposta para teres equilíbrio"
+		],
+		"steps": [
+			"Dá um passo à frente com a perna do lado oposto ao braço que segura a kettlebell.",
+			"Dobra os dois joelhos até a coxa da frente ficar paralela ao chão e o joelho de trás ficar logo acima do chão.",
+			"Empurra com o calcanhar da frente para subir enquanto levas a kettlebell acima da cabeça.",
+			"Estende o braço por completo em cima, com o ombro estável.",
+			"Desce a kettlebell até ao rack com controlo.",
+			"Traz a perna da frente de volta ao início."
+		],
+		"cues": [
+			"Tronco direito",
+			"Joelho segue o pé",
+			"Empurra com o calcanhar",
+			"Abdominais sempre contraídos",
+			"Empurra a direito para cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Inclinar para a frente",
+			"Press aos solavancos",
+			"Arquear as costas",
+			"Afundo pouco profundo",
+			"Bloquear os cotovelos"
+		]
+	},
+	"kettlebell-overhead-tricep-extension": {
+		"description": "Extensão acima da cabeça com kettlebell que isola os tríceps, com ênfase na porção longa, para ganhar força e massa nos braços; a carga descentrada obriga os ombros e os abdominais a estabilizar.",
+		"breathing": "Inspira ao descer a kettlebell e expira ao estender os braços.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Evita se tiveres dor no ombro ou no cotovelo",
+			"Garante espaço livre por cima da cabeça",
+			"Contrai os abdominais para não hiperestender as costas"
+		],
+		"steps": [
+			"Dobra os cotovelos para levar a kettlebell atrás da cabeça, com a parte de cima dos braços parada.",
+			"Desce até os antebraços tocarem nos bíceps ou até onde a mobilidade deixar, sentindo os tríceps a alongar.",
+			"Contrai os tríceps para estender os cotovelos e voltar a levar a kettlebell acima da cabeça.",
+			"Estica os braços por completo em cima, contraindo os tríceps.",
+			"Faz as repetições sem largar a contração dos abdominais."
+		],
+		"cues": [
+			"Cotovelos junto às orelhas",
+			"Abdominais bem contraídos",
+			"Contrai os tríceps em cima",
+			"Braços parados",
+			"Pulsos direitos e firmes"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar o balanço para subir",
+			"Amplitude incompleta",
+			"Pega demasiado solta"
+		]
+	},
+	"kettlebell-push-press": {
+		"description": "Press explosivo com kettlebell e impulso das pernas, para o corpo todo, que trabalha ombros, tríceps, quadríceps e glúteos para ganhar potência e resistência de força; costuma ajustar-se com uma ou duas kettlebells.",
+		"breathing": "Inspira na flexão dos joelhos e expira com força no impulso e no press, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro ou dor lombar.",
+			"Garante mobilidade suficiente nos ombros antes de usar cargas pesadas.",
+			"Começa leve para dominar a técnica.",
+			"Mantém os calcanhares no chão para não perderes o equilíbrio.",
+			"Não passes das 5RM se não conseguires largar o peso em segurança.",
+			"Consulta um profissional se tiveres dúvidas na técnica."
+		],
+		"steps": [
+			"Flete ligeiramente os joelhos, com os calcanhares no chão e o tronco direito.",
+			"Empurra a anca e as pernas para cima com explosão para ganhar impulso.",
+			"Empurra a kettlebell acima da cabeça quando ela perder velocidade, estendendo o braço por completo.",
+			"Bloqueia o cotovelo, com a kettlebell por cima do ombro e o bíceps junto à orelha.",
+			"Desce com controlo até ao rack, com uma ligeira flexão dos joelhos para amortecer.",
+			"Faz as repetições sempre com a coluna neutra."
+		],
+		"cues": [
+			"Força das pernas, não dos braços.",
+			"Cotovelos fechados.",
+			"Calcanhares no chão.",
+			"Abdominais sempre contraídos.",
+			"Ombros longe das orelhas.",
+			"Empurra em linha reta."
+		],
+		"mistakes": [
+			"Usar só a força dos braços, sem as pernas.",
+			"Arquear as costas no bloqueio.",
+			"Encolher os ombros.",
+			"Joelhos a cair para dentro.",
+			"Não estender por completo em cima.",
+			"Deixar cair o peso sem controlo na descida."
+		]
+	},
+	"kettlebell-rear-delt-row": {
+		"description": "Remada com kettlebell, com o tronco inclinado, que trabalha a parte de trás dos deltoides e a parte superior das costas para dar estabilidade aos ombros e melhorar a postura; usada para ganhar força e massa na parte superior do corpo.",
+		"breathing": "Inspira na descida e expira ao puxar e contrair.",
+		"safety": [
+			"Evita movimentos bruscos",
+			"Começa com pouco peso",
+			"Mantém o pescoço neutro",
+			"Dobra bem a anca",
+			"Consulta um médico se tiveres problemas nos ombros"
+		],
+		"steps": [
+			"Contrai os abdominais e puxa as kettlebells em direção às últimas costelas.",
+			"Leva os cotovelos para cima e para fora, a 45–60 graus.",
+			"Junta as omoplatas em cima.",
+			"Mantém a contração durante um segundo.",
+			"Desce as kettlebells devagar até à posição inicial.",
+			"Faz as repetições previstas."
+		],
+		"cues": [
+			"Junta as omoplatas",
+			"Cotovelos ligeiramente abertos",
+			"Costas direitas",
+			"Puxa com a parte de trás dos ombros",
+			"Coluna neutra"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Arredondar as costas",
+			"Puxar só com os bíceps",
+			"Abrir demasiado os cotovelos",
+			"Deixar a cabeça cair para a frente"
+		]
+	},
+	"kettlebell-renegade-row": {
+		"description": "Exercício composto de estabilidade que junta a prancha alta com remadas alternadas a um braço com kettlebells e trabalha dorsais e abdominais para ganhar força antirrotação.",
+		"breathing": "Expira ao puxar o peso, com os abdominais bem contraídos; inspira ao voltar a pousá-lo no chão.",
+		"safety": [
+			"Usa kettlebells com base plana para não rolarem",
+			"Evita se tiveres dor nos pulsos",
+			"Mantém a coluna neutra o tempo todo"
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos para manter as costas direitas e firmes.",
+			"Empurra bem o chão com um braço enquanto puxas a outra kettlebell até à anca.",
+			"Mantém a anca paralela ao chão, sem a deixar rodar.",
+			"Desce o peso com controlo até à posição inicial.",
+			"Repete do outro lado, alternando os braços até completares as repetições."
+		],
+		"cues": [
+			"Anca paralela ao chão",
+			"Aperta bem a asa",
+			"Empurra o chão",
+			"Sem rodar",
+			"Glúteos contraídos"
+		],
+		"mistakes": [
+			"Rodar a anca para levantar o peso",
+			"Lombar a descair",
+			"Pés demasiado juntos",
+			"Pulsos a ceder"
+		]
+	},
+	"kettlebell-reverse-lunge-and-press": {
+		"description": "Afundo invertido com kettlebell combinado com press acima da cabeça, que trabalha quadríceps, glúteos e deltoides para ganhar força, estabilidade e coordenação no corpo todo; costuma fazer-se de um lado de cada vez para pôr o equilíbrio à prova.",
+		"breathing": "Inspira ao descer para o afundo e expira com força ao subir e empurrar acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Usa uma kettlebell com um peso que consigas controlar",
+			"Mantém a coluna neutra para não forçar a lombar",
+			"Interrompe se sentires dor no ombro ou no joelho",
+			"Garante que os pés estão bem assentes para não caíres"
+		],
+		"steps": [
+			"Leva atrás a perna do mesmo lado da kettlebell e dobra os dois joelhos até a coxa da frente ficar paralela ao chão.",
+			"Mantém o tronco direito e o joelho da frente sobre o tornozelo, com o joelho de trás logo acima do chão.",
+			"Empurra com o calcanhar da frente para ficar bem direito e, ao mesmo tempo, leva a kettlebell acima da cabeça até o braço ficar totalmente estendido.",
+			"Desce a kettlebell até ao rack enquanto te preparas para o passo atrás seguinte.",
+			"Faz as repetições de um lado, depois passa a kettlebell para o outro braço e repete com a outra perna."
+		],
+		"cues": [
+			"Empurra com o calcanhar da frente",
+			"Tronco direito",
+			"Empurra a direito para cima",
+			"Cotovelo fechado no rack",
+			"Abdominais sempre contraídos"
+		],
+		"mistakes": [
+			"Inclinar para a frente no afundo",
+			"Encolher os ombros no press",
+			"Joelho da frente a cair para dentro",
+			"Descer à pressa",
+			"Perder o equilíbrio no passo atrás"
+		]
+	},
+	"kettlebell-romanian-deadlift": {
+		"description": "O peso morto romeno com kettlebell é uma dobradiça da anca que trabalha isquiotibiais e glúteos para ganhar força na cadeia posterior e melhorar a mecânica da anca; usado para a estabilidade e a prevenção de lesões.",
+		"breathing": "Inspira ao dobrar a anca e descer a kettlebell, expira ao empurrar a anca para a frente para subir.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Começa com pouco peso para dominar a técnica.",
+			"Aquece primeiro a anca e os isquiotibiais.",
+			"Interrompe se sentires dor aguda nas costas ou nos isquiotibiais."
+		],
+		"steps": [
+			"Leva a anca atrás para iniciar a dobradiça, com as canelas na vertical.",
+			"Desce a kettlebell ao longo das pernas até sentires os isquiotibiais a esticar ou até o tronco ficar paralelo ao chão.",
+			"Mantém a kettlebell junto ao corpo durante toda a descida.",
+			"Empurra a anca para a frente, com força nos calcanhares, para subir, e contrai os glúteos em cima.",
+			"Em cima, não hiperestendas a lombar."
+		],
+		"cues": [
+			"Dobra a anca, não agaches.",
+			"Costas direitas e neutras.",
+			"Contrai os glúteos para subir.",
+			"Kettlebell a raspar nas pernas.",
+			"Anca atrás, como a fechar uma porta."
+		],
+		"mistakes": [
+			"Arredondar as costas na dobradiça.",
+			"Fletir demasiado os joelhos, como num agachamento.",
+			"Deixar a kettlebell afastar-se do corpo.",
+			"Hiperestender a lombar em cima.",
+			"Não contrair os abdominais para estabilizar."
+		]
+	},
+	"kettlebell-shoulder-press": {
+		"description": "Press acima da cabeça com kettlebells que trabalha deltoides e tríceps para ganhar força e estabilidade nos ombros; a carga descentrada exige abdominais ativos e equilíbrio, para uma força funcional.",
+		"breathing": "Inspira na descida; expira ao empurrar acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Usa menos peso se tiveres pouca mobilidade",
+			"Mantém a coluna neutra para não forçar a lombar",
+			"Faz bem o rack para não forçar os pulsos",
+			"Para se sentires tonturas ou instabilidade"
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos e agarra o chão com os dedos dos pés.",
+			"Empurra as kettlebells acima da cabeça, estendendo os cotovelos, num ligeiro arco para passar a cabeça.",
+			"Bloqueia os braços por completo, com as kettlebells por cima dos ombros.",
+			"Faz uma pausa curta em cima para estabilizar.",
+			"Desce as kettlebells com controlo até ao rack, com os dorsais ativos.",
+			"Faz as repetições sem perder a tensão no corpo todo."
+		],
+		"cues": [
+			"Ombros para baixo",
+			"Empurra com os calcanhares",
+			"Abdominais contraídos",
+			"Cotovelos à frente",
+			"Coluna neutra",
+			"Bíceps junto às orelhas"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Encolher os ombros",
+			"Abrir demasiado os cotovelos",
+			"Deixar cair o peso sem controlo",
+			"Pulsos dobrados para trás",
+			"Inclinar para os lados"
+		]
+	},
+	"kettlebell-shrug": {
+		"description": "Encolhimento de ombros com kettlebell que trabalha a parte superior dos trapézios para ganhar força e volume e melhorar a postura; muito usado em treinos de hipertrofia da parte superior do corpo.",
+		"breathing": "Inspira na descida; expira ao subir os ombros, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou no pescoço",
+			"Começa com pouco peso",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Sobe os ombros a direito em direção às orelhas, sem dobrar os cotovelos.",
+			"Faz uma pausa em cima e contrai os trapézios.",
+			"Desce os ombros devagar até à posição inicial."
+		],
+		"cues": [
+			"Braços esticados",
+			"Sem rodar os ombros",
+			"Contrai bem os trapézios",
+			"Olhar em frente"
+		],
+		"mistakes": [
+			"Rodar os ombros",
+			"Dobrar os cotovelos",
+			"Usar o balanço"
+		]
+	},
+	"kettlebell-single-arm-push-press": {
+		"description": "Press unilateral com kettlebell acima da cabeça, com impulso das pernas, que trabalha ombros, quadríceps e glúteos para ganhar potência explosiva, força na parte superior do corpo e estabilidade no tronco; muito usado no treino funcional e de condicionamento.",
+		"breathing": "Inspira na flexão dos joelhos, contrai os abdominais e expira no impulso e no press.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Começa com pouco peso",
+			"Controla todas as fases",
+			"Contrai os abdominais para não inclinar",
+			"Não arqueies demasiado"
+		],
+		"steps": [
+			"Flete os joelhos num quarto de agachamento, com o peito para cima.",
+			"Empurra a anca e as pernas para cima com explosão.",
+			"Ao mesmo tempo, leva a kettlebell acima da cabeça, rodando o pulso para a frente.",
+			"Bloqueia o braço por completo, com a kettlebell por cima do ombro.",
+			"Desce a kettlebell com controlo até ao rack.",
+			"Faz as repetições de um lado e depois troca de braço."
+		],
+		"cues": [
+			"Empurra com os calcanhares",
+			"Abdominais contraídos",
+			"O cotovelo faz um arco natural",
+			"Olhar em frente",
+			"Coluna neutra"
+		],
+		"mistakes": [
+			"Inclinar para longe do peso",
+			"Fletir demasiado os joelhos",
+			"Descer à pressa",
+			"Pulso mal alinhado",
+			"Rodar o tronco"
+		]
+	},
+	"kettlebell-single-arm-swing": {
+		"description": "Dobradiça da anca balística e unilateral com kettlebell que trabalha glúteos, isquiotibiais e abdominais para ganhar potência explosiva, condição física e estabilidade antirrotação.",
+		"breathing": "Inspira quando a kettlebell passa entre as pernas e expira com força ao empurrar a anca.",
+		"safety": [
+			"Domina primeiro o swing a duas mãos",
+			"Evita se tiveres dor lombar aguda",
+			"Ao início, usa menos peso",
+			"Mantém a coluna neutra",
+			"Controla a trajetória da kettlebell"
+		],
+		"steps": [
+			"Dobra a anca para agarrar a kettlebell com uma mão, com o outro braço estendido para te equilibrares.",
+			"Leva a kettlebell atrás, entre as pernas, com os abdominais contraídos.",
+			"Empurra a anca para a frente com explosão para a kettlebell subir até à altura do peito.",
+			"Deixa a kettlebell flutuar um instante em cima, com o braço esticado.",
+			"Controla a descida dobrando a anca e guiando a kettlebell para trás.",
+			"Faz as repetições e depois troca de lado."
+		],
+		"cues": [
+			"Força da anca",
+			"Ombro encaixado para baixo",
+			"Abdominais bem contraídos",
+			"Não deixes rodar",
+			"Braço esticado como um pêndulo"
+		],
+		"mistakes": [
+			"Agachar em vez de dobrar a anca",
+			"Arredondar as costas",
+			"Encolher o ombro",
+			"Apertar demasiado a asa",
+			"Deixar o tronco rodar"
+		]
+	},
+	"kettlebell-single-leg-deadlift": {
+		"description": "Dobradiça da anca unilateral com kettlebell que trabalha isquiotibiais e glúteos para ganhar força nas pernas, equilíbrio e estabilidade; eficaz para corrigir desequilíbrios e melhorar a condição funcional.",
+		"breathing": "Inspira ao descer; expira ao empurrar a anca para a frente para subir.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa leve para dominar o equilíbrio",
+			"Usa um apoio se estiveres a começar",
+			"Faz o movimento com controlo",
+			"Interrompe se sentires dor aguda",
+			"Consulta um profissional se tiveres problemas prévios"
+		],
+		"steps": [
+			"Dobra a anca, levando-a atrás.",
+			"Estende para trás, esticada, a perna que não trabalha.",
+			"Desce a kettlebell em direção ao chão, junto à perna de apoio.",
+			"Mantém a coluna neutra e a anca virada para o chão.",
+			"Empurra com o calcanhar da perna de apoio para estender a anca.",
+			"Contrai os glúteos em cima para voltar a ficar direito.",
+			"No fim das repetições, troca de perna."
+		],
+		"cues": [
+			"Dobra a anca",
+			"Costas neutras",
+			"Anca atrás",
+			"Anca virada para o chão",
+			"Empurra com o calcanhar",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Rodar a anca",
+			"Bloquear o joelho",
+			"Deixar a kettlebell afastar-se",
+			"Dobrar demasiado pela cintura",
+			"Perder o equilíbrio por ir à pressa"
+		]
+	},
+	"kettlebell-single-leg-romanian-deadlift": {
+		"description": "Dobradiça da anca unilateral com kettlebell que trabalha isquiotibiais e glúteos para ganhar força na cadeia posterior, equilíbrio e estabilidade; corrige desequilíbrios e melhora a coordenação.",
+		"breathing": "Inspira ao descer, contrai os abdominais e expira ao subir.",
+		"safety": [
+			"Evita se tiveres dor aguda nas costas",
+			"Começa leve para trabalhar o equilíbrio",
+			"Usa um apoio se te sentires instável",
+			"Interrompe se sentires dor aguda"
+		],
+		"steps": [
+			"Dobra a anca, levando os glúteos atrás.",
+			"Estende para trás a perna livre, esticada, para te equilibrares.",
+			"Desce a kettlebell em direção ao chão, junto à perna de apoio.",
+			"Mantém a coluna neutra e a anca nivelada.",
+			"Empurra com o calcanhar para voltar ao início.",
+			"Contrai os glúteos em cima."
+		],
+		"cues": [
+			"Dobra a anca",
+			"Costas direitas",
+			"Anca nivelada",
+			"Empurra com o calcanhar",
+			"Olhar para baixo"
+		],
+		"mistakes": [
+			"Arredondar a coluna",
+			"Rodar a anca",
+			"Bloquear o joelho",
+			"Descer à pressa",
+			"Anca desnivelada"
+		]
+	},
+	"kettlebell-split-squat": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com kettlebell, que trabalha quadríceps e glúteos para ganhar força, estabilidade e equilíbrio numa só perna; usado para corrigir desequilíbrios musculares e melhorar a mobilidade da anca.",
+		"breathing": "Inspira na descida para contrair os abdominais e expira na subida.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Garante que os pés estão bem assentes para não escorregares",
+			"Usa menos peso se tiveres problemas de equilíbrio",
+			"Consulta um profissional se já tiveres lesões na anca ou no joelho",
+			"Aquece primeiro os tornozelos e a anca"
+		],
+		"steps": [
+			"Inspira e dobra os dois joelhos para descer até a coxa da frente ficar paralela ao chão.",
+			"Mantém o joelho da frente alinhado com os dedos dos pés e leva o joelho de trás em direção ao chão.",
+			"Faz uma pausa curta em baixo.",
+			"Expira e empurra com o calcanhar da frente para estender os joelhos e voltar ao início.",
+			"Mantém o tronco direito e os abdominais contraídos o tempo todo.",
+			"Quando acabares as repetições de uma perna, troca de lado."
+		],
+		"cues": [
+			"Empurra com o calcanhar da frente",
+			"Tronco direito",
+			"Joelhos seguem os pés",
+			"Abdominais bem contraídos",
+			"Joelho da frente sobre o tornozelo"
+		],
+		"mistakes": [
+			"Inclinar demasiado para a frente",
+			"Joelho da frente a cair para dentro",
+			"Calcanhar de trás a cair",
+			"Não descer o suficiente",
+			"Afastamento dos pés irregular"
+		]
+	},
+	"kettlebell-squat-to-curl": {
+		"description": "Agachamento goblet com kettlebell combinado com curl de bíceps, que trabalha quadríceps, glúteos e bíceps para ganhar força e massa no corpo todo; o curl faz-se em baixo, no agachamento, o que melhora a estabilidade do tronco e a mobilidade.",
+		"breathing": "Inspira na descida do agachamento e ao estender os braços no curl; expira na subida e ao contrair no curl, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Mantém a coluna neutra o tempo todo",
+			"Escolhe um peso que te deixe controlar a técnica",
+			"Não forces a profundidade além da tua mobilidade"
+		],
+		"steps": [
+			"Leva a anca atrás e dobra os joelhos para descer para um agachamento profundo, com o peito para cima.",
+			"Em baixo, estende os braços para descer a kettlebell por completo.",
+			"Volta a subir a kettlebell até ao peito, dobrando os cotovelos junto ao corpo.",
+			"Empurra com os calcanhares para ficar de pé, contraindo os glúteos em cima.",
+			"Faz as repetições sempre com a coluna neutra."
+		],
+		"cues": [
+			"Peito aberto",
+			"Joelhos seguem os pés",
+			"Abdominais contraídos",
+			"Cotovelos fechados",
+			"Calcanhares no chão"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Joelhos a cair para dentro",
+			"Dar balanço no curl",
+			"Agachamento pouco profundo"
+		]
+	},
+	"kettlebell-squat-to-upright-row": {
+		"description": "Movimento composto para o corpo todo que junta um agachamento e uma remada alta com uma kettlebell e trabalha quadríceps, glúteos, ombros e trapézios para ganhar força, resistência e coordenação.",
+		"breathing": "Inspira na descida do agachamento; expira ao subir e fazer a remada alta.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Não puxes acima da altura dos ombros, para evitar o conflito subacromial",
+			"Ao início, usa pouco peso para trabalhar a técnica",
+			"Mantém a coluna neutra para proteger a lombar"
+		],
+		"steps": [
+			"Leva a anca atrás e dobra os joelhos para agachar até as coxas ficarem paralelas ao chão, com a kettlebell junto ao corpo.",
+			"Empurra com os calcanhares para estender as pernas e ficar de pé.",
+			"Ao mesmo tempo, puxa os cotovelos para cima e para fora para subir a kettlebell até à altura do peito.",
+			"Mantém os cotovelos acima dos pulsos durante toda a puxada.",
+			"Desce a kettlebell com controlo até à posição inicial.",
+			"Passa para a repetição seguinte sem parar."
+		],
+		"cues": [
+			"Joelhos seguem os pés",
+			"Os cotovelos guiam a puxada",
+			"Costas neutras",
+			"Abdominais sempre contraídos",
+			"Peso junto ao corpo"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Puxar demasiado alto e forçar o ombro",
+			"Arredondar as costas no agachamento",
+			"Encolher demasiado os ombros",
+			"Usar só o balanço, sem controlo"
+		]
+	},
+	"kettlebell-step-up": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com kettlebells, a subir para um caixote, que trabalha quadríceps e glúteos para ganhar força, resistência e estabilidade; a subida e a descida controladas ajudam a corrigir desequilíbrios.",
+		"breathing": "Inspira na descida e expira ao subir, com os abdominais contraídos.",
+		"safety": [
+			"Usa um caixote estável que não tombe",
+			"Começa só com o peso do corpo se estiveres a começar",
+			"Evita se tiveres dor aguda no joelho",
+			"Apoia o pé inteiro",
+			"Aquece a anca e os tornozelos",
+			"Para se perderes o equilíbrio"
+		],
+		"steps": [
+			"Apoia o pé da frente inteiro no centro do caixote.",
+			"Empurra com o calcanhar para estender a anca e o joelho e subir para o caixote.",
+			"Traz o pé de trás e deixa-o no ar ou apoia-o no caixote, contraindo o glúteo.",
+			"Desce o pé de trás com controlo até ao chão.",
+			"Desce o pé da frente para voltar ao início.",
+			"No fim das repetições, troca a perna da frente.",
+			"Mantém o tronco direito."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Tronco direito",
+			"Abdominais contraídos",
+			"Joelho segue o pé",
+			"Desce com controlo",
+			"Contrai o glúteo em cima"
+		],
+		"mistakes": [
+			"Dar impulso com o pé de trás",
+			"Inclinar para a frente",
+			"Só parte do pé no caixote",
+			"Descer à pressa",
+			"Joelho a cair para dentro",
+			"Abdominais soltos"
+		]
+	},
+	"kettlebell-sumo-deadlift": {
+		"description": "O peso morto sumo com kettlebell usa uma posição de pés afastados para trabalhar glúteos, isquiotibiais e adutores e ganhar força nas pernas e estabilidade na anca; dá ênfase à dobradiça da anca e poupa mais a lombar.",
+		"breathing": "Inspira na descida para contrair os abdominais; expira com força ao subir, empurrando com a anca.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa menos peso para dominar a técnica",
+			"Usa sapatilhas de sola plana para teres estabilidade",
+			"Contrai os abdominais para proteger a coluna"
+		],
+		"steps": [
+			"Empurra com os calcanhares para estender os joelhos e a anca ao mesmo tempo, com a kettlebell junto ao corpo.",
+			"Fica bem direito, com a anca e os joelhos totalmente estendidos e os glúteos contraídos.",
+			"Dobra primeiro a anca e depois os joelhos para descer a kettlebell com controlo.",
+			"Mantém a coluna neutra e os abdominais contraídos o tempo todo.",
+			"Deixa a kettlebell tocar no chão entre repetições."
+		],
+		"cues": [
+			"Primeiro a anca atrás",
+			"Joelhos seguem os pés",
+			"Trajetória vertical",
+			"Contrai os glúteos em cima",
+			"Peito para cima, olhar em frente"
+		],
+		"mistakes": [
+			"Arredondar as costas na subida",
+			"Joelhos a cair para dentro",
+			"Fletir demasiado os joelhos em vez de dobrar a anca",
+			"Hiperestender em cima"
+		]
+	},
+	"kettlebell-sumo-deadlift-to-high-pull": {
+		"description": "Exercício composto e dinâmico para o corpo todo que junta um peso morto sumo e uma puxada alta com kettlebell e trabalha glúteos, isquiotibiais, quadríceps, trapézios e ombros para ganhar potência, força e condição física.",
+		"breathing": "Inspira ao descer a kettlebell, contrai os abdominais e expira com força na puxada explosiva.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro ou uma lesão lombar",
+			"Usa menos peso se nunca fizeste levantamentos explosivos",
+			"Aquece bem a anca e os ombros",
+			"Interrompe se sentires dor nos ombros ou nas costas",
+			"Garante espaço livre à tua volta para o movimento da kettlebell"
+		],
+		"steps": [
+			"Empurra o chão com os pés para estender a anca e os joelhos, puxando a kettlebell junto ao corpo.",
+			"Na extensão total, encolhe os ombros com explosão.",
+			"Puxa os cotovelos altos e abertos para subir a kettlebell até à altura do queixo.",
+			"Inverte o movimento dobrando a anca e os joelhos para descer a kettlebell com controlo.",
+			"Toca levemente com a kettlebell no chão e volta a ajustar a postura.",
+			"Passa para a repetição seguinte sem pausas."
+		],
+		"cues": [
+			"Empurra o chão",
+			"Encolhe antes de puxar",
+			"Cotovelos altos e abertos",
+			"Peso junto ao corpo",
+			"Coluna sempre neutra",
+			"Explode com a anca"
+		],
+		"mistakes": [
+			"Arredondar as costas na dobradiça",
+			"Puxar primeiro com os braços",
+			"Joelhos a cair para dentro",
+			"Encolher os ombros para a frente",
+			"Deixar cair a kettlebell sem controlo",
+			"Não estender a anca por completo"
+		]
+	},
+	"kettlebell-sumo-squat": {
+		"description": "O agachamento sumo com kettlebell é uma variante com os pés afastados que trabalha glúteos, quadríceps e adutores para ganhar força nas pernas, mobilidade e estabilidade na anca.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira com força na subida.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho ou na anca",
+			"Aquece a anca e os tornozelos",
+			"Usa menos peso se a técnica se perder",
+			"Para se sentires desconforto na lombar",
+			"Garante que os pés estão bem assentes"
+		],
+		"steps": [
+			"Inspira e leva a anca atrás enquanto dobras os joelhos.",
+			"Desce até as coxas ficarem paralelas ao chão, com os joelhos alinhados com os pés.",
+			"Faz uma pausa curta em baixo, com as costas direitas.",
+			"Expira e empurra com os calcanhares para ficar de pé.",
+			"Contrai os glúteos no topo do movimento.",
+			"Faz as repetições sempre com o tronco direito."
+		],
+		"cues": [
+			"Joelhos para fora, com os pés",
+			"Peito para cima, costas direitas",
+			"Empurra com os calcanhares",
+			"Contrai os glúteos em cima",
+			"Abdominais sempre contraídos"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Arredondar a lombar",
+			"Não descer o suficiente",
+			"Inclinar demasiado para a frente",
+			"Pega demasiado solta"
+		]
+	},
+	"kettlebell-swing-clean": {
+		"description": "Dobradiça da anca explosiva que leva a kettlebell do swing até à posição de rack e trabalha glúteos, isquiotibiais e abdominais para ganhar potência, força e condição física; parte do swing básico e acrescenta controlo.",
+		"breathing": "Inspira na fase de trás e contrai os abdominais; expira com força ao empurrar a anca e na extensão.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Domina primeiro o swing básico",
+			"Usa pouco peso para aprender a técnica",
+			"Garante espaço livre para o movimento balístico",
+			"Contrai os abdominais para não arquear as costas"
+		],
+		"steps": [
+			"Leva a kettlebell atrás, entre as pernas, dobrando bem a anca, com a coluna neutra.",
+			"Empurra a anca para a frente com explosão e estende os joelhos para a kettlebell subir, com o braço só a guiar.",
+			"Puxa o cotovelo atrás, junto ao corpo, quando a kettlebell chegar à altura do peito.",
+			"Roda a mão e enfia-a pela asa para receber a kettlebell em rack, contra o antebraço e o bíceps.",
+			"Lança a kettlebell suavemente para a frente para descer para o swing seguinte."
+		],
+		"cues": [
+			"Força da anca, não dos braços.",
+			"Kettlebell junto ao corpo.",
+			"Enfia a mão para o rack.",
+			"Coluna neutra.",
+			"Contrai os glúteos em cima."
+		],
+		"mistakes": [
+			"Kettlebell a bater no antebraço",
+			"Balançar com os braços em vez da anca",
+			"Arredondar as costas na dobradiça",
+			"Kettlebell a afastar-se do corpo",
+			"Hiperestender a coluna em cima"
+		]
+	},
+	"kettlebell-turkish-get-up": {
+		"description": "Exercício complexo para o corpo todo que vai de deitado de costas até de pé com uma kettlebell acima da cabeça e trabalha ombros, abdominais e glúteos para melhorar a estabilidade e a coordenação.",
+		"breathing": "Inspira antes de começar, expira ao rolar para cima, respira de forma natural nas transições e mantém os abdominais bem contraídos.",
+		"safety": [
+			"Domina primeiro o movimento sem peso",
+			"Mantém o pulso direito",
+			"Interrompe se sentires dor no ombro",
+			"Garante espaço suficiente"
+		],
+		"steps": [
+			"Rola para o cotovelo oposto, com o peso sempre bloqueado acima da cabeça.",
+			"Empurra até ficares apoiado na mão, com o peito bem levantado.",
+			"Levanta a anca e leva a perna esticada para trás, até ficares de joelhos.",
+			"Endireita a anca até ficares de joelhos com o tronco direito.",
+			"Levanta-te bem direito, empurrando com o pé da frente.",
+			"Faz o movimento ao contrário, devagar, para voltar à posição inicial."
+		],
+		"cues": [
+			"Olhos na kettlebell",
+			"Braço na vertical",
+			"Ombros alinhados",
+			"Movimentos deliberados",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Dobrar o cotovelo",
+			"Fazer o movimento à pressa",
+			"Calcanhar a levantar do chão",
+			"Perder a tensão abdominal",
+			"Tirar os olhos do peso"
+		]
+	},
+	"kettlebell-upright-row": {
+		"description": "A remada alta com kettlebell leva o peso das coxas até ao peito e trabalha deltoides, trapézios e romboides para ganhar força e massa na parte superior do corpo; com uma puxada vertical controlada, ajuda a alargar os ombros.",
+		"breathing": "Inspira na descida; expira ao puxar, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres conflito subacromial no ombro",
+			"Mantém os cotovelos abaixo dos ombros para não comprimir a articulação",
+			"Usa pouco peso para dominar a técnica",
+			"Consulta um profissional se tiveres problemas prévios"
+		],
+		"steps": [
+			"Puxa a kettlebell para cima com os cotovelos a guiar, junto ao corpo.",
+			"Leva os cotovelos para fora e para cima até a kettlebell chegar à altura do peito.",
+			"Junta as omoplatas em cima.",
+			"Desce a kettlebell devagar, com controlo, até ao início.",
+			"Mantém a coluna neutra o tempo todo."
+		],
+		"cues": [
+			"Os cotovelos guiam",
+			"Peso junto ao corpo",
+			"Junta as omoplatas",
+			"Controla a descida",
+			"Ombros neutros"
+		],
+		"mistakes": [
+			"Subir demasiado os cotovelos",
+			"Usar o balanço",
+			"Arredondar os ombros",
+			"Esquecer de contrair os abdominais",
+			"Peso a mais"
+		]
+	},
+	"kettlebell-walking-lunge": {
+		"description": "O afundo caminhado com kettlebell é um exercício composto e unilateral para a parte inferior do corpo que trabalha quadríceps, glúteos e isquiotibiais para ganhar força, estabilidade e equilíbrio; melhora o movimento funcional no dia a dia e no desporto.",
+		"breathing": "Inspira ao descer para o afundo; expira ao subir, empurrando com o calcanhar da frente.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Ao início, usa menos peso para dominar o equilíbrio",
+			"Garante uma superfície estável para caminhar",
+			"Para se a técnica se perder",
+			"Aquece primeiro a anca e os tornozelos"
+		],
+		"steps": [
+			"Dá um passo à frente com a perna direita, apoiando do calcanhar para a ponta do pé.",
+			"Dobra os dois joelhos para descer até o joelho de trás ficar logo acima do chão.",
+			"Mantém o joelho da frente sobre o tornozelo e o tronco direito.",
+			"Empurra com o calcanhar da frente para subir e traz a perna de trás para a frente.",
+			"Dá logo um passo à frente com a perna esquerda para o afundo seguinte.",
+			"Alterna as pernas sem parar, com controlo e equilíbrio."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Joelho sobre o tornozelo",
+			"Empurra com o calcanhar",
+			"Tronco direito",
+			"Passo controlado"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Passos curtos que tiram profundidade",
+			"Bater com o joelho de trás no chão",
+			"Perder o equilíbrio por ir à pressa"
+		]
+	},
+	"kettlebell-wood-chop": {
+		"description": "Movimento dinâmico com kettlebell na diagonal, à frente do corpo, que trabalha oblíquos, abdominais e dorsais para ganhar potência na rotação e estabilidade no tronco; muito usado no treino funcional para desportos como o golfe.",
+		"breathing": "Inspira ao voltar ao início; expira com força durante o movimento, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso",
+			"Mantém a coluna neutra",
+			"Garante espaço livre à tua volta",
+			"Para se a técnica se perder"
+		],
+		"steps": [
+			"Contrai os abdominais e roda a partir da anca.",
+			"Roda o tronco com explosão e leva a kettlebell na diagonal, à frente do corpo, até ao ombro oposto.",
+			"Usa os glúteos e a anca enquanto rodas o pé de trás.",
+			"Estende-te por completo em cima, com os braços esticados.",
+			"Volta à posição inicial com controlo.",
+			"No fim das repetições, troca de lado."
+		],
+		"cues": [
+			"Roda a partir da anca",
+			"Olhos na kettlebell",
+			"Abdominais bem contraídos",
+			"Roda o pé de trás",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Usar o balanço em vez do controlo",
+			"Rodar a partir dos joelhos",
+			"Apertar demasiado a asa",
+			"Não rodar o pé"
+		]
+	},
+	"kipping-pull-up": {
+		"description": "Puxada vertical dinâmica que usa o balanço da anca e do tronco para ajudar os dorsais e trabalha costas, braços e abdominais para muitas repetições e potência nos treinos de CrossFit.",
+		"breathing": "Inspira na descida e na fase em arco, expira com força ao empurrar a anca e puxar.",
+		"safety": [
+			"Evita se tiveres conflito subacromial ou instabilidade no ombro",
+			"Domina primeiro 1–3 elevações estritas",
+			"Fecha bem os polegares à volta da barra",
+			"Controla o balanço para não sobrecarregar as articulações",
+			"Limita o volume para evitar lesões por sobrecarga",
+			"Pede ajuda a um treinador com a técnica"
+		],
+		"steps": [
+			"Começa o balanço na posição hollow: afasta-te da barra, pés à frente, abdominais contraídos.",
+			"Passa para a posição em arco: peito à frente, pés atrás da barra.",
+			"Empurra a anca para a frente com uma extensão explosiva e sobe um pouco os joelhos enquanto o corpo volta para a posição hollow.",
+			"Puxa a barra para baixo com força, dobrando os cotovelos para o queixo passar a barra.",
+			"Afasta o corpo da barra logo que o queixo passe, para recomeçar o balanço.",
+			"Controla a descida, do arco para a posição hollow, sem perder a tensão para a repetição seguinte."
+		],
+		"cues": [
+			"Os ombros começam a puxada",
+			"Abdominais sempre contraídos",
+			"Explode com a anca",
+			"Cotovelos às costelas",
+			"Afasta-te da barra em cima",
+			"Corpo sempre em tensão"
+		],
+		"mistakes": [
+			"Balançar sem controlo",
+			"Abdominais pouco ativos",
+			"Falta de força em elevações estritas",
+			"Depender demasiado do balanço",
+			"Amplitude incompleta em cima",
+			"Pega demasiado fechada"
+		]
+	},
+	"landmine-romanian-deadlift": {
+		"description": "Dobradiça da anca com uma barra em landmine que trabalha isquiotibiais e glúteos para ganhar força e estabilidade na cadeia posterior; ideal para hipertrofia e prevenção de lesões.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira com força ao empurrar a anca para a frente.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa pouco peso para dominar a técnica",
+			"Para se a falta de flexibilidade dos isquiotibiais te fizer arredondar as costas",
+			"Garante que a landmine está bem montada para não deslizar"
+		],
+		"steps": [
+			"Dobra a anca para agarrar a ponta da barra com as duas mãos, em pronação, e fica de pé com a barra encostada às coxas.",
+			"Leva a anca atrás, com os joelhos ligeiramente fletidos e a coluna neutra.",
+			"Desce a barra num arco junto às pernas até sentires os isquiotibiais bem esticados.",
+			"Empurra a anca para a frente com os glúteos e os isquiotibiais para voltar ao início.",
+			"Contrai os glúteos em cima sem hiperestender as costas."
+		],
+		"cues": [
+			"Primeiro a anca atrás",
+			"Barra junto às pernas",
+			"Coluna sempre neutra",
+			"Contrai os glúteos para subir",
+			"Sente os isquiotibiais a esticar"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Fletir demasiado os joelhos",
+			"Deixar a barra fugir para a frente",
+			"Hiperestender em cima"
+		]
+	}
+}

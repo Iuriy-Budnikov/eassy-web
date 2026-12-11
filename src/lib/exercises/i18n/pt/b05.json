@@ -1,0 +1,2196 @@
+{
+	"barbell-power-clean-thruster": {
+		"description": "Exercício composto e dinâmico, para o corpo todo, que junta power clean e thruster e trabalha quadríceps, glúteos e ombros para ganhar potência explosiva, força e coordenação; muito usado no CrossFit e no treino olímpico.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de puxar; expira com força na extensão explosiva e no press.",
+		"safety": [
+			"Começa só com a barra para dominar a técnica",
+			"Evita se tiveres uma lesão aguda nas costas ou nos ombros",
+			"Mantém a coluna neutra para proteger a lombar",
+			"Usa travas na barra para segurar os discos",
+			"Pede a um treinador que veja a tua técnica",
+			"Interrompe se sentires dor nos pulsos ou nos cotovelos"
+		],
+		"steps": [
+			"Empurra com os calcanhares para estender os joelhos e a anca, puxando a barra junto às canelas até acima dos joelhos, com os braços esticados.",
+			"Projeta a anca para a frente, encolhe os ombros e estende tornozelos, joelhos e anca ao mesmo tempo para lançar a barra para cima.",
+			"Mete-te por baixo da barra e roda os cotovelos para cima para a receber à frente dos ombros, num agachamento parcial.",
+			"Levanta-te da receção até ficares totalmente estendido.",
+			"Desce para um agachamento frontal completo, com os cotovelos altos e o peito para cima.",
+			"Sobe com explosão da anca e dos joelhos e empurra a barra acima da cabeça até bloquear os braços.",
+			"Desce a barra com controlo até à frente dos ombros, fletindo ligeiramente os joelhos."
+		],
+		"cues": [
+			"Barra junto ao corpo",
+			"Explode na tripla extensão",
+			"Cotovelos altos à frente",
+			"Força das pernas, não dos braços",
+			"Coluna sempre neutra",
+			"Cabeça neutra, olhar em frente"
+		],
+		"mistakes": [
+			"Arredondar as costas na puxada",
+			"Dobrar os braços cedo demais",
+			"Cotovelos a descair com a barra nos ombros",
+			"Não bloquear por completo em cima",
+			"Barra a fugir para a frente",
+			"Receber a barra à pressa, sem controlo"
+		]
+	},
+	"barbell-pull-over": {
+		"description": "Exercício com barra que trabalha dorsais e peito para ganhar massa muscular e força na parte superior do corpo; muito usado para melhorar a mobilidade dos ombros e a estabilidade do tronco.",
+		"breathing": "Inspira fundo ao descer o peso para trás da cabeça; expira ao puxá-lo de volta.",
+		"safety": [
+			"Evita se tiveres conflito subacromial no ombro",
+			"Começa com pouco peso para testar a mobilidade",
+			"Confirma que as travas estão bem presas"
+		],
+		"steps": [
+			"Inspira e desce a barra devagar, num arco, para trás da cabeça.",
+			"Continua até sentires um alongamento profundo nos dorsais e no peito.",
+			"Mantém os cotovelos fixos e ligeiramente fletidos durante todo o movimento.",
+			"Expira e puxa a barra de volta à posição inicial com os dorsais."
+		],
+		"cues": [
+			"Cotovelos ligeiramente fletidos",
+			"Costelas em baixo",
+			"Puxa com os dorsais",
+			"Controla o arco"
+		],
+		"mistakes": [
+			"Dobrar os cotovelos e transformar num press",
+			"Arquear demasiado a lombar",
+			"Fazer o movimento depressa demais",
+			"Abrir demasiado os cotovelos"
+		]
+	},
+	"barbell-pulse-back-squat": {
+		"description": "Variante do agachamento com barra nas costas com pequenos pulsos em baixo para aumentar o tempo sob tensão; trabalha quadríceps, glúteos e isquiotibiais para ganhar massa muscular, resistência e estabilidade.",
+		"breathing": "Inspira na descida e no pulso, com os abdominais contraídos; expira na subida completa.",
+		"safety": [
+			"Põe as barras de segurança do rack abaixo da profundidade do agachamento",
+			"Evita se tiveres dor aguda nos joelhos ou na lombar",
+			"Começa com pouco peso para dominar a técnica",
+			"Apoia a barra nos trapézios, não no pescoço",
+			"Aquece bem a anca e os tornozelos"
+		],
+		"steps": [
+			"Inspira, contrai os abdominais e leva a anca atrás para descer até as coxas ficarem paralelas ao chão.",
+			"Em baixo, sobe alguns centímetros estendendo parcialmente a anca e os joelhos.",
+			"Volta logo a descer à profundidade total para completar o pulso.",
+			"Empurra com os calcanhares para estender por completo a anca e os joelhos e ficar de pé.",
+			"Expira em cima, sem bloquear os joelhos.",
+			"Faz as repetições, controlando a descida."
+		],
+		"cues": [
+			"Peito para cima, olhar em frente",
+			"Joelhos seguem os pés",
+			"Empurra com o pé todo",
+			"Coluna neutra",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Joelhos a cair para dentro",
+			"Não descer o suficiente",
+			"Fazer ressaltar em baixo",
+			"Inclinar demasiado para a frente"
+		]
+	},
+	"barbell-rack-pull": {
+		"description": "O rack pull com barra é uma variante do peso morto com amplitude parcial, a partir da altura dos joelhos, que trabalha glúteos, isquiotibiais, trapézios e eretores da coluna para fortalecer a cadeia posterior e melhorar o bloqueio no peso morto; muito usado para treinar com cargas muito pesadas.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de puxar; expira por completo no bloqueio.",
+		"safety": [
+			"Não arredondes a coluna com carga",
+			"Usa travas nos discos",
+			"Começa com pesos mais leves",
+			"Não faças ressaltar a barra nos suportes",
+			"Consulta um profissional se tiveres problemas na lombar"
+		],
+		"steps": [
+			"Contrai os abdominais e ativa os dorsais.",
+			"Empurra com os calcanhares para estender a anca e os joelhos ao mesmo tempo.",
+			"Puxa a barra a direito para cima, junto às canelas e às coxas.",
+			"Bloqueia estendendo a anca por completo e contraindo os glúteos.",
+			"Desce a barra com controlo, levando a anca atrás e fletindo os joelhos.",
+			"Pousa a barra nos suportes e acerta a posição antes da repetição seguinte."
+		],
+		"cues": [
+			"Barra junto ao corpo",
+			"Coluna sempre neutra",
+			"Contrai os glúteos em cima",
+			"Empurra o chão",
+			"Ombros para trás e para baixo"
+		],
+		"mistakes": [
+			"Arredondar as costas na puxada",
+			"Arrancar a barra dos suportes aos esticões",
+			"Hiperestender no bloqueio",
+			"Cotovelos abertos",
+			"Não acertar a posição nos suportes"
+		]
+	},
+	"barbell-reverse-grip-bent-over-row": {
+		"description": "Variante da remada inclinada com pega supinada que trabalha dorsais e parte superior das costas para ganhar força de puxar e melhorar a postura; eficaz para a massa muscular e o desenvolvimento geral das costas.",
+		"breathing": "Inspira ao descer a barra; expira ao puxá-la, com os abdominais contraídos para proteger a coluna.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Usa travas na barra",
+			"Contrai os abdominais para proteger a coluna",
+			"Interrompe se sentires dor aguda",
+			"Consulta um profissional se tiveres problemas nas costas"
+		],
+		"steps": [
+			"Dobra a anca para inclinar o tronco a 45 graus, com os joelhos ligeiramente fletidos e os abdominais contraídos.",
+			"Puxa a barra em direção ao baixo-ventre, levando os cotovelos atrás, junto ao corpo.",
+			"Junta as omoplatas no topo do movimento.",
+			"Mantém a contração por um instante.",
+			"Desce a barra com controlo até os braços ficarem totalmente estendidos.",
+			"Mantém a coluna neutra durante todo o movimento.",
+			"Faz as repetições sem mudar o ângulo do tronco."
+		],
+		"cues": [
+			"Cotovelos junto ao corpo",
+			"Junta as omoplatas",
+			"Coluna sempre neutra",
+			"Dobra pela anca",
+			"Descida controlada",
+			"Puxa com as costas"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Balançar para ganhar impulso",
+			"Abrir os cotovelos",
+			"Amplitude incompleta na puxada",
+			"Pega demasiado larga",
+			"Tronco demasiado direito"
+		]
+	},
+	"barbell-reverse-grip-curl": {
+		"description": "Exercício de isolamento com barra que trabalha o braquial e os extensores do antebraço para dar volume aos braços e força de pega; muito usado para um desenvolvimento equilibrado dos braços.",
+		"breathing": "Expira ao subir o peso e inspira ao descer a barra.",
+		"safety": [
+			"Começa com menos peso do que no curl normal",
+			"Interrompe se sentires dor aguda no pulso"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém os cotovelos junto ao corpo.",
+			"Sobe a barra fletindo os cotovelos.",
+			"Contrai os antebraços no topo do movimento.",
+			"Desce a barra devagar e com controlo até à posição inicial."
+		],
+		"cues": [
+			"Nós dos dedos para cima",
+			"Cotovelos colados",
+			"Controla a descida",
+			"Pulsos direitos"
+		],
+		"mistakes": [
+			"Balançar a anca",
+			"Abrir os cotovelos",
+			"Dobrar demasiado os pulsos",
+			"Deixar cair o peso depressa"
+		]
+	},
+	"barbell-reverse-grip-forearm-curl": {
+		"description": "Curl com barra e pega pronada que trabalha o braquiorradial e os extensores do antebraço para ganhar força de pega e volume nos antebraços; usado para a massa muscular e a resistência no treino da parte superior do corpo.",
+		"breathing": "Inspira ao descer a barra; expira ao subi-la, com os abdominais sempre contraídos.",
+		"safety": [
+			"Usa pesos leves a moderados para não forçar os pulsos",
+			"Aquece primeiro os pulsos e os cotovelos",
+			"Interrompe se sentires dor aguda nas articulações",
+			"Evita se tiveres tendinite aguda no pulso ou no cotovelo"
+		],
+		"steps": [
+			"Encosta os cotovelos ao corpo e mantém-nos imóveis.",
+			"Sobe a barra em direção ao peito fletindo os cotovelos, com os pulsos neutros.",
+			"Contrai os antebraços no topo.",
+			"Desce a barra devagar e com controlo até os braços ficarem totalmente estendidos.",
+			"Faz as repetições com o tronco estável."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Pulsos direitos e neutros",
+			"Contrai em cima",
+			"Sem balançar o corpo",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar o tronco para ganhar impulso",
+			"Abrir os cotovelos",
+			"Dobrar demasiado os pulsos",
+			"Usar muito peso com má técnica"
+		]
+	},
+	"barbell-reverse-grip-incline-bench-press": {
+		"description": "Variante do supino inclinado com pega invertida que trabalha a parte superior do peito, os tríceps e a parte da frente dos ombros para ganhar força e massa muscular na parte superior do corpo; poupa mais os ombros do que o supino normal.",
+		"breathing": "Inspira fundo ao descer a barra, contrai os abdominais e expira com força ao empurrar.",
+		"safety": [
+			"Evita se tiveres dor aguda nos ombros ou nos pulsos",
+			"Pede a alguém que te ajude nas séries pesadas",
+			"Põe as barras de segurança abaixo da altura do peito",
+			"Começa com pouco peso para aprender a pega",
+			"Não desças a barra até ao pescoço"
+		],
+		"steps": [
+			"Inspira e desce a barra com controlo até à parte superior do peito, com os cotovelos junto ao corpo.",
+			"Faz uma pausa curta em baixo, com a barra a tocar na parte superior do peito.",
+			"Expira e empurra a barra para cima, num arco em direção à cabeça.",
+			"Estende os braços por completo sem bloquear os cotovelos.",
+			"Faz as repetições e depois pousa a barra com segurança nos suportes."
+		],
+		"cues": [
+			"Cotovelos bem fechados",
+			"Contrai a parte superior do peito em cima",
+			"Palmas viradas para ti, pega firme",
+			"Costas bem apoiadas no banco",
+			"Empurra com os calcanhares"
+		],
+		"mistakes": [
+			"Abrir muito os cotovelos",
+			"Fazer ressaltar a barra no peito",
+			"Arquear demasiado a lombar",
+			"Pega demasiado estreita",
+			"Bloquear os cotovelos em cima"
+		]
+	},
+	"barbell-seated-overhead-triceps-extension": {
+		"description": "Extensão acima da cabeça com barra, sentado, que isola os tríceps, sobretudo a cabeça longa, para ganhar força e volume nos braços; o movimento controlado dos cotovelos favorece a massa muscular e a definição.",
+		"breathing": "Inspira na descida; expira ao estender os braços acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Não faças se sentires dor nos cotovelos ou nos ombros",
+			"Contrai os abdominais para proteger a coluna",
+			"Aquece primeiro os ombros e os cotovelos"
+		],
+		"steps": [
+			"Agarra a barra em pronação, com as mãos mais juntas do que a largura dos ombros.",
+			"Começa com os braços totalmente estendidos acima da cabeça.",
+			"Inspira e dobra os cotovelos para descer a barra devagar para trás da cabeça.",
+			"Faz uma pausa curta no ponto de alongamento.",
+			"Expira e estende os cotovelos para subir a barra acima da cabeça.",
+			"Contrai os tríceps em cima.",
+			"Repete com controlo."
+		],
+		"cues": [
+			"Cotovelos junto à cabeça",
+			"Abdominais contraídos, costas direitas",
+			"Braços imóveis",
+			"Contrai bem os tríceps",
+			"Controla toda a descida"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Balançar para ganhar impulso",
+			"Amplitude incompleta"
+		]
+	},
+	"barbell-single-arm-landmine-press": {
+		"description": "Press unilateral acima da cabeça com landmine que trabalha os deltoides anteriores e laterais para ganhar força nos ombros e estabilidade das omoplatas; indicado para corrigir desequilíbrios e para um treino que poupa os ombros.",
+		"breathing": "Inspira na descida e expira ao empurrar, com os abdominais contraídos.",
+		"safety": [
+			"Começa só com a barra, sem discos",
+			"Segue o arco para não forçar o ombro",
+			"Não bloqueies o cotovelo com força",
+			"Consulta um profissional se tiveres problemas nos ombros"
+		],
+		"steps": [
+			"Agarra a barra à altura do ombro com pega neutra e o cotovelo junto ao corpo.",
+			"Contrai os abdominais, mantém a coluna neutra e apoia a mão livre nas costelas.",
+			"Empurra a barra para cima e para a frente, seguindo o arco natural.",
+			"Estende o braço por completo acima da cabeça sem bloquear o cotovelo.",
+			"Desce a barra com controlo até à posição inicial.",
+			"Faz as repetições e depois troca de lado."
+		],
+		"cues": [
+			"Empurra e estica",
+			"Abdominais bem contraídos",
+			"Cotovelo junto ao corpo",
+			"Não deixes o tronco rodar",
+			"Segue o arco da barra"
+		],
+		"mistakes": [
+			"Tronco a rodar para o lado da carga",
+			"Cotovelo a abrir",
+			"Lombar a arquear",
+			"Empurrar com balanço"
+		]
+	},
+	"barbell-single-arm-landmine-row": {
+		"description": "Puxada horizontal unilateral com barra em landmine que trabalha dorsais e parte superior das costas para ganhar força e massa muscular; corrige desequilíbrios e dá estabilidade ao tronco por obrigar a resistir à rotação.",
+		"breathing": "Inspira na descida excêntrica; expira com força na puxada concêntrica, com os abdominais contraídos.",
+		"safety": [
+			"Fixa bem a ponta da barra para não escorregar",
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso até aprenderes a não rodar o tronco",
+			"Mantém a coluna neutra durante todo o movimento"
+		],
+		"steps": [
+			"Contrai os abdominais e inspira.",
+			"Leva o cotovelo atrás para puxar a barra em direção às costelas, apertando a omoplata.",
+			"Mantém a contração por um instante em cima.",
+			"Expira e desce a barra com controlo até o braço ficar totalmente estendido.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"Cotovelo junto ao corpo",
+			"Omoplata para baixo e para trás",
+			"Não deixes o tronco rodar",
+			"Dobra só pela anca"
+		],
+		"mistakes": [
+			"Arredondar as costas na inclinação",
+			"Puxar só com o bíceps",
+			"Deixar o tronco rodar",
+			"Levantar com balanço"
+		]
+	},
+	"barbell-single-leg-hip-thrust": {
+		"description": "Exercício unilateral com barra que trabalha glúteos e isquiotibiais para ganhar força e massa muscular; melhora a extensão da anca de cada perna e o equilíbrio e corrige desequilíbrios musculares.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira com força ao estender a anca.",
+		"safety": [
+			"Usa uma almofada na barra para proteger a anca",
+			"Confirma que o banco está estável",
+			"Não hiperestendas a lombar",
+			"Começa com pouco peso",
+			"Interrompe se sentires dor lombar"
+		],
+		"steps": [
+			"Contrai os abdominais e o glúteo da perna que trabalha.",
+			"Empurra com o calcanhar para subir a anca.",
+			"Em cima, forma uma linha reta dos ombros ao joelho.",
+			"Contrai os glúteos no ponto máximo.",
+			"Desce a anca devagar e com controlo.",
+			"Mantém a tensão sem pousar no chão.",
+			"Faz as repetições e troca de perna."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Contrai bem os glúteos",
+			"Queixo recolhido",
+			"Coluna neutra",
+			"Joelho alinhado com o pé"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Não estender a anca por completo",
+			"Barra a escorregar da anca",
+			"Ajudar com a outra perna",
+			"Levantar aos esticões"
+		]
+	},
+	"barbell-speed-squat": {
+		"description": "Agachamento com barra feito a maior velocidade para ganhar potência explosiva na parte inferior do corpo; trabalha quadríceps, glúteos e isquiotibiais para o rendimento atlético e a taxa de produção de força.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de descer; expira com força na subida explosiva.",
+		"safety": [
+			"Põe as barras de segurança à altura do paralelo",
+			"Começa com pouco peso para controlar a velocidade",
+			"Evita se tiveres dor aguda nos joelhos ou nas costas",
+			"Aquece bem antes das séries",
+			"Não apoies a barra diretamente no pescoço"
+		],
+		"steps": [
+			"Tira a barra do rack esticando as pernas e dá um passo atrás.",
+			"Leva a anca atrás e flete os joelhos para descer depressa, mas com controlo, até as coxas ficarem paralelas.",
+			"Empurra com explosão pelos calcanhares para estender por completo a anca e os joelhos.",
+			"Faz as repetições mantendo a subida rápida.",
+			"Dá um passo em frente para pousar a barra no rack com segurança."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelhos seguem os pés",
+			"Empurra com os calcanhares",
+			"Sobe com explosão",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Fazer ressaltar em baixo",
+			"Inclinar demasiado para a frente",
+			"Perder a tensão abdominal",
+			"Calcanhares a levantar do chão"
+		]
+	},
+	"barbell-split-squat": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com a barra nos ombros, que trabalha quadríceps e glúteos para ganhar força em cada perna e equilíbrio e corrigir desequilíbrios; ideal para o rendimento atlético e a estabilidade.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira na subida.",
+		"safety": [
+			"Mantém a coluna neutra",
+			"Não deixes o joelho cair para dentro",
+			"Pede a alguém que te ajude com cargas pesadas",
+			"Aquece bem",
+			"Interrompe se sentires dor nos joelhos ou nas costas"
+		],
+		"steps": [
+			"Inspira e contrai os abdominais.",
+			"Flete os dois joelhos para descer até a coxa da frente ficar paralela ao chão e o joelho de trás quase tocar no chão.",
+			"Mantém o joelho da frente alinhado com o pé.",
+			"Empurra com o calcanhar da frente para estender os joelhos e a anca e voltar ao início.",
+			"Expira na subida.",
+			"Faz as repetições e troca de perna."
+		],
+		"cues": [
+			"Tronco direito",
+			"Joelhos seguem os pés",
+			"Empurra com o calcanhar",
+			"Abdominais contraídos",
+			"Peito para cima"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Inclinar para a frente",
+			"Hiperestender as costas",
+			"Pés desalinhados",
+			"Descer à pressa"
+		]
+	},
+	"barbell-squat-press": {
+		"description": "Movimento composto para o corpo todo que junta um agachamento frontal com um press acima da cabeça e trabalha quadríceps, glúteos, ombros e tríceps para ganhar força, potência e condição física; muito usado em treinos de alta intensidade.",
+		"breathing": "Inspira na descida do agachamento, contrai os abdominais e expira com força na subida e no press.",
+		"safety": [
+			"Põe as barras de segurança abaixo da profundidade do agachamento",
+			"Evita se tiveres problemas agudos nos ombros ou nas costas",
+			"Começa com pouco peso para dominar a técnica",
+			"Liberta o espaço à tua volta",
+			"Não uses mais carga do que consegues controlar"
+		],
+		"steps": [
+			"Inspira e agacha fletindo os joelhos e a anca, até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares para estender a anca e os joelhos com explosão.",
+			"Aproveita o impulso para empurrar a barra acima da cabeça a partir da frente dos ombros.",
+			"Estende os braços por completo, com a barra acima da cabeça.",
+			"Desce a barra com controlo até à frente dos ombros.",
+			"Faz as repetições sem perder a contração abdominal."
+		],
+		"cues": [
+			"Cotovelos altos à frente",
+			"Empurra com os calcanhares",
+			"Abdominais sempre contraídos",
+			"Cabeça à frente quando a barra passa",
+			"Joelhos seguem os pés"
+		],
+		"mistakes": [
+			"Cotovelos a cair para a frente",
+			"Arredondar as costas no agachamento",
+			"Joelhos a cair para dentro",
+			"Arquear a lombar para empurrar",
+			"Não descer o suficiente"
+		]
+	},
+	"barbell-standing-calf-raise": {
+		"description": "A elevação de gémeos em pé com barra trabalha os gémeos e o solear para ganhar força e definição na perna; faz-se sobre um degrau para aproveitar toda a amplitude da flexão plantar.",
+		"breathing": "Inspira ao descer os calcanhares e expira ao subi-los, com os abdominais contraídos.",
+		"safety": [
+			"Usa uma almofada de agachamento para mais conforto",
+			"Começa com pouco peso",
+			"Evita se tiveres tendinite no tendão de Aquiles",
+			"Faz no rack por segurança",
+			"Consulta um médico se tiveres problemas na lombar"
+		],
+		"steps": [
+			"Agarra a barra com as mãos mais afastadas do que os ombros e tira-a do rack estendendo a anca e os joelhos.",
+			"Dá um passo atrás e deixa os calcanhares descer para alongar.",
+			"Expira e empurra com a parte da frente dos pés para subir bem os calcanhares.",
+			"Contrai os gémeos em cima e mantém por um instante.",
+			"Inspira e desce os calcanhares devagar abaixo do nível do degrau.",
+			"Faz as repetições e depois volta a pousar a barra com cuidado."
+		],
+		"cues": [
+			"Joelhos soltos, não bloqueados",
+			"Empurra com a frente do pé",
+			"Alongamento completo em baixo",
+			"Contrai em cima",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Fazer ressaltar em baixo",
+			"Bloquear os joelhos",
+			"Inclinar para a frente",
+			"Amplitude parcial",
+			"Apertar demasiado a barra"
+		]
+	},
+	"barbell-step-up": {
+		"description": "Exercício composto e unilateral para a parte inferior do corpo, com barra e caixote, que trabalha quadríceps e glúteos para ganhar força e estabilidade; ajusta-se mudando a altura do caixote.",
+		"breathing": "Inspira antes de subir; expira ao empurrar até à posição de cima.",
+		"safety": [
+			"Confirma que o caixote está estável e não escorrega",
+			"Pede a alguém que te ajude com cargas pesadas",
+			"Evita se tiveres dor aguda no joelho"
+		],
+		"steps": [
+			"Apoia o pé da perna que trabalha todo no caixote, com o calcanhar assente.",
+			"Empurra com força pelo calcanhar para estender a anca e o joelho.",
+			"Sobe até a perna que trabalha ficar totalmente esticada.",
+			"Junta o outro pé ao de cima ou deixa-o no ar por um instante.",
+			"Desce com controlo, pousando primeiro no chão o pé de trás.",
+			"Faz as repetições de um lado ou alterna as pernas."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Peito para cima",
+			"Controla a descida",
+			"Joelho alinhado com o pé",
+			"Não empurres com a perna de trás"
+		],
+		"mistakes": [
+			"Empurrar com a perna de trás",
+			"Deixar o joelho cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Usar um caixote alto demais",
+			"Descer sem controlo"
+		]
+	},
+	"barbell-sumo-deadlift-to-high-pull": {
+		"description": "Exercício composto para o corpo todo que junta peso morto sumo e puxada alta explosiva e trabalha quadríceps, glúteos, isquiotibiais, trapézios e ombros para ganhar potência, força e condição física; muito usado no treino funcional.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de levantar; expira com força na puxada explosiva e no encolhimento.",
+		"safety": [
+			"Evita se tiveres conflito subacromial ou pouca rotação interna do ombro",
+			"Estende a anca por completo antes de encolher os ombros, para não forçar",
+			"Usa pouco peso para dominar a técnica",
+			"Não deixes cair a barra sem controlo",
+			"Consulta um profissional se tiveres problemas na lombar"
+		],
+		"steps": [
+			"Empurra com os calcanhares para estender a anca e os joelhos e tirar a barra do chão com os braços esticados.",
+			"Mantém a barra junto ao corpo enquanto a anca e os ombros sobem juntos.",
+			"Com a anca e os joelhos totalmente estendidos, projeta a anca para a frente e encolhe os ombros.",
+			"Puxa a barra para cima com os cotovelos altos e para fora, até à altura do queixo.",
+			"Inverte o movimento com controlo e desce a barra até ao chão, com a coluna neutra."
+		],
+		"cues": [
+			"Anca e ombros sobem juntos",
+			"Explode com a anca antes dos braços",
+			"Cotovelos altos e por fora",
+			"Barra sempre na vertical",
+			"Abdominais contraídos, coluna neutra"
+		],
+		"mistakes": [
+			"Puxar com os braços cedo demais",
+			"Arredondar as costas",
+			"Deixar a barra fugir para a frente",
+			"Cotovelos a descair",
+			"Rodar demasiado os ombros em cima"
+		]
+	},
+	"barbell-sumo-squat": {
+		"description": "Variante do agachamento com barra nas costas, com os pés bem afastados, que trabalha glúteos e a parte interna das coxas para ganhar força e massa muscular na parte inferior do corpo; a abertura da anca ajuda a manter o tronco direito e reduz o esforço nas costas.",
+		"breathing": "Inspira fundo na descida para contrair os abdominais; expira com força na subida.",
+		"safety": [
+			"Põe as barras de segurança abaixo da posição mais baixa",
+			"Evita se tiveres dor aguda na anca ou nos joelhos",
+			"Aquece primeiro a anca e os tornozelos",
+			"Começa com pouco peso para dominar a técnica"
+		],
+		"steps": [
+			"Inspira, contrai os abdominais e leva a anca atrás enquanto fletes os joelhos.",
+			"Empurra os joelhos para fora, alinhados com os pés, e desce até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares e o meio do pé para estender a anca e os joelhos.",
+			"Contrai os glúteos em cima, com o tronco direito e a coluna neutra.",
+			"Expira na subida e mantém a barra estável nos trapézios."
+		],
+		"cues": [
+			"Joelhos seguem os pés",
+			"Peito para cima, costelas em baixo",
+			"Empurra com os calcanhares",
+			"Joelhos para fora",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Arredondar a lombar",
+			"Calcanhares a levantar do chão",
+			"Não descer o suficiente"
+		]
+	},
+	"barbell-t-bar-row": {
+		"description": "Remada com barra presa num landmine que trabalha dorsais, romboides e trapézios para dar espessura e força às costas; a pega neutra poupa os ombros e ajuda a melhorar a postura.",
+		"breathing": "Inspira ao descer o peso; expira com força ao puxar e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa menos peso se ainda não dominas a dobradiça da anca",
+			"Fixa bem a ponta da barra para não escorregar",
+			"Interrompe se sentires dor nos ombros ou nas costas",
+			"Contrai os abdominais para proteger a coluna",
+			"Se estás a começar, treina primeiro a dobradiça da anca sem peso"
+		],
+		"steps": [
+			"Dobra a anca e inclina o tronco a 45 graus, com as costas neutras e os joelhos ligeiramente fletidos.",
+			"Deixa os braços estendidos e agarra a pega em V com pega neutra.",
+			"Contrai os abdominais e leva os cotovelos atrás para puxar a pega até à parte de baixo do peito, apertando as omoplatas.",
+			"Faz uma pausa curta na contração máxima.",
+			"Estende os braços devagar para descer o peso, sem mudar o ângulo do tronco.",
+			"Repete sem deixar o peso tocar no chão."
+		],
+		"cues": [
+			"Puxa com os cotovelos",
+			"Aperta as omoplatas",
+			"Costas direitas",
+			"Cotovelos para trás",
+			"Coluna sempre neutra",
+			"Não encolhas os ombros"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Puxar aos esticões",
+			"Tronco demasiado direito",
+			"Abrir os cotovelos",
+			"Deixar o peso cair depressa",
+			"Encolher os ombros na puxada"
+		]
+	},
+	"barbell-upright-row": {
+		"description": "Puxada vertical com barra que trabalha os deltoides laterais e a parte superior dos trapézios para ganhar força e massa muscular nos ombros e na parte superior das costas; muito usada no culturismo, mas atenção ao risco de conflito subacromial.",
+		"breathing": "Inspira ao descer a barra e expira ao puxar, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres historial de conflito subacromial",
+			"Usa uma pega mais larga para reduzir o risco",
+			"Não subas os cotovelos acima da altura dos ombros"
+		],
+		"steps": [
+			"Puxa com os cotovelos, para cima e para fora",
+			"Mantém a barra junto ao corpo",
+			"Sobe até os cotovelos ficarem à altura dos ombros",
+			"Contrai os ombros em cima",
+			"Desce a barra com controlo até ao início"
+		],
+		"cues": [
+			"Os cotovelos lideram",
+			"Barra junto ao corpo",
+			"Ombros para baixo e para trás",
+			"Cotovelos acima dos pulsos"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Subir os cotovelos acima dos ombros",
+			"Pega estreita que força os ombros",
+			"Arredondar as costas"
+		]
+	},
+	"barbell-walking-lunge": {
+		"description": "O afundo caminhado com barra é um exercício unilateral para a parte inferior do corpo que trabalha quadríceps e glúteos para ganhar força, equilíbrio e condição física; é a evolução do afundo estático, com passos em frente sob carga.",
+		"breathing": "Inspira na descida e expira ao subir. Contrai os abdominais em cada repetição.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Começa com pouco peso",
+			"Garante que tens espaço livre à frente",
+			"Usa as barras de segurança do rack com cargas pesadas",
+			"Interrompe se sentires dor nas costas"
+		],
+		"steps": [
+			"Dá um passo em frente com a perna direita, pousando primeiro o calcanhar.",
+			"Flete os dois joelhos para descer até a coxa da frente ficar paralela ao chão e o joelho de trás quase tocar no chão.",
+			"Empurra com o calcanhar da frente para estender os joelhos e a anca e traz a perna de trás para a frente.",
+			"Dá um passo em frente com a perna esquerda para repetir do outro lado.",
+			"Continua a alternar as pernas enquanto avanças.",
+			"No fim da série, volta ao rack e pousa a barra."
+		],
+		"cues": [
+			"Joelhos seguem os pés",
+			"Peito para cima, abdominais contraídos",
+			"Empurra com o calcanhar",
+			"Tronco direito",
+			"Passos controlados"
+		],
+		"mistakes": [
+			"Joelho da frente para lá da ponta do pé",
+			"Inclinar para a frente",
+			"Joelho a cair para dentro",
+			"Fazer ressaltar em baixo",
+			"Passos curtos demais"
+		]
+	},
+	"barbell-wide-grip-bent-over-row": {
+		"description": "Remada inclinada com barra e pega larga que trabalha a parte superior das costas, incluindo trapézios, romboides e deltoides posteriores, para dar espessura e força às costas; foca-se na retração das omoplatas com o tronco inclinado.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira com força ao puxar.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Contrai os abdominais para proteger a coluna",
+			"Não arredondes as costas com carga",
+			"Interrompe se sentires dor aguda nas costas ou nos ombros"
+		],
+		"steps": [
+			"Aperta as omoplatas e abre os cotovelos para puxar a barra em direção à parte superior do peito.",
+			"Faz uma pausa curta em cima para contrair a parte superior das costas.",
+			"Desce a barra com controlo até os braços ficarem totalmente estendidos, sem sair da inclinação.",
+			"Mantém os abdominais contraídos e as costas neutras durante todo o movimento.",
+			"Faz as repetições sem balançar."
+		],
+		"cues": [
+			"Junta as omoplatas",
+			"Cotovelos bem abertos",
+			"Peito para cima, costas direitas",
+			"Dobra pela anca",
+			"Puxa com as costas, não com os braços"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Puxar a barra aos esticões",
+			"Puxar a barra demasiado alto",
+			"Deixar os cotovelos fechar",
+			"Esticar demasiado o pescoço"
+		]
+	},
+	"barbell-wide-grip-curl": {
+		"description": "Variante do curl com barra e pega larga que dá ênfase à cabeça curta do bíceps para ganhar volume no braço; um exercício de isolamento para a massa muscular e a força.",
+		"breathing": "Inspira na descida e expira com força ao subir a barra.",
+		"safety": [
+			"Não uses balanço, para não forçar a lombar",
+			"Mantém os pulsos neutros para não os forçar",
+			"Interrompe se sentires dor no cotovelo",
+			"Aquece as articulações antes das séries pesadas"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém os cotovelos colados ao corpo.",
+			"Sobe a barra em direção aos ombros contraindo os bíceps.",
+			"Contrai os bíceps em cima durante um segundo.",
+			"Desce a barra devagar até os braços ficarem totalmente estendidos.",
+			"Faz as repetições sem perder a postura."
+		],
+		"cues": [
+			"Cotovelos fixos ao lado do corpo",
+			"Sem balançar o corpo",
+			"Contrai no topo",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar o tronco para ganhar impulso",
+			"Abrir os cotovelos",
+			"Usar peso a mais",
+			"Amplitude incompleta"
+		]
+	},
+	"barbell-wide-grip-incline-bench-press": {
+		"description": "Variante do supino inclinado com pega larga que trabalha a parte superior do peito e os deltoides anteriores para ganhar força e massa muscular nos movimentos de empurrar; dá ênfase à parte exterior do peito com um empurrar controlado.",
+		"breathing": "Inspira na descida excêntrica, contrai os abdominais e expira com força ao empurrar na fase concêntrica.",
+		"safety": [
+			"Pede a alguém que te ajude nas séries pesadas",
+			"Prende bem as travas na barra",
+			"Aquece bem os ombros",
+			"Evita se tiveres dor aguda no ombro",
+			"Põe as barras de segurança do rack à altura do peito",
+			"Não uses a pega falsa, sem polegar"
+		],
+		"steps": [
+			"Retrai e baixa as omoplatas contra o banco.",
+			"Tira a barra dos suportes e posiciona-a acima da parte superior do peito, com os braços estendidos.",
+			"Inspira e desce a barra com controlo até à parte superior do peito, com os cotovelos a 45 graus.",
+			"Expira e empurra a barra a direito para cima até à posição inicial, com força no peito.",
+			"Empurra o chão com os pés para ganhar estabilidade.",
+			"No fim da série, pousa a barra com segurança nos suportes."
+		],
+		"cues": [
+			"Ombros para baixo e para trás",
+			"Cotovelos fechados a 45 graus",
+			"Empurra com o peito",
+			"Pés bem assentes",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Abrir muito os cotovelos",
+			"Fazer ressaltar a barra no peito",
+			"Arquear demasiado a lombar",
+			"Amplitude incompleta",
+			"Pega demasiado larga, a forçar os pulsos"
+		]
+	},
+	"battle-ropes": {
+		"description": "Cordas grossas presas a um ponto fixo, que se fazem ondular ou bater no chão para treinar a condição física do corpo todo. Trabalham ombros, braços, abdominais e costas para ganhar resistência, potência e capacidade cardiorrespiratória.",
+		"breathing": "Inspira pelo nariz na fase de subida; expira com força pela boca na onda para baixo, para contrair os abdominais.",
+		"safety": [
+			"Garante espaço livre para não atingires ninguém",
+			"Começa com séries mais curtas para ganhar tolerância",
+			"Evita se tiveres uma lesão aguda nos ombros ou nos pulsos",
+			"Prende bem as cordas para não ressaltarem",
+			"Aquece os ombros e os abdominais antes de começar"
+		],
+		"steps": [
+			"Põe-te em posição atlética, com os joelhos ligeiramente fletidos e a anca atrás.",
+			"Alterna rapidamente, subindo um braço até à altura do ombro enquanto desces o outro, para criar ondas contínuas.",
+			"Mantém os movimentos fluidos e ritmados, com a força a vir da anca e dos abdominais.",
+			"Mantém a postura direita e os abdominais contraídos durante todo o exercício.",
+			"Continua a fazer ondas durante o tempo da série, sem pausas."
+		],
+		"cues": [
+			"Força da anca",
+			"Abdominais contraídos",
+			"Cotovelos junto ao corpo",
+			"Ritmo constante",
+			"Ombros soltos"
+		],
+		"mistakes": [
+			"Apertar demasiado as cordas e cansar os antebraços",
+			"Inclinar para a frente e perder a postura",
+			"Usar só os braços, sem os abdominais",
+			"Cordas sem folga suficiente",
+			"Puxar demasiado e forçar o ponto de fixação"
+		]
+	},
+	"boat-hold": {
+		"description": "Isometria com o peso do corpo que trabalha os abdominais e os flexores da anca para ganhar resistência abdominal e equilíbrio; muito usada no ioga para a estabilidade e a postura.",
+		"breathing": "Inspira para preparar, expira para contrair os abdominais e depois respira fundo e com ritmo durante toda a posição.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Flete os joelhos se tiveres os flexores da anca tensos",
+			"Interrompe se a barriga fizer um cone ou uma saliência ao meio",
+			"Mantém o pescoço neutro para não o forçar",
+			"Se estás a começar, apoia-te nas mãos",
+			"Respira de forma regular para evitar tensão"
+		],
+		"steps": [
+			"Equilibra-te sobre os ísquios, com a coluna direita e o peito para cima.",
+			"Se estiveres estável, estende os braços para a frente, paralelos ao chão.",
+			"Para a versão completa, estica as pernas até à altura dos olhos, formando um V.",
+			"Contrai os abdominais para a lombar não arredondar.",
+			"Mantém a posição a respirar de forma regular.",
+			"Baixa os pés e senta-te para sair."
+		],
+		"cues": [
+			"Umbigo para dentro",
+			"Peito bem alto",
+			"Equilíbrio nos ísquios",
+			"Coluna direita",
+			"Olhar em frente",
+			"Ativa os flexores da anca"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Encolher os ombros",
+			"Prender a respiração",
+			"Forçar o pescoço",
+			"Deixar os joelhos cair para dentro",
+			"Deixar a anca afundar"
+		]
+	},
+	"bodyweight-side-lying-hip-abduction": {
+		"description": "Exercício com o peso do corpo, deitado de lado, em que sobes a perna de cima para trabalhar os abdutores da anca, como o glúteo médio, e melhorar a estabilidade da bacia e o apoio nos agachamentos e afundos.",
+		"breathing": "Expira ao subir a perna; inspira ao descê-la. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca",
+			"Interrompe se sentires dor aguda",
+			"Usa um tapete para mais conforto",
+			"Mantém a coluna neutra",
+			"Consulta um profissional se tiveres lesões"
+		],
+		"steps": [
+			"Contrai os abdominais para estabilizar a bacia.",
+			"Expira e sobe a perna de cima a direito em direção ao teto, com o calcanhar a liderar.",
+			"Mantém o pé neutro ou com a ponta ligeiramente para baixo.",
+			"Sobe até a perna ficar alinhada com a anca ou um pouco acima.",
+			"Inspira e desce a perna devagar, sem a pousar na de baixo.",
+			"Faz as repetições e depois troca de lado."
+		],
+		"cues": [
+			"Ancas alinhadas uma sobre a outra",
+			"Sobe com o calcanhar",
+			"Abdominais contraídos",
+			"Tronco sem rodar",
+			"Perna esticada"
+		],
+		"mistakes": [
+			"Rodar a anca para a frente",
+			"Subir demasiado",
+			"Usar balanço",
+			"Arquear as costas",
+			"Pousar a perna"
+		]
+	},
+	"broad-jump": {
+		"description": "Exercício pliométrico com o peso do corpo que desenvolve potência e explosão horizontal na parte inferior do corpo, trabalhando quadríceps, glúteos e isquiotibiais com saltos explosivos para a frente.",
+		"breathing": "Inspira no contramovimento, ao carregar; expira com força na explosão e na receção.",
+		"safety": [
+			"Aquece bem para preparar as articulações",
+			"Evita se tiveres dor aguda nos joelhos ou na anca",
+			"Aterra numa superfície que amorteça",
+			"Foca-te na técnica antes da distância",
+			"Progride aos poucos para evitar sobrecarga"
+		],
+		"steps": [
+			"Dobra a anca e flete os joelhos num agachamento curto, levando os braços atrás.",
+			"Estende a anca, os joelhos e os tornozelos com explosão para te lançares para a frente, levando os braços para cima.",
+			"No ar, puxa os joelhos para o peito para ganhar distância.",
+			"Aterra com suavidade nos dois pés, em agachamento, a amortecer com os joelhos e a anca fletidos.",
+			"Mantém a posição de receção por um instante, com controlo e sem tropeçar."
+		],
+		"cues": [
+			"Empurra com os calcanhares",
+			"Balança bem os braços",
+			"Tripla extensão explosiva",
+			"Aterra suave e equilibrado",
+			"Olhar sempre em frente"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro na receção",
+			"Arredondar as costas na saída",
+			"Aterrar com as pernas rígidas",
+			"Saltar mais em altura do que em distância",
+			"Balanço de braços incompleto"
+		]
+	},
+	"burpee-box-jump-over": {
+		"description": "Exercício pliométrico com caixa que junta um burpee com um salto por cima da caixa e trabalha quadríceps, glúteos e peito para ganhar potência e condição física.",
+		"breathing": "Inspira na descida; expira com força ao subir e saltar por cima da caixa.",
+		"safety": [
+			"Confirma que a caixa está estável e segura",
+			"Desce a pé se o cansaço afetar a técnica",
+			"Afasta tudo o que te possa fazer tropeçar"
+		],
+		"steps": [
+			"Agacha e apoia as mãos no chão.",
+			"Salta com os pés para trás para a posição de prancha e desce o peito até ao chão.",
+			"Empurra com explosão e traz os pés rapidamente para junto das mãos.",
+			"Levanta-te e salta logo com os dois pés por cima da caixa.",
+			"Aterra com suavidade do outro lado e vira-te de frente para a caixa."
+		],
+		"cues": [
+			"Peito ao chão",
+			"Anca para cima, rápido",
+			"Salto explosivo",
+			"Aterra suave",
+			"Gere o ritmo"
+		],
+		"mistakes": [
+			"Arquear as costas na flexão",
+			"Aterrar com as pernas rígidas",
+			"Bater com os pés na caixa",
+			"Ficar tempo demais no chão"
+		]
+	},
+	"burpee-box-step-up": {
+		"description": "Exercício híbrido para o corpo todo que junta um burpee com uma subida ao caixote e trabalha quadríceps, glúteos, peito e abdominais para ganhar resistência cardiovascular, potência e coordenação; muito usado em treinos de condição física de alta intensidade.",
+		"breathing": "Inspira na descida e na prancha; expira com força na flexão e ao subir ao caixote.",
+		"safety": [
+			"Usa um caixote estável e com a altura adequada",
+			"Aquece bem",
+			"Evita se tiveres problemas agudos nos joelhos ou nos ombros",
+			"Controla a descida para não sobrecarregar as articulações",
+			"Alterna os lados para um desenvolvimento equilibrado"
+		],
+		"steps": [
+			"Agacha e apoia as mãos no chão à frente dos pés.",
+			"Atira os pés para trás para a posição de prancha alta.",
+			"Desce o peito até ao chão para fazer uma flexão e volta a subir.",
+			"Salta com os pés para a frente até à posição de agachamento.",
+			"Apoia um pé inteiro no centro do caixote e empurra com o calcanhar para subir, trazendo o outro pé para cima.",
+			"Fica bem direito, com a anca e os joelhos estendidos.",
+			"Desce começando pelo pé de trás e troca a perna da frente na repetição seguinte."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Abdominais contraídos",
+			"Joelho alinhado com o pé",
+			"Aterra suave",
+			"Alterna a perna da frente"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Costas arqueadas na prancha",
+			"Transições à pressa",
+			"Não verificar se o caixote está estável",
+			"Subidas desiguais"
+		]
+	},
+	"burpee-broad-jumps": {
+		"description": "Exercício pliométrico para o corpo todo que junta burpees com saltos em comprimento explosivos e trabalha quadríceps, glúteos e abdominais para ganhar potência, resistência e condição física; ideal para treinos HIIT.",
+		"breathing": "Inspira na descida para a prancha e na flexão; expira com força no salto e ao levantar, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda nos joelhos, nos tornozelos ou nos ombros.",
+			"Domina primeiro os burpees e os saltos em comprimento em separado.",
+			"Garante bastante espaço à frente para não chocares com nada.",
+			"Aterra com os joelhos fletidos para amortecer o impacto."
+		],
+		"steps": [
+			"Agacha e apoia as mãos no chão à frente dos pés.",
+			"Salta com os pés para trás para a posição de prancha alta.",
+			"Desce o peito até ao chão fletindo os cotovelos e volta a empurrar até à prancha.",
+			"Salta com os pés para junto das mãos e cai em agachamento.",
+			"Leva os braços atrás e salta em comprimento com explosão, estendendo a anca e os joelhos.",
+			"Aterra com suavidade em agachamento, a amortecer com os joelhos e a anca fletidos.",
+			"Passa logo à repetição seguinte."
+		],
+		"cues": [
+			"Abdominais sempre contraídos.",
+			"Aterra suave na frente do pé.",
+			"Projeta a anca com explosão.",
+			"Prancha em linha reta.",
+			"Balança os braços para ganhar impulso."
+		],
+		"mistakes": [
+			"Arquear as costas na prancha.",
+			"Aterrar com as pernas rígidas.",
+			"Transições à pressa, sem controlo.",
+			"Mãos a mais de 30 cm dos pés.",
+			"Não contrair os abdominais na receção."
+		]
+	},
+	"burpee-over-kettlebell": {
+		"description": "Exercício de CrossFit de alta intensidade, para o corpo todo, que junta um burpee com um salto lateral por cima de uma kettlebell e trabalha quadríceps, glúteos, peito e abdominais para ganhar condição física, coordenação e potência; para facilitar, passa-se por cima a pé em vez de saltar.",
+		"breathing": "Inspira na descida para a prancha e na flexão; expira com força na subida e no salto.",
+		"safety": [
+			"Garante que a kettlebell não se mexe",
+			"Amortece o impacto do salto com os joelhos e a anca",
+			"Evita se tiveres dor aguda nos pulsos ou nos ombros",
+			"Passa por cima a pé se tiveres problemas nas articulações",
+			"Garante espaço livre à volta da kettlebell",
+			"Interrompe se ficares tonto com a intensidade"
+		],
+		"steps": [
+			"Agacha e apoia as mãos no chão à frente dos pés.",
+			"Atira os pés para trás para a posição de prancha alta.",
+			"Desce o peito e as coxas até ao chão para fazer uma flexão.",
+			"Empurra e salta com os pés para a frente até à posição de agachamento.",
+			"Salta para o lado, por cima da kettlebell, com os dois pés.",
+			"Aterra com suavidade do outro lado e repete a partir do agachamento."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Aterra suave na frente dos pés",
+			"Projeta a anca com explosão",
+			"Prancha direita",
+			"Salta com os pés juntos",
+			"Olhar sempre em frente"
+		],
+		"mistakes": [
+			"Pressa a mais, que dá uma prancha desleixada",
+			"Arquear as costas na flexão",
+			"Bater na kettlebell ao saltar",
+			"Não estender por completo na flexão",
+			"Inclinar para a frente na receção",
+			"Respiração irregular"
+		]
+	},
+	"burpee-with-tuck-jump": {
+		"description": "Exercício pliométrico para o corpo todo que junta burpee e salto com os joelhos ao peito e trabalha quadríceps, abdominais e glúteos para ganhar potência explosiva, resistência e condição física; muito usado em treinos HIIT.",
+		"breathing": "Inspira na descida para o agachamento e para a prancha; expira com força no salto e na flexão.",
+		"safety": [
+			"Evita se tiveres dor aguda nos joelhos ou nas costas",
+			"Aterra com suavidade para proteger as articulações",
+			"Contrai os abdominais para proteger as costas",
+			"Consulta um médico se tiveres lesões"
+		],
+		"steps": [
+			"Agacha e apoia as mãos no chão à frente dos pés.",
+			"Salta com os pés para trás para a prancha alta, com o corpo em linha reta.",
+			"Faz uma flexão: desce o peito até ao chão e volta a empurrar.",
+			"Salta com os pés para a frente e cai em agachamento entre as mãos.",
+			"Salta com explosão para cima, levando os joelhos ao peito.",
+			"Aterra com suavidade na frente dos pés, com os joelhos fletidos.",
+			"Repete logo a partir do agachamento."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Explode pelos calcanhares",
+			"Aterra suave",
+			"Corpo direito na prancha",
+			"Joelhos bem altos"
+		],
+		"mistakes": [
+			"Anca a descair na prancha",
+			"Aterrar com força nos calcanhares",
+			"Não levar os joelhos ao peito",
+			"Pressa que estraga a técnica"
+		]
+	},
+	"cable-bar-overhead-tricep-extension-high": {
+		"description": "Exercício de isolamento na polia alta com barra reta que trabalha os tríceps, sobretudo a cabeça longa, para ganhar volume nos braços; costuma variar-se usando uma corda.",
+		"breathing": "Expira ao estender os braços acima da cabeça; inspira ao levar o peso de volta para trás da cabeça.",
+		"safety": [
+			"Não hiperestendas a lombar",
+			"Confirma que o acessório está bem preso ao cabo",
+			"Interrompe se sentires dor aguda no ombro"
+		],
+		"steps": [
+			"Inclina-te ligeiramente para a frente a partir da anca e contrai os abdominais.",
+			"Estende os cotovelos para empurrar a barra para a frente e para cima até os braços ficarem totalmente esticados.",
+			"Contrai os tríceps no topo do movimento.",
+			"Leva a barra devagar de volta para trás da cabeça, fletindo os cotovelos.",
+			"Mantém os braços imóveis em cada repetição."
+		],
+		"cues": [
+			"Cotovelos para dentro",
+			"Costelas em baixo",
+			"Braços imóveis",
+			"Alongamento completo"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço",
+			"Mexer os braços"
+		]
+	},
+	"cable-bar-overhead-tricep-extension-low": {
+		"description": "Exercício de isolamento na polia que trabalha os tríceps, sobretudo a cabeça longa, para ganhar massa nos braços; faz-se de pé, com uma barra presa à polia baixa.",
+		"breathing": "Expira ao estender os braços acima da cabeça; inspira ao descer a barra para trás da cabeça.",
+		"safety": [
+			"Não hiperestendas a lombar.",
+			"Confirma que o percurso do cabo está livre.",
+			"Interrompe se sentires dor aguda no ombro."
+		],
+		"steps": [
+			"Estende os cotovelos para levar a barra a direito acima da cabeça.",
+			"Contrai bem os tríceps no topo do movimento.",
+			"Desce a barra devagar para trás da cabeça, fletindo os cotovelos.",
+			"Desce até sentires um alongamento profundo nos tríceps.",
+			"Mantém os cotovelos imóveis e junto à cabeça durante todo o movimento."
+		],
+		"cues": [
+			"Cotovelos para dentro",
+			"Costelas em baixo",
+			"Alongamento completo",
+			"Contrai em cima",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço",
+			"Mexer os braços"
+		]
+	},
+	"cable-bent-over-rear-delt-fly": {
+		"description": "As aberturas invertidas inclinadas na polia isolam os deltoides posteriores e os músculos da parte superior das costas para dar estabilidade aos ombros e melhorar a postura; a tensão constante do cabo ativa mais o músculo na abdução horizontal.",
+		"breathing": "Inspira ao voltar ao início; expira com força ao puxar e contrair os deltoides posteriores.",
+		"safety": [
+			"Usa pesos leves para isolar os deltoides posteriores",
+			"Contrai os abdominais para proteger a lombar",
+			"Evita se tiveres dor aguda nos ombros ou na lombar",
+			"Controla a fase excêntrica para evitar lesões"
+		],
+		"steps": [
+			"Cruza os braços para agarrar as pegas opostas e estende-os à frente, com os cotovelos ligeiramente fletidos.",
+			"Contrai os abdominais e puxa as pegas para fora e para trás, com os cotovelos a liderar.",
+			"Junta as omoplatas na contração máxima.",
+			"Volta devagar com as pegas à posição inicial, a resistir à tensão do cabo.",
+			"Mantém o tronco imóvel durante todo o movimento.",
+			"Faz as repetições."
+		],
+		"cues": [
+			"Os cotovelos lideram",
+			"Contrai os deltoides posteriores",
+			"Cotovelos ligeiramente fletidos",
+			"Coluna neutra",
+			"Não encolhas os ombros"
+		],
+		"mistakes": [
+			"Usar balanço do tronco",
+			"Fletir demasiado os cotovelos e transformar em remada",
+			"Bloquear os cotovelos e forçar as articulações",
+			"Encolher os ombros e meter demasiado os trapézios",
+			"Má postura, com as costas arredondadas"
+		]
+	},
+	"cable-chop": {
+		"description": "Exercício na polia com um movimento diagonal de rotação que trabalha os oblíquos e os abdominais para ganhar força de rotação, estabilidade e potência funcional para o rendimento atlético.",
+		"breathing": "Expira ao puxar na diagonal; inspira ao voltar ao início. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Evita se tiveres uma lesão aguda nas costas ou nos ombros",
+			"Mantém os abdominais contraídos para proteger a coluna",
+			"Não puxes aos esticões nem balances o corpo"
+		],
+		"steps": [
+			"Contrai os abdominais e estabiliza a coluna.",
+			"Puxa a pega na diagonal, para baixo e através do corpo, em direção à anca oposta, rodando o tronco e a anca.",
+			"Contrai os oblíquos na posição final.",
+			"Inverte o movimento devagar pelo mesmo percurso, a resistir à tensão do cabo.",
+			"Volta ao início sem deixar que o cabo te puxe."
+		],
+		"cues": [
+			"Força dos abdominais",
+			"Braços esticados",
+			"Roda a partir da anca",
+			"Coluna neutra",
+			"Contrai em baixo"
+		],
+		"mistakes": [
+			"Usar balanço em vez de controlo",
+			"Arredondar as costas ao puxar",
+			"Bloquear os joelhos",
+			"Rodar demasiado a anca",
+			"Deixar os ombros encolher"
+		]
+	},
+	"cable-chop-high-to-low": {
+		"description": "Chop na polia de cima para baixo que trabalha os oblíquos e os abdominais para ganhar força de rotação e estabilidade; usado no treino funcional para melhorar a potência e a coordenação.",
+		"breathing": "Inspira ao voltar; expira com força ao puxar para baixo, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa pouco peso para dominar a técnica",
+			"Interrompe se sentires desconforto na anca ou nos joelhos",
+			"Mantém uma posição atlética estável",
+			"Progride aos poucos para evitar distensões"
+		],
+		"steps": [
+			"Agarra a pega com as duas mãos e estende os braços em direção à polia, com o tronco rodado para o lado contrário para pré-alongar.",
+			"Contrai os abdominais e puxa a pega na diagonal, para baixo e através do corpo, em direção à anca oposta.",
+			"Roda o tronco e gira o pé de trás, com os braços quase esticados.",
+			"Termina com a pega à altura do joelho, junto à coxa oposta.",
+			"Volta ao início com controlo, a resistir à tensão do cabo e sem perder a contração abdominal.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"Roda com os abdominais, não com os braços",
+			"Coluna neutra",
+			"Gira no pé de trás",
+			"Braços estendidos",
+			"Abdominais sempre contraídos"
+		],
+		"mistakes": [
+			"Puxar com os braços em vez de rodar o tronco",
+			"Arredondar as costas ou perder a coluna neutra",
+			"Bloquear os joelhos e a anca",
+			"Usar balanço em vez de controlo",
+			"Rodar demasiado a anca e tirar a carga dos abdominais"
+		]
+	},
+	"cable-chop-low-to-high": {
+		"description": "Movimento de rotação na polia que trabalha os oblíquos e os abdominais para ganhar potência de rotação; ajusta-se mudando a velocidade ou a largura dos pés.",
+		"breathing": "Expira com força ao rodar e subir o peso; inspira ao voltar à posição inicial.",
+		"safety": [
+			"Mantém a coluna neutra",
+			"Evita se tiveres dor aguda nas costas",
+			"Começa com pouco peso"
+		],
+		"steps": [
+			"Contrai os abdominais e roda a anca para o lado contrário à máquina.",
+			"Puxa a pega na diagonal, para cima e através do corpo.",
+			"Gira o pé de trás para a anca rodar por completo.",
+			"Estende os braços acima da cabeça em direção ao ombro oposto.",
+			"Inverte o movimento com controlo para voltar ao início."
+		],
+		"cues": [
+			"Gira o pé de trás",
+			"Olhos nas mãos",
+			"Sobe com explosão",
+			"Braços esticados"
+		],
+		"mistakes": [
+			"Fletir demasiado os cotovelos",
+			"Não girar os pés",
+			"Arredondar a lombar",
+			"Usar só os braços"
+		]
+	},
+	"cable-cross-body-tricep-extension": {
+		"name": "Extensão de tríceps cruzada na polia",
+		"description": "Exercício de isolamento na polia que trabalha os tríceps, sobretudo a cabeça longa, para ganhar força e massa muscular nos braços com tensão constante; usado para fechar o treino da parte superior do corpo.",
+		"breathing": "Expira ao estender e contrair; inspira ao voltar com controlo.",
+		"safety": [
+			"Evita pesos pesados até dominares a técnica.",
+			"Não bloqueies os cotovelos, para proteger as articulações.",
+			"Contrai os abdominais para estabilizar a coluna.",
+			"Consulta um médico se tiveres problemas nos cotovelos ou nos ombros."
+		],
+		"steps": [
+			"Agarra as pegas opostas, com os cabos a formar um X.",
+			"Estende os braços na diagonal, para baixo e para dentro, esticando os cotovelos.",
+			"Contrai os tríceps na extensão completa, com as mãos junto às ancas.",
+			"Flete os cotovelos devagar para levar as pegas de volta à posição inicial.",
+			"Mantém os braços fixos durante todo o movimento.",
+			"Faz as repetições a resistir à tensão do cabo."
+		],
+		"cues": [
+			"Cotovelos fixos.",
+			"Contrai em baixo.",
+			"Controla o regresso.",
+			"Braços imóveis.",
+			"Cruza bem os cabos.",
+			"Abdominais contraídos."
+		],
+		"mistakes": [
+			"Abrir os cotovelos.",
+			"Balançar ou dar esticões.",
+			"Bloquear os cotovelos.",
+			"Inclinar demasiado para a frente.",
+			"Usar balanço dos ombros."
+		]
+	},
+	"cable-crunch": {
+		"description": "Crunch de joelhos na polia com corda que trabalha o reto abdominal para ganhar força e massa muscular; mantém a tensão constante em toda a amplitude, o que permite ir aumentando a carga.",
+		"breathing": "Inspira ao voltar à posição inicial; expira com força durante o crunch.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Faz o movimento com controlo para não forçar o pescoço"
+		],
+		"steps": [
+			"Leva a anca ligeiramente atrás e para cima, com o queixo recolhido.",
+			"Contrai os abdominais para enrolar o tronco para a frente, levando os ombros em direção à bacia, sem mexer a anca.",
+			"Os cotovelos vão em direção às coxas, encurtando a distância entre as costelas e a anca.",
+			"Faz uma pausa curta em baixo para contrair os abdominais.",
+			"Estende a coluna devagar para voltar ao início, sem perder a tensão nos abdominais."
+		],
+		"cues": [
+			"Anca imóvel e elevada",
+			"Dobra a coluna, não a anca",
+			"Contrai bem os abdominais",
+			"Queixo recolhido",
+			"Tensão constante"
+		],
+		"mistakes": [
+			"Puxar com a anca",
+			"Arredondar a lombar",
+			"Puxar aos esticões com os braços",
+			"Não recolher o queixo"
+		]
+	},
+	"cable-external-shoulder-rotation": {
+		"description": "A rotação externa de ombro na polia isola a coifa dos rotadores para dar estabilidade ao ombro e prevenir lesões; muito usada na reabilitação, no aquecimento e em programas para a saúde dos ombros.",
+		"breathing": "Inspira ao voltar à posição inicial; expira ao rodar para fora.",
+		"safety": [
+			"Usa só pesos leves",
+			"Interrompe se sentires dor no ombro",
+			"Evita se tiveres uma lesão aguda na coifa dos rotadores",
+			"Consulta um profissional para a reabilitação",
+			"Mantém uma técnica rigorosa para não forçar"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco estável.",
+			"Expira e roda o ombro para puxar a pega para fora, com o cotovelo fixo junto ao corpo.",
+			"Faz uma pausa curta quando o antebraço ficar perpendicular ao corpo.",
+			"Inspira e leva a pega devagar de volta, à frente do corpo, até à posição inicial.",
+			"Faz as repetições com um braço e depois troca."
+		],
+		"cues": [
+			"Cotovelo colado ao corpo",
+			"Roda só o ombro",
+			"Antebraço paralelo ao chão",
+			"Sem encolher os ombros",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Deixar o cotovelo afastar-se do corpo",
+			"Rodar o tronco",
+			"Encolher os ombros",
+			"Amplitude incompleta"
+		]
+	},
+	"cable-front-raise-double-arm": {
+		"description": "Exercício de isolamento na polia que trabalha os deltoides anteriores para ganhar definição e força nos ombros; costuma fazer-se com barra reta ou corda, para uma tensão constante.",
+		"breathing": "Expira ao subir o peso; inspira ao descê-lo.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Mantém a lombar neutra"
+		],
+		"steps": [
+			"Contrai os abdominais e retrai ligeiramente as omoplatas.",
+			"Sobe a barra à frente com os braços esticados.",
+			"Sobe até os braços ficarem paralelos ao chão.",
+			"Faz uma pausa curta em cima para contrair os deltoides.",
+			"Desce o peso com controlo até ao início."
+		],
+		"cues": [
+			"Cotovelos soltos",
+			"Controla a descida",
+			"Sem balançar",
+			"Peito para cima",
+			"Nós dos dedos para a frente"
+		],
+		"mistakes": [
+			"Usar balanço",
+			"Encolher os ombros",
+			"Inclinar para trás",
+			"Subir acima da altura dos ombros"
+		]
+	},
+	"cable-glute-kickback": {
+		"description": "A extensão de glúteo na polia isola os glúteos ao levar uma perna atrás contra a tensão constante do cabo e trabalha o glúteo máximo para ganhar força e estabilidade; usa-se como exercício acessório para a parte inferior do corpo e para corrigir desequilíbrios.",
+		"breathing": "Inspira ao trazer a perna de volta à frente; expira ao levá-la atrás, com os abdominais contraídos.",
+		"safety": [
+			"Mantém os abdominais contraídos para evitar dor lombar",
+			"Começa com pouco peso para dominar a técnica",
+			"Interrompe se sentires esforço fora dos glúteos",
+			"Apoia-te na máquina para te equilibrares"
+		],
+		"steps": [
+			"Passa o peso para a perna de apoio, com o joelho ligeiramente fletido.",
+			"Contrai os glúteos para levar a perna que trabalha a direito para trás e para cima.",
+			"Contrai os glúteos na extensão máxima e faz uma pausa curta.",
+			"Se quiseres mais ativação, roda ligeiramente o pé para fora.",
+			"Volta devagar com a perna ao início, sem deixar as placas tocarem.",
+			"Faz as repetições de um lado e troca de perna."
+		],
+		"cues": [
+			"Contrai bem os glúteos",
+			"Anca de frente para a máquina",
+			"Coluna sempre neutra",
+			"Força só dos glúteos",
+			"Controla o regresso"
+		],
+		"mistakes": [
+			"Balançar a perna",
+			"Arquear a lombar",
+			"Ficar demasiado direito",
+			"Amplitude parcial",
+			"Tronco a balançar"
+		]
+	},
+	"cable-kneeling-hip-extension": {
+		"description": "Exercício de isolamento na polia que trabalha glúteos e isquiotibiais para ganhar força e estabilidade na anca; faz-se de joelhos, levando uma perna atrás contra a resistência do cabo.",
+		"breathing": "Expira ao estender a anca; inspira ao voltar. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa pouco peso para manter a técnica",
+			"Prende bem a tornozeleira",
+			"Interrompe se sentires desconforto na anca",
+			"Mantém a coluna neutra",
+			"Consulta um médico se tiveres historial de lesões"
+		],
+		"steps": [
+			"Expira e leva a perna que trabalha atrás contraindo o glúteo, com o joelho ligeiramente fletido.",
+			"Estende a anca até a perna ficar alinhada com o tronco, sem arquear as costas.",
+			"Mantém a contração durante um segundo na extensão máxima.",
+			"Inspira e volta devagar com a perna à posição inicial, com controlo.",
+			"Mantém o tronco estável e o joelho de apoio por baixo da anca.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"Contrai bem os glúteos",
+			"Joelho solto",
+			"Tronco neutro",
+			"Abdominais contraídos",
+			"Sem balançar as costas"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Balançar a perna",
+			"Hiperestender a anca",
+			"Deixar os abdominais relaxar",
+			"Extensão incompleta"
+		]
+	},
+	"cable-lat-pull-down-double-handle": {
+		"description": "Variante da puxada vertical com dois cabos e pegas em D que trabalha os dorsais e os bíceps para dar largura às costas; permite uma pega neutra e um alinhamento natural das articulações.",
+		"breathing": "Expira ao puxar as pegas para baixo; inspira ao voltar à posição inicial.",
+		"safety": [
+			"Mantém a coluna neutra durante todo o movimento",
+			"Não hiperestendas a lombar"
+		],
+		"steps": [
+			"Começa a puxada levando os cotovelos para baixo e para trás.",
+			"Junta as omoplatas no fundo do movimento.",
+			"Faz uma pausa curta com as pegas junto à parte superior do peito.",
+			"Controla o peso na subida até os braços ficarem totalmente estendidos."
+		],
+		"cues": [
+			"Cotovelos para baixo",
+			"Peito para cima",
+			"Contrai os dorsais",
+			"Controla a subida"
+		],
+		"mistakes": [
+			"Usar balanço",
+			"Encolher os ombros",
+			"Inclinar demasiado para trás",
+			"Puxar só com os braços"
+		]
+	},
+	"cable-lat-pull-down-single-arm": {
+		"description": "Puxada vertical unilateral na polia que trabalha os dorsais para dar largura às costas e corrigir desequilíbrios de força.",
+		"breathing": "Expira ao puxar a pega para baixo; inspira ao levar o braço de volta à posição inicial.",
+		"safety": [
+			"Não rodes demasiado a coluna",
+			"Mantém a omoplata controlada",
+			"Usa um peso que te permita fazer toda a amplitude"
+		],
+		"steps": [
+			"Começa o movimento levando o cotovelo para baixo, em direção à anca.",
+			"Puxa a pega até à altura do ombro, com o peito para cima.",
+			"Contrai bem o dorsal no fundo do movimento.",
+			"Controla o peso na subida até o braço ficar totalmente estendido.",
+			"Mantém o tronco estável e não rodes a coluna.",
+			"Faz todas as repetições de um lado antes de trocar."
+		],
+		"cues": [
+			"Cotovelo à anca",
+			"Peito para cima",
+			"Não deixes o tronco rodar",
+			"Controla o alongamento"
+		],
+		"mistakes": [
+			"Rodar o tronco",
+			"Usar balanço",
+			"Puxar com o bíceps",
+			"Encolher os ombros"
+		]
+	},
+	"cable-pallof-hold": {
+		"description": "Isometria antirrotação na polia que trabalha os oblíquos e os músculos profundos do abdómen para dar estabilidade à coluna e resistir à torção; ajusta-se com a duração da posição ou a largura dos pés.",
+		"breathing": "Inspira para preparar, expira e contrai os abdominais para segurar a posição; mantém a pressão abdominal o tempo todo.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica.",
+			"Evita se tiveres dor lombar aguda.",
+			"Mantém a coluna neutra",
+			"Interrompe se sentires desconforto.",
+			"Faz apenas movimentos controlados."
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos.",
+			"Empurra a pega a direito para a frente até esticar os braços por completo.",
+			"Mantém a posição a resistir à rotação durante o tempo definido.",
+			"Mantém a anca e os ombros virados para a frente.",
+			"Traz a pega devagar de volta ao peito.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"Contrai como se fosses levar um soco.",
+			"Ombros para baixo e para trás.",
+			"Anca virada para a frente.",
+			"Resiste à tensão por igual.",
+			"Peito alto."
+		],
+		"mistakes": [
+			"Deixar o tronco rodar.",
+			"Encolher os ombros.",
+			"Arquear a lombar.",
+			"Empurrar a pega à pressa.",
+			"Inclinar para o lado do cabo."
+		]
+	},
+	"cable-pull-through": {
+		"description": "Exercício de dobradiça da anca na polia que trabalha glúteos e isquiotibiais para fortalecer a cadeia posterior e melhorar a mecânica da anca; uma alternativa ao peso morto que poupa a lombar.",
+		"breathing": "Inspira ao inclinar o tronco; expira ao estender a anca e contrair os glúteos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Usa pouco peso para dominar a técnica.",
+			"Mantém a coluna neutra para não forçar as costas.",
+			"Contrai os abdominais para teres estabilidade.",
+			"Interrompe se sentires desconforto na lombar."
+		],
+		"steps": [
+			"Leva a anca atrás para inclinar o tronco, com os joelhos ligeiramente fletidos e as canelas na vertical.",
+			"Desce o tronco até ficar quase paralelo ao chão, a sentir o alongamento nos glúteos e nos isquiotibiais.",
+			"Empurra com os calcanhares e projeta a anca para a frente até estenderes por completo.",
+			"Contrai os glúteos em cima sem arquear as costas.",
+			"Repete com os braços esticados e a coluna neutra."
+		],
+		"cues": [
+			"Dobra a anca, não agaches.",
+			"Coluna neutra.",
+			"Empurra com os calcanhares.",
+			"Contrai os glúteos em cima.",
+			"Braços esticados, como alavancas."
+		],
+		"mistakes": [
+			"Arredondar as costas ao inclinar.",
+			"Fletir demasiado os joelhos e transformar num agachamento.",
+			"Balançar ou usar impulso.",
+			"Arquear demasiado as costas em cima.",
+			"Abdominais pouco ativos, o que dá instabilidade."
+		]
+	},
+	"cable-rope-overhead-tricep-extension-low": {
+		"description": "Exercício de isolamento com corda na polia baixa que trabalha os tríceps, sobretudo a cabeça longa, com a extensão acima da cabeça, para ganhar massa nos braços.",
+		"breathing": "Expira ao estender os braços acima da cabeça; inspira ao descer a corda para trás da cabeça.",
+		"safety": [
+			"Confirma que a mobilidade dos ombros permite a posição acima da cabeça em segurança",
+			"Não hiperestendas a lombar"
+		],
+		"steps": [
+			"Estende os braços acima da cabeça esticando os cotovelos, com os braços imóveis junto às orelhas.",
+			"Contrai bem os tríceps no topo do movimento.",
+			"Desce a corda devagar para trás da cabeça, fletindo os cotovelos com controlo.",
+			"Faz uma pausa curta em baixo para sentir o alongamento nos tríceps.",
+			"Faz o número de repetições que pretendes."
+		],
+		"cues": [
+			"Cotovelos fechados",
+			"Costelas em baixo",
+			"Alongamento completo em baixo",
+			"Contrai em cima"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço",
+			"Mexer os braços"
+		]
+	},
+	"cable-rope-straight-arm-pull-down": {
+		"description": "Exercício de isolamento na polia que trabalha os dorsais através da extensão do ombro para dar largura às costas; muito usado como pré-exaustão ou para fechar o treino.",
+		"breathing": "Expira ao puxar a corda para baixo; inspira ao levar os braços de volta acima da cabeça.",
+		"safety": [
+			"Evita pesos que te obriguem a dobrar os cotovelos",
+			"Interrompe se sentires dor aguda no ombro"
+		],
+		"steps": [
+			"Mantém os cotovelos ligeiramente fletidos, mas fixos.",
+			"Baixa as omoplatas e leva a corda para baixo, em direção às coxas.",
+			"Afasta as pontas da corda em baixo para contrair ao máximo os dorsais.",
+			"Controla o peso na subida até à posição inicial, acima da cabeça.",
+			"Mantém a coluna neutra e os abdominais contraídos durante todo o movimento."
+		],
+		"cues": [
+			"Braços esticados",
+			"Puxa com os dorsais",
+			"Ombros em baixo",
+			"Cotovelos soltos"
+		],
+		"mistakes": [
+			"Fletir demasiado os cotovelos",
+			"Usar balanço",
+			"Encolher os ombros",
+			"Arredondar as costas"
+		]
+	},
+	"cable-rope-upright-row": {
+		"description": "A remada alta com corda e polia é uma puxada vertical que trabalha os deltoides laterais e a parte superior dos trapézios para ganhar força e massa muscular nos ombros e na parte superior das costas, com uma tensão mais constante do que a versão com barra.",
+		"breathing": "Expira ao puxar para cima; inspira ao descer a corda. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo",
+			"Não puxes acima da altura dos ombros, para evitar a rotação",
+			"Usa pouco peso para dominar a técnica",
+			"Interrompe se sentires dor nos ombros ou nos pulsos",
+			"Uma pega mais larga reduz o risco"
+		],
+		"steps": [
+			"Expira e puxa a corda para cima com os cotovelos a liderar, abrindo-os para os lados.",
+			"Mantém os cotovelos acima dos pulsos e a corda junto ao corpo.",
+			"Junta as omoplatas em cima, perto da altura do peito.",
+			"Inspira e desce a corda devagar até à posição inicial.",
+			"Mantém o controlo sem balançar o tronco."
+		],
+		"cues": [
+			"Os cotovelos lideram",
+			"Cotovelos acima das mãos",
+			"Contrai em cima",
+			"Tronco direito",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Puxar alto demais e provocar conflito no ombro",
+			"Usar balanço da anca",
+			"Ombros a enrolar para a frente",
+			"Pega estreita que força a rotação interna",
+			"Bloquear os cotovelos em baixo"
+		]
+	},
+	"cable-seated-bicep-curls": {
+		"description": "Exercício de isolamento, sentado, na polia baixa, que trabalha o bíceps braquial para ganhar força e massa muscular nos braços; costuma variar-se com diferentes pegas.",
+		"breathing": "Expira ao subir o peso, inspira ao descê-lo.",
+		"safety": [
+			"Não balances com peso a mais",
+			"Mantém os pulsos neutros para não os forçar"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Sobe a barra em direção aos ombros fletindo os cotovelos.",
+			"Mantém os cotovelos junto ao corpo durante todo o movimento.",
+			"Contrai bem os bíceps em cima.",
+			"Desce a barra devagar até os braços ficarem totalmente estendidos."
+		],
+		"cues": [
+			"Cotovelos colados",
+			"Peito para cima",
+			"Contrai em cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Inclinar para trás para subir o peso",
+			"Usar balanço",
+			"Cotovelos a abrir",
+			"Encurtar a amplitude"
+		]
+	},
+	"cable-single-arm-bent-over-rear-delt-fly": {
+		"description": "Exercício unilateral de isolamento na polia que trabalha os deltoides posteriores e a parte superior das costas para equilibrar os ombros e melhorar a postura; a tensão constante ajuda a ativar o músculo e a corrigir desequilíbrios.",
+		"breathing": "Inspira ao descer a pega; expira ao subi-la. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou problemas na lombar",
+			"Usa pouco peso para manter a técnica",
+			"Mantém a coluna neutra para proteger as costas",
+			"Interrompe se sentires desconforto nas articulações"
+		],
+		"steps": [
+			"Dobra a anca até o tronco ficar quase paralelo ao chão, com os joelhos ligeiramente fletidos e os abdominais contraídos.",
+			"Agarra a pega com o cotovelo ligeiramente fletido e o braço estendido à frente do corpo.",
+			"Com o cotovelo a liderar, sobe o braço para o lado até ficar paralelo ao chão.",
+			"Contrai o deltoide posterior em cima sem encolher os ombros.",
+			"Desce o braço devagar até ao início, com controlo.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"O cotovelo lidera",
+			"Costas direitas",
+			"Contrai o deltoide posterior",
+			"Não deixes o tronco rodar",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Usar balanço",
+			"Encolher demasiado os ombros",
+			"Bloquear os cotovelos",
+			"Rodar o tronco"
+		]
+	},
+	"cable-single-arm-lateral-raise": {
+		"description": "Exercício unilateral de isolamento na polia que trabalha o deltoide lateral para dar largura e definição aos ombros. Mantém a tensão constante em toda a amplitude, o que ajuda a ganhar massa muscular e a corrigir desequilíbrios.",
+		"breathing": "Inspira na descida; expira ao subir o braço. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pouco peso",
+			"Evita se tiveres conflito subacromial",
+			"Não subas acima do paralelo se doer",
+			"Contrai os abdominais para não inclinar o tronco",
+			"Interrompe se sentires dor aguda"
+		],
+		"steps": [
+			"Afasta-te da máquina para criar tensão no cabo.",
+			"Expira e sobe o braço para o lado, com o cotovelo a liderar.",
+			"Sobe até o braço ficar paralelo ao chão.",
+			"Faz uma pausa curta e contrai o deltoide lateral.",
+			"Inspira e desce o braço devagar, com controlo.",
+			"Mantém o cotovelo ligeiramente fletido durante todo o movimento.",
+			"Faz as repetições e troca de lado."
+		],
+		"cues": [
+			"O cotovelo lidera",
+			"Abdominais contraídos",
+			"Contrai em cima",
+			"Sem balanço",
+			"Cotovelo ligeiramente fletido",
+			"Tronco direito"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Encolher os ombros",
+			"Inclinar o tronco",
+			"Bloquear o cotovelo",
+			"Amplitude incompleta"
+		]
+	},
+	"cable-single-arm-overhead-tricep-extension-high": {
+		"description": "Extensão acima da cabeça com um braço na polia que trabalha os tríceps, sobretudo a cabeça longa, para ganhar força e massa muscular nos braços; trabalhar um braço de cada vez corrige desequilíbrios, com a tensão constante do cabo.",
+		"breathing": "Inspira na descida; expira ao estender o braço.",
+		"safety": [
+			"Evita pesos que comprometam a técnica",
+			"Mantém o cotovelo virado para cima para proteger o ombro",
+			"Não hiperestendas a coluna",
+			"Faz toda a amplitude sem bloquear a articulação",
+			"Interrompe se sentires dor no cotovelo ou no ombro"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o braço imóvel.",
+			"Expira e estende o cotovelo para esticar o braço acima da cabeça.",
+			"Contrai os tríceps na extensão completa.",
+			"Inspira e desce a pega devagar para trás da cabeça.",
+			"Mantém o controlo, sem balançar.",
+			"Faz as repetições e troca de braço."
+		],
+		"cues": [
+			"Cotovelo junto à cabeça",
+			"Braço fixo",
+			"Contrai em cima",
+			"Descida controlada",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Abrir o cotovelo",
+			"Usar balanço do corpo",
+			"Alongamento incompleto",
+			"Arquear a lombar",
+			"Bloquear o cotovelo com força"
+		]
+	},
+	"cable-single-arm-rope-tricep-pushdown-extension": {
+		"description": "Exercício unilateral de isolamento na polia que trabalha o tríceps braquial. Serve para corrigir desequilíbrios de força e dar definição aos braços.",
+		"breathing": "Expira ao estender o braço; inspira ao voltar à posição inicial.",
+		"safety": [
+			"Mantém o pulso neutro",
+			"Evita peso a mais que comprometa a técnica"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o ombro em baixo.",
+			"Estende o cotovelo para levar a corda para baixo até o braço ficar totalmente esticado.",
+			"Contrai bem o tríceps no fundo do movimento.",
+			"Controla o peso na subida até à posição inicial, sem mexer o braço.",
+			"Termina a série de um lado antes de trocar."
+		],
+		"cues": [
+			"Cotovelo junto ao corpo",
+			"Contrai em baixo",
+			"Pega neutra",
+			"Controla a fase negativa"
+		],
+		"mistakes": [
+			"Abrir o cotovelo",
+			"Usar balanço",
+			"Mexer o braço",
+			"Enrolar os ombros para a frente"
+		]
+	},
+	"cable-single-arm-tricep-kickback": {
+		"description": "Exercício unilateral de isolamento na polia que trabalha os tríceps para ganhar volume e definição nos braços; a tensão constante do cabo ativa mais o músculo do que os pesos livres.",
+		"breathing": "Expira ao estender o braço para trás; inspira ao voltar à posição inicial.",
+		"safety": [
+			"Mantém a coluna neutra para proteger a lombar.",
+			"Não hiperestendas o ombro."
+		],
+		"steps": [
+			"Estende o cotovelo para levar a pega para trás até o braço ficar totalmente esticado.",
+			"Contrai bem os tríceps na extensão completa.",
+			"Leva a pega devagar de volta à posição inicial, fletindo o cotovelo.",
+			"Mantém o braço imóvel e encostado ao tronco durante todo o movimento."
+		],
+		"cues": [
+			"Cotovelo fixo",
+			"Contrai em cima",
+			"Tronco paralelo ao chão",
+			"Controla a fase negativa"
+		],
+		"mistakes": [
+			"Deixar o cotovelo descair",
+			"Balançar o tronco",
+			"Ficar demasiado direito",
+			"Usar balanço"
+		]
+	},
+	"cable-standing-calf-raise": {
+		"description": "Exercício de isolamento na polia que trabalha os gémeos e o solear para ganhar força e definição, melhorando a potência e a estabilidade da perna com uma resistência controlada em toda a amplitude.",
+		"breathing": "Inspira ao descer os calcanhares, expira com força ao subi-los, com os abdominais sempre contraídos.",
+		"safety": [
+			"Evita se tiveres problemas agudos no tornozelo ou no tendão de Aquiles",
+			"Usa pouco peso para manter a técnica",
+			"Mantém os joelhos ligeiramente fletidos",
+			"Verifica o equipamento antes de usar",
+			"Interrompe se sentires dor na lombar ou nos gémeos"
+		],
+		"steps": [
+			"Empurra com a parte da frente dos pés para subir os calcanhares o mais alto possível.",
+			"Contrai os gémeos em cima e mantém por um instante.",
+			"Desce os calcanhares devagar abaixo do nível do degrau para alongar por completo.",
+			"Mantém a postura direita e os abdominais contraídos durante todo o movimento.",
+			"Faz as repetições previstas, sempre com controlo."
+		],
+		"cues": [
+			"Contrai bem os gémeos",
+			"Joelhos soltos",
+			"Calcanhares bem em baixo",
+			"Tronco direito",
+			"Empurra com as pontas dos pés"
+		],
+		"mistakes": [
+			"Fazer ressaltar em baixo",
+			"Bloquear os joelhos",
+			"Inclinar para a frente",
+			"Amplitude parcial",
+			"Peso a mais, que estraga a técnica"
+		]
+	},
+	"cable-standing-chest-press": {
+		"description": "Press horizontal de pé na polia que trabalha o peito e a parte da frente dos ombros para ganhar força e estabilidade na parte superior do corpo, com os abdominais a ajudar no equilíbrio e na coordenação.",
+		"breathing": "Inspira no regresso; expira com força ao empurrar para a frente e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica.",
+			"Evita se tiveres conflito subacromial agudo.",
+			"Mantém os cotovelos ligeiramente fletidos para proteger as articulações.",
+			"Se precisares de mais estabilidade, põe um pé à frente do outro.",
+			"Consulta um profissional se tiveres dor nos pulsos ou nos cotovelos."
+		],
+		"steps": [
+			"Contrai os abdominais e mantém a postura direita.",
+			"Expira e empurra as pegas para a frente, num arco, contraindo o peito.",
+			"Estende os braços sem bloquear os cotovelos.",
+			"Inspira e traz as pegas devagar de volta à posição inicial.",
+			"Resiste à tensão do cabo para controlar a fase excêntrica.",
+			"Faz as repetições com os pés bem assentes."
+		],
+		"cues": [
+			"Contrai o peito no fim do movimento.",
+			"Ombros para baixo e para trás.",
+			"Empurra com os antebraços.",
+			"Abdominais contraídos.",
+			"Não inclines para a frente."
+		],
+		"mistakes": [
+			"Balançar ou usar impulso.",
+			"Bloquear os cotovelos na extensão.",
+			"Deixar os ombros encolher.",
+			"Arquear a lombar.",
+			"Amplitude incompleta."
+		]
+	},
+	"cable-upright-rear-delt-fly": {
+		"description": "As aberturas invertidas de pé na polia isolam os deltoides posteriores com tensão constante para dar estabilidade aos ombros e melhorar a postura; trabalham a parte de trás dos ombros para um desenvolvimento equilibrado e mais massa muscular.",
+		"breathing": "Inspira ao voltar ao início; expira ao puxar.",
+		"safety": [
+			"Evita peso a mais para não perderes a técnica.",
+			"Não encolhas os ombros, para não pores os trapézios a trabalhar em vez dos deltoides posteriores.",
+			"Interrompe se sentires dor no ombro."
+		],
+		"steps": [
+			"Abre os braços num arco para os lados, contraindo os deltoides posteriores e as omoplatas.",
+			"Leva-os até à altura dos ombros, com os polegares virados para baixo.",
+			"Mantém a contração por um instante.",
+			"Traz os braços devagar de volta à frente, a resistir aos cabos.",
+			"Mantém os abdominais contraídos e o corpo estável."
+		],
+		"cues": [
+			"Junta as omoplatas.",
+			"Os cotovelos lideram.",
+			"Ombros em baixo.",
+			"Cotovelos ligeiramente fletidos."
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Balançar o corpo",
+			"Esticar os cotovelos",
+			"Usar peso a mais"
+		]
+	},
+	"cable-upright-row": {
+		"description": "A remada alta na polia é uma puxada vertical que trabalha os deltoides e os trapézios para dar largura aos ombros e força à parte superior das costas; muito usada no culturismo para ganhar massa muscular e desenvolver o V das costas.",
+		"breathing": "Inspira ao descer a barra, expira ao puxar para cima, com os abdominais contraídos.",
+		"safety": [
+			"Usa uma pega mais larga para reduzir o risco de conflito subacromial",
+			"Evita se tiveres problemas agudos nos ombros",
+			"Não subas acima da altura dos ombros",
+			"Contrai os abdominais para proteger a lombar"
+		],
+		"steps": [
+			"Puxa a barra para cima em direção à parte de baixo do peito, com os cotovelos a liderar e abertos para os lados.",
+			"Mantém os cotovelos acima dos antebraços durante toda a subida.",
+			"Contrai os ombros e os trapézios em cima.",
+			"Desce a barra devagar até à posição inicial, com controlo.",
+			"Mantém a postura direita e os abdominais contraídos."
+		],
+		"cues": [
+			"Os cotovelos lideram",
+			"Barra junto ao corpo",
+			"Cotovelos acima dos pulsos",
+			"Contrai os trapézios em cima",
+			"Tronco direito"
+		],
+		"mistakes": [
+			"Puxar a barra alto demais e provocar conflito no ombro",
+			"Usar balanço do corpo",
+			"Pega estreita que força os ombros",
+			"Não controlar a descida"
+		]
+	},
+	"cable-v-bar-overhead-tricep-extension-high": {
+		"description": "Exercício de isolamento com barra em V na polia alta que trabalha os tríceps, sobretudo a cabeça longa, para ganhar volume e força nos braços.",
+		"breathing": "Expira ao estender os braços acima da cabeça, inspira ao levar o peso de volta para trás da cabeça.",
+		"safety": [
+			"Mantém a coluna neutra para não forçar a lombar.",
+			"Confirma que o cabo passa longe da cabeça e do pescoço."
+		],
+		"steps": [
+			"Inclina-te ligeiramente para a frente a partir da anca e contrai os abdominais.",
+			"Mantém os cotovelos fechados, junto às orelhas.",
+			"Estende os braços para a frente e para cima até ficarem totalmente esticados.",
+			"Contrai bem os tríceps no topo do movimento.",
+			"Leva o peso devagar de volta para trás da cabeça, até à posição inicial."
+		],
+		"cues": [
+			"Cotovelos para dentro",
+			"Alongamento completo",
+			"Contrai em cima",
+			"Costelas em baixo"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço",
+			"Extensão incompleta"
+		]
+	},
+	"cable-v-bar-overhead-tricep-extension-low": {
+		"description": "Extensão acima da cabeça com barra em V na polia baixa que trabalha os tríceps, sobretudo a cabeça longa, para ganhar volume e força nos braços.",
+		"breathing": "Expira ao estender os braços acima da cabeça; inspira ao descer o peso.",
+		"safety": [
+			"Não hiperestendas a lombar",
+			"Interrompe se sentires dor aguda no ombro",
+			"Confirma que o cabo está bem preso"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém os cotovelos fechados, junto à cabeça.",
+			"Estende os cotovelos para empurrar a barra em V a direito acima da cabeça até os braços ficarem esticados.",
+			"Contrai os tríceps no topo do movimento.",
+			"Desce o peso com controlo, fletindo os cotovelos até sentires um alongamento profundo atrás da cabeça."
+		],
+		"cues": [
+			"Cotovelos para dentro",
+			"Alongamento completo",
+			"Contrai em cima",
+			"Costelas em baixo",
+			"Bíceps junto às orelhas"
+		],
+		"mistakes": [
+			"Abrir os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço",
+			"Amplitude incompleta"
+		]
+	},
+	"captains-chair-knee-raise": {
+		"description": "Exercício abdominal com o peso do corpo na cadeira do capitão que trabalha a parte inferior dos abdominais e os flexores da anca para ganhar estabilidade e resistência; muito usado para a força e a massa muscular abdominal.",
+		"breathing": "Inspira ao descer as pernas; expira com força ao subi-las, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda ou instabilidade nos ombros",
+			"Se tiveres pouca mobilidade, dá prioridade à técnica em vez da amplitude",
+			"Mantém os abdominais contraídos para não arquear as costas",
+			"Controla a descida para não forçar",
+			"Não faças se estiveres grávida ou a recuperar de uma cirurgia",
+			"Consulta um médico se tiveres diástase abdominal"
+		],
+		"steps": [
+			"Contrai os abdominais e encaixa ligeiramente a bacia.",
+			"Expira e contrai os abdominais para subir os joelhos fletidos em direção ao peito.",
+			"Sobe até as coxas ficarem paralelas ao chão.",
+			"Contrai os abdominais em cima e mantém por um instante.",
+			"Inspira e desce as pernas devagar até ao início.",
+			"Mantém o movimento controlado, sem balançar."
+		],
+		"cues": [
+			"Ombros em baixo",
+			"Encaixa a bacia para ativar a parte inferior dos abdominais",
+			"Desce devagar",
+			"Sem balançar as pernas",
+			"Coluna neutra"
+		],
+		"mistakes": [
+			"Balançar as pernas para ganhar impulso",
+			"Arquear a lombar",
+			"Encolher os ombros",
+			"Deixar cair as pernas depressa",
+			"Não contrair bem os abdominais"
+		]
+	},
+	"captains-chair-leg-raise": {
+		"description": "Exercício abdominal com o peso do corpo na cadeira do capitão que trabalha os abdominais e os flexores da anca para ganhar força, resistência e estabilidade; um movimento de nível intermédio que se ajusta com a posição das pernas.",
+		"breathing": "Inspira ao descer as pernas; expira com força ao subi-las e contrair os abdominais.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Apoia bem os antebraços nas almofadas",
+			"Interrompe se sentires esforço nas costas",
+			"Consulta um médico se tiveres lesões"
+		],
+		"steps": [
+			"Inspira e contrai os abdominais.",
+			"Expira e sobe os joelhos em direção ao peito, fletindo a anca.",
+			"Sobe até as coxas ficarem paralelas ao chão.",
+			"Faz uma pausa e contrai os abdominais em cima.",
+			"Inspira e desce as pernas devagar, com controlo.",
+			"Mantém os abdominais contraídos o tempo todo."
+		],
+		"cues": [
+			"Abdominais bem contraídos",
+			"Joelhos sobem a direito",
+			"Sem balançar",
+			"Contrai em cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar as pernas para ganhar impulso",
+			"Arquear a lombar",
+			"Deixar cair as pernas depressa",
+			"Não contrair os abdominais"
+		]
+	},
+	"clap-push-up": {
+		"description": "Variante pliométrica da flexão que desenvolve potência explosiva na parte superior do corpo com uma palma no ar, trabalhando peito, ombros e tríceps para ganhar força e coordenação.",
+		"breathing": "Inspira na descida; expira com força no impulso explosivo e na palma.",
+		"safety": [
+			"Domina primeiro 10–15 flexões normais.",
+			"Aquece os pulsos e os ombros.",
+			"Evita se tiveres dor nos pulsos, nos cotovelos ou nos ombros.",
+			"Usa uma superfície macia para a receção."
+		],
+		"steps": [
+			"Inspira e desce o peito em direção ao chão, com os cotovelos a 45 graus.",
+			"Expira e empurra com explosão pelas palmas para tirar as mãos do chão.",
+			"Bate as palmas rapidamente à frente do peito enquanto estás no ar.",
+			"Afasta as mãos e aterra com suavidade, com os cotovelos fletidos para amortecer o impacto.",
+			"Faz as repetições com o corpo em linha reta."
+		],
+		"cues": [
+			"Corpo rígido.",
+			"Explode para cima.",
+			"Aterra suave.",
+			"Cotovelos a 45 graus.",
+			"Abdominais contraídos."
+		],
+		"mistakes": [
+			"Abrir os cotovelos.",
+			"Anca a descair.",
+			"Bloquear os cotovelos na receção.",
+			"Pouca força para bater as palmas."
+		]
+	},
+	"cow-face-pose": {
+		"description": "Postura de ioga sentada em que se cruzam os joelhos um sobre o outro e se juntam as mãos atrás das costas para alongar a anca, os ombros e o peito, melhorando a flexibilidade e a postura; quem está a começar pode usar acessórios.",
+		"breathing": "Inspira para alongar a coluna, expira para aprofundar o alongamento e assentar na postura.",
+		"safety": [
+			"Evita se tiveres lesões nos joelhos ou na anca",
+			"Usa acessórios se sentires desconforto nos joelhos",
+			"Usa uma faixa nos braços se estiveres tenso",
+			"Não forces as mãos a juntar-se",
+			"Evita se estiveres grávida",
+			"Consulta um especialista se tiveres problemas nas costas"
+		],
+		"steps": [
+			"Flete o joelho direito e põe o pé direito por fora da anca esquerda, por baixo do joelho esquerdo.",
+			"Cruza a perna esquerda por cima da direita, com o joelho esquerdo sobre o direito e o calcanhar por fora da anca direita.",
+			"Inspira e sobe o braço esquerdo acima da cabeça; expira e dobra o cotovelo para levar a mão às costas.",
+			"Expira e leva o braço direito atrás das costas, com a mão a subir em direção à esquerda.",
+			"Junta as mãos atrás das costas ou usa uma faixa entre elas.",
+			"Alonga a coluna, abre o peito e mantém durante algumas respirações.",
+			"Solta os braços e as pernas e repete do outro lado."
+		],
+		"cues": [
+			"Joelhos bem alinhados",
+			"Coluna alta",
+			"Peito aberto",
+			"Ísquios bem assentes",
+			"Respira fundo",
+			"Cabeça alinhada com a coluna"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Forçar a torção do joelho",
+			"Forçar os ombros",
+			"Anca assente de forma desigual",
+			"Prender a respiração",
+			"Inclinar o pescoço"
+		]
+	},
+	"crescent-moon-pose": {
+		"description": "Afundo de ioga com o peso do corpo, com os braços acima da cabeça e uma ligeira extensão das costas, que alonga os flexores da anca e os quadríceps e fortalece as pernas e os abdominais; desenvolve flexibilidade e equilíbrio e usa-se no aquecimento ou em sequências.",
+		"breathing": "Inspira para alongar a coluna e abrir o peito; expira para descer mais no afundo e contrair os abdominais.",
+		"safety": [
+			"Põe algo macio por baixo do joelho de trás se for sensível",
+			"Evita arquear muito as costas se tiveres problemas na coluna",
+			"Adapta se tiveres lesões na anca ou nos joelhos",
+			"Usa uma parede para te equilibrares se precisares",
+			"Não faças durante a gravidez nem se tiveres tensão alta"
+		],
+		"steps": [
+			"Dá um passo em frente com o pé direito para um afundo, com o joelho por cima do tornozelo.",
+			"Pousa o joelho de trás no tapete, com os dedos do pé dobrados ou esticados.",
+			"Inspira e endireita o tronco, contraindo os abdominais.",
+			"Leva os braços acima da cabeça, com as palmas viradas uma para a outra ou juntas.",
+			"Expira e leva a anca à frente para aprofundar o alongamento.",
+			"Alonga a coluna com uma ligeira extensão da parte superior das costas.",
+			"Mantém durante algumas respirações, depois sai e repete do outro lado."
+		],
+		"cues": [
+			"Anca virada para a frente",
+			"Joelho alinhado com o pé",
+			"Abdominais contraídos",
+			"Alonga a coluna",
+			"Peito aberto para cima"
+		],
+		"mistakes": [
+			"Joelho da frente para lá do tornozelo",
+			"Arquear demasiado a lombar",
+			"Anca a rodar para o lado",
+			"Ombros a subir para as orelhas"
+		]
+	}
+}

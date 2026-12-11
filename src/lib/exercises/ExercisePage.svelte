@@ -47,6 +47,7 @@
 		{ name: e.name, path }
 	]}
 	{jsonLd}
+	index={e.indexed}
 	placement="exercise"
 >
 	<header class="hero">

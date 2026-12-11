@@ -1,0 +1,2249 @@
+{
+	"goblet-lateral-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper, bei der du eine Kurzhantel oder Kettlebell vor der Brust hältst. Sie trainiert Quadrizeps, Gesäßmuskeln und Adduktoren und verbessert Hüftstabilität und seitliche Kraft für funktionelle Bewegungen.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein und beim Zurückdrücken in den Stand aus. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Halt dich bei Gleichgewichtsproblemen irgendwo fest",
+			"Lass die Ferse des Schrittbeins am Boden",
+			"Fang als Anfänger ohne Gewicht an"
+		],
+		"steps": [
+			"Mach mit einem Fuß einen Schritt zur Seite, das andere Bein bleibt gestreckt.",
+			"Beug das Knie des Schrittbeins und schieb die Hüfte nach hinten, um in den Ausfallschritt abzusenken.",
+			"Halte die Brust aufrecht und das Knie über den Zehen.",
+			"Geh runter, bis der Oberschenkel des Schrittbeins parallel zum Boden ist.",
+			"Halt unten kurz inne.",
+			"Drück dich über die Ferse zurück in die Ausgangsposition.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Brust raus",
+			"Knie in Richtung Zehen",
+			"Hüfte nach hinten",
+			"Über die Ferse zurück"
+		],
+		"mistakes": [
+			"Knie fällt nach innen",
+			"Oberkörper kippt nach vorn",
+			"Zu kleiner Schritt zur Seite",
+			"Zu schnell absenken"
+		]
+	},
+	"goblet-step-up": {
+		"description": "Einbeinige Übung für den Unterkörper mit einer Kurzhantel oder Kettlebell vor der Brust. Sie trainiert Quadrizeps und Gesäßmuskeln und baut Kraft, Gleichgewicht und Koordination auf; wie Treppensteigen, nur fordert das Gewicht vorn zusätzlich die Haltung.",
+		"breathing": "Atme beim Heruntersteigen ein; spann beim Hochsteigen den Core an und atme aus.",
+		"safety": [
+			"Nutze eine stabile Box, die nicht wegrutscht",
+			"Fang ohne Gewicht an, wenn einbeinige Übungen neu für dich sind",
+			"Nicht bei akuten Knieschmerzen",
+			"Halte das Knie in Linie mit den Zehen",
+			"Wärm vorher die Gelenke auf",
+			"Lass dich bei Vorerkrankungen fachlich beraten"
+		],
+		"steps": [
+			"Setz einen Fuß ganz auf die Mitte der Box.",
+			"Drück dich über die Ferse auf die Box hoch und halt den Oberkörper aufrecht.",
+			"Steh mit beiden Füßen aufrecht auf der Box.",
+			"Steig kontrolliert mit dem anderen Fuß zuerst wieder herunter.",
+			"Geh zurück in die Ausgangsposition.",
+			"Wechsle die Beine ab oder mach alle Wiederholungen pro Seite."
+		],
+		"cues": [
+			"Über die Ferse drücken",
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Core fest",
+			"Oben Gesäß anspannen"
+		],
+		"mistakes": [
+			"Mit dem hinteren Bein abstoßen",
+			"Oberkörper kippt nach vorn",
+			"Knie fällt nach innen",
+			"Gewicht unkontrolliert fallen lassen"
+		]
+	},
+	"half-kneeling-psoas-stretch": {
+		"description": "Dehnübung ohne Gewicht für Psoas und Hüftbeuger, die die Beweglichkeit der Hüfte verbessert und Verspannungen im unteren Rücken vom vielen Sitzen löst; halte sie 30–60 Sekunden pro Seite.",
+		"breathing": "Atme zur Vorbereitung ein und beim Vertiefen der Dehnung aus; der Core bleibt dabei angespannt.",
+		"safety": [
+			"Nicht bei akuten Rücken- oder Knieschmerzen.",
+			"Leg dir ein Polster unters Knie.",
+			"Brich ab, wenn stechende Schmerzen auftreten.",
+			"Lass dich bei Vorerkrankungen fachlich beraten."
+		],
+		"steps": [
+			"Verlagere das Gewicht langsam nach vorn, bis die Hüfte über dem Knie am Boden steht.",
+			"Spür die Dehnung vorn an der Hüfte des Beins am Boden, ohne ins Hohlkreuz zu gehen.",
+			"Halte die Position mit aufrechter Brust und lockeren Schultern.",
+			"Atme tief und lass dich in die Dehnung sinken.",
+			"Verlagere das Gewicht zum Lösen nach hinten und wechsle dann die Seite."
+		],
+		"cues": [
+			"Becken aufrichten.",
+			"Gesäß auf der Knieseite anspannen.",
+			"Aus der Hüfte schieben.",
+			"Brust oben halten."
+		],
+		"mistakes": [
+			"Hohlkreuz.",
+			"Vorderes Knie wandert nach innen.",
+			"Zu früh zu tief gehen.",
+			"Oberkörper kippt nach vorn."
+		]
+	},
+	"hammer-grip-pull-up": {
+		"description": "Klimmzug im Neutralgriff für Latissimus, Bizeps und Oberarmmuskel (Brachialis), der Kraft und Muskelmasse im Oberkörper aufbaut; schont Schultern und Ellbogen mehr als der klassische Klimmzug.",
+		"breathing": "Atme beim Ablassen ein und beim Hochziehen kräftig aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Schulter oder Ellbogen.",
+			"Lass dich kontrolliert ab, um die Gelenke zu schonen.",
+			"Spann den Core an, damit du weniger schwingst."
+		],
+		"steps": [
+			"Zieh die Schultern nach hinten unten.",
+			"Zieh die Ellbogen Richtung Hüfte, um dich hochzuziehen.",
+			"Zieh dich hoch, bis das Kinn über der Stange ist.",
+			"Halt oben kurz inne.",
+			"Lass dich langsam ab, bis die Arme ganz gestreckt sind.",
+			"Mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Schulterblätter zusammenziehen.",
+			"Ellbogen führen, nicht die Hände.",
+			"Core fest, kein Schwung."
+		],
+		"mistakes": [
+			"Schwung aus den Beinen holen.",
+			"Schultern hochziehen.",
+			"Keine volle Bewegungsamplitude."
+		]
+	},
+	"hamstring-sweeps": {
+		"description": "Dynamische Mobilitätsübung in der Vorwärtsbewegung: Mit einem kontrollierten Hip Hinge und einer Armbewegung zum Boden dehnst du Beinbeuger und Gesäßmuskeln aktiv und wärmst sie auf, oft vor dem Laufen.",
+		"breathing": "Atme aus, wenn du dich nach vorn beugst und die Hände zum Fuß führst; atme ein, wenn du dich aufrichtest und den nächsten Schritt machst.",
+		"safety": [
+			"Brich sofort ab bei stechenden Schmerzen im Knie oder unteren Rücken.",
+			"Halte beim Gehen das Gleichgewicht."
+		],
+		"steps": [
+			"Mach mit einem Fuß einen Schritt nach vorn, das Knie leicht gebeugt.",
+			"Beug dich aus der Hüfte nach vorn, schieb das Gesäß nach hinten und senk den Oberkörper ab.",
+			"Führ beide Hände nach unten zu den Zehen des vorderen Fußes.",
+			"Spür die Dehnung im Beinbeuger des vorderen Beins.",
+			"Richte dich auf, mach den nächsten Schritt und wiederhol die Bewegung sofort mit dem anderen Bein."
+		],
+		"cues": [
+			"Aus der Hüfte beugen",
+			"Rücken gerade",
+			"Hände zu den Zehen",
+			"Knie leicht gebeugt"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Vorderes Knie durchgestreckt",
+			"Zu hastig",
+			"Knie zu stark gebeugt"
+		]
+	},
+	"hanging-leg-raise": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht an der Klimmzugstange für Bauchmuskeln und Hüftbeuger, die Kraft im Core aufbaut; leichter wird sie mit gebeugten Knien.",
+		"breathing": "Atme beim Anheben der Beine aus und beim Absenken ein.",
+		"safety": [
+			"Prüf, ob die Stange stabil und sicher ist",
+			"Brich ab bei stechenden Schmerzen im unteren Rücken",
+			"Greif fest zu, damit du nicht abrutschst"
+		],
+		"steps": [
+			"Spann den Core an und kipp das Becken nach hinten.",
+			"Heb die gestreckten Beine, bis sie parallel zum Boden sind.",
+			"Halt oben kurz inne, um die Spannung zu maximieren.",
+			"Senk die Beine langsam in die Ausgangsposition ab.",
+			"Bleib die ganze Zeit stabil und schwing nicht."
+		],
+		"cues": [
+			"Rippen runter",
+			"Stange fest zudrücken",
+			"Kein Schwung",
+			"Becken nach hinten kippen"
+		],
+		"mistakes": [
+			"Beine mit Schwung hochwerfen",
+			"Hohlkreuz",
+			"Knie zu stark gebeugt",
+			"Schultern bis zu den Ohren hochgezogen"
+		]
+	},
+	"heel-taps": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht für die schrägen Bauchmuskeln, die Rotationskraft und Stabilität aufbaut; du liegst auf dem Rücken und greifst abwechselnd seitlich zu den Fersen.",
+		"breathing": "Atme beim Zurückkommen in die Mitte ein; atme bei jedem seitlichen Greifen aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Mach kein Hohlkreuz",
+			"Zieh das Kinn leicht an, um den Nacken zu entlasten",
+			"Bleib langsam und kontrolliert",
+			"Lass dich bei Vorerkrankungen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und heb Kopf und Schultern leicht vom Boden ab.",
+			"Atme aus, neig dich nach rechts und führ die rechte Hand zur rechten Ferse.",
+			"Atme ein und komm mit angehobenen Schultern zurück in die Mitte.",
+			"Atme aus, neig dich nach links und führ die linke Hand zur linken Ferse.",
+			"Atme ein und komm zurück in die Mitte.",
+			"Wechsle kontrolliert die Seiten ab."
+		],
+		"cues": [
+			"Unteren Rücken in den Boden drücken",
+			"Kinn zur Brust",
+			"Aus den schrägen Bauchmuskeln greifen",
+			"Langsam, ohne Schwung",
+			"Blick zur Decke"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Mit dem Nacken ziehen",
+			"Mit Schwung arbeiten",
+			"Schultern sinken ab",
+			"Luft anhalten"
+		]
+	},
+	"held-squat": {
+		"description": "Isometrische Übung mit dem eigenen Körpergewicht, bei der du eine tiefe Kniebeuge hältst. Sie trainiert Quadrizeps und Gesäßmuskeln, baut Kraftausdauer, Stabilität und Kraft in der Endposition auf und verbessert oft die Beweglichkeit der Hüfte.",
+		"breathing": "Atme während des Haltens tief und kontrolliert; halt nicht die Luft an, damit du die Ermüdung besser wegsteckst.",
+		"safety": [
+			"Sei vorsichtig bei bestehenden Problemen mit Knie- oder Hüftgelenken.",
+			"Achte auf saubere Technik",
+			"Die Tiefe darf nicht auf Kosten der Position des unteren Rückens gehen."
+		],
+		"steps": [
+			"Atme ein, schieb die Hüfte nach hinten und geh in eine tiefe Kniebeuge.",
+			"Stopp, wenn die Oberschenkel parallel zum Boden sind oder tiefer.",
+			"Drück die Knie aktiv nach außen, in Linie mit der Fußmitte.",
+			"Halte diese tiefe Position so lange wie vorgegeben, mit maximaler Spannung.",
+			"Halte die Brust die ganze Zeit oben und den Blick nach vorn.",
+			"Drück dich nach dem Halten über die Füße wieder hoch."
+		],
+		"cues": [
+			"Brust raus, Schultern zurück",
+			"Knie in Richtung Zehen",
+			"Unten Spannung halten",
+			"Füße fest in den Boden",
+			"Core fest anspannen"
+		],
+		"mistakes": [
+			"Runder unterer Rücken in der tiefen Position",
+			"Knie fallen nach innen",
+			"Gewicht zu stark auf Zehen oder Fersen",
+			"Luft anhalten während der Haltephase"
+		]
+	},
+	"high-knees-jump-rope": {
+		"description": "Dynamische Seilspring-Übung, bei der du beim Springen abwechselnd die Knie hochziehst. Sie trainiert Quadrizeps, Waden, Hüftbeuger und Core und verbessert Ausdauer, Koordination und Agilität.",
+		"breathing": "Atme gleichmäßig durch Nase und Mund; atme aus, wenn du das Knie hochziehst, und ein, wenn du landest.",
+		"safety": [
+			"Spring auf einem gedämpften Untergrund, um die Gelenke zu schonen",
+			"Trag Schuhe mit gutem Halt",
+			"Brich ab bei Schmerzen in Knie oder Schienbein",
+			"Steigere dich langsam vom einfachen Seilspringen aus",
+			"Nicht bei akuten Gelenkproblemen"
+		],
+		"steps": [
+			"Schwing das Seil aus den Handgelenken über den Kopf.",
+			"Spring leicht ab, wenn das Seil die Füße erreicht, und zieh ein Knie Richtung Brust.",
+			"Lande weich auf dem Fußballen, die Knie leicht gebeugt.",
+			"Wechsle bei jeder Seilumdrehung das Bein.",
+			"Halte den Oberkörper aufrecht und den Rhythmus gleichmäßig."
+		],
+		"cues": [
+			"Seil nur aus den Handgelenken",
+			"Knie hoch zur Brust",
+			"Auf den Fußballen landen",
+			"Core fest",
+			"Blick nach vorn"
+		],
+		"mistakes": [
+			"Zu hoch springen",
+			"Seil mit den Armen drehen",
+			"Nach hinten lehnen",
+			"Harte Landungen",
+			"Kein gleichmäßiger Rhythmus"
+		]
+	},
+	"hip-circles": {
+		"description": "Dynamische Mobilitätsübung mit kreisenden Hüftbewegungen für Hüftbeuger, Gesäßmuskeln und Adduktoren, die Bewegungsumfang und Beweglichkeit verbessert; beliebt beim Aufwärmen vor dem Training für den Unterkörper.",
+		"breathing": "Atme während der Kreisbewegung gleichmäßig und tief; atme aus, wenn die Hüfte nach vorn geht.",
+		"safety": [
+			"Nicht bei akuten Hüftschmerzen",
+			"Brich ab bei stechenden Beschwerden",
+			"Lass dich bei Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Schieb die Hüfte langsam zu einer Seite.",
+			"Führ die Hüfte in einem runden Bogen nach vorn.",
+			"Kreise die Hüfte zur anderen Seite.",
+			"Bring die Hüfte zurück zum Start, damit ist ein Kreis komplett.",
+			"Wechsle nach 5–10 Wiederholungen pro Seite die Richtung."
+		],
+		"cues": [
+			"Nur die Hüfte bewegen",
+			"Core anspannen",
+			"Fließend bewegen",
+			"Knie locker"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Schwung aus dem Oberkörper",
+			"Ruckartige Bewegungen",
+			"Knie durchgestreckt"
+		]
+	},
+	"hollow-hold": {
+		"description": "Isometrische Core-Übung mit dem eigenen Körpergewicht für den geraden und den queren Bauchmuskel und die schrägen Bauchmuskeln. Sie baut statische Kraft auf, verbessert die Körperspannung und hilft bei der Haltung und bei komplexen Bewegungen.",
+		"breathing": "Atme gleichmäßig und tief; spann beim Ausatmen den Core noch fester an und halte die Position.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Mach kein Hohlkreuz",
+			"Nimm eine leichtere Variante, wenn du es nicht schaffst",
+			"Halt den Nacken neutral, um ihn zu entlasten",
+			"Brich ab bei Beschwerden in Hüfte oder Schultern",
+			"Steigere dich langsam über leichtere Varianten"
+		],
+		"steps": [
+			"Spann den Core an und drück den unteren Rücken fest in den Boden.",
+			"Heb Kopf, Nacken und Schulterblätter 2,5–5 cm vom Boden ab.",
+			"Heb die gestreckten Beine 5–15 cm vom Boden ab.",
+			"Spann das Gesäß an und halte den ganzen Körper unter Spannung.",
+			"Halte die Position ruhig, ohne ins Hohlkreuz zu gehen."
+		],
+		"cues": [
+			"Rücken in den Boden",
+			"Bauch fest anspannen",
+			"Zehen strecken",
+			"Kinn neutral",
+			"Überall Spannung"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Nacken überlastet",
+			"Beine sinken ab",
+			"Core nicht ganz angespannt",
+			"Wippen oder Zittern"
+		]
+	},
+	"jackknife-sit-up": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht für den geraden Bauchmuskel, die Hüftbeuger und die schrägen Bauchmuskeln, die Kraft und Stabilität aufbaut; im Konditions- und Calisthenics-Training beliebt für definierte Bauchmuskeln.",
+		"breathing": "Atme beim Hochkommen aus, um den Core anzuspannen; atme beim Absenken in die Ausgangsposition ein.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken.",
+			"Halte den Nacken neutral, um ihn zu entlasten.",
+			"Spann den Core an, um die Wirbelsäule zu schützen.",
+			"Fang als Anfänger mit gebeugten Knien an."
+		],
+		"steps": [
+			"Spann den Core an, atme aus und heb gleichzeitig Oberkörper und gestreckte Beine vom Boden ab.",
+			"Komm weiter hoch, bis die Hände zu den Zehen reichen und dein Körper ein V bildet.",
+			"Halt oben kurz inne und spann den Bauch an.",
+			"Atme ein und senk Arme und Beine langsam und kontrolliert Richtung Ausgangsposition ab.",
+			"Lass Füße und Hände knapp über dem Boden schweben, damit die Spannung bleibt.",
+			"Mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Beine gestreckt.",
+			"Hände zu den Zehen.",
+			"Oben Bauch anspannen.",
+			"Kontrolliert absenken.",
+			"Wirbelsäule neutral."
+		],
+		"mistakes": [
+			"Schwung statt Core.",
+			"Hohlkreuz.",
+			"Kinn auf die Brust ziehen.",
+			"Beine zu stark gebeugt.",
+			"Arme und Beine zwischen den Wiederholungen ganz ablegen."
+		]
+	},
+	"jump-squat": {
+		"description": "Plyometrische Kniebeuge-Variante für Quadrizeps, Gesäßmuskeln und Waden, die Explosivkraft aufbaut; beliebt im HIIT und im Athletiktraining.",
+		"breathing": "Atme beim Absenken ein und beim Absprung kräftig aus.",
+		"safety": [
+			"Lande wenn möglich auf einem gedämpften Untergrund",
+			"Nicht bei akuten Knieschmerzen",
+			"Beherrsch die Kniebeuge sauber, bevor du springst"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und beug die Knie, um in die Kniebeuge zu gehen.",
+			"Schwing beim Absenken die Arme nach hinten, um Schwung zu holen.",
+			"Drück dich explosiv über die Füße ab und spring so hoch wie möglich.",
+			"Streck in der Luft Hüfte, Knie und Sprunggelenke ganz durch.",
+			"Lande weich auf den Fußballen und fang die Landung direkt in der nächsten Kniebeuge ab."
+		],
+		"cues": [
+			"Weich landen",
+			"Explosiv hoch",
+			"Knie nach außen",
+			"Brust raus",
+			"Arme mitnehmen"
+		],
+		"mistakes": [
+			"Mit steifen Beinen landen",
+			"Knie fallen nach innen",
+			"Nicht tief genug",
+			"Runder Rücken"
+		]
+	},
+	"jumping-mountain-climber": {
+		"description": "Plyometrische Ganzkörperübung aus dem hohen Stütz: Du ziehst die Knie im Sprung abwechselnd explosiv zur Brust. Verbessert Ausdauer, Core-Stabilität und Explosivkraft im Unterkörper; beliebt im HIIT für die Kondition.",
+		"breathing": "Atme aus, wenn du das Knie nach vorn ziehst; atme beim Beinwechsel ein.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Handgelenk oder Schulter",
+			"Brich ab bei Beschwerden im unteren Rücken",
+			"Nutze als Anfänger leichtere Varianten",
+			"Sorg für einen stabilen Untergrund",
+			"Lande kontrolliert, um die Knie zu schonen",
+			"Lass dich bei chronischen Beschwerden ärztlich beraten"
+		],
+		"steps": [
+			"Spring mit einem Fuß explosiv nach vorn und zieh das Knie Richtung Brust.",
+			"Spring gleichzeitig mit dem anderen Fuß zurück in den Stütz.",
+			"Wechsle die Beine schnell ab, wie beim Laufen.",
+			"Halte die Hüfte die ganze Zeit auf einer Höhe und den Core fest.",
+			"Lande weich auf den Fußballen.",
+			"Halte die Schultern stabil und die Wirbelsäule neutral."
+		],
+		"cues": [
+			"Knie explosiv vorziehen",
+			"Hüfte tief halten",
+			"Core immer fest",
+			"Weich landen",
+			"Schultern stabil",
+			"Schnell wechseln"
+		],
+		"mistakes": [
+			"Hüfte hängt durch oder geht nach oben",
+			"Runder unterer Rücken",
+			"Zu viel Wippen",
+			"Handgelenke knicken ein",
+			"Beine ungleichmäßig vorziehen",
+			"Kopf im Nacken"
+		]
+	},
+	"kettlebell-alternating-row": {
+		"description": "Einarmiges Rudern mit Kettlebells im Wechsel, vorgebeugt aus dem Hip Hinge. Trainiert Latissimus, Rautenmuskeln und Trapezmuskel, baut Kraft im oberen Rücken auf, verbessert die Haltung und stärkt die Stabilität im Core.",
+		"breathing": "Atme beim Absenken der Kettlebell ein und beim Hochziehen aus; spann bei jedem Atemzug den Core an.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken.",
+			"Nimm ein leichteres Gewicht, wenn du Probleme mit dem Gleichgewicht hast.",
+			"Brich ab, sobald die Technik nachlässt, um Zerrungen vorzubeugen.",
+			"Lass dich bei bestehenden Schulterproblemen fachlich beraten.",
+			"Steh sicher, damit du nicht wegrutschst.",
+			"Steigere dich langsam, um Überlastung zu vermeiden."
+		],
+		"steps": [
+			"Zieh die rechte Kettlebell zum Brustkorb, indem du den Ellbogen nach hinten führst und das Schulterblatt zurückziehst.",
+			"Spann oben den Rücken an und halt kurz.",
+			"Senk die rechte Kettlebell kontrolliert ab, während du die linke hochziehst.",
+			"Wechsle die Seiten ab und halt den Oberkörper stabil.",
+			"Halte die Wirbelsäule die ganze Zeit neutral.",
+			"Mach so viele Wiederholungen pro Seite wie geplant."
+		],
+		"cues": [
+			"Ellbogen nach hinten.",
+			"Schulterblätter zusammen.",
+			"Rücken gerade.",
+			"Core fest.",
+			"Oberkörper nicht verdrehen.",
+			"Kontrolliert absenken."
+		],
+		"mistakes": [
+			"Runder Rücken in der Vorbeuge.",
+			"Mit dem Arm reißen statt mit dem Rücken ziehen.",
+			"Oberkörper dreht beim Wechseln mit.",
+			"Freier Arm schwingt mit.",
+			"Schwung statt Kontrolle.",
+			"Schlechter Hip Hinge, die Knie beugen sich zu stark."
+		]
+	},
+	"kettlebell-american-swing": {
+		"description": "Ballistischer Kettlebell-Swing von zwischen den Beinen bis über den Kopf. Trainiert Gesäßmuskeln, Beinbeuger und Schultern und baut Power, Ausdauer und Kondition auf; für eine sichere Ausführung brauchst du bewegliche Schultern.",
+		"breathing": "Atme beim Zurückschwingen tief ein und spann den Core an; atme beim Hüftstoß und beim Durchstrecken über dem Kopf kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder wenn der Hip Hinge noch nicht sitzt",
+			"Deine Schultern müssen beweglich genug sein, um ohne Hohlkreuz über den Kopf zu kommen",
+			"Fang leicht an, bis die Technik sitzt",
+			"Wärm Hüften und Schultern auf",
+			"Brich ab, wenn der Griff nachlässt oder die Technik leidet",
+			"Nimm anfangs weniger Gewicht als beim normalen Swing"
+		],
+		"steps": [
+			"Schwing die Kettlebell im Hip Hinge zwischen den Beinen nach hinten, die Arme gestreckt und locker.",
+			"Schieb die Hüfte explosiv nach vorn und spann das Gesäß an, um die Kettlebell nach oben zu bringen.",
+			"Lass den Schwung die Kettlebell bis über den Kopf tragen, bis die Arme gestreckt sind.",
+			"Bilde oben eine gerade Linie von Kopf bis Fersen, der Core bleibt fest.",
+			"Schieb die Hüfte aktiv nach hinten und führ die Kettlebell zwischen die Beine zurück.",
+			"Wiederhol das in einem flüssigen Rhythmus, jedes Mal mit Kraft aus der Hüfte."
+		],
+		"cues": [
+			"Hüfte treibt, Arme führen",
+			"Wirbelsäule immer neutral",
+			"Oben Gesäß anspannen",
+			"Bizeps neben den Ohren",
+			"Aktiv nach unten ziehen",
+			"Kraft aus der hinteren Kette"
+		],
+		"mistakes": [
+			"Runder unterer Rücken im Hip Hinge",
+			"Mit den Armen heben statt aus der Hüfte",
+			"Hohlkreuz über dem Kopf",
+			"Kniebeuge statt Hip Hinge",
+			"Kettlebell unkontrolliert fallen lassen",
+			"Ausweichbewegungen wegen zu wenig Schulterbeweglichkeit"
+		]
+	},
+	"kettlebell-arnold-press": {
+		"description": "Der Kettlebell Arnold Press ist ein Überkopfdrücken mit Drehung, das alle drei Anteile des Deltamuskels, den Trizeps und die obere Brust trainiert. Er baut Kraft, Stabilität und Balance in den Schultern auf; gut für Kondition und Muskelaufbau im Oberkörper.",
+		"breathing": "Atme beim Absenken ein; atme beim Drücken und Drehen nach oben aus und halt den Core angespannt.",
+		"safety": [
+			"Fang leicht an, bis die Drehung sitzt",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schonen",
+			"Brich ab bei Schulterschmerzen",
+			"Halte die Handgelenke gerade, damit sie nicht überlastet werden",
+			"Nimm anfangs weniger Gewicht als bei der Kurzhantel-Variante"
+		],
+		"steps": [
+			"Drück die Kettlebells nach oben und dreh die Handgelenke dabei nach außen.",
+			"Streck die Arme über dem Kopf ganz durch, die Handflächen zeigen nach vorn.",
+			"Spann oben den Core an, um stabil zu bleiben.",
+			"Senk die Kettlebells langsam ab und dreh die Handgelenke dabei nach innen.",
+			"Komm zurück in die Ausgangsposition, die Handflächen zeigen zu dir.",
+			"Halt vor der nächsten Wiederholung kurz inne."
+		],
+		"cues": [
+			"Handgelenke gleichmäßig drehen",
+			"Ellbogen vorn",
+			"Core fest anspannen",
+			"Kein Hohlkreuz",
+			"Gerade nach oben drücken"
+		],
+		"mistakes": [
+			"Schwung aus den Beinen holen",
+			"Hohlkreuz",
+			"Drehung nicht komplett",
+			"Ellbogen unten ausgestellt",
+			"Kettlebells locker gegriffen"
+		]
+	},
+	"kettlebell-bench-press": {
+		"description": "Bankdrücken mit Kettlebells für Brust, Schultern und Trizeps, das Kraft und Stabilität im Oberkörper aufbaut; durch die ungleich verteilte Last arbeitet der Core mit und die Koordination wird besser.",
+		"breathing": "Atme beim Absenken der Kettlebells ein und beim Hochdrücken aus. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Fang leicht an, bis die Technik sitzt",
+			"Knick die Handgelenke nicht ab, um sie zu schonen",
+			"Spann den Core an, um den unteren Rücken zu schützen",
+			"Nimm bei schweren Gewichten eine Hilfestellung",
+			"Wärm vorher die Schultern auf"
+		],
+		"steps": [
+			"Leg dich mit den Kettlebells auf Brusthöhe auf die Bank, die Füße flach auf dem Boden.",
+			"Spann den Core an und drück das Gesäß in die Bank.",
+			"Drück die Kettlebells Richtung Decke und streck die Arme, ohne die Ellbogen durchzudrücken.",
+			"Spann oben die Brust an.",
+			"Senk die Kettlebells langsam in die Ausgangsposition neben der Brust ab.",
+			"Halte die Ellbogen die ganze Zeit im 45-Grad-Winkel."
+		],
+		"cues": [
+			"Handgelenke gerade über den Ellbogen",
+			"Ellbogen bei 45 Grad",
+			"Über die Fersen drücken",
+			"Oben Brust anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Handgelenke nach hinten abgeknickt",
+			"Starkes Hohlkreuz",
+			"Mit Schwung drücken",
+			"Ellbogen oben durchgedrückt"
+		]
+	},
+	"kettlebell-bent-over-row": {
+		"description": "Das vorgebeugte Rudern mit Kettlebells ist ein horizontales Ziehen für Latissimus, Trapezmuskel und Rautenmuskeln, das Kraft im oberen Rücken aufbaut und die Haltung verbessert; im funktionellen Training ein- oder beidarmig üblich.",
+		"breathing": "Atme beim Absenken der Kettlebells ein; atme beim Ziehen und Anspannen aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Nimm weniger Gewicht, wenn deine Hüftbeweglichkeit keinen geraden Rücken zulässt",
+			"Brich ab bei Schwindel oder stechenden Schmerzen",
+			"Steh sicher auf ebenem Untergrund"
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schulterblätter zusammen.",
+			"Führ die Ellbogen eng am Körper nach hinten und zieh die Kettlebells zu den unteren Rippen.",
+			"Spann oben die Rückenmuskeln an.",
+			"Senk die Kettlebells langsam ab, bis die Arme ganz gestreckt sind.",
+			"Halte den Rücken gerade und die Vorbeuge die ganze Zeit stabil."
+		],
+		"cues": [
+			"Rücken gerade",
+			"Ellbogen eng am Körper",
+			"Schulterblätter zusammen",
+			"Mit dem Rücken ziehen, nicht mit den Armen",
+			"Core immer fest"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Mit Schwung arbeiten",
+			"Ellbogen ausgestellt",
+			"Kopf hängt nach vorn",
+			"Schulterblätter nicht ganz zusammengezogen"
+		]
+	},
+	"kettlebell-bent-over-single-arm-row": {
+		"description": "Einarmiges horizontales Ziehen mit der Kettlebell für Latissimus, Rautenmuskeln und Trapezmuskel. Baut Kraft im oberen Rücken auf, gleicht Seitenunterschiede aus und verbessert Haltung und Core-Stabilität.",
+		"breathing": "Atme beim Absenken der Kettlebell ein und beim Hochziehen aus; halt dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken.",
+			"Nimm weniger Gewicht, wenn der Griff nachlässt.",
+			"Brich ab bei Beschwerden in der Schulter.",
+			"Spann den Core an, damit der Rücken nicht rund wird.",
+			"Fang mit der abgestützten Variante an."
+		],
+		"steps": [
+			"Zieh das Schulterblatt zurück, um den Zug einzuleiten.",
+			"Führ den Ellbogen nah am Körper nach hinten Richtung Hüfte.",
+			"Spann oben die Rückenmuskeln an.",
+			"Senk die Kettlebell langsam ab, bis der Arm ganz gestreckt ist.",
+			"Halte den Oberkörper stabil, ohne dich zu verdrehen.",
+			"Wechsle nach allen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Schulterblätter zusammen.",
+			"Ellbogen nach hinten.",
+			"Rücken gerade.",
+			"Core fest.",
+			"Oberkörper nicht verdrehen."
+		],
+		"mistakes": [
+			"Runder unterer Rücken.",
+			"Mit Schwung arbeiten.",
+			"Ellbogen ausgestellt.",
+			"Kettlebell zu schnell ablassen.",
+			"Hüfte dreht mit."
+		]
+	},
+	"kettlebell-bicep-curl": {
+		"description": "Der Kettlebell-Bizeps-Curl isoliert den Bizeps; durch den außermittigen Schwerpunkt werden Griff und Spannungsdauer stärker gefordert, für Kraft und Muskelaufbau in den Armen.",
+		"breathing": "Atme beim Absenken der Kettlebell ein und beim Hochcurlen aus. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichtem Gewicht an",
+			"Knick die Handgelenke nicht ab",
+			"Brich ab bei Ellbogenschmerzen",
+			"Greif richtig zu, damit nichts rutscht"
+		],
+		"steps": [
+			"Halte die Ellbogen eng an den Seiten.",
+			"Curl die Kettlebell zu den Schultern, indem du die Ellbogen beugst.",
+			"Spann oben den Bizeps an.",
+			"Senk die Kettlebell langsam ab, bis der Arm ganz gestreckt ist.",
+			"Halte den Oberkörper stabil."
+		],
+		"cues": [
+			"Ellbogen fest an den Seiten",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Kein Schwung",
+			"Griff in der Mitte fassen"
+		],
+		"mistakes": [
+			"Schwung mit dem Oberkörper holen",
+			"Ellbogen gehen nach außen",
+			"Gewicht schnell fallen lassen",
+			"Unten nicht ganz gestreckt"
+		]
+	},
+	"kettlebell-bulgarian-split-squat": {
+		"description": "Einbeinige Übung für den Unterkörper: Der hintere Fuß liegt erhöht auf einer Bank, die Kettlebell hältst du im Goblet-Griff vor der Brust. Trainiert Quadrizeps und Gesäßmuskeln, baut Kraft und Stabilität auf und gleicht Seitenunterschiede aus; beliebt für Muskelaufbau und funktionelles Training.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochdrücken kräftig aus.",
+		"safety": [
+			"Fang ohne Gewicht an",
+			"Nutze eine stabile Bank",
+			"Nicht bei akuten Knieschmerzen",
+			"Du brauchst eine gute Hüftbeweglichkeit",
+			"Verteil den Druck über die Fußmitte"
+		],
+		"steps": [
+			"Spann den Core an und halte den Oberkörper aufrecht.",
+			"Beug das vordere Knie und senk die Hüfte ab, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Drück dich über die vordere Ferse hoch, streck Knie und Hüfte und komm zurück in die Ausgangsposition.",
+			"Spann oben das Gesäß an.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Knie über den Zehen",
+			"Über die Ferse drücken",
+			"Core fest",
+			"Oberkörper aufrecht",
+			"Gesäß anspannen"
+		],
+		"mistakes": [
+			"Vorderes Knie fällt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Ferse hebt ab",
+			"Gewicht ungleich verteilt"
+		]
+	},
+	"kettlebell-clean": {
+		"description": "Explosive Ganzkörperbewegung, bei der du die Kettlebell vom Boden in die Rack-Position auf Brusthöhe bringst. Trainiert Gesäßmuskeln, Beinbeuger und Quadrizeps und baut Power, Kraft und Koordination auf.",
+		"breathing": "Atme beim Zurückschwingen ein und spann den Core an; atme beim Hüftstoß und beim Abfangen kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Problemen im unteren Rücken oder Handgelenk",
+			"Nutze den Hakengriff, damit die Kettlebell nicht auf den Unterarm schlägt",
+			"Fang leicht an, bis die Technik sitzt",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Senk kontrolliert ab, ohne zu reißen"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und schwing die Kettlebell zwischen den Beinen durch, um Beinbeuger und Gesäß vorzuspannen.",
+			"Schieb die Hüfte explosiv nach vorn und streck die Knie, um die Kettlebell nach oben zu bringen.",
+			"Führ die Kettlebell senkrecht und nah am Körper, den Ellbogen eng.",
+			"Dreh das Handgelenk und stoß die Hand durch den Griff, wenn die Kettlebell die Brust erreicht.",
+			"Fang sie weich in der Rack-Position ab, den Ellbogen unten und das Handgelenk gerade.",
+			"Schieb die Hüfte nach hinten und führ die Kettlebell für die nächste Wiederholung zwischen die Beine zurück."
+		],
+		"cues": [
+			"Aus der Hüfte treiben",
+			"Kettlebell nah am Körper",
+			"Oben durchstoßen",
+			"Weich in die Rack-Position",
+			"Wirbelsäule immer neutral"
+		],
+		"mistakes": [
+			"Mit dem Arm ziehen statt aus der Hüfte",
+			"Kettlebell schlägt aufs Handgelenk, weil die Bahn zu weit ist",
+			"Runder Rücken im Hip Hinge",
+			"Mit dem Bizeps hochcurlen",
+			"Kettlebell entfernt sich vom Körper"
+		]
+	},
+	"kettlebell-clean-and-jerk": {
+		"description": "Dynamische Ganzkörperübung mit der Kettlebell: Umsetzen in die Rack-Position und Stoßen über den Kopf. Trainiert Beine, Gesäß, Schultern und Core für Power, Kraft und Koordination; fester Bestandteil von CrossFit und funktionellem Training.",
+		"breathing": "Atme beim Zurückschwingen und beim Eintauchen ein, spann den Core an und atme beim Hüftstoß und beim Durchstrecken kräftig aus.",
+		"safety": [
+			"Beherrsch zuerst Kettlebell-Swing und Umsetzen",
+			"Fang leicht an, bis die Technik sitzt",
+			"Dreh den Arm richtig, damit die Kettlebell nicht aufs Handgelenk schlägt",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen",
+			"Senk kontrolliert ab, um Zerrungen vorzubeugen",
+			"Lass dir als Anfänger die Technik von einem Coach zeigen"
+		],
+		"steps": [
+			"Schwing die Kettlebell mit gestrecktem Arm zwischen den Beinen nach hinten.",
+			"Schieb die Hüfte explosiv nach vorn und streck die Beine, um die Kettlebell nach oben zu bringen.",
+			"Halte sie nah am Körper und dreh die Hand, um sie an der Schulter in die Rack-Position zu bringen.",
+			"Tauch aus der Rack-Position leicht ein, indem du die Knie beugst.",
+			"Drück dich explosiv über die Beine hoch und geh unter die Kettlebell.",
+			"Streck den Arm über dem Kopf durch, den Bizeps neben dem Ohr und den Körper in einer Linie.",
+			"Bring die Kettlebell kontrolliert zurück in die Rack-Position und schwing sie dann für die nächste Wiederholung nach unten."
+		],
+		"cues": [
+			"Kraft kommt aus der Hüfte",
+			"Kettlebell nah am Körper",
+			"Unter das Gewicht stoßen",
+			"Core immer fest",
+			"Wirbelsäule immer neutral",
+			"Weich in die Rack-Position"
+		],
+		"mistakes": [
+			"Kettlebell knallt auf den Unterarm",
+			"Runder Rücken im Hip Hinge",
+			"Mit den Armen ziehen",
+			"Zu spät eintauchen beim Stoßen",
+			"Hohlkreuz über dem Kopf, Arm nicht durchgestreckt",
+			"Schlechtes Timing zwischen den Phasen"
+		]
+	},
+	"kettlebell-clean-and-push-press": {
+		"description": "Explosive Ganzkörperbewegung: Du setzt die Kettlebell in die Rack-Position um und bringst sie per Push Press über den Kopf. Trainiert Gesäßmuskeln, Quadrizeps, Schultern und Core für Power, Kraft und Kondition.",
+		"breathing": "Atme beim Zurückschwingen und Eintauchen ein, spann den Core an und atme beim Hüftstoß und Drücken kräftig aus.",
+		"safety": [
+			"Beherrsch zuerst Kettlebell-Swing und Umsetzen",
+			"Fang leicht an, bis die Technik sitzt",
+			"Lass die Kettlebell in der Rack-Position nicht aufs Handgelenk schlagen",
+			"Halte die Wirbelsäule immer neutral",
+			"Deine Schultern müssen beweglich genug für sicheres Überkopfdrücken sein",
+			"Senk kontrolliert ab, um die Gelenke zu schonen"
+		],
+		"steps": [
+			"Schwing die Kettlebells kräftig zwischen den Beinen nach hinten.",
+			"Schieb die Hüfte explosiv nach vorn, zieh die Kettlebells in die Rack-Position und dreh dabei die Handgelenke.",
+			"Stabilisier dich in der Rack-Position, die Ellbogen eng und den Core angespannt.",
+			"Beug die Knie leicht und halte den Oberkörper dabei aufrecht.",
+			"Drück dich über Fersen und Hüfte hoch und drück die Kettlebells gleichzeitig über den Kopf.",
+			"Streck die Arme ganz durch, die Kettlebells über den Schultern.",
+			"Senk sie kontrolliert in die Rack-Position ab und zum Abschluss auf den Boden."
+		],
+		"cues": [
+			"Umsetzen aus der Hüfte",
+			"Kettlebells nah am Körper",
+			"Ellbogen eng in der Rack-Position",
+			"Explosiv aus dem Eintauchen hoch",
+			"Core immer fest",
+			"Oben fest durchstrecken"
+		],
+		"mistakes": [
+			"Runder Rücken beim Umsetzen",
+			"Kettlebells knallen auf die Unterarme",
+			"Hohlkreuz beim Drücken",
+			"Hüfte nicht ganz gestreckt",
+			"Lockerer Griff oder abgeknicktes Handgelenk",
+			"Oben nach hinten lehnen"
+		]
+	},
+	"kettlebell-clean-press": {
+		"description": "Mehrgelenksübung für den ganzen Körper: Du setzt die Kettlebell vom Boden in die Rack-Position um und drückst sie über den Kopf. Trainiert Gesäßmuskeln, Schultern und Core und baut Power, Kraft und Koordination auf; meist einarmig ausgeführt.",
+		"breathing": "Atme im Hip Hinge und in der Vorbereitung ein, atme beim Hüftstoß und beim Drücken kräftig aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Schulter oder Handgelenk.",
+			"Fang leicht an, bis die Technik sitzt.",
+			"Halte die Wirbelsäule immer neutral.",
+			"Sorg für genug freien Platz um dich herum."
+		],
+		"steps": [
+			"Schwing die Kettlebell zwischen den Beinen nach hinten und schieb dann die Hüfte explosiv nach vorn, um sie hochzuschwingen.",
+			"Zieh den Ellbogen nach hinten und führ die Kettlebell nah am Körper in die Rack-Position auf dem Unterarm.",
+			"Stabilisier dich in der Rack-Position: Core fest, Handgelenk gerade, Ellbogen eng.",
+			"Drück die Kettlebell über den Kopf, bis der Arm ganz gestreckt ist, den Bizeps nah am Ohr.",
+			"Senk sie kontrolliert in die Rack-Position ab.",
+			"Führ die Kettlebell für die nächste Wiederholung zum Boden oder zwischen die Beine."
+		],
+		"cues": [
+			"Aus der Hüfte, nicht aus den Armen.",
+			"Weich auf dem Unterarm ablegen.",
+			"Senkrecht über der Schulter drücken.",
+			"Oben Gesäß anspannen.",
+			"Ellbogen eng."
+		],
+		"mistakes": [
+			"Mit dem Arm ziehen statt aus der Hüfte.",
+			"Kettlebell knallt auf den Unterarm.",
+			"Hohlkreuz beim Drücken.",
+			"Abgeknicktes Handgelenk in der Rack-Position.",
+			"Von der Kettlebell weglehnen."
+		]
+	},
+	"kettlebell-clean-squat-and-press": {
+		"description": "Kettlebell-Komplex für den ganzen Körper aus Umsetzen, Kniebeuge und Überkopfdrücken. Baut Kraft, Power und Koordination auf und trainiert Quadrizeps, Gesäßmuskeln, Schultern und Core.",
+		"breathing": "Atme beim Umsetzen und beim Absenken in die Kniebeuge ein; atme beim Drücken und Hochkommen kräftig aus.",
+		"safety": [
+			"Spann den Core an, um den Rücken zu schützen",
+			"Lass die Kettlebell in der Rack-Position nicht aufs Handgelenk schlagen",
+			"Wärm Schultern und Hüften auf",
+			"Fang mit leichtem Gewicht an",
+			"Brich ab bei Schmerzen in Schulter oder Rücken",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Drück dich explosiv über die Fersen ab und setz die Kettlebell in die Rack-Position vor der Brust um, den Unterarm senkrecht.",
+			"Schieb aus der Rack-Position die Hüfte nach hinten und beug die Knie, bis die Oberschenkel parallel zum Boden sind.",
+			"Drück dich über die Fersen hoch und drück die Kettlebell dabei über den Kopf, bis der Arm ganz gestreckt ist.",
+			"Senk die Kettlebell kontrolliert in die Rack-Position ab.",
+			"Bring die Kettlebell mit einem umgekehrten Umsetzen zurück auf den Boden."
+		],
+		"cues": [
+			"Kettlebell nah am Körper",
+			"Core immer fest",
+			"Ellbogen unter der Kettlebell",
+			"Hüfte explosiv strecken",
+			"Wirbelsäule immer neutral",
+			"Senkrecht nach oben drücken"
+		],
+		"mistakes": [
+			"Kettlebell knallt aufs Handgelenk",
+			"Runder Rücken beim Umsetzen",
+			"Knie fallen in der Kniebeuge nach innen",
+			"Mit abgeknicktem Handgelenk drücken",
+			"Starkes Hohlkreuz",
+			"Holprige Übergänge zwischen den Phasen"
+		]
+	},
+	"kettlebell-curtsy-lunge": {
+		"description": "Einbeinige Ausfallschritt-Variante, bei der das hintere Bein hinter dem vorderen kreuzt. Mit der Kettlebell trainierst du Gesäßmuskeln und Quadrizeps für Kraft im Unterkörper, Hüftstabilität und besseres Gleichgewicht.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme aus, wenn du dich über die vordere Ferse hochdrückst, und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Geh weniger tief, wenn deine Hüftbeweglichkeit eingeschränkt ist",
+			"Bleib kontrolliert, um die Gelenke zu schonen",
+			"Lass dich bei Knieproblemen fachlich beraten"
+		],
+		"steps": [
+			"Setz einen Fuß schräg hinter den anderen, als würdest du einen Knicks machen.",
+			"Beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Halte das vordere Knie über dem Sprunggelenk und die Hüfte gerade nach vorn ausgerichtet.",
+			"Drück dich über die vordere Ferse hoch und stell die Füße wieder zusammen.",
+			"Wechsle die Seite oder wechsle ab, wie vorgegeben."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Hüfte nach vorn ausgerichtet",
+			"Knie in Richtung Zehen",
+			"Über die vordere Ferse drücken",
+			"Core angespannt"
+		],
+		"mistakes": [
+			"Oberkörper kippt nach vorn",
+			"Vorderes Knie fällt nach innen",
+			"Hüfte verdreht sich",
+			"Zu weit nach hinten treten",
+			"Hintere Ferse sinkt ab"
+		]
+	},
+	"kettlebell-deadlift": {
+		"description": "Kreuzheben mit der Kettlebell ist ein Hip Hinge für Gesäßmuskeln, Beinbeuger und unteren Rücken. Es baut Kraft in der hinteren Kette auf und hilft beim Heben im Alltag.",
+		"breathing": "Atme vor dem Heben tief ein und spann den Core an; atme beim Hochkommen über den schwersten Punkt aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Lern die Technik mit leichterem Gewicht",
+			"Sorg für genug freien Platz",
+			"Übe den Hip Hinge zuerst ohne Gewicht",
+			"Lass dich bei früheren Verletzungen ärztlich beraten"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten in den Hip Hinge, die Knie leicht gebeugt, die Brust oben.",
+			"Greif den Kettlebell-Griff mit beiden Händen, die Arme gestreckt.",
+			"Spann Core und Latissimus an und drück die Fersen in den Boden.",
+			"Streck Hüfte und Knie, um aufzustehen, und halt die Kettlebell nah am Körper.",
+			"Spann oben das Gesäß an, die Schultern über der Hüfte.",
+			"Schieb die Hüfte nach hinten und senk die Kettlebell kontrolliert zum Boden ab."
+		],
+		"cues": [
+			"Zuerst die Hüfte nach hinten",
+			"Wirbelsäule immer neutral",
+			"Über die Fersen drücken",
+			"Gewicht nah am Körper",
+			"Gesäß anspannen",
+			"Core fest anspannen"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Kniebeuge statt Hip Hinge",
+			"Kettlebell wandert nach vorn",
+			"Oben überstrecken",
+			"Griff lässt nach",
+			"Fersen heben ab"
+		]
+	},
+	"kettlebell-farmers-walk": {
+		"description": "Ein Tragen mit Kettlebells seitlich am Körper für Unterarme, Trapezmuskel und Core, das Griffkraft und Stabilität im ganzen Körper aufbaut; schwerer oder leichter wird es über Gewicht oder Strecke.",
+		"breathing": "Atme vor dem Anheben ein und spann den Core an; atme beim Gehen flach und gleichmäßig durch die Nase.",
+		"safety": [
+			"Halte beim Aufnehmen und Abstellen den Rücken gerade",
+			"Brich ab, wenn der Griff nachlässt, damit dir die Gewichte nicht auf die Füße fallen",
+			"Sorg dafür, dass dein Weg frei ist"
+		],
+		"steps": [
+			"Drück dich vom Boden ab, richte dich auf und heb die Kettlebells mit geradem Rücken an.",
+			"Zieh die Schulterblätter leicht zurück und spann den Core an.",
+			"Geh mit kurzen, kontrollierten Schritten vorwärts und lass den Oberkörper möglichst wenig schwanken.",
+			"Bleib über die ganze Strecke aufrecht und schau nach vorn.",
+			"Bleib stehen, schieb die Hüfte nach hinten und stell die Gewichte sicher ab."
+		],
+		"cues": [
+			"Fest zugreifen",
+			"Rippen runter",
+			"Kurze Schritte",
+			"Lange Wirbelsäule",
+			"Schultern zurück"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Gewichte schwingen",
+			"Zu große Schritte",
+			"Schultern hochziehen",
+			"Zur Seite lehnen"
+		]
+	},
+	"kettlebell-floor-press": {
+		"description": "Beim Kettlebell-Bodendrücken drückst du horizontal im Liegen auf dem Boden. Es trainiert Brust und Trizeps für Kraft und Muskelaufbau im Oberkörper; der verkürzte Bewegungsumfang stärkt dabei die Stabilität der Schultern.",
+		"breathing": "Atme beim Absenken der Kettlebells ein, atme beim Hochdrücken aus und halt den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schulterverletzungen",
+			"Fang mit leichtem Gewicht an",
+			"Halte den Platz um dich herum frei",
+			"Lass dich bei Handgelenkproblemen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an, damit der untere Rücken flach aufliegt.",
+			"Drück die Kettlebells nach oben, bis die Arme ganz gestreckt sind.",
+			"Halte die Unterarme senkrecht und die Schulterblätter in den Boden gedrückt.",
+			"Halt oben kurz inne, ohne die Ellbogen durchzudrücken.",
+			"Senk die Kettlebells kontrolliert ab, bis die Oberarme den Boden berühren.",
+			"Mach alle Wiederholungen und halte dabei die Spannung."
+		],
+		"cues": [
+			"Ellbogen bei 45 Grad",
+			"Schulterblätter nach hinten unten",
+			"Core fest, Rücken flach",
+			"Fester Griff, Handgelenke gerade"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Hohlkreuz",
+			"Ellbogen vom Boden abprallen lassen",
+			"Ellbogen oben durchgedrückt"
+		]
+	},
+	"kettlebell-front-raise": {
+		"description": "Das Kettlebell-Frontheben isoliert die vorderen Schultern und baut Kraft, Ausdauer und Definition auf; mit kontrollierten Wiederholungen gut für Muskelaufbau und Stabilität.",
+		"breathing": "Atme beim Absenken ein; atme beim Anheben der Kettlebell aus und halt den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akutem Schulter-Impingement",
+			"Nimm leichtes Gewicht, die Technik geht vor",
+			"Hol keinen Schwung mit dem Körper",
+			"Lass die Ellbogen leicht gebeugt, um die Gelenke zu schonen",
+			"Brich ab, wenn der untere Rücken überlastet wird"
+		],
+		"steps": [
+			"Atme aus und heb die Kettlebell aus den Schultern gerade nach vorn, die Arme fast gestreckt.",
+			"Heb sie, bis die Arme parallel zum Boden sind oder leicht darüber.",
+			"Halt oben kurz inne und spann die vorderen Schultern an.",
+			"Atme ein und senk die Kettlebell langsam in die Ausgangsposition ab.",
+			"Mach alle Wiederholungen kontrolliert."
+		],
+		"cues": [
+			"Aus den Schultern heben",
+			"Ellbogen leicht gebeugt",
+			"Core fest anspannen",
+			"Kein Schwung",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Schwung mit dem Oberkörper holen",
+			"Ellbogen ganz durchgestreckt",
+			"Höher als Schulterhöhe heben",
+			"Core nicht angespannt",
+			"Gewicht schnell fallen lassen"
+		]
+	},
+	"kettlebell-goblet-bulgarian-split-squat": {
+		"description": "Einbeinige Ausfallschritt-Variante mit erhöhtem hinterem Fuß, die Kettlebell hältst du vor der Brust. Trainiert Quadrizeps und Gesäßmuskeln für Kraft und Stabilität auf einem Bein.",
+		"breathing": "Atme beim Absenken ein, spann unten den Core an und atme beim Hochdrücken aus.",
+		"safety": [
+			"Nutze eine stabile Bank",
+			"Fang mit leichterem Gewicht an, bis das Gleichgewicht sitzt"
+		],
+		"steps": [
+			"Spann den Core an und halte den Oberkörper aufrecht.",
+			"Senk die Hüfte ab, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Achte darauf, dass das vordere Knie in Richtung Zehen zeigt.",
+			"Drück dich über den vorderen Fuß zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Brust raus",
+			"Ellbogen eng",
+			"Über die Ferse drücken",
+			"Rippen runter"
+		],
+		"mistakes": [
+			"Vordere Ferse hebt ab",
+			"Zu weit nach vorn lehnen",
+			"Knie fällt nach innen",
+			"Hinteres Bein macht die Arbeit"
+		]
+	},
+	"kettlebell-goblet-carry": {
+		"description": "Ein Tragen mit der Kettlebell vor der Brust für Core, Griff und oberen Rücken, das Kraft aufbaut, die Haltung verbessert und im Alltag hilft; du gehst eine feste Strecke oder Zeit.",
+		"breathing": "Atme natürlich und ohne Pause durch die Nase; spann bei jedem Ausatmen den Core an, ohne die Luft anzuhalten.",
+		"safety": [
+			"Fang leicht an, bis die Technik sitzt",
+			"Sorg für einen freien Weg",
+			"Geh auf stabilem, rutschfestem Untergrund",
+			"Nicht bei akuten Rückenschmerzen",
+			"Steigere dich langsam, höchstens 10 % pro Woche",
+			"Brich ab, wenn die Technik nachlässt oder Schmerzen auftreten"
+		],
+		"steps": [
+			"Greif die Kettlebell auf Brusthöhe fest seitlich am Griff.",
+			"Spann den Core an, zieh die Rippen runter und spann das Gesäß an.",
+			"Geh mit kleinen, kontrollierten Schritten von der Ferse zu den Zehen vorwärts.",
+			"Bleib aufrecht und lass dich vom Gewicht weder nach vorn ziehen noch verdrehen.",
+			"Halte die Knie leicht gebeugt und das Tempo gleichmäßig.",
+			"Stell die Kettlebell am Ende kontrolliert auf dem Boden ab."
+		],
+		"cues": [
+			"Core fest anspannen",
+			"Schultern nach hinten unten",
+			"Bewusst gehen",
+			"Dem Gewicht nicht nachgeben",
+			"Spannung halten"
+		],
+		"mistakes": [
+			"Nach vorn lehnen",
+			"Runder Rücken oder Hohlkreuz",
+			"Schultern hochziehen",
+			"Zu hastige Schritte",
+			"Zu fest zugreifen",
+			"Schlechte Atmung"
+		]
+	},
+	"kettlebell-goblet-curtsy-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper mit der Kettlebell vor der Brust, die Gesäßmuskeln und Quadrizeps trainiert und mit einer diagonalen Schrittbewegung Kraft und Hüftstabilität aufbaut.",
+		"breathing": "Atme ein, wenn du nach hinten trittst und in den Ausfallschritt gehst; atme aus, wenn du dich zurück in den Stand drückst.",
+		"safety": [
+			"Steh sicher, bevor du absenkst",
+			"Brich ab bei stechenden Knieschmerzen",
+			"Halte die Wirbelsäule die ganze Zeit neutral"
+		],
+		"steps": [
+			"Verlagere das Gewicht auf einen Fuß und setz das andere Bein schräg hinter dich.",
+			"Senk die Hüfte ab, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Halte den Oberkörper aufrecht und das vordere Knie in Richtung Zehen.",
+			"Drück dich über die vordere Ferse zurück in die Ausgangsposition.",
+			"Mach alle Wiederholungen auf einer Seite oder wechsle die Beine ab, wie geplant."
+		],
+		"cues": [
+			"Brust raus",
+			"Schräg nach hinten treten",
+			"Hüfte gerade",
+			"Gewicht auf der vorderen Ferse",
+			"Griff fest zudrücken"
+		],
+		"mistakes": [
+			"Hüfte verdreht sich",
+			"Hinteres Knie schlägt auf den Boden",
+			"Vorderes Knie knickt nach innen",
+			"Zu weit nach vorn lehnen"
+		]
+	},
+	"kettlebell-goblet-pulse-squat": {
+		"description": "Kniebeuge-Variante mit der Kettlebell und kleinen Wippbewegungen in der tiefen Position, die die Spannungsdauer erhöht und Quadrizeps und Gesäßmuskeln für Muskelaufbau und Ausdauer trainiert.",
+		"breathing": "Atme vor dem Absenken ein und spann den Core an, halt während der Wippbewegungen die Luft an oder atme flach und atme beim Hochkommen kräftig aus.",
+		"safety": [
+			"Halte die Kettlebell sicher seitlich am Griff.",
+			"Halte die Wirbelsäule die ganze Zeit neutral."
+		],
+		"steps": [
+			"Atme ein und beug Knie und Hüfte, um abzusenken; die Brust bleibt aufrecht.",
+			"Geh runter, bis die Oberschenkel mindestens parallel zum Boden sind.",
+			"Wipp unten 1–3-mal leicht hoch und wieder runter.",
+			"Atme aus und drück dich vom Boden zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Griff fest zudrücken",
+			"Ellbogen innen an den Knien",
+			"Brust raus",
+			"Über die Füße drücken"
+		],
+		"mistakes": [
+			"Brust fällt ein",
+			"Fersen heben ab",
+			"Unkontrolliertes Federn",
+			"Knie fallen nach innen"
+		]
+	},
+	"kettlebell-goblet-reverse-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper: Mit der Kettlebell vor der Brust machst du einen Ausfallschritt nach hinten. Trainiert Quadrizeps und Gesäßmuskeln für Beinkraft, Gleichgewicht und Core-Stabilität; eine knieschonende Ausfallschritt-Variante.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme aus, wenn du dich zurück in den Stand drückst, und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Nimm weniger Gewicht bei Problemen mit dem Gleichgewicht",
+			"Halte das vordere Knie in Linie mit den Zehen",
+			"Lern die Technik zuerst ohne Gewicht",
+			"Lass dich bei Rückenproblemen fachlich beraten"
+		],
+		"steps": [
+			"Tritt mit einem Fuß nach hinten und setz ihn flach auf.",
+			"Beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Halte den Oberkörper aufrecht und das vordere Knie über dem Sprunggelenk.",
+			"Drück dich über die vordere Ferse hoch, streck Knie und Hüfte und stell den hinteren Fuß zurück.",
+			"Wechsle das Bein oder mach alle Wiederholungen auf einer Seite."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Vorderes Knie in Richtung Zehen",
+			"Über die vordere Ferse drücken",
+			"Core angespannt",
+			"Ellbogen eng"
+		],
+		"mistakes": [
+			"Nach vorn lehnen",
+			"Knie fällt nach innen",
+			"Zu schnell absenken",
+			"Zu schmaler Stand",
+			"Kettlebell schlecht gegriffen"
+		]
+	},
+	"kettlebell-goblet-squat-to-lunge": {
+		"description": "Die Kombination aus Goblet-Kniebeuge und Ausfallschritt mit der Kettlebell verbindet beidbeinige und einbeinige Arbeit für Quadrizeps, Gesäßmuskeln und Core und baut Kraft im Unterkörper, Gleichgewicht und Koordination auf.",
+		"breathing": "Atme beim Absenken in Kniebeuge und Ausfallschritt ein und beim Hochkommen aus; spann dabei den Core an, um die Wirbelsäule zu stabilisieren.",
+		"safety": [
+			"Nicht bei akuten Knie- oder Rückenschmerzen",
+			"Nimm weniger Gewicht bei Problemen mit dem Gleichgewicht",
+			"Steh sicher",
+			"Brich ab, wenn die Technik nachlässt",
+			"Lass dir passende Varianten fachlich zeigen"
+		],
+		"steps": [
+			"Atme ein, schieb die Hüfte nach hinten und geh in die Kniebeuge, bis die Oberschenkel parallel zum Boden sind; die Knie zeigen in Richtung Zehen.",
+			"Atme aus und drück dich über die Fersen ganz hoch.",
+			"Atme ein und tritt mit einem Fuß nach hinten in einen Ausfallschritt, bis das hintere Knie fast den Boden berührt und das vordere Knie über dem Sprunggelenk ist.",
+			"Atme aus und drück dich über die vordere Ferse zurück in den Stand.",
+			"Mach den Ausfallschritt mit dem anderen Bein.",
+			"Wechsle für alle Wiederholungen zwischen Kniebeuge und Ausfallschritten ab.",
+			"Halte den Oberkörper aufrecht und den Core die ganze Zeit angespannt."
+		],
+		"cues": [
+			"Brust hoch",
+			"Knie in Richtung Zehen",
+			"Core angespannt",
+			"Über die Fersen drücken",
+			"Oberkörper aufrecht",
+			"Kontrollierte Übergänge"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Nach vorn lehnen",
+			"Hinteres Knie knallt auf den Boden",
+			"Lockerer Core",
+			"Ungleich lange Schritte",
+			"Hastige Übergänge"
+		]
+	},
+	"kettlebell-high-pull": {
+		"description": "Explosives Ziehen mit der Kettlebell für Gesäßmuskeln, Beinbeuger, Trapezmuskel und Schultern, das Power und Kondition aufbaut; der Zwischenschritt vom Swing zum Snatch.",
+		"breathing": "Atme beim Zurückschwingen ein und beim Hüftstoß und Ziehen kräftig aus.",
+		"safety": [
+			"Beherrsch zuerst den einarmigen Swing",
+			"Fang mit leichtem Gewicht an",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Halte den Ellbogen hoch, um die Schulter zu schonen",
+			"Senk kontrolliert ab, ohne zu reißen",
+			"Halte das Handgelenk gerade"
+		],
+		"steps": [
+			"Schwing die Kettlebell zwischen den Beinen nach hinten und atme dabei ein.",
+			"Schieb die Hüfte explosiv nach vorn, drück dich über die Fersen ab und schwing die Kettlebell nach oben.",
+			"Wenn die Kettlebell Brusthöhe erreicht, zieh den Ellbogen hoch und weit zur Schulter.",
+			"Halte das Handgelenk gerade und die Kettlebell nah am Körper.",
+			"Stoß die Kettlebell auf derselben Bahn kontrolliert zurück nach unten.",
+			"Schwing ohne Pause aus den Beinen in die nächste Wiederholung.",
+			"Wechsle nach dem Satz den Arm."
+		],
+		"cues": [
+			"Zuerst die Hüfte",
+			"Ellbogen höher als das Handgelenk",
+			"Kettlebell nah am Körper",
+			"Core fest anspannen",
+			"Wirbelsäule immer neutral"
+		],
+		"mistakes": [
+			"Runder Rücken im Hip Hinge",
+			"Mit dem Arm ziehen statt aus der Hüfte",
+			"Kettlebell entfernt sich vom Körper",
+			"Schultern hochziehen",
+			"Kettlebell unkontrolliert fallen lassen"
+		]
+	},
+	"kettlebell-hip-thrust": {
+		"description": "Hüftstrecken mit der Kettlebell, den oberen Rücken auf einer Bank abgelegt, für Gesäßmuskeln und Beinbeuger, das Kraft und Power in der hinteren Kette aufbaut.",
+		"breathing": "Atme beim Absenken der Hüfte ein; atme beim Hochdrücken kräftig aus.",
+		"safety": [
+			"Stell die Bank gegen eine Wand oder etwas Schweres, damit sie nicht wegrutscht",
+			"Leg ein Polster oder Handtuch unter die Kettlebell, wenn sie drückt",
+			"Brich ab bei stechenden Schmerzen im unteren Rücken"
+		],
+		"steps": [
+			"Spann den Core an und halte die Kettlebell mit den Händen ruhig.",
+			"Drück dich über die Fersen hoch, bis die Hüfte ganz gestreckt ist.",
+			"Spann oben das Gesäß kräftig an und lass das Kinn angezogen.",
+			"Schultern, Hüfte und Knie bilden eine gerade Linie.",
+			"Senk die Hüfte kontrolliert ab, bis das Gesäß knapp über dem Boden ist."
+		],
+		"cues": [
+			"Kinn angezogen",
+			"Rippen runter",
+			"Über die Fersen drücken",
+			"Gesäß anspannen",
+			"Schienbeine oben senkrecht"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Kopf in den Nacken werfen",
+			"Fersen heben ab",
+			"Hüfte nicht ganz gestreckt",
+			"Bank rutscht nach hinten"
+		]
+	},
+	"kettlebell-incline-bench-press": {
+		"description": "Schrägbankdrücken mit Kettlebells für obere Brust, vordere Schultern und Trizeps, das Kraft und Muskelmasse im Oberkörper aufbaut; durch den Neutralgriff auf der verstellbaren Bank liegt der Fokus auf dem oberen Teil des Brustmuskels.",
+		"breathing": "Atme beim Absenken ein; atme beim Drücken kräftig aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Prüf, ob die Bank sicher eingerastet ist",
+			"Nimm weniger Gewicht, wenn dein Griff unsicher ist",
+			"Brich ab bei Beschwerden in der Rotatorenmanschette",
+			"Lass die Füße für mehr Stabilität fest am Boden"
+		],
+		"steps": [
+			"Atme ein und spann den Core an.",
+			"Drück die Kettlebells Richtung Decke und streck die Arme.",
+			"Spann oben die Brust an, ohne die Ellbogen durchzudrücken.",
+			"Atme aus und senk die Kettlebells kontrolliert zur Brust ab.",
+			"Mach so viele Wiederholungen wie geplant.",
+			"Richte dich vorsichtig auf, um die Kettlebells abzulegen."
+		],
+		"cues": [
+			"Ellbogen bei 45 Grad zum Oberkörper",
+			"Schulterblätter nach unten ziehen",
+			"Über die Fersen drücken",
+			"Handgelenke neutral",
+			"Im Bogen drücken"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Starkes Hohlkreuz",
+			"Gewichte von der Brust abprallen lassen",
+			"Hüfte hebt von der Bank ab",
+			"Ellbogen oben durchgedrückt"
+		]
+	},
+	"kettlebell-kneeling-wood-chop": {
+		"description": "Rotationsübung für den Core im Halbknien mit der Kettlebell, die schräge und gerade Bauchmuskeln trainiert und funktionelle Kraft, Stabilität und Koordination aufbaut; ahmt diagonale Bewegungen aus dem Sport nach.",
+		"breathing": "Atme beim Hochziehen aus; atme ein, wenn du das Gewicht zurück in die Ausgangsposition senkst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Fang mit leichtem Gewicht an",
+			"Lass dich bei Hüft- oder Schulterproblemen fachlich beraten",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Brich ab bei stechenden Schmerzen"
+		],
+		"steps": [
+			"Atme aus, dreh den Oberkörper und zieh die Kettlebell diagonal vor dem Körper Richtung gegenüberliegende Schulter.",
+			"Halte die Arme gestreckt, die Ellbogen leicht gebeugt, und folge der Bewegung mit den Augen.",
+			"Streck dich oben ganz, die Wirbelsäule bleibt neutral.",
+			"Atme ein und führ die Kettlebell kontrolliert zurück zur Hüfte.",
+			"Gib beim Zurückführen keinem Schwung nach."
+		],
+		"cues": [
+			"Drehung aus dem Core",
+			"Hüfte gerade",
+			"Blick folgt dem Gewicht",
+			"Aufrecht bleiben",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Drehung aus dem unteren Rücken",
+			"Mit den Armen schwingen",
+			"Oberkörper kippt",
+			"Schwung beim Zurückführen",
+			"Hüfte dreht zu stark mit"
+		]
+	},
+	"kettlebell-lateral-raise": {
+		"description": "Das Kettlebell-Seitheben ist eine Isolationsübung für die seitlichen Schultern, die Schulterbreite und Stabilität aufbaut; die Kettlebells fordern durch ihren außermittigen Schwerpunkt zusätzlich. Gut für Muskelaufbau und Ausdauer.",
+		"breathing": "Atme beim Absenken ein und beim Anheben aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nimm kein Gewicht, bei dem die Technik leidet",
+			"Brich ab bei Schulterschmerzen",
+			"Wärm vorher die Schultern auf",
+			"Nimm als Anfänger leichtere Gewichte"
+		],
+		"steps": [
+			"Atme aus und heb die Arme seitlich, bis die Ellbogen auf Schulterhöhe sind.",
+			"Halte die Ellbogen leicht gebeugt und führ mit den Ellbogen.",
+			"Halt oben kurz inne und spann die Schultern an.",
+			"Atme ein und senk die Kettlebells langsam in die Ausgangsposition ab.",
+			"Halte die Wirbelsäule neutral und zieh die Schultern nicht hoch."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Ellbogen leicht gebeugt",
+			"Wirbelsäule neutral",
+			"Oben anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Höher als Schulterhöhe heben",
+			"Schultern hochziehen",
+			"Ellbogen durchgestreckt",
+			"Oberkörper lehnt sich zur Seite"
+		]
+	},
+	"kettlebell-lunge-and-press": {
+		"description": "Mehrgelenksübung für den ganzen Körper aus Ausfallschritt nach vorn und Überkopfdrücken mit der Kettlebell. Trainiert Quadrizeps, Gesäßmuskeln, Schultern und Core und baut Kraft, Gleichgewicht und Kondition auf.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme aus, wenn du hochkommst und über den Kopf drückst, und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Knie- oder Schulterverletzungen",
+			"Fang mit leichtem Gewicht an",
+			"Halte die Wirbelsäule neutral",
+			"Sorg für genug Platz für den Schritt nach vorn",
+			"Brich ab bei Gelenkschmerzen",
+			"Nutz das gegenüberliegende Bein für das Gleichgewicht"
+		],
+		"steps": [
+			"Mach mit dem Bein auf der Gegenseite der Kettlebell einen Schritt nach vorn.",
+			"Beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Drück dich über die vordere Ferse hoch und drück dabei die Kettlebell über den Kopf.",
+			"Streck oben den Arm ganz durch, die Schulter bleibt stabil.",
+			"Senk die Kettlebell kontrolliert in die Rack-Position ab.",
+			"Stell das vordere Bein zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Über die Ferse drücken",
+			"Core immer fest",
+			"Gerade nach oben drücken",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Knie fällt nach innen",
+			"Nach vorn lehnen",
+			"Ruckartig drücken",
+			"Hohlkreuz",
+			"Ausfallschritt nicht tief genug",
+			"Ellbogen durchgedrückt"
+		]
+	},
+	"kettlebell-overhead-tricep-extension": {
+		"description": "Trizepsstrecken über dem Kopf mit der Kettlebell, das den Trizeps isoliert, besonders den langen Kopf, und Kraft und Muskelmasse in den Armen aufbaut; durch den außermittigen Schwerpunkt arbeiten Schultern und Core stabilisierend mit.",
+		"breathing": "Atme beim Absenken der Kettlebell ein und beim Strecken der Arme aus.",
+		"safety": [
+			"Fang leicht an, bis die Technik sitzt",
+			"Nicht bei Schmerzen in Schulter oder Ellbogen",
+			"Sorg für genug Platz über dir",
+			"Spann den Core an, damit du nicht ins Hohlkreuz gehst"
+		],
+		"steps": [
+			"Beug die Ellbogen und senk die Kettlebell hinter den Kopf ab; die Oberarme bleiben ruhig.",
+			"Geh runter, bis die Unterarme den Bizeps berühren oder so weit es deine Beweglichkeit zulässt, und spür die Dehnung im Trizeps.",
+			"Streck mit dem Trizeps die Ellbogen und drück die Kettlebell zurück über den Kopf.",
+			"Streck oben die Arme ganz durch und spann den Trizeps an.",
+			"Mach alle Wiederholungen und halt den Core dabei fest."
+		],
+		"cues": [
+			"Ellbogen nah an den Ohren",
+			"Core fest angespannt",
+			"Oben Trizeps anspannen",
+			"Oberarme ruhig",
+			"Handgelenk gerade und fest"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Hohlkreuz",
+			"Mit Schwung heben",
+			"Keine volle Bewegungsamplitude",
+			"Zu lockerer Griff"
+		]
+	},
+	"kettlebell-push-press": {
+		"description": "Explosives Drücken für den ganzen Körper mit der Kettlebell und Schwung aus den Beinen. Trainiert Schultern, Trizeps, Quadrizeps und Gesäßmuskeln für Power und Kraftausdauer; mit einer oder zwei Kettlebells möglich.",
+		"breathing": "Atme beim Eintauchen ein; atme beim Hochdrücken aus den Beinen und beim Drücken kräftig aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akutem Schulter-Impingement oder Schmerzen im unteren Rücken.",
+			"Deine Schultern sollten vor schweren Gewichten beweglich genug sein.",
+			"Fang leicht an, bis die Technik sitzt.",
+			"Lass die Fersen am Boden, damit du nicht kippst.",
+			"Geh nicht über dein 5RM, wenn du das Gewicht nicht sicher fallen lassen kannst.",
+			"Lass dir bei Technikproblemen fachlich helfen."
+		],
+		"steps": [
+			"Tauch kurz in die Knie ein, die Fersen am Boden und den Oberkörper aufrecht.",
+			"Drück Hüfte und Beine explosiv nach oben, um Schwung zu erzeugen.",
+			"Drück die Kettlebell über den Kopf, während sie langsamer wird, und streck den Arm ganz durch.",
+			"Streck den Ellbogen ganz durch, die Kettlebell über der Schulter und den Bizeps neben dem Ohr.",
+			"Senk sie kontrolliert in die Rack-Position ab und fang sie mit leicht gebeugten Knien ab.",
+			"Mach alle Wiederholungen und halt die Wirbelsäule dabei neutral."
+		],
+		"cues": [
+			"Kraft aus den Beinen, nicht aus den Armen.",
+			"Ellbogen eng.",
+			"Fersen bleiben am Boden.",
+			"Core immer fest.",
+			"Schultern weg von den Ohren.",
+			"In einer geraden Linie drücken."
+		],
+		"mistakes": [
+			"Nur mit den Armen drücken, ohne Beinarbeit.",
+			"Hohlkreuz beim Durchstrecken.",
+			"Schultern hochziehen.",
+			"Knie fallen nach innen.",
+			"Arm über dem Kopf nicht ganz gestreckt.",
+			"Gewicht beim Absenken unkontrolliert fallen lassen."
+		]
+	},
+	"kettlebell-rear-delt-row": {
+		"description": "Vorgebeugtes Rudern mit Kettlebells für hintere Schultern und oberen Rücken, das Schulterstabilität und Haltung verbessert; für Kraft und Muskelaufbau im Oberkörper.",
+		"breathing": "Atme beim Absenken ein und beim Ziehen und Anspannen aus.",
+		"safety": [
+			"Vermeide ruckartige Bewegungen",
+			"Fang mit leichtem Gewicht an",
+			"Halte den Nacken neutral",
+			"Beug dich sauber aus der Hüfte",
+			"Lass dich bei Schulterproblemen ärztlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und zieh die Kettlebells zum unteren Brustkorb.",
+			"Führ die Ellbogen im Winkel von 45–60 Grad nach oben und außen.",
+			"Zieh oben die Schulterblätter zusammen.",
+			"Halte die Spannung eine Sekunde.",
+			"Senk die Kettlebells langsam in die Ausgangsposition ab.",
+			"Mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Ellbogen leicht ausgestellt",
+			"Rücken gerade",
+			"Aus den hinteren Schultern ziehen",
+			"Wirbelsäule neutral"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Runder Rücken",
+			"Nur mit dem Bizeps ziehen",
+			"Ellbogen zu weit ausgestellt",
+			"Kopf hängt nach vorn"
+		]
+	},
+	"kettlebell-renegade-row": {
+		"description": "Stabilitätsübung für mehrere Muskelgruppen: Im hohen Stütz ruderst du abwechselnd einarmig mit Kettlebells und trainierst Latissimus und Core gegen die Rotation.",
+		"breathing": "Atme aus, wenn du das Gewicht hochziehst, und spann dich dabei fest an; atme beim Absenken zum Boden ein.",
+		"safety": [
+			"Nimm Kettlebells mit flacher Unterseite, damit sie nicht wegrollen",
+			"Nicht bei Schmerzen im Handgelenk",
+			"Halte die Wirbelsäule die ganze Zeit neutral"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, damit der Rücken fest und gerade bleibt.",
+			"Drück dich mit einem Arm fest vom Boden weg und rudere die andere Kettlebell zur Hüfte.",
+			"Halte die Hüfte parallel zum Boden und lass sie nicht mitdrehen.",
+			"Senk das Gewicht kontrolliert in die Ausgangsposition ab.",
+			"Wiederhol das auf der anderen Seite und wechsle die Arme für alle Wiederholungen ab."
+		],
+		"cues": [
+			"Hüfte gerade",
+			"Griff fest zudrücken",
+			"Boden wegdrücken",
+			"Gegen die Drehung halten",
+			"Gesäß fest"
+		],
+		"mistakes": [
+			"Hüfte dreht beim Heben mit",
+			"Unterer Rücken hängt durch",
+			"Füße zu eng",
+			"Handgelenke knicken ein"
+		]
+	},
+	"kettlebell-reverse-lunge-and-press": {
+		"description": "Ausfallschritt nach hinten mit der Kettlebell, kombiniert mit Überkopfdrücken, für Quadrizeps, Gesäßmuskeln und Schultern. Baut Kraft, Stabilität und Koordination im ganzen Körper auf; meist einseitig ausgeführt, was das Gleichgewicht zusätzlich fordert.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme kräftig aus, wenn du hochkommst und über den Kopf drückst, und halt den Core angespannt.",
+		"safety": [
+			"Nimm ein Gewicht, das du kontrollieren kannst",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schonen",
+			"Brich ab bei Schmerzen in Schulter oder Knie",
+			"Steh sicher, damit du nicht stürzt"
+		],
+		"steps": [
+			"Tritt mit dem Bein auf der Seite der Kettlebell nach hinten und beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Halte den Oberkörper aufrecht und das vordere Knie über dem Sprunggelenk, während das hintere Knie knapp über dem Boden schwebt.",
+			"Drück dich über die vordere Ferse hoch und drück gleichzeitig die Kettlebell über den Kopf, bis der Arm ganz gestreckt ist.",
+			"Senk die Kettlebell in die Rack-Position ab, bevor du den nächsten Schritt nach hinten machst.",
+			"Mach alle Wiederholungen auf einer Seite, nimm dann die Kettlebell in die andere Hand und wiederhol das mit dem anderen Bein."
+		],
+		"cues": [
+			"Über die vordere Ferse drücken",
+			"Oberkörper aufrecht",
+			"Gerade über den Kopf drücken",
+			"Ellbogen eng in der Rack-Position",
+			"Core immer angespannt"
+		],
+		"mistakes": [
+			"Im Ausfallschritt nach vorn lehnen",
+			"Beim Drücken die Schultern hochziehen",
+			"Vorderes Knie fällt nach innen",
+			"Zu schnell absenken",
+			"Beim Schritt nach hinten das Gleichgewicht verlieren"
+		]
+	},
+	"kettlebell-romanian-deadlift": {
+		"description": "Das Rumänische Kreuzheben mit der Kettlebell ist ein Hip Hinge für Beinbeuger und Gesäßmuskeln, der Kraft in der hinteren Kette aufbaut und die Hüftmechanik verbessert; gut für Stabilität und zur Verletzungsvorbeugung.",
+		"breathing": "Atme ein, wenn du dich nach vorn beugst und die Kettlebell absenkst; atme aus, wenn du die Hüfte zum Aufrichten nach vorn schiebst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken.",
+			"Fang leicht an, bis die Technik sitzt.",
+			"Wärm zuerst Hüften und Beinbeuger auf.",
+			"Brich ab bei stechenden Schmerzen in Rücken oder Beinbeugern."
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten, um den Hip Hinge einzuleiten; die Schienbeine bleiben senkrecht.",
+			"Senk die Kettlebell an den Beinen entlang ab, bis du die Dehnung in den Beinbeugern spürst oder der Oberkörper parallel zum Boden ist.",
+			"Halte die Kettlebell beim Absenken die ganze Zeit nah am Körper.",
+			"Schieb die Hüfte über die Fersen nach vorn, um dich aufzurichten, und spann oben das Gesäß an.",
+			"Überstreck oben den unteren Rücken nicht."
+		],
+		"cues": [
+			"Aus der Hüfte beugen, keine Kniebeuge.",
+			"Rücken gerade und neutral.",
+			"Zum Aufrichten Gesäß anspannen.",
+			"Kettlebell nah an den Beinen.",
+			"Hüfte nach hinten, als würdest du eine Tür zuschieben."
+		],
+		"mistakes": [
+			"Runder Rücken beim Beugen.",
+			"Knie zu stark gebeugt, wie bei einer Kniebeuge.",
+			"Kettlebell schwingt vom Körper weg.",
+			"Unterer Rücken oben überstreckt.",
+			"Core nicht angespannt."
+		]
+	},
+	"kettlebell-shoulder-press": {
+		"description": "Überkopfdrücken mit Kettlebells für Deltamuskeln und Trizeps, das Kraft und Stabilität in den Schultern aufbaut; der außermittige Schwerpunkt fordert Core und Gleichgewicht für funktionelle Kraft.",
+		"breathing": "Atme beim Absenken ein; atme beim Drücken über den Kopf aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Nimm weniger Gewicht, wenn deine Beweglichkeit eingeschränkt ist",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schonen",
+			"Achte auf eine saubere Rack-Position, um die Handgelenke zu schonen",
+			"Brich ab bei Schwindel oder Unsicherheit"
+		],
+		"steps": [
+			"Spann Core und Gesäß an und kralle die Zehen in den Boden.",
+			"Drück die Kettlebells über den Kopf, indem du die Ellbogen streckst, in einem leichten Bogen am Kopf vorbei.",
+			"Streck die Arme ganz durch, die Kettlebells genau über den Schultern.",
+			"Halt oben kurz inne, um stabil zu werden.",
+			"Senk die Kettlebells kontrolliert in die Rack-Position ab und spann dabei den Latissimus an.",
+			"Mach alle Wiederholungen und halte den ganzen Körper unter Spannung."
+		],
+		"cues": [
+			"Schultern nach unten",
+			"Über die Fersen drücken",
+			"Core fest",
+			"Ellbogen vorn",
+			"Wirbelsäule neutral",
+			"Bizeps neben den Ohren"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Schultern hochziehen",
+			"Ellbogen weit ausgestellt",
+			"Gewicht unkontrolliert fallen lassen",
+			"Handgelenke überstreckt",
+			"Seitlich hin und her lehnen"
+		]
+	},
+	"kettlebell-shrug": {
+		"description": "Shrugs mit der Kettlebell für den oberen Trapezmuskel, die Kraft und Masse für eine bessere Haltung aufbauen; ein fester Teil vieler Trainingspläne für Muskelaufbau im Oberkörper.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochziehen der Schultern aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Schulter oder Nacken",
+			"Fang mit leichtem Gewicht an",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Zieh die Schultern gerade nach oben zu den Ohren, ohne die Ellbogen zu beugen.",
+			"Halt oben kurz inne und spann den Trapezmuskel an.",
+			"Senk die Schultern langsam in die Ausgangsposition ab."
+		],
+		"cues": [
+			"Arme gestreckt",
+			"Schultern nicht kreisen",
+			"Trapez fest anspannen",
+			"Blick nach vorn"
+		],
+		"mistakes": [
+			"Schultern kreisen",
+			"Ellbogen beugen",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"kettlebell-single-arm-push-press": {
+		"description": "Einarmiges Überkopfdrücken mit der Kettlebell und Schwung aus den Beinen, für Schultern, Quadrizeps und Gesäßmuskeln. Baut Explosivkraft, Kraft im Oberkörper und Core-Stabilität auf; beliebt im funktionellen Training und im Konditionstraining.",
+		"breathing": "Atme beim Eintauchen ein, spann den Core an und atme beim Hochdrücken aus den Beinen und beim Drücken aus.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Fang mit leichtem Gewicht an",
+			"Bleib in allen Phasen kontrolliert",
+			"Spann den Core an, damit du nicht zur Seite kippst",
+			"Kein starkes Hohlkreuz"
+		],
+		"steps": [
+			"Tauch mit aufrechter Brust in eine Viertelkniebeuge ein.",
+			"Drück Hüfte und Beine explosiv nach oben.",
+			"Drück gleichzeitig die Kettlebell über den Kopf und dreh das Handgelenk dabei nach vorn.",
+			"Streck den Arm über dem Kopf ganz durch, die Kettlebell über der Schulter.",
+			"Senk die Kettlebell kontrolliert in die Rack-Position ab.",
+			"Mach alle Wiederholungen auf einer Seite und wechsle dann den Arm."
+		],
+		"cues": [
+			"Über die Fersen drücken",
+			"Core fest",
+			"Ellbogen folgt seinem natürlichen Bogen",
+			"Blick nach vorn",
+			"Wirbelsäule neutral"
+		],
+		"mistakes": [
+			"Vom Gewicht weglehnen",
+			"Zu tief in die Knie gehen",
+			"Zu schnell absenken",
+			"Handgelenk nicht in Linie",
+			"Oberkörper verdreht sich"
+		]
+	},
+	"kettlebell-single-arm-swing": {
+		"description": "Einarmiger ballistischer Hip Hinge mit der Kettlebell für Gesäßmuskeln, Beinbeuger und Core, der Explosivkraft, Kondition und Stabilität gegen Rotation aufbaut.",
+		"breathing": "Atme beim Zurückschwingen ein und beim Hüftstoß kräftig aus.",
+		"safety": [
+			"Beherrsch zuerst den beidarmigen Swing",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Nimm anfangs leichteres Gewicht",
+			"Halte die Wirbelsäule neutral",
+			"Halte die Kettlebell auf einer kontrollierten Bahn"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte und greif die Kettlebell mit einer Hand, der andere Arm ist zur Balance ausgestreckt.",
+			"Schwing die Kettlebell mit festem Core zwischen den Beinen nach hinten.",
+			"Schieb die Hüfte explosiv nach vorn und schwing die Kettlebell auf Brusthöhe.",
+			"Lass sie oben mit gestrecktem Arm kurz schweben.",
+			"Brems sie ab, indem du die Hüfte nach hinten schiebst und die Kettlebell zurückführst.",
+			"Mach alle Wiederholungen und wechsle dann die Seite."
+		],
+		"cues": [
+			"Kraft aus der Hüfte",
+			"Schulter nach unten",
+			"Core fest anspannen",
+			"Gegen die Drehung halten",
+			"Arm gestreckt wie ein Pendel"
+		],
+		"mistakes": [
+			"Kniebeuge statt Hip Hinge",
+			"Runder Rücken",
+			"Schulter hochziehen",
+			"Zu fest zugreifen",
+			"Oberkörper dreht mit"
+		]
+	},
+	"kettlebell-single-leg-deadlift": {
+		"description": "Einbeiniger Hip Hinge mit der Kettlebell für Beinbeuger und Gesäßmuskeln, der Kraft im Unterkörper, Gleichgewicht und Stabilität aufbaut; gut, um Seitenunterschiede auszugleichen und die funktionelle Fitness zu verbessern.",
+		"breathing": "Atme beim Vorbeugen ein; atme aus, wenn du die Hüfte zum Aufrichten nach vorn schiebst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Fang leicht an, bis das Gleichgewicht sitzt",
+			"Halt dich als Anfänger irgendwo fest",
+			"Bleib kontrolliert",
+			"Brich ab bei stechenden Schmerzen",
+			"Lass dich bei Vorerkrankungen fachlich beraten"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte und schieb sie nach hinten.",
+			"Streck das freie Bein gerade nach hinten.",
+			"Senk die Kettlebell Richtung Boden, nah am Standbein.",
+			"Halte die Wirbelsäule neutral und die Hüfte gerade.",
+			"Drück dich über die Ferse des Standbeins hoch und streck die Hüfte.",
+			"Spann oben das Gesäß an und richte dich ganz auf.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Aus der Hüfte beugen",
+			"Rücken neutral",
+			"Hüfte nach hinten",
+			"Hüfte parallel zum Boden",
+			"Über die Ferse drücken",
+			"Oben Gesäß anspannen"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Hüfte dreht auf",
+			"Knie durchgestreckt",
+			"Kettlebell schwingt vom Körper weg",
+			"Zu stark aus der Taille beugen",
+			"Gleichgewicht verlieren, weil du hetzt"
+		]
+	},
+	"kettlebell-single-leg-romanian-deadlift": {
+		"description": "Einbeiniger Hip Hinge mit der Kettlebell für Beinbeuger und Gesäßmuskeln, der Kraft in der hinteren Kette, Gleichgewicht und Stabilität aufbaut; gleicht Seitenunterschiede aus und verbessert die Koordination.",
+		"breathing": "Atme beim Vorbeugen ein, spann den Core an und atme beim Aufrichten aus.",
+		"safety": [
+			"Nicht bei akuten Rückenschmerzen",
+			"Fang wegen des Gleichgewichts leicht an",
+			"Halt dich fest, wenn du wackelst",
+			"Brich ab bei stechenden Schmerzen"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte und schieb das Gesäß nach hinten.",
+			"Streck das freie Bein zur Balance gerade nach hinten.",
+			"Senk die Kettlebell Richtung Boden, nah am Standbein.",
+			"Halte die Wirbelsäule neutral und die Hüfte waagerecht.",
+			"Drück dich über die Ferse zurück in die Ausgangsposition.",
+			"Spann oben das Gesäß an."
+		],
+		"cues": [
+			"Aus der Hüfte beugen",
+			"Rücken gerade",
+			"Hüfte waagerecht",
+			"Über die Ferse drücken",
+			"Blick nach unten"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Hüfte dreht auf",
+			"Knie durchgestreckt",
+			"Zu schnell absenken",
+			"Hüfte schief"
+		]
+	},
+	"kettlebell-split-squat": {
+		"description": "Einbeinige Übung für den Unterkörper mit der Kettlebell für Quadrizeps und Gesäßmuskeln, die Kraft, Stabilität und Gleichgewicht auf einem Bein aufbaut; gut, um muskuläre Ungleichgewichte auszugleichen und die Beweglichkeit der Hüfte zu verbessern.",
+		"breathing": "Atme beim Absenken ein und spann den Core an; atme beim Hochkommen aus.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Steh sicher, damit du nicht wegrutschst",
+			"Nimm weniger Gewicht bei Problemen mit dem Gleichgewicht",
+			"Lass dich bei bestehenden Hüft- oder Knieverletzungen fachlich beraten",
+			"Wärm zuerst Sprunggelenke und Hüften auf"
+		],
+		"steps": [
+			"Atme ein und beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Das vordere Knie zeigt in Richtung Zehen, das hintere Knie senkt sich Richtung Boden.",
+			"Halt unten kurz inne.",
+			"Atme aus, drück dich über die vordere Ferse hoch und streck die Knie bis in die Ausgangsposition.",
+			"Halte den Oberkörper aufrecht und den Core die ganze Zeit angespannt.",
+			"Wechsle die Seite, wenn du alle Wiederholungen auf einem Bein gemacht hast."
+		],
+		"cues": [
+			"Über die vordere Ferse drücken",
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Core fest anspannen",
+			"Vorderes Knie über dem Sprunggelenk"
+		],
+		"mistakes": [
+			"Zu weit nach vorn lehnen",
+			"Vorderes Knie fällt nach innen",
+			"Hintere Ferse sinkt ab",
+			"Nicht tief genug",
+			"Ungleich breiter Stand"
+		]
+	},
+	"kettlebell-squat-to-curl": {
+		"description": "Goblet-Kniebeuge mit der Kettlebell, kombiniert mit einem Bizeps-Curl, für Quadrizeps, Gesäßmuskeln und Bizeps, für Kraft und Muskelaufbau im ganzen Körper; den Curl machst du unten in der Kniebeuge, was Core-Stabilität und Beweglichkeit fördert.",
+		"breathing": "Atme beim Absenken in die Kniebeuge und beim Strecken der Arme ein; atme beim Hochkommen und beim Curlen aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Halte die Wirbelsäule die ganze Zeit neutral",
+			"Wähl ein Gewicht, bei dem du die Technik kontrollierst",
+			"Geh nicht tiefer, als deine Beweglichkeit zulässt"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und beug die Knie, um in eine tiefe Kniebeuge zu gehen, die Brust oben.",
+			"Streck unten die Arme und senk die Kettlebell ganz ab.",
+			"Curl die Kettlebell zurück zur Brust, indem du die Ellbogen beugst; sie bleiben nah am Körper.",
+			"Drück dich über die Fersen hoch und spann oben das Gesäß an.",
+			"Mach alle Wiederholungen und halt die Wirbelsäule dabei neutral."
+		],
+		"cues": [
+			"Brust raus",
+			"Knie in Richtung Zehen",
+			"Core fest",
+			"Ellbogen eng",
+			"Fersen unten"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Knie fallen nach innen",
+			"Curl mit Schwung",
+			"Kniebeuge nicht tief genug"
+		]
+	},
+	"kettlebell-squat-to-upright-row": {
+		"description": "Mehrgelenksübung für den ganzen Körper aus Kniebeuge und aufrechtem Rudern mit einer Kettlebell. Trainiert Quadrizeps, Gesäßmuskeln, Schultern und Trapezmuskel und baut Kraft, Ausdauer und Koordination auf.",
+		"breathing": "Atme beim Absenken in die Kniebeuge ein; atme aus, wenn du aufstehst und die Kettlebell hochziehst.",
+		"safety": [
+			"Nicht bei akutem Schulter-Impingement",
+			"Zieh nicht über Schulterhöhe, um einem Impingement vorzubeugen",
+			"Fang mit leichtem Gewicht an, bis die Technik sitzt",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und beug die Knie, bis die Oberschenkel parallel zum Boden sind; die Kettlebell bleibt nah am Körper.",
+			"Drück dich über die Fersen hoch und streck die Beine.",
+			"Zieh gleichzeitig die Ellbogen nach oben und außen und heb die Kettlebell auf Brusthöhe.",
+			"Halte die Ellbogen beim Ziehen immer höher als die Handgelenke.",
+			"Senk die Kettlebell kontrolliert in die Ausgangsposition ab.",
+			"Geh fließend in die nächste Wiederholung."
+		],
+		"cues": [
+			"Knie in Richtung Zehen",
+			"Ellbogen führen",
+			"Rücken neutral",
+			"Core immer fest",
+			"Gewicht nah am Körper"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Zu hoch ziehen, das belastet die Schultern",
+			"Runder Rücken in der Kniebeuge",
+			"Schultern zu stark hochziehen",
+			"Nur Schwung, keine Kontrolle"
+		]
+	},
+	"kettlebell-step-up": {
+		"description": "Einbeinige Übung für den Unterkörper, bei der du mit Kettlebells auf eine Box steigst. Trainiert Quadrizeps und Gesäßmuskeln für Kraft, Ausdauer und Stabilität und gleicht durch kontrolliertes Auf- und Absteigen Seitenunterschiede aus.",
+		"breathing": "Atme beim Heruntersteigen ein; atme beim Hochdrücken aus und halt den Core angespannt.",
+		"safety": [
+			"Nutze eine stabile Box, die nicht kippt",
+			"Fang als Anfänger ohne Gewicht an",
+			"Nicht bei akuten Knieschmerzen",
+			"Setz den ganzen Fuß auf",
+			"Wärm Hüften und Sprunggelenke auf",
+			"Brich ab, wenn du das Gleichgewicht verlierst"
+		],
+		"steps": [
+			"Setz den vorderen Fuß ganz auf die Mitte der Box.",
+			"Drück dich über die Ferse hoch, streck Hüfte und Knie und steig auf die Box.",
+			"Zieh den hinteren Fuß nach, lass ihn schweben oder stell ihn ab, und spann das Gesäß an.",
+			"Senk den hinteren Fuß kontrolliert zum Boden ab.",
+			"Steig mit dem vorderen Fuß zurück in die Ausgangsposition.",
+			"Wechsle nach deinen Wiederholungen das Führungsbein.",
+			"Halte den Oberkörper aufrecht."
+		],
+		"cues": [
+			"Über die Ferse drücken",
+			"Oberkörper aufrecht",
+			"Core fest",
+			"Knie in Richtung Zehen",
+			"Kontrolliert absenken",
+			"Oben Gesäß anspannen"
+		],
+		"mistakes": [
+			"Mit dem hinteren Fuß abstoßen",
+			"Nach vorn lehnen",
+			"Fuß nur halb auf der Box",
+			"Zu schnell heruntersteigen",
+			"Knie fällt nach innen",
+			"Lockerer Core"
+		]
+	},
+	"kettlebell-sumo-deadlift": {
+		"description": "Beim Sumo-Kreuzheben mit der Kettlebell trainierst du im breiten Stand Gesäßmuskeln, Beinbeuger und Adduktoren für Kraft im Unterkörper und Stabilität in der Hüfte; der Fokus liegt auf dem Hip Hinge bei weniger Belastung für den unteren Rücken.",
+		"breathing": "Atme beim Absenken ein und spann den Core an; atme kräftig aus, wenn du dich aus der Hüfte hochdrückst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Lern die Technik mit leichterem Gewicht",
+			"Trag Schuhe mit flacher Sohle, für mehr Stabilität",
+			"Spann den Core an, um die Wirbelsäule zu schützen"
+		],
+		"steps": [
+			"Drück dich über die Fersen hoch, streck Knie und Hüfte gleichzeitig und halt die Kettlebell nah am Körper.",
+			"Steh aufrecht, Hüfte und Knie ganz gestreckt, das Gesäß angespannt.",
+			"Schieb zuerst die Hüfte nach hinten und beug dann die Knie, um die Kettlebell kontrolliert abzusenken.",
+			"Halte die Wirbelsäule neutral und den Core die ganze Zeit angespannt.",
+			"Setz die Kettlebell zwischen den Wiederholungen kurz auf dem Boden ab."
+		],
+		"cues": [
+			"Zuerst die Hüfte nach hinten",
+			"Knie in Richtung Zehen",
+			"Gewicht senkrecht führen",
+			"Oben Gesäß anspannen",
+			"Brust raus, Blick nach vorn"
+		],
+		"mistakes": [
+			"Runder Rücken beim Heben",
+			"Knie fallen nach innen",
+			"Zu viel Kniebeuge, zu wenig Hip Hinge",
+			"Oben überstrecken"
+		]
+	},
+	"kettlebell-sumo-deadlift-to-high-pull": {
+		"description": "Dynamische Mehrgelenksübung für den ganzen Körper aus Sumo-Kreuzheben und High Pull mit der Kettlebell. Trainiert Gesäßmuskeln, Beinbeuger, Quadrizeps, Trapezmuskel und Schultern und baut Power, Kraft und Kondition auf.",
+		"breathing": "Atme beim Absenken der Kettlebell ein, spann den Core an und atme beim explosiven Zug kräftig aus.",
+		"safety": [
+			"Nicht bei akutem Schulter-Impingement oder Verletzungen im unteren Rücken",
+			"Nimm weniger Gewicht, wenn explosive Übungen neu für dich sind",
+			"Wärm Hüften und Schultern gründlich auf",
+			"Brich ab bei Schmerzen in Schultern oder Rücken",
+			"Sorg für genug Platz um dich herum, damit die Kettlebell frei schwingen kann"
+		],
+		"steps": [
+			"Drück dich über die Füße hoch, streck Hüfte und Knie und zieh die Kettlebell nah am Körper hoch.",
+			"Zieh in voller Streckung die Schultern explosiv hoch.",
+			"Zieh die Ellbogen hoch und weit nach außen und heb die Kettlebell auf Kinnhöhe.",
+			"Kehr die Bewegung um: Schieb die Hüfte nach hinten, beug die Knie und senk die Kettlebell kontrolliert ab.",
+			"Setz die Kettlebell leicht auf dem Boden ab und richte deine Haltung neu aus.",
+			"Geh ohne Pause fließend in die nächste Wiederholung."
+		],
+		"cues": [
+			"Boden wegdrücken",
+			"Erst Schultern hoch, dann ziehen",
+			"Ellbogen hoch und weit",
+			"Gewicht nah am Körper",
+			"Wirbelsäule immer neutral",
+			"Explosiv aus der Hüfte"
+		],
+		"mistakes": [
+			"Runder Rücken im Hip Hinge",
+			"Zuerst mit den Armen ziehen",
+			"Knie fallen nach innen",
+			"Schultern nach vorn hochziehen",
+			"Kettlebell unkontrolliert fallen lassen",
+			"Hüfte nicht ganz gestreckt"
+		]
+	},
+	"kettlebell-sumo-squat": {
+		"description": "Die Sumo-Kniebeuge mit der Kettlebell ist eine Kniebeuge-Variante im breiten Stand für Gesäßmuskeln, Quadrizeps und Adduktoren, die Kraft im Unterkörper, Hüftbeweglichkeit und Stabilität aufbaut.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme beim Hochkommen kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Knie- oder Hüftschmerzen",
+			"Wärm Hüften und Sprunggelenke auf",
+			"Nimm weniger Gewicht, wenn die Technik nachlässt",
+			"Brich ab bei Beschwerden im unteren Rücken",
+			"Steh sicher"
+		],
+		"steps": [
+			"Atme ein, schieb die Hüfte nach hinten und beug dabei die Knie.",
+			"Geh runter, bis die Oberschenkel parallel zum Boden sind; die Knie zeigen in Richtung Zehen.",
+			"Halt unten kurz inne, der Rücken bleibt gerade.",
+			"Atme aus und drück dich über die Fersen hoch.",
+			"Spann oben das Gesäß an.",
+			"Mach alle Wiederholungen mit aufrechtem Oberkörper."
+		],
+		"cues": [
+			"Knie nach außen, wie die Zehen",
+			"Brust raus, Rücken gerade",
+			"Über die Fersen drücken",
+			"Oben Gesäß anspannen",
+			"Core immer fest"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Runder unterer Rücken",
+			"Nicht tief genug",
+			"Zu weit nach vorn lehnen",
+			"Zu lockerer Griff"
+		]
+	},
+	"kettlebell-swing-clean": {
+		"description": "Explosiver Hip Hinge, bei dem die Kettlebell aus dem Swing in die Rack-Position kommt. Trainiert Gesäßmuskeln, Beinbeuger und Core für Power, Kraft und Kondition; baut auf dem einfachen Swing auf und verlangt mehr Kontrolle.",
+		"breathing": "Atme beim Zurückschwingen ein und spann den Core an; atme beim Hüftstoß und beim Strecken kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Beherrsch zuerst den einfachen Swing",
+			"Lern die Technik mit leichtem Gewicht",
+			"Sorg für genug Platz für die Schwungbewegung",
+			"Spann den Core an, damit du nicht ins Hohlkreuz gehst"
+		],
+		"steps": [
+			"Schwing die Kettlebell zwischen den Beinen nach hinten, mit tiefem Hip Hinge und neutraler Wirbelsäule.",
+			"Schieb die Hüfte explosiv nach vorn und streck die Knie, um die Kettlebell nach oben zu bringen; der Arm führt nur.",
+			"Zieh den Ellbogen nah am Körper nach hinten, während die Kettlebell auf Brusthöhe steigt.",
+			"Dreh die Hand, stoß sie durch den Griff und fang die Kettlebell in der Rack-Position an Unterarm und Bizeps ab.",
+			"Lass die Kettlebell leicht nach vorn fallen und geh direkt ins nächste Zurückschwingen."
+		],
+		"cues": [
+			"Aus der Hüfte, nicht aus den Armen.",
+			"Kettlebell nah am Körper.",
+			"Hand durchstoßen in die Rack-Position.",
+			"Wirbelsäule neutral.",
+			"Oben Gesäß anspannen."
+		],
+		"mistakes": [
+			"Kettlebell schlägt auf den Unterarm",
+			"Mit den Armen schwingen statt aus der Hüfte",
+			"Runder Rücken im Hip Hinge",
+			"Kettlebell entfernt sich vom Körper",
+			"Oben überstreckte Wirbelsäule"
+		]
+	},
+	"kettlebell-turkish-get-up": {
+		"description": "Komplexe Ganzkörperübung, bei der du mit der Kettlebell über dem Kopf aus der Rückenlage in den Stand kommst. Trainiert Schultern, Core und Gesäßmuskeln und verbessert Stabilität und Koordination.",
+		"breathing": "Atme vor dem Start ein, atme beim Aufrollen aus, atme in den Übergängen normal weiter und halt den Core fest angespannt.",
+		"safety": [
+			"Lern die Bewegung zuerst ohne Gewicht",
+			"Halte das Handgelenk gerade",
+			"Brich ab bei Schulterschmerzen",
+			"Sorg für genug Platz"
+		],
+		"steps": [
+			"Roll dich auf den gegenüberliegenden Ellbogen, das Gewicht bleibt fest über dem Kopf.",
+			"Drück dich auf die Hand hoch und heb die Brust.",
+			"Heb die Hüfte an und führ das gestreckte Bein nach hinten in den Kniestand.",
+			"Richte die Hüfte auf, bis du aufrecht kniest.",
+			"Steh über den vorderen Fuß auf.",
+			"Kehr die Bewegung langsam um, bis du wieder in der Ausgangsposition bist."
+		],
+		"cues": [
+			"Blick auf die Kettlebell",
+			"Arm senkrecht",
+			"Schultern übereinander",
+			"Bewusst bewegen",
+			"Core anspannen"
+		],
+		"mistakes": [
+			"Ellbogen beugt sich",
+			"Zu hastig",
+			"Ferse hebt ab",
+			"Spannung im Core verlieren",
+			"Blick weg vom Gewicht"
+		]
+	},
+	"kettlebell-upright-row": {
+		"description": "Beim aufrechten Rudern mit der Kettlebell ziehst du das Gewicht von den Oberschenkeln zur Brust und trainierst Schultern, Trapezmuskel und Rautenmuskeln für Kraft und Muskelaufbau im Oberkörper; kontrolliertes senkrechtes Ziehen für breitere Schultern.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochziehen aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei Schulter-Impingement",
+			"Halte die Ellbogen unter Schulterhöhe, damit nichts eingeklemmt wird",
+			"Fang leicht an, bis die Technik sitzt",
+			"Lass dich bei Vorerkrankungen fachlich beraten"
+		],
+		"steps": [
+			"Zieh die Kettlebell mit den Ellbogen voran nach oben und halt sie nah am Körper.",
+			"Führ die Ellbogen nach außen und oben, bis die Kettlebell auf Brusthöhe ist.",
+			"Zieh oben die Schulterblätter zusammen.",
+			"Senk die Kettlebell langsam und kontrolliert in die Ausgangsposition ab.",
+			"Halte die Wirbelsäule die ganze Zeit neutral."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Gewicht nah am Körper",
+			"Schulterblätter zusammen",
+			"Kontrolliert absenken",
+			"Schultern neutral"
+		],
+		"mistakes": [
+			"Ellbogen zu hoch ziehen",
+			"Mit Schwung arbeiten",
+			"Runde Schultern",
+			"Core nicht angespannt",
+			"Zu viel Gewicht"
+		]
+	},
+	"kettlebell-walking-lunge": {
+		"description": "Ausfallschritte im Gehen mit der Kettlebell sind eine einbeinige Mehrgelenksübung für Quadrizeps, Gesäßmuskeln und Beinbeuger. Sie bauen Kraft, Stabilität und Gleichgewicht auf und helfen bei Bewegungen im Alltag und im Sport.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme aus, wenn du dich über die vordere Ferse hochdrückst.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Nimm anfangs wegen des Gleichgewichts leichtere Gewichte",
+			"Geh auf einem stabilen Untergrund",
+			"Brich ab, wenn die Technik nachlässt",
+			"Wärm zuerst Hüften und Sprunggelenke auf"
+		],
+		"steps": [
+			"Mach mit dem rechten Bein einen Schritt nach vorn und setz von der Ferse zu den Zehen auf.",
+			"Beug beide Knie, bis das hintere Knie knapp über dem Boden schwebt.",
+			"Halte das vordere Knie über dem Sprunggelenk und den Oberkörper aufrecht.",
+			"Drück dich über die vordere Ferse hoch und zieh das hintere Bein nach vorn.",
+			"Geh direkt mit dem linken Bein in den nächsten Ausfallschritt.",
+			"Wechsle fortlaufend die Beine und bleib kontrolliert und im Gleichgewicht."
+		],
+		"cues": [
+			"Core fest",
+			"Knie über dem Sprunggelenk",
+			"Über die Ferse drücken",
+			"Oberkörper aufrecht",
+			"Kontrolliert schreiten"
+		],
+		"mistakes": [
+			"Knie fällt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Zu kurze Schritte, zu wenig Tiefe",
+			"Hinteres Knie knallt auf den Boden",
+			"Gleichgewicht verlieren durch Hetzen"
+		]
+	},
+	"kettlebell-wood-chop": {
+		"description": "Dynamischer Kettlebell-Schwung diagonal vor dem Körper für schräge und gerade Bauchmuskeln und Latissimus, der Rotationskraft und Core-Stabilität aufbaut; beliebt im funktionellen Training für Sportarten wie Golf.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Schwung kräftig aus und halt den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Fang mit leichtem Gewicht an",
+			"Halte die Wirbelsäule neutral",
+			"Sorg für genug Platz",
+			"Brich ab, wenn die Technik nachlässt"
+		],
+		"steps": [
+			"Spann den Core an und dreh dich aus der Hüfte.",
+			"Dreh den Oberkörper explosiv und schwing die Kettlebell diagonal vor dem Körper zur gegenüberliegenden Schulter.",
+			"Treib die Bewegung mit Gesäß und Hüfte an und dreh dabei den hinteren Fuß mit.",
+			"Streck dich oben ganz, die Arme gestreckt.",
+			"Führ die Kettlebell kontrolliert zurück in die Ausgangsposition.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Drehung aus der Hüfte",
+			"Blick folgt der Kettlebell",
+			"Core fest anspannen",
+			"Hinteren Fuß mitdrehen",
+			"Oben Gesäß anspannen"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Schwung statt Kontrolle",
+			"Drehung aus den Knien",
+			"Zu fest zugreifen",
+			"Fuß nicht mitdrehen"
+		]
+	},
+	"kipping-pull-up": {
+		"description": "Dynamisches vertikales Ziehen, bei dem Schwung aus Hüfte und Core Latissimus und Oberkörper unterstützt. Trainiert Rücken, Arme und Core für viele Wiederholungen, Kondition und Power in CrossFit-Workouts.",
+		"breathing": "Atme beim Ablassen und in der Bogenspannung ein; atme beim Hüftstoß und beim Ziehen kräftig aus.",
+		"safety": [
+			"Nicht bei Schulter-Impingement oder instabilen Schultern",
+			"Schaff zuerst 1–3 strikte Klimmzüge",
+			"Umschließ die Stange ganz mit den Daumen",
+			"Kontrollier den Schwung, um die Gelenke zu schonen",
+			"Begrenz das Volumen, um Überlastung zu vermeiden",
+			"Lass dir die Technik von einem Coach zeigen"
+		],
+		"steps": [
+			"Starte den Kip-Schwung in den Hohlkörper: wegdrücken, Füße nach vorn, Core fest.",
+			"Geh über in die Bogenspannung: Brust nach vorn, Füße hinter die Stange.",
+			"Streck die Hüfte explosiv nach vorn und heb die Knie leicht, während der Körper in den Hohlkörper schwingt.",
+			"Zieh kräftig an der Stange und beug die Ellbogen, bis das Kinn über der Stange ist.",
+			"Drück dich direkt danach von der Stange weg, um den Schwung neu aufzubauen.",
+			"Lass dich kontrolliert über die Bogenspannung in den Hohlkörper ab und halt die Spannung für die nächste Wiederholung."
+		],
+		"cues": [
+			"Schultern leiten den Zug",
+			"Core immer fest",
+			"Explosiv aus der Hüfte",
+			"Ellbogen zu den Rippen",
+			"Oben wegdrücken",
+			"Körperspannung halten"
+		],
+		"mistakes": [
+			"Unkontrolliertes Zappeln",
+			"Core zu wenig angespannt",
+			"Zu wenig Kraft für strikte Klimmzüge",
+			"Zu viel Schwung",
+			"Oben keine volle Bewegung",
+			"Zu enger Griff"
+		]
+	},
+	"landmine-romanian-deadlift": {
+		"description": "Hip Hinge mit der Langhantel in der Landmine für Beinbeuger und Gesäßmuskeln, der Kraft und Stabilität in der hinteren Kette aufbaut; gut für Muskelaufbau und zur Verletzungsvorbeugung.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme kräftig aus, wenn du die Hüfte nach vorn schiebst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Fang leicht an, bis die Technik sitzt",
+			"Brich ab, wenn der Rücken durch steife Beinbeuger rund wird",
+			"Sichere die Landmine, damit nichts verrutscht"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte, greif das Stangenende mit beiden Händen im Obergriff und richte dich auf, die Stange an den Oberschenkeln.",
+			"Schieb die Hüfte nach hinten, die Knie leicht gebeugt und die Wirbelsäule neutral.",
+			"Senk die Stange in einem Bogen nah an den Beinen ab, bis du eine deutliche Dehnung in den Beinbeugern spürst.",
+			"Schieb die Hüfte mit Gesäß und Beinbeugern nach vorn und komm zurück in die Ausgangsposition.",
+			"Spann oben das Gesäß an, ohne den Rücken zu überstrecken."
+		],
+		"cues": [
+			"Zuerst die Hüfte nach hinten",
+			"Stange nah an den Beinen",
+			"Wirbelsäule immer neutral",
+			"Zum Aufrichten Gesäß anspannen",
+			"Dehnung in den Beinbeugern spüren"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Knie zu stark gebeugt",
+			"Stange wandert nach vorn",
+			"Oben überstrecken"
+		]
+	}
+}

@@ -1,0 +1,2235 @@
+{
+	"resistance-band-squat": {
+		"description": "Variante du squat avec un élastique coincé sous les pieds et tenu à hauteur d’épaules, qui cible les quadriceps et les fessiers pour développer la force et l’endurance du bas du corps ; doux pour les articulations et adaptable à tous les niveaux.",
+		"breathing": "Inspire en descendant dans le squat ; expire en remontant, en restant gainé.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Choisis une résistance adaptée",
+			"Échauffe d’abord tes articulations et tes muscles",
+			"Ne laisse pas l’élastique glisser sous tes pieds"
+		],
+		"steps": [
+			"Gaine-toi, poitrine sortie et colonne neutre.",
+			"Recule les hanches et plie les genoux pour descendre jusqu’à avoir les cuisses parallèles au sol.",
+			"Pousse les genoux vers l’extérieur contre la tension de l’élastique.",
+			"Pousse dans les talons pour tendre les hanches et les genoux, en serrant les fessiers en haut.",
+			"Garde le contrôle sans verrouiller complètement les genoux."
+		],
+		"cues": [
+			"Genoux dans l’axe des pieds",
+			"Poitrine sortie, regard devant",
+			"Pousse dans les talons",
+			"Serre les fessiers en haut"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Bas du dos arrondi",
+			"Poids sur la pointe des pieds",
+			"Amplitude incomplète"
+		]
+	},
+	"resistance-band-squat-to-press": {
+		"description": "Exercice polyarticulaire qui sollicite tout le corps en enchaînant un squat et un développé au-dessus de la tête avec un élastique ; il cible les quadriceps, les épaules, les fessiers et le tronc pour développer la force, la puissance et la coordination.",
+		"breathing": "Inspire pendant la descente du squat ; expire pendant la remontée et le développé.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Garde la colonne neutre",
+			"Ne laisse pas les genoux rentrer",
+			"Arrête en cas de douleur articulaire",
+			"Choisis une tension d’élastique adaptée"
+		],
+		"steps": [
+			"Gaine-toi et inspire.",
+			"Recule les hanches et plie les genoux pour descendre jusqu’à avoir les cuisses parallèles au sol.",
+			"Pousse dans les talons pour tendre les hanches et les genoux et te relever.",
+			"En même temps, pousse l’élastique au-dessus de la tête jusqu’à avoir les bras tendus.",
+			"Redescends l’élastique sous contrôle jusqu’aux épaules.",
+			"Recommence l’enchaînement."
+		],
+		"cues": [
+			"Les hanches reculent d’abord",
+			"Genoux dans l’axe des pieds",
+			"Gainage serré tout du long",
+			"Bras bien tendus en haut",
+			"Poitrine sortie, grandis-toi"
+		],
+		"mistakes": [
+			"Hanches qui ne reculent pas assez",
+			"Dos rond",
+			"Genoux qui rentrent",
+			"Pas de gainage",
+			"Bras pas complètement tendus"
+		]
+	},
+	"resistance-band-squat-with-row": {
+		"description": "Exercice polyarticulaire à l’élastique qui sollicite tout le corps en associant un squat pour les quadriceps et les fessiers à un tirage pour les dorsaux et le haut du dos, afin de développer la force, l’endurance et la coordination.",
+		"breathing": "Inspire en descendant dans le squat, expire en te relevant et en tirant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou au dos",
+			"Vérifie que l’élastique est bien fixé",
+			"Arrête en cas de douleur"
+		],
+		"steps": [
+			"Recule les hanches et plie les genoux pour descendre en squat jusqu’à avoir les cuisses parallèles au sol.",
+			"Pousse dans les talons pour te relever en tirant les poignées vers le buste.",
+			"Serre les omoplates en fin de tirage.",
+			"Tends les bras devant toi en redescendant dans le squat suivant.",
+			"Garde le buste droit pendant tout le mouvement."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Serre les omoplates",
+			"Gainage serré",
+			"Genoux dans l’axe des pieds",
+			"Poitrine sortie"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Dos rond",
+			"Utiliser l’élan",
+			"Bras qui partent trop loin devant"
+		]
+	},
+	"resistance-band-standing-donkey-kick": {
+		"description": "Extension de hanche debout avec une mini-bande autour des chevilles, qui cible les fessiers pour la force et l’activation ; utilisée dans les séances bas du corps pour galber et stabiliser.",
+		"breathing": "Inspire en revenant au départ ; expire en tendant la jambe et en serrant les fessiers. Reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends un élastique plus léger si tu as du mal à garder l’équilibre",
+			"Place bien l’élastique pour qu’il ne glisse pas",
+			"Arrête en cas de gêne à la hanche",
+			"Garde toujours la colonne neutre"
+		],
+		"steps": [
+			"Mets ton poids sur la jambe d’appui, la jambe qui travaille légèrement en arrière, pointe du pied au sol.",
+			"Plie légèrement le genou de la jambe qui travaille et pousse-la vers l’arrière et vers le haut contre la résistance de l’élastique.",
+			"Serre les fessiers en fin d’extension, hanches à niveau.",
+			"Marque une courte pause pour bien contracter.",
+			"Ramène la jambe sous contrôle en résistant à l’élastique.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Serre fort les fessiers",
+			"Hanches face à l’avant",
+			"Genou souple, pas verrouillé",
+			"Gainé, sans cambrer",
+			"Bouge uniquement depuis la hanche",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Balancer la jambe",
+			"Pencher le buste en avant",
+			"Élastique qui glisse des chevilles",
+			"Hanches pas à niveau"
+		]
+	},
+	"resistance-band-standing-external-rotation": {
+		"description": "Rotation externe de l’épaule contre un élastique, qui cible les muscles de la coiffe des rotateurs pour stabiliser l’épaule et prévenir les blessures ; souvent utilisée en rééducation et à l’échauffement chez les sportifs qui travaillent bras au-dessus de la tête.",
+		"breathing": "Inspire en revenant au départ ; expire pendant la rotation vers l’extérieur. Reste gainé tout du long.",
+		"safety": [
+			"Commence avec une résistance légère pour éviter de forcer",
+			"Arrête en cas de douleur à l’épaule",
+			"Coince une serviette entre le coude et le corps pour garder la bonne position",
+			"À éviter en cas de blessure aiguë à l’épaule",
+			"Demande l’avis d’un professionnel si tu l’utilises en rééducation"
+		],
+		"steps": [
+			"Place l’avant-bras devant le ventre, élastique en tension.",
+			"Tourne l’avant-bras vers l’extérieur, loin du corps, en gardant le coude collé contre toi.",
+			"Contracte les muscles de l’épaule en fin de rotation.",
+			"Marque une courte pause en rotation externe complète.",
+			"Ramène lentement l’avant-bras en position de départ en contrôlant l’élastique.",
+			"Fais tes répétitions d’un côté, puis change de bras."
+		],
+		"cues": [
+			"Coude collé au corps",
+			"Tourne uniquement depuis l’épaule",
+			"Épaules basses",
+			"Contrôle le retour",
+			"Serre en fin de rotation"
+		],
+		"mistakes": [
+			"Coude qui s’écarte",
+			"Hausser les épaules",
+			"Utiliser l’élan",
+			"Laisser l’élastique revenir d’un coup",
+			"Bouger le haut du bras au lieu de l’avant-bras"
+		]
+	},
+	"resistance-band-standing-hip-abduction": {
+		"description": "L’abduction de hanche debout à l’élastique isole le moyen fessier et le tenseur du fascia lata pour améliorer la stabilité des hanches, l’équilibre et l’alignement du bas du corps ; utilisée en prévention des blessures et en renforcement complémentaire.",
+		"breathing": "Inspire en redescendant la jambe ; expire en la levant et reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche ou au genou",
+			"Prends un élastique plus léger si ta technique se dégrade",
+			"Arrête si tu sens une tension dans le bas du dos",
+			"Bouge lentement pour ne pas prendre d’élan"
+		],
+		"steps": [
+			"Garde le buste droit et les hanches à niveau.",
+			"Lève lentement une jambe sur le côté contre la tension de l’élastique, genou tendu.",
+			"Marque une courte pause en haut en serrant l’extérieur de la hanche.",
+			"Ramène la jambe sous contrôle en résistant à l’élastique.",
+			"Change de côté après tes répétitions.",
+			"Garde le poids bien réparti sur le pied d’appui."
+		],
+		"cues": [
+			"Hanches face à l’avant",
+			"Jambe tendue sur le côté",
+			"Serre le fessier sur le côté",
+			"Buste qui ne penche pas",
+			"Contrôle l’élastique"
+		],
+		"mistakes": [
+			"Se pencher sur le côté",
+			"Balancer la jambe",
+			"Remonter la hanche opposée",
+			"Laisser l’élastique revenir d’un coup",
+			"Pas assez gainé"
+		]
+	},
+	"resistance-band-standing-hip-extension": {
+		"description": "Extension de hanche debout à l’élastique qui cible les fessiers et les ischio-jambiers pour renforcer et stabiliser les hanches ; idéale en activation et en travail complémentaire dans les séances bas du corps.",
+		"breathing": "Inspire en revenant au départ ; expire en tendant la jambe et en te gainant.",
+		"safety": [
+			"Choisis un élastique à la bonne résistance pour garder une bonne technique",
+			"Arrête en cas de douleur au bas du dos",
+			"Assure-toi d’avoir des appuis stables pour ne pas glisser",
+			"Demande l’avis d’un professionnel en cas de problème de hanche ou de dos"
+		],
+		"steps": [
+			"Mets ton poids sur la jambe d’appui, genou légèrement fléchi.",
+			"Tends la jambe qui travaille droit vers l’arrière en poussant dans le talon.",
+			"Serre le fessier en extension complète sans cambrer le dos.",
+			"Marque une courte pause pour bien contracter.",
+			"Ramène lentement la jambe au départ en gardant l’élastique en tension.",
+			"Change de jambe une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Serre fort les fessiers",
+			"Reste gainé",
+			"Buste stable",
+			"Sans cambrer"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Balancer la jambe",
+			"Se pencher en avant",
+			"Trop plier le genou de la jambe qui travaille",
+			"Perdre l’équilibre et pencher sur le côté"
+		]
+	},
+	"resistance-band-standing-wood-chop": {
+		"description": "Exercice de rotation à l’élastique qui cible les obliques et le tronc pour développer la force et la stabilité en rotation ; améliore la puissance utile dans des sports comme le golf ou le tennis.",
+		"breathing": "Inspire en revenant au départ ; expire fort pendant la rotation.",
+		"safety": [
+			"Fixe solidement le point d’ancrage",
+			"Vérifie que l’élastique n’est pas abîmé",
+			"Commence avec une résistance légère",
+			"À éviter en cas de blessure aiguë au dos",
+			"Demande l’avis d’un professionnel en cas de perte osseuse"
+		],
+		"steps": [
+			"Gaine-toi et plie légèrement les genoux.",
+			"Tourne le buste et les hanches à l’opposé de l’ancrage en tirant l’élastique en diagonale devant toi jusqu’à la hanche opposée.",
+			"Garde les bras tendus sans les verrouiller et fais partir le mouvement du tronc.",
+			"Laisse le pied arrière pivoter naturellement.",
+			"Reviens lentement au départ en résistant à l’élastique.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Le mouvement part du tronc",
+			"Les hanches tournent avec le buste",
+			"Bras tendus",
+			"Colonne neutre",
+			"Résiste au retour"
+		],
+		"mistakes": [
+			"Utiliser l’élan au lieu de contrôler",
+			"Arrondir le dos pendant la rotation",
+			"Hanches bloquées, buste qui ne tourne pas",
+			"Tirer avec les bras au lieu du tronc",
+			"Laisser l’élastique revenir trop vite"
+		]
+	},
+	"resistance-band-step-up": {
+		"description": "Montée sur une plateforme avec un élastique, qui cible les fessiers et les quadriceps pour développer la force, l’équilibre et la condition physique du bas du corps ; la résistance variable augmente le travail musculaire.",
+		"breathing": "Inspire en descendant, expire en montant tout en restant gainé.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Utilise une plateforme stable pour ne pas glisser",
+			"Choisis une résistance d’élastique adaptée",
+			"À éviter en cas de douleur aiguë au genou",
+			"Garde le genou dans l’axe des orteils"
+		],
+		"steps": [
+			"Pose tout le pied avant au centre de la plateforme.",
+			"Pousse dans le talon pour te hisser en haut, contre la résistance de l’élastique.",
+			"Ramène le pied arrière à côté du pied avant, en haut.",
+			"Serre les fessiers en haut et garde le genou dans l’axe des orteils.",
+			"Redescends lentement le pied arrière au sol sous contrôle.",
+			"Descends le pied avant pour revenir au départ.",
+			"Change de jambe d’appui après tes répétitions."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Genoux dans l’axe des pieds",
+			"Gainage serré",
+			"Élastique toujours en tension",
+			"Poitrine sortie"
+		],
+		"mistakes": [
+			"Se pencher en avant",
+			"Genou qui rentre",
+			"Utiliser l’élan",
+			"Pied à moitié sur la plateforme",
+			"Descendre trop vite"
+		]
+	},
+	"resistance-band-t-bar-row": {
+		"description": "Tirage horizontal avec des élastiques sur une T-Bar ou un landmine, qui cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le haut du dos, améliorer la posture et favoriser la prise de muscle ; on l’adapte avec la tension des élastiques.",
+		"breathing": "Inspire en tendant les bras, expire en tirant vers la poitrine tout en restant gainé.",
+		"safety": [
+			"Vérifie que les élastiques ne sont pas abîmés avant de t’en servir.",
+			"Ne tire pas trop sur les élastiques.",
+			"Fixe solidement les points d’ancrage.",
+			"Ne lâche pas un élastique en tension."
+		],
+		"steps": [
+			"Tire les coudes vers l’arrière pour serrer les omoplates.",
+			"Tire l’élastique et la barre vers le bas de la poitrine.",
+			"Contracte les muscles du dos en fin de tirage.",
+			"Tends lentement les bras pour revenir au départ.",
+			"Garde la colonne neutre tout du long."
+		],
+		"cues": [
+			"Serre les omoplates.",
+			"Tire avec le dos, pas les bras.",
+			"Gainage serré.",
+			"Contrôle le retour."
+		],
+		"mistakes": [
+			"Bas du dos arrondi.",
+			"Utiliser l’élan.",
+			"Coudes trop écartés.",
+			"Élastiques mal fixés."
+		]
+	},
+	"resistance-band-tricep-kickback": {
+		"description": "Exercice d’isolation à l’élastique où l’on tend le bras vers l’arrière, qui cible les triceps pour la force et l’hypertrophie. L’élastique garde une tension constante sur le muscle ; idéal pour s’entraîner à la maison.",
+		"breathing": "Inspire pendant le retour ; expire en tendant les bras.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Assure tes appuis pour ne pas glisser",
+			"À éviter en cas de douleur aiguë au coude",
+			"Garde l’élastique toujours en tension",
+			"Arrête en cas de gêne à l’épaule"
+		],
+		"steps": [
+			"Expire et tends les bras droit vers l’arrière en dépliant les coudes.",
+			"Serre les triceps en extension complète.",
+			"Inspire et plie lentement les coudes pour ramener les avant-bras en position de départ.",
+			"Garde le haut des bras immobile tout du long.",
+			"Garde la colonne neutre et reste gainé."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Haut des bras fixe",
+			"Serre en haut",
+			"Contrôle le retour",
+			"Colonne toujours neutre"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Prendre de l’élan avec les épaules",
+			"Cambrer le dos",
+			"Laisser l’élastique revenir d’un coup",
+			"Extension incomplète"
+		]
+	},
+	"resistance-band-tricep-pushdown": {
+		"description": "Exercice d’isolation à l’élastique qui cible les triceps par l’extension du coude pour renforcer les bras ; l’élastique est fixé en hauteur et on pousse vers le bas.",
+		"breathing": "Expire en poussant l’élastique vers le bas ; inspire en contrôlant le retour.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas déchiré",
+			"Assure-toi que l’ancrage est solide",
+			"Ne laisse pas l’élastique revenir d’un coup"
+		],
+		"steps": [
+			"Gaine-toi et garde la poitrine sortie.",
+			"Expire et pousse les poignées vers le bas jusqu’à avoir les bras complètement tendus.",
+			"Serre fort les triceps en bas.",
+			"Inspire et remonte lentement, en t’arrêtant quand les avant-bras sont parallèles au sol.",
+			"Garde les coudes collés au corps pendant tout le mouvement."
+		],
+		"cues": [
+			"Coudes collés",
+			"Serre les triceps",
+			"Épaules basses",
+			"Gainage serré",
+			"Contrôle la remontée"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Utiliser l’élan",
+			"Épaules enroulées",
+			"Amplitude raccourcie",
+			"Se placer trop loin en arrière"
+		]
+	},
+	"reverse-plank": {
+		"description": "Gainage isométrique au poids du corps qui cible les fessiers, les ischio-jambiers et le tronc pour renforcer et stabiliser la chaîne postérieure ; sert à améliorer la posture, l’endurance et le gainage de tout le corps.",
+		"breathing": "Respire calmement et profondément, en expirant pour te gainer, sans bloquer ta respiration.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au poignet, à l’épaule ou au dos.",
+			"Garde la colonne neutre pour ne pas forcer.",
+			"Fais la variante sur les avant-bras si tu as mal aux poignets.",
+			"Demande l’avis d’un professionnel en cas de problème existant comme une hernie discale.",
+			"Progresse petit à petit à partir de la version genoux fléchis."
+		],
+		"steps": [
+			"Appuie dans les paumes et les talons pour monter les hanches vers le plafond.",
+			"Tends complètement les bras et les jambes sans verrouiller les articulations.",
+			"Place les épaules au-dessus des mains et regarde vers le haut.",
+			"Serre les fessiers et gaine-toi pour que les hanches ne tombent pas.",
+			"Garde le corps bien aligné pendant tout le maintien.",
+			"Redescends lentement les hanches sous contrôle pour revenir au départ."
+		],
+		"cues": [
+			"Épaules basses et en arrière.",
+			"Serre bien les fessiers.",
+			"Corps gainé.",
+			"Regard au plafond.",
+			"Talons bien ancrés au sol."
+		],
+		"mistakes": [
+			"Hanches qui tombent faute de gainage.",
+			"Bas du dos trop cambré.",
+			"Tête trop basculée.",
+			"Coudes ou genoux verrouillés.",
+			"Respiration trop courte."
+		]
+	},
+	"ring-dip": {
+		"description": "Poussée verticale au poids du corps aux anneaux de gym, qui cible la poitrine, les triceps et les épaules pour développer la force et la stabilité du haut du corps ; souvent fait avec une assistance pour les débutants.",
+		"breathing": "Inspire en descendant, gaine-toi, puis expire fort en poussant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de conflit à l’épaule",
+			"Progresse petit à petit à partir de variantes assistées",
+			"Contrôle la descente pour protéger tes articulations",
+			"Vérifie que les anneaux sont solidement accrochés",
+			"Arrête en cas de douleur vive au coude ou à l’épaule"
+		],
+		"steps": [
+			"Prends les anneaux en prise neutre, paumes face à face, pouces refermés.",
+			"Plie les coudes pour descendre jusqu’à ce que les épaules passent sous les coudes, coudes près du corps et poitrine en avant.",
+			"Pousse dans les mains et les triceps pour tendre complètement les bras et revenir en appui.",
+			"Garde le corps creux, fessiers et quadriceps serrés tout du long.",
+			"Verrouille les bras en haut, épaules basses et en rotation externe."
+		],
+		"cues": [
+			"Coudes près du corps",
+			"Épaules basses et en arrière",
+			"Gainage serré, sans balancer",
+			"Pousse fort les anneaux vers le bas",
+			"Corps creux"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Hausser les épaules",
+			"Rebondir en bas",
+			"Trop se pencher en avant",
+			"S’appuyer sur les sangles"
+		]
+	},
+	"ring-pull-up": {
+		"description": "Tirage vertical aux anneaux de gym qui cible les dorsaux, les biceps et le haut du dos pour développer la force et la stabilité du haut du corps ; l’instabilité sollicite plus le tronc et les épaules qu’une traction à la barre.",
+		"breathing": "Inspire pendant la descente, gaine-toi, puis expire fort pendant le tirage.",
+		"safety": [
+			"Vérifie que les anneaux sont solidement accrochés et supportent ton poids.",
+			"Échauffe bien tes épaules et ton dos.",
+			"Arrête en cas de douleur aux coudes ou aux poignets.",
+			"Progresse petit à petit à partir de variantes assistées.",
+			"Garde la colonne neutre pour ne pas forcer sur le bas du dos."
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers pour te stabiliser.",
+			"Serre et abaisse les omoplates pour amorcer le tirage.",
+			"Tire les coudes vers le bas et l’arrière en laissant les poignets tourner naturellement.",
+			"Monte la poitrine vers les anneaux jusqu’à ce que les clavicules touchent le bas des anneaux.",
+			"Marque une courte pause en haut, menton au-dessus des anneaux.",
+			"Redescends lentement sous contrôle jusqu’à avoir les bras tendus.",
+			"Recommence sans te balancer."
+		],
+		"cues": [
+			"Tire les anneaux vers les côtes.",
+			"Épaules loin des oreilles.",
+			"Gainage serré, sans balancer.",
+			"Coudes en arrière, pas sur les côtés.",
+			"Poitrine sortie en haut.",
+			"Contrôle la descente."
+		],
+		"mistakes": [
+			"Prendre de l’élan ou faire du kipping.",
+			"Hausser les épaules.",
+			"Amplitude incomplète.",
+			"Se pencher en arrière ou se cambrer.",
+			"Prise trop large ou trop serrée.",
+			"Négliger la phase excentrique."
+		]
+	},
+	"rocket-jump": {
+		"description": "Exercice pliométrique au poids du corps qui part d’un demi-squat et cible les quadriceps, les fessiers et les ischio-jambiers pour développer l’explosivité du bas du corps et la détente verticale ; utilisé en préparation physique et pour améliorer la performance.",
+		"breathing": "Inspire pendant la descente, expire fort pendant le saut explosif.",
+		"safety": [
+			"Échauffe-toi bien avant",
+			"Saute sur un sol amortissant pour ménager tes articulations",
+			"À éviter en cas de douleur aiguë au bas du corps",
+			"Progresse petit à petit pour éviter les blessures de surmenage"
+		],
+		"steps": [
+			"Descends en demi-squat en balançant les bras vers l’arrière pour prendre de l’élan.",
+			"Saute de façon explosive en poussant dans les talons et en tendant les hanches, les genoux et les chevilles.",
+			"Lance les bras vers l’avant et au-dessus de la tête pour monter le plus haut possible.",
+			"Si tu veux, ramène les genoux vers la poitrine au sommet du saut.",
+			"Réceptionne-toi en douceur sur l’avant des pieds, en pliant les genoux pour amortir jusqu’en squat."
+		],
+		"cues": [
+			"Pousse fort dans les talons",
+			"Reste gainé tout du long",
+			"Lance les bras avec force",
+			"Réception souple et contrôlée"
+		],
+		"mistakes": [
+			"Se réceptionner genoux verrouillés",
+			"Trop se pencher en avant",
+			"Pas assez d’élan avec les bras",
+			"Rester trop longtemps au sol"
+		]
+	},
+	"rotating-mountain-climber": {
+		"description": "Exercice de rotation du tronc au poids du corps, en planche, qui cible les obliques, les abdos et les fléchisseurs de hanche pour la stabilité, la force et le cardio ; on amène chaque genou vers le coude opposé, ce qui fait travailler tout le corps.",
+		"breathing": "Expire en amenant le genou vers l’avant ; inspire en revenant en planche.",
+		"safety": [
+			"Arrête en cas de douleur au dos",
+			"Garde les poignets bien alignés",
+			"À éviter en cas de problème aigu à l’épaule",
+			"Surélève les mains si tes poignets ont besoin d’être soulagés",
+			"Contrôle la vitesse pour garder une bonne technique"
+		],
+		"steps": [
+			"Gaine-toi et amène le genou droit en travers vers le coude gauche en tournant le buste.",
+			"Ramène lentement la jambe droite en position de planche.",
+			"Alterne en amenant le genou gauche vers le coude droit en tournant le buste.",
+			"Continue à alterner les jambes à un rythme contrôlé.",
+			"Garde le corps bien aligné tout du long.",
+			"Garde les hanches à niveau, sans les faire tourner."
+		],
+		"cues": [
+			"Tourne depuis le tronc",
+			"Planche bien gainée",
+			"Genou vers le coude opposé",
+			"Hanches face au sol",
+			"Respire régulièrement"
+		],
+		"mistakes": [
+			"Hanches qui tombent",
+			"Dos rond",
+			"Aller trop vite sans contrôle",
+			"Tourner les hanches",
+			"Hausser les épaules"
+		]
+	},
+	"rotating-toe-touches": {
+		"description": "Exercice au poids du corps qui cible surtout les ischio-jambiers, souvent utilisé à l’échauffement. Debout, pieds plus écartés que la largeur des épaules et bras tendus sur les côtés, jambes aussi tendues que possible, va chercher la cheville opposée avec une main en essayant d’amener la poitrine vers la cuisse. Remonte en position de départ et recommence en alternant les côtés.",
+		"breathing": "Expire en descendant et en tournant, inspire en revenant debout en position de départ.",
+		"safety": [
+			"Arrête tout de suite en cas de douleur vive au bas du dos ou aux ischio-jambiers.",
+			"Garde les genoux légèrement fléchis si tes ischio-jambiers manquent de souplesse."
+		],
+		"steps": [
+			"Plie aux hanches et tourne le buste en même temps.",
+			"Va chercher le pied ou la cheville opposés avec une main, en passant devant toi.",
+			"Garde les deux jambes aussi tendues que possible.",
+			"Reviens debout en position de départ sous contrôle.",
+			"Enchaîne tout de suite de l’autre côté."
+		],
+		"cues": [
+			"Jambes tendues",
+			"Plie aux hanches",
+			"Tourne avec la colonne",
+			"Contrôle le mouvement"
+		],
+		"mistakes": [
+			"Trop plier les genoux",
+			"Arrondir le haut du dos au lieu de plier aux hanches",
+			"Bâcler la rotation"
+		]
+	},
+	"runners-lunge-pose": {
+		"description": "Posture de yoga en fente basse et profonde qui étire les fléchisseurs de hanche et les ischio-jambiers tout en renforçant les quadriceps, les fessiers et le tronc ; utilisée dans les enchaînements de yoga pour gagner en mobilité de hanche, en souplesse du bas du corps et en équilibre.",
+		"breathing": "Inspire pour allonger la colonne et le buste ; expire pour descendre plus bas dans la fente et te gainer.",
+		"safety": [
+			"À éviter en cas de blessure aiguë à la hanche, au genou ou à la cheville",
+			"Pose le genou arrière au sol si tes hanches sont raides",
+			"N’arrondis pas le dos",
+			"Utilise des briques en cas de problème de poignets ou d’équilibre",
+			"Demande l’accord de ton médecin après une opération",
+			"Arrête en cas de douleur articulaire"
+		],
+		"steps": [
+			"Tends la jambe arrière, talon poussé vers l’arrière et cuisse engagée.",
+			"Mets les hanches face à l’avant et allonge la colonne du coccyx jusqu’à la tête.",
+			"Descends doucement les hanches vers le tapis en sentant l’étirement dans le fléchisseur de hanche arrière.",
+			"Pose les mains au sol ou sur des briques de chaque côté du pied avant pour te stabiliser.",
+			"Gaine-toi en rentrant le nombril vers la colonne.",
+			"Respire profondément et garde la position.",
+			"Recule le pied pour revenir au départ ou change de côté."
+		],
+		"cues": [
+			"Genou au-dessus de la cheville",
+			"Hanches face à l’avant",
+			"Colonne longue et neutre",
+			"Pousse le talon arrière",
+			"Tronc engagé",
+			"Regard devant"
+		],
+		"mistakes": [
+			"Genou avant qui dépasse la cheville",
+			"Dos rond",
+			"Hanches pas à niveau",
+			"Genou avant verrouillé",
+			"Respiration trop courte"
+		]
+	},
+	"scissor-kick": {
+		"description": "Exercice de gainage au poids du corps, sur le dos, qui cible le grand droit, les obliques et les fléchisseurs de hanche pour renforcer et stabiliser le tronc ; on alterne les mouvements de jambes en gardant la colonne neutre.",
+		"breathing": "Inspire quand les jambes s’écartent et expire quand elles se croisent ; reste gainé en continu.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Adapte l’exercice si tes fléchisseurs de hanche sont raides",
+			"Garde le dos plaqué au sol pour ne pas forcer",
+			"Demande un avis médical si tu es enceinte, après le premier trimestre",
+			"Arrête en cas de gêne à la nuque"
+		],
+		"steps": [
+			"Décolle les deux jambes de 15 à 30 cm du sol, genoux légèrement fléchis.",
+			"Écarte les jambes en V, puis croise la droite par-dessus la gauche.",
+			"Décroise et croise la gauche par-dessus la droite, comme des ciseaux.",
+			"Alterne les croisements en rythme sans toucher le sol.",
+			"Reste gainé, bassin neutre, tout du long.",
+			"Redescends les jambes sous contrôle à la fin de la série."
+		],
+		"cues": [
+			"Bas du dos plaqué au sol",
+			"Jambes tendues",
+			"Gainage complet",
+			"Contrôle le rythme",
+			"Jambes toujours à la même hauteur"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Laisser les jambes toucher le sol",
+			"Trop plier les genoux",
+			"Aller trop vite",
+			"Crisper la nuque, tête décollée"
+		]
+	},
+	"seal-jacks": {
+		"description": "Exercice cardio au poids du corps, variante du jumping jack où l’on tape des mains devant la poitrine comme un phoque ; il fait travailler tout le corps, jambes, épaules et tronc, pour faire monter le cardio, améliorer la coordination et développer l’endurance.",
+		"breathing": "Inspire en écartant les pieds et en ouvrant les bras, expire en tapant des mains et en resserrant les pieds, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou, à la hanche ou à la cheville",
+			"Demande l’avis de ton médecin si tu es enceinte ou si tu as des problèmes d’équilibre",
+			"Garde les genoux souples, sans les verrouiller",
+			"Reste gainé pour protéger ton dos",
+			"Commence doucement si tu n’as pas l’habitude des sauts"
+		],
+		"steps": [
+			"Saute pieds écartés plus large que les épaules en ouvrant les bras sur les côtés, à hauteur d’épaules.",
+			"Tape des mains devant la poitrine en ramenant les bras.",
+			"En même temps, saute pour resserrer les pieds.",
+			"Enchaîne sauts et frappes de mains sans t’arrêter, en rythme.",
+			"Réceptionne-toi en douceur sur l’avant des pieds pour amortir."
+		],
+		"cues": [
+			"Reste léger sur tes appuis",
+			"Gainage serré",
+			"Bras à hauteur d’épaules",
+			"Réception en douceur",
+			"Synchronise sauts et frappes"
+		],
+		"mistakes": [
+			"Atterrir lourdement sur les talons",
+			"Cambrer le bas du dos",
+			"Genoux qui rentrent",
+			"Épaules voûtées",
+			"Bras et jambes pas synchronisés"
+		]
+	},
+	"seated-chest-stretch": {
+		"description": "Étirement statique assis sur une chaise qui allonge les pectoraux et l’avant des épaules pour gagner en souplesse et en posture ; utile contre les raideurs dues à la position assise et pour la mobilité des épaules.",
+		"breathing": "Inspire profondément pour ouvrir la poitrine, puis expire en gardant l’étirement et reste gainé.",
+		"safety": [
+			"À éviter en cas de douleur à l’épaule",
+			"Ne force pas l’étirement",
+			"Garde les coudes légèrement fléchis",
+			"Garde la colonne neutre",
+			"Arrête en cas de douleur"
+		],
+		"steps": [
+			"Assieds-toi bien droit et gaine-toi.",
+			"Si tes mains sont jointes, tends les bras et ramène les épaules vers l’arrière.",
+			"Serre les omoplates.",
+			"Sors la poitrine vers l’avant et vers le haut.",
+			"Tiens la position sans bouger."
+		],
+		"cues": [
+			"Assis bien droit",
+			"Épaules basses",
+			"Poitrine ouverte",
+			"Respire profondément",
+			"Coudes souples"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Cambrer le bas du dos",
+			"Forcer les bras vers l’arrière",
+			"Bloquer sa respiration",
+			"Avancer le menton"
+		]
+	},
+	"seated-figure-four-glute-stretch": {
+		"description": "Étirement de hanche assis, jambes en forme de 4, qui cible les fessiers et le piriforme pour gagner en mobilité de hanche et soulager le bas du dos des tensions liées à la position assise.",
+		"breathing": "Inspire profondément pour te détendre, expire en te penchant en avant pour accentuer l’étirement.",
+		"safety": [
+			"Évite toute douleur vive au genou ou à la hanche",
+			"Arrête en cas d’engourdissement ou de fourmillements",
+			"Ne donne pas d’à-coups dans l’étirement",
+			"Échauffe d’abord tes muscles"
+		],
+		"steps": [
+			"Lève un pied et pose la cheville sur le genou opposé, pied fléchi.",
+			"Si tu veux, appuie doucement sur le genou croisé avec la main.",
+			"Penche-toi en avant depuis les hanches, poitrine haute et dos droit.",
+			"Sens l’étirement dans le fessier et la hanche de la jambe croisée.",
+			"Tiens 20 à 30 secondes en respirant profondément.",
+			"Reviens au départ et change de côté."
+		],
+		"cues": [
+			"Assis bien droit",
+			"Penche-toi depuis les hanches",
+			"Dos droit",
+			"Pied fléchi",
+			"Respire profondément"
+		],
+		"mistakes": [
+			"Arrondir le dos",
+			"Forcer le genou vers le bas",
+			"Épaules voûtées",
+			"Bloquer sa respiration"
+		]
+	},
+	"seated-forward-bend": {
+		"description": "Posture de yoga au poids du corps, assis jambes tendues, qui cible les ischio-jambiers, les mollets et le bas du dos pour une mobilité en profondeur et la détente.",
+		"breathing": "Inspire pour te préparer et allonger la colonne ; expire en te penchant en avant et en accentuant l’étirement.",
+		"safety": [
+			"Arrête tout de suite en cas de douleur vive aux genoux ou au bas du dos.",
+			"Utilise une sangle si tes mains n’atteignent pas tes pieds sans forcer."
+		],
+		"steps": [
+			"Inspire profondément et tends les bras au-dessus de la tête en allongeant la colonne.",
+			"Expire et penche-toi lentement en avant depuis les hanches, dos plat.",
+			"Va chercher les tibias, les chevilles ou les pieds avec les mains.",
+			"Pense à amener le nombril vers les cuisses, sans arrondir le haut du dos.",
+			"Tiens l’étirement en descendant un peu plus à chaque expiration.",
+			"Inspire pour revenir lentement assis en position de départ."
+		],
+		"cues": [
+			"Penche-toi depuis les hanches.",
+			"Pieds bien fléchis.",
+			"Allonge la colonne.",
+			"Ventre vers les cuisses."
+		],
+		"mistakes": [
+			"Arrondir le bas du dos trop tôt.",
+			"Tirer trop fort avec les bras.",
+			"Plier les genoux."
+		]
+	},
+	"seated-hip-external-rotator-stretch": {
+		"description": "Étirement assis au poids du corps qui cible les rotateurs externes de la hanche et les fessiers pour gagner en mobilité et réduire les raideurs ; idéal pour ceux qui travaillent assis et ceux qui ont besoin de rotation de hanche.",
+		"breathing": "Inspire pour te préparer, expire pour te relâcher plus loin dans l’étirement en restant légèrement gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche ou au genou",
+			"Arrête en cas de douleur vive ou de pincement",
+			"Entre dans l’étirement progressivement",
+			"Fléchis le pied pour protéger le genou"
+		],
+		"steps": [
+			"Fléchis le pied de la jambe croisée, orteils vers le tibia.",
+			"Assieds-toi bien droit, les deux ischions posés de façon égale.",
+			"Penche-toi en avant depuis les hanches, dos droit, jusqu’à sentir l’étirement dans la hanche.",
+			"Si besoin, appuie doucement sur le genou plié pour aller plus loin.",
+			"Tiens la position en respirant profondément.",
+			"Relâche lentement et change de côté."
+		],
+		"cues": [
+			"Dos droit",
+			"Penche-toi depuis les hanches",
+			"Pied croisé fléchi",
+			"Assis sur les ischions",
+			"Respire dans l’étirement"
+		],
+		"mistakes": [
+			"Arrondir la colonne",
+			"Donner des à-coups",
+			"Forcer le genou vers le bas",
+			"Se pencher avec le dos au lieu des hanches"
+		]
+	},
+	"seated-quadricep-stretch": {
+		"description": "Étirement au poids du corps qui allonge les quadriceps et les fléchisseurs de hanche pour assouplir le genou et la hanche ; utilisé pour la récupération, pour relâcher les tensions et prévenir les blessures.",
+		"breathing": "Inspire pour te préparer, expire pour accentuer l’étirement en gardant une respiration régulière.",
+		"safety": [
+			"À éviter en cas de blessure au genou ou à la hanche",
+			"Relâche si tu as mal",
+			"Demande l’avis d’un professionnel après une opération récente",
+			"Étire en douceur, sans à-coups"
+		],
+		"steps": [
+			"Tends les jambes devant toi.",
+			"Plie le genou droit, pied vers les fesses.",
+			"Attrape la cheville droite ou utilise une sangle.",
+			"Tire doucement le talon vers les fesses.",
+			"Garde le buste droit et les hanches à niveau.",
+			"Tiens l’étirement 20 à 30 secondes.",
+			"Change de côté et recommence."
+		],
+		"cues": [
+			"Dos droit",
+			"Hanches de face",
+			"Respire calmement",
+			"Tire juste en douceur"
+		],
+		"mistakes": [
+			"Donner des à-coups",
+			"Cambrer le bas du dos",
+			"Tourner le buste",
+			"Forcer au-delà du confort"
+		]
+	},
+	"seated-single-leg-hamstring-stretch": {
+		"description": "Étirement statique au poids du corps qui allonge les ischio-jambiers pour gagner en souplesse et en amplitude ; utilisé pour la mobilité, pour réduire les raideurs et éviter de forcer sur le bas du dos.",
+		"breathing": "Inspire pour te préparer, expire pour accentuer l’étirement ; respire calmement pendant le maintien pour relâcher le muscle.",
+		"safety": [
+			"Évite toute douleur vive",
+			"Arrête si elle apparaît",
+			"Ne donne pas d’à-coups",
+			"Demande l’avis d’un professionnel en cas de problème de dos ou d’ischio-jambiers",
+			"Garde le genou souple, pas verrouillé",
+			"Mets un tapis si le sol est dur"
+		],
+		"steps": [
+			"Plie un genou et pose la plante du pied contre l’intérieur de la cuisse de la jambe tendue.",
+			"Garde la jambe tendue bien droite, orteils vers le haut.",
+			"Inspire profondément, puis expire et penche-toi en avant depuis les hanches.",
+			"Va chercher le pied ou le tibia avec les mains en gardant le dos droit.",
+			"Tiens la position en sentant un léger étirement dans l’ischio-jambier.",
+			"Respire profondément et relâche-toi dans l’étirement pendant 20 à 30 secondes.",
+			"Redresse-toi et change de jambe."
+		],
+		"cues": [
+			"Penche-toi depuis les hanches",
+			"Dos droit",
+			"Orteils vers le haut",
+			"Relâche-toi dans l’étirement",
+			"Juste un léger étirement"
+		],
+		"mistakes": [
+			"Arrondir le bas du dos",
+			"Donner des à-coups",
+			"Verrouiller le genou",
+			"Forcer au-delà du confort",
+			"Jambes mal placées"
+		]
+	},
+	"seated-toe-touches": {
+		"description": "Flexion avant assise au poids du corps qui étire les ischio-jambiers, les fessiers et le bas du dos pour gagner en souplesse et en mobilité ; souvent utilisée à l’échauffement ou au retour au calme pour la récupération de la chaîne postérieure.",
+		"breathing": "Inspire pour te préparer, assis droit ; expire en te penchant en avant et tiens la position en respirant profondément pour te relâcher dans l’étirement.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Arrête en cas de douleur vive ou de symptômes de sciatique",
+			"Plie légèrement les genoux si tes ischio-jambiers sont très raides",
+			"Ne donne pas d’à-coups pour ne pas te blesser"
+		],
+		"steps": [
+			"Inspire profondément, assis bien droit.",
+			"Expire et penche-toi en avant depuis les hanches en faisant glisser les mains le long des jambes.",
+			"Va chercher les orteils ou les tibias jusqu’à sentir une tension.",
+			"Tiens 15 à 30 secondes en respirant calmement.",
+			"Redresse-toi lentement en déroulant depuis les hanches."
+		],
+		"cues": [
+			"Penche-toi depuis les hanches",
+			"Dos plat",
+			"Avance avec la poitrine",
+			"Relâche-toi dans l’étirement",
+			"Orteils vers le haut"
+		],
+		"mistakes": [
+			"Arrondir le bas du dos",
+			"Donner des à-coups",
+			"Aller jusqu’à la douleur",
+			"Genoux verrouillés",
+			"Forcer pour aller plus loin"
+		]
+	},
+	"shell-stretch": {
+		"description": "Étirement de Pilates au poids du corps qui arrondit la colonne pour cibler le bas du dos et la chaîne postérieure ; il aide à se détendre et à relâcher les tensions, pour la récupération et la mobilité.",
+		"breathing": "Inspire par le nez pour ouvrir les côtes, expire lèvres pincées pour accentuer l’étirement et relâcher le dos.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au dos ou de problème discal",
+			"Mets un coussin sous les genoux en cas de gêne",
+			"Arrête en cas de douleur vive",
+			"Écarte davantage les genoux si tu es enceinte",
+			"Demande l’avis d’un professionnel en cas de blessure"
+		],
+		"steps": [
+			"Expire et rentre le nombril vers la colonne.",
+			"Recule les fesses vers les talons en arrondissant la colonne.",
+			"Penche le haut du corps vers les cuisses.",
+			"Tends les bras devant toi, paumes au sol, pour la version active, ou pose-les le long du corps pour la version repos.",
+			"Pose le front sur le tapis ou sur un support.",
+			"Respire profondément et garde la position."
+		],
+		"cues": [
+			"Arrondis la colonne vertèbre par vertèbre",
+			"Rentre le nombril en expirant",
+			"Appuie les paumes au sol en version active",
+			"Épaules loin des oreilles",
+			"Respire dans le bas du dos"
+		],
+		"mistakes": [
+			"Donner des à-coups",
+			"Bloquer sa respiration",
+			"Forcer le front vers le sol",
+			"Cambrer le bas du dos",
+			"Mouvements saccadés"
+		]
+	},
+	"side-lateral-shuffle": {
+		"description": "Exercice d’agilité au poids du corps : des pas chassés rapides d’un côté à l’autre en position athlétique basse, qui ciblent les quadriceps, les fessiers et les adducteurs pour développer la vitesse, la coordination et la stabilité du bas du corps en sport.",
+		"breathing": "Inspire pour te préparer, expire à chaque pas chassé en restant gainé.",
+		"safety": [
+			"Échauffe-toi avec des balancements de jambes dynamiques",
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Porte des chaussures qui tiennent bien le pied",
+			"Contrôle la vitesse pour garder une bonne technique",
+			"Arrête si tu perds l’équilibre"
+		],
+		"steps": [
+			"Pousse sur le pied extérieur pour faire un pas sur le côté avec le pied qui mène.",
+			"Ramène vite l’autre pied près du premier, sans croiser.",
+			"Reste bas avec des pas courts et rapides.",
+			"Balance les bras à l’opposé des jambes pour l’équilibre.",
+			"Garde les orteils vers l’avant et reste gainé.",
+			"Change de sens en transférant ton poids et en partant avec l’autre pied."
+		],
+		"cues": [
+			"Reste bas",
+			"Pieds rapides",
+			"Gainage serré",
+			"Orteils vers l’avant",
+			"Ne croise pas",
+			"Bras actifs"
+		],
+		"mistakes": [
+			"Être trop droit",
+			"Croiser les pieds",
+			"Pencher le buste",
+			"Pas trop longs et lents",
+			"Tourner les hanches"
+		]
+	},
+	"side-plank-hip-dips": {
+		"description": "Variante de planche latérale au poids du corps avec des descentes de hanche contrôlées, qui cible les obliques et les muscles stabilisateurs du tronc pour développer la force et la stabilité latérales ; on l’adapte en posant le genou ou en surélevant les pieds.",
+		"breathing": "Inspire en descendant les hanches et expire en les remontant ; reste gainé tout du long.",
+		"safety": [
+			"Garde la colonne neutre pour ne pas forcer sur le dos",
+			"Stabilise bien l’épaule pour éviter les conflits",
+			"Arrête en cas de douleur au bas du dos",
+			"Pose le genou si tu débutes",
+			"Demande l’avis d’un médecin en cas de problème existant au tronc ou à l’épaule"
+		],
+		"steps": [
+			"Gaine-toi et monte les hanches en planche latérale.",
+			"Descends les hanches vers le sol en contractant les obliques, corps bien droit.",
+			"Marque une courte pause en bas, sans toucher le sol si besoin.",
+			"Remonte les hanches avec les obliques pour revenir en planche latérale.",
+			"Fais tes répétitions, puis change de côté."
+		],
+		"cues": [
+			"Corps rigide comme une planche",
+			"Monte les hanches avec les obliques",
+			"Pousse le coude dans le sol",
+			"Épaules qui ne s’affaissent pas",
+			"Regard devant",
+			"Épaules et hanches alignées"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Hanches qui tournent vers l’avant",
+			"Épaules qui s’affaissent",
+			"Descendre avec l’élan",
+			"Bloquer sa respiration",
+			"S’effondrer en bas"
+		]
+	},
+	"single-leg-calf-raise": {
+		"description": "Exercice unilatéral au poids du corps qui cible les mollets pour renforcer le bas de la jambe et stabiliser la cheville ; on le fait souvent progresser en ajoutant une charge, ou avec un mur pour l’équilibre.",
+		"breathing": "Inspire en descendant le talon dans l’étirement ; expire en montant sur la pointe du pied.",
+		"safety": [
+			"Vérifie que la marche ou la plateforme est stable et sèche.",
+			"Arrête si tu sens une douleur vive au tendon d’Achille.",
+			"Tiens-toi à un mur ou à une rampe pour l’équilibre."
+		],
+		"steps": [
+			"Descends lentement le talon vers le sol pour bien étirer le mollet.",
+			"Pousse sur l’avant du pied pour monter le talon le plus haut possible.",
+			"Contracte fort le mollet en haut.",
+			"Redescends sous contrôle jusqu’à la position d’étirement de départ."
+		],
+		"cues": [
+			"Pousse sur le gros orteil",
+			"Contrôle la descente",
+			"Étirement complet en bas",
+			"Genou tendu mais souple",
+			"Buste droit"
+		],
+		"mistakes": [
+			"Rebondir en bas",
+			"Raccourcir l’amplitude",
+			"Tirer avec les bras pour monter",
+			"Trop plier le genou"
+		]
+	},
+	"single-leg-glute-bridge": {
+		"description": "Extension de hanche unilatérale au poids du corps qui cible les fessiers et les ischio-jambiers pour la force et l’équilibre ; elle sollicite le tronc pour la stabilité et corrige les déséquilibres.",
+		"breathing": "Inspire en te préparant et en descendant, expire en montant et en serrant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde les côtes basses pour ne pas forcer sur les lombaires",
+			"Mets un tapis pour le confort du dos",
+			"Pieds nus ou chaussures plates pour la stabilité",
+			"Reviens à la version sur deux jambes si tu manques de stabilité"
+		],
+		"steps": [
+			"Pousse dans le talon du pied au sol pour monter les hanches.",
+			"Monte les hanches jusqu’à ce que le corps forme une ligne droite des épaules au genou.",
+			"Serre les fessiers en haut et garde les hanches à niveau.",
+			"Redescends lentement les hanches au sol.",
+			"Change de jambe une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Serre fort les fessiers",
+			"Reste gainé",
+			"Hanches à niveau",
+			"Sans cambrer"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Une hanche qui tombe",
+			"Pousser avec les ischio-jambiers au lieu des fessiers",
+			"Monter trop haut",
+			"Descendre sans contrôle"
+		]
+	},
+	"single-leg-hip-thrust": {
+		"description": "Charnière de hanche unilatérale, haut du dos sur un banc, qui cible les fessiers et les ischio-jambiers pour développer la force et la stabilité.",
+		"breathing": "Expire en montant les hanches ; inspire en redescendant.",
+		"safety": [
+			"Vérifie que le banc est stable et ne glissera pas",
+			"Ne cambre pas le bas du dos en haut"
+		],
+		"steps": [
+			"Gaine-toi et rentre le menton.",
+			"Pousse dans le talon du pied au sol pour monter les hanches.",
+			"Monte jusqu’à avoir les hanches complètement ouvertes et à niveau.",
+			"Marque une courte pause en haut en serrant le fessier.",
+			"Redescends les hanches sous contrôle."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Côtes basses",
+			"Menton rentré",
+			"Serre les fessiers",
+			"Hanches à niveau"
+		],
+		"mistakes": [
+			"Hyperextension du bas du dos",
+			"Pousser sur la pointe du pied",
+			"Hanches qui penchent d’un côté",
+			"Utiliser l’élan"
+		]
+	},
+	"skater-hops": {
+		"description": "Exercice pliométrique au poids du corps qui imite les mouvements latéraux du patinage et cible les fessiers, les quadriceps et les ischio-jambiers pour améliorer l’explosivité, l’agilité, l’équilibre et l’endurance ; utilisé en HIIT et à l’échauffement.",
+		"breathing": "Expire en poussant et en sautant ; inspire à la réception en préparant le saut suivant. Reste gainé tout du long.",
+		"safety": [
+			"Privilégie la technique sur la vitesse pour ménager tes articulations",
+			"Commence par des sauts plus courts si tu débutes",
+			"Reste gainé pour protéger ta colonne",
+			"Garde les pieds bien alignés pour éviter les entorses",
+			"Demande l’avis d’un professionnel en cas de problème existant au genou ou à la cheville"
+		],
+		"steps": [
+			"Mets ton poids sur un pied et pousse de façon explosive pour sauter sur le côté opposé.",
+			"Réceptionne-toi en douceur sur l’autre pied, genou fléchi en quart de squat, en croisant l’autre jambe derrière.",
+			"Balance les bras devant toi pour l’équilibre et l’élan.",
+			"Repousse aussitôt sur le pied de réception pour sauter vers le côté de départ.",
+			"Alterne les côtés sans t’arrêter, en gardant le rythme et le contrôle."
+		],
+		"cues": [
+			"Réception en douceur sur l’avant du pied",
+			"Gainage serré",
+			"Pousse les hanches sur le côté",
+			"Genoux dans l’axe des pieds",
+			"Balance les bras pour l’élan"
+		],
+		"mistakes": [
+			"Se réceptionner genoux verrouillés",
+			"Trop se pencher en avant",
+			"Se tordre la cheville à la réception",
+			"Sauter trop haut dès le début",
+			"Bras mal coordonnés"
+		]
+	},
+	"sled-drag": {
+		"description": "Traîner un traîneau lesté au sol, ce qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force, la puissance et la condition physique ; peu d’impact et presque pas de phase excentrique, donc moins de courbatures.",
+		"breathing": "Inspire pendant le pas de récupération et expire fort à chaque poussée.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Règle la longueur de la sangle pour que le traîneau ne touche pas tes pieds",
+			"À éviter sur un sol irrégulier",
+			"Fais attention au confort de tes genoux et de tes chevilles",
+			"Utilise un harnais pour moins solliciter le haut du corps"
+		],
+		"steps": [
+			"Penche-toi en avant dans le harnais ou sur les poignées, colonne neutre.",
+			"Pousse avec les fessiers et les ischio-jambiers pour faire des pas puissants vers l’avant.",
+			"Garde la sangle toujours tendue, sans mou.",
+			"Reste gainé, poitrine sortie, pendant tout le trajet.",
+			"Continue à un rythme régulier sur la distance prévue.",
+			"Arrête-toi et replace le traîneau en sécurité."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Colonne neutre",
+			"Foulées puissantes",
+			"Tension constante"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Laisser du mou dans la sangle",
+			"Mouvements saccadés",
+			"Trop se pencher en avant",
+			"Rythme irrégulier"
+		]
+	},
+	"sled-pull-moving": {
+		"description": "Exercice de déplacement où l’on tire un traîneau lesté en reculant, face à lui ; il cible surtout les quadriceps et les fessiers pour renforcer les jambes et la condition physique.",
+		"breathing": "Respire en rythme avec tes pas ; expire au moment de l’effort.",
+		"safety": [
+			"Vérifie qu’il n’y a pas d’obstacle derrière toi.",
+			"Commence avec une charge raisonnable pour bien garder les genoux dans l’axe."
+		],
+		"steps": [
+			"Descends légèrement en quart de squat, bras tendus, en restant gainé.",
+			"Pousse sur la pointe et l’avant des pieds pour faire un pas franc vers l’arrière.",
+			"Tends complètement le genou de la jambe qui travaille pour repousser le sol.",
+			"Garde un rythme régulier, hanches basses et poitrine sortie.",
+			"Continue à reculer sur la distance ou le temps voulus."
+		],
+		"cues": [
+			"Genoux au-dessus des orteils",
+			"Bras tendus",
+			"Pousse vers l’arrière",
+			"Poitrine sortie",
+			"N’arrondis pas le dos"
+		],
+		"mistakes": [
+			"Tirer avec les bras au lieu des jambes",
+			"Être trop droit",
+			"Arrondir le haut du dos",
+			"Faire des pas trop longs"
+		]
+	},
+	"sled-push": {
+		"description": "Exercice de poussée horizontale qui sollicite tout le corps avec un traîneau lesté et cible les quadriceps, les fessiers, les ischio-jambiers et les mollets pour développer la force, la puissance, l’endurance et la condition physique ; on l’adapte avec la charge et la distance.",
+		"breathing": "Inspire en te préparant, gaine-toi et expire fort à chaque poussée pour rester stable.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Commence avec une charge légère",
+			"Assure-toi que le sol est plat et antidérapant",
+			"Ne charge pas plus que ce que tu contrôles",
+			"Garde les genoux dans l’axe"
+		],
+		"steps": [
+			"Plie les genoux et les hanches pour te mettre en position athlétique.",
+			"Gaine-toi et pousse sur l’avant des pieds pour faire avancer le traîneau.",
+			"Fais des pas courts et puissants en tendant les hanches et les genoux de façon explosive.",
+			"Garde les bras tendus pour stabiliser, sans verrouiller les coudes.",
+			"Garde la tête et la colonne neutres tout du long.",
+			"Pousse sur la distance ou le temps prévus sans t’arrêter.",
+			"Reviens au départ en marchant ou en replaçant le traîneau."
+		],
+		"cues": [
+			"Pousse avec les jambes",
+			"Gainage serré",
+			"Pas courts et rapides",
+			"Dos plat",
+			"Regard devant",
+			"Repousse le sol"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Trop compter sur les bras",
+			"Foulées trop longues",
+			"Talons qui traînent",
+			"Buste trop droit",
+			"S’arrêter en pleine poussée"
+		]
+	},
+	"smith-machine-bent-over-row": {
+		"name": "Rowing buste penché à la Smith Machine",
+		"description": "Le rowing buste penché à la Smith Machine cible les dorsaux, les trapèzes et les rhomboïdes pour renforcer le haut du dos et améliorer la posture ; une variante guidée du rowing à la barre, pour un tirage ciblé et stable.",
+		"breathing": "Inspire en descendant la barre ; expire en tirant et en serrant le dos.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Règle les butées de sécurité pour que la barre ne tombe pas",
+			"Commence léger pour maîtriser la technique",
+			"Arrête en cas de vertige ou de douleur",
+			"Déconseillé en cas de problème à la colonne"
+		],
+		"steps": [
+			"Décroche la barre et penche-toi en avant depuis les hanches jusqu’à avoir le buste presque parallèle au sol.",
+			"Reste gainé, dos neutre.",
+			"Tire la barre vers le bas du ventre en serrant les omoplates.",
+			"Garde les coudes près du corps pendant tout le tirage.",
+			"Marque une courte pause en haut pour bien contracter.",
+			"Redescends la barre sous contrôle jusqu’à avoir les bras tendus.",
+			"Fais tes répétitions, puis raccroche la barre."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Dos plat, regard devant",
+			"Coudes près du corps",
+			"Reste gainé",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Se balancer pour prendre de l’élan",
+			"Coudes trop écartés",
+			"Amplitude incomplète",
+			"Prise trop serrée"
+		]
+	},
+	"smith-machine-bent-over-row-2": {
+		"name": "Tirage buste penché à la Smith Machine",
+		"description": "Tirage horizontal guidé à la Smith Machine qui cible les dorsaux, le milieu du dos et l’arrière des épaules pour développer la force de tirage et l’épaisseur du haut du corps ; sa stabilité aide à apprendre la bonne technique de rowing.",
+		"breathing": "Inspire en descendant la barre, expire en la tirant vers toi tout en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Règle les butées de sécurité à hauteur des genoux",
+			"Commence léger pour maîtriser la technique",
+			"Gaine-toi pour protéger ta colonne",
+			"Pas d’à-coups"
+		],
+		"steps": [
+			"Tire la barre vers le bas du ventre en ramenant les coudes vers l’arrière.",
+			"Serre les omoplates en haut.",
+			"Garde la contraction un court instant.",
+			"Redescends lentement la barre jusqu’à avoir les bras tendus.",
+			"Garde la colonne neutre tout du long.",
+			"Fais tes répétitions, puis raccroche la barre."
+		],
+		"cues": [
+			"Tire avec les coudes",
+			"Serre les omoplates",
+			"Dos plat",
+			"Coudes près du corps",
+			"Gainage serré",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Se balancer pour prendre de l’élan",
+			"Coudes trop écartés",
+			"Tirage incomplet",
+			"Nuque en hyperextension",
+			"Pas de gainage"
+		]
+	},
+	"smith-machine-bicep-curl": {
+		"description": "Le curl biceps à la Smith Machine isole le biceps brachial avec une trajectoire de barre verticale guidée, plus stable ; il cible la force et l’hypertrophie des bras en sollicitant très peu les muscles stabilisateurs, idéal pour les débutants.",
+		"breathing": "Inspire pendant la descente (phase excentrique) ; expire pendant la montée (phase concentrique). Reste gainé tout du long.",
+		"safety": [
+			"Règle les butées de sécurité pour que la barre ne tombe pas",
+			"Évite les mouvements brusques",
+			"Ne charge pas plus que ce que ta technique permet de contrôler",
+			"Garde le dos droit et reste gainé"
+		],
+		"steps": [
+			"Monte la barre en pliant les coudes, haut des bras immobile.",
+			"Serre les biceps en haut, quand la barre arrive aux épaules.",
+			"Garde la contraction un court instant.",
+			"Redescends lentement la barre jusqu’à avoir les bras tendus, sans verrouiller les coudes.",
+			"Fais tes répétitions en gardant les coudes près du corps."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Haut des bras immobile",
+			"Pas d’élan"
+		],
+		"mistakes": [
+			"Balancer le corps pour prendre de l’élan",
+			"Coudes qui s’écartent",
+			"Verrouiller les coudes en bas",
+			"Charge trop lourde",
+			"Se pencher en arrière"
+		]
+	},
+	"smith-machine-calf-raise": {
+		"description": "Les extensions des mollets à la Smith Machine sont un exercice d’isolation qui cible les gastrocnémiens et le soléaire pour renforcer et dessiner les mollets ; le guidage apporte la stabilité pour des répétitions contrôlées et un étirement plus profond.",
+		"breathing": "Inspire en descendant les talons ; expire en les montant. Reste gainé tout du long.",
+		"safety": [
+			"N’étire pas trop le tendon d’Achille",
+			"Utilise les butées de sécurité s’il y en a",
+			"Commence léger pour acquérir la technique",
+			"Garde les genoux légèrement fléchis",
+			"Demande l’avis d’un médecin en cas de problème à la cheville"
+		],
+		"steps": [
+			"Décroche la barre en tendant les chevilles et en la faisant pivoter hors des crochets.",
+			"Descends lentement les talons sous le niveau de la plateforme pour bien étirer les mollets.",
+			"Pousse sur l’avant des pieds pour monter les talons le plus haut possible.",
+			"Contracte les mollets en haut pendant une seconde.",
+			"Redescends les talons sous contrôle jusqu’à la position de départ.",
+			"Fais tes répétitions, puis raccroche la barre."
+		],
+		"cues": [
+			"Talons bien bas",
+			"Pousse sur la pointe des pieds",
+			"Serre en haut",
+			"Genoux souples",
+			"Reste droit"
+		],
+		"mistakes": [
+			"Rebondir sur la pointe des pieds",
+			"Genoux verrouillés",
+			"Amplitude partielle",
+			"Se pencher en avant",
+			"Utiliser l’élan"
+		]
+	},
+	"smith-machine-close-grip-bench-press": {
+		"description": "Le développé couché prise serrée à la Smith Machine cible les triceps tout en sollicitant la poitrine et l’avant des épaules, pour la force du haut du corps et l’hypertrophie des bras ; la trajectoire fixe de la barre apporte stabilité et contrôle.",
+		"breathing": "Inspire pendant la descente et gaine-toi ; expire fort en poussant.",
+		"safety": [
+			"Règle les butées de sécurité au-dessus de la poitrine",
+			"À éviter en cas de douleur aiguë au coude ou à l’épaule",
+			"Garde un écartement de mains modéré",
+			"Contrôle la phase excentrique"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter hors des crochets et gaine-toi.",
+			"Descends la barre sous contrôle jusqu’au bas de la poitrine, coudes rentrés à 30 degrés.",
+			"Marque une courte pause sur la poitrine, sans rebond.",
+			"Pousse la barre de façon explosive en tendant les coudes, en te concentrant sur les triceps.",
+			"Tends complètement les bras sans verrouiller les coudes.",
+			"Après tes répétitions, raccroche la barre en la faisant pivoter dans les crochets."
+		],
+		"cues": [
+			"Coudes bien rentrés",
+			"Pieds bien ancrés au sol",
+			"Pousse avec les triceps",
+			"Contrôle la descente",
+			"Garde la cambrure du dos"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Faire rebondir la barre sur la poitrine",
+			"Prise trop serrée",
+			"Dos trop cambré",
+			"Répétitions partielles en haut"
+		]
+	},
+	"smith-machine-curtsy-lunge": {
+		"description": "La fente croisée à la Smith Machine est un exercice unilatéral du bas du corps qui cible les fessiers, les quadriceps et l’intérieur des cuisses pour développer la force et la stabilité ; la trajectoire fixe de la barre permet de charger plus lourd tout en mettant l’accent sur l’adduction de hanche.",
+		"breathing": "Inspire pendant la descente, gaine-toi, puis expire en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Commence avec une charge légère",
+			"Utilise les butées de sécurité de la machine",
+			"Garde le genou dans l’axe pour ne pas solliciter les ligaments"
+		],
+		"steps": [
+			"Recule la jambe qui ne travaille pas en diagonale, derrière et en travers de la jambe qui travaille.",
+			"Plie les deux genoux pour descendre jusqu’à avoir la cuisse avant parallèle au sol et le genou arrière près du sol.",
+			"Pousse dans le talon avant pour tendre les hanches et les genoux, en serrant les fessiers.",
+			"Reviens en position de départ sans verrouiller les genoux.",
+			"Change de jambe après tes répétitions, ou alterne si tu préfères.",
+			"Raccroche la barre en sécurité."
+		],
+		"cues": [
+			"Buste droit",
+			"Genoux dans l’axe des pieds",
+			"Hanches face à l’avant",
+			"Pousse dans le talon",
+			"Serre les fessiers en haut"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Buste trop penché en avant",
+			"Hanches qui tournent",
+			"Descendre trop vite",
+			"Barre sur la nuque au lieu des trapèzes"
+		]
+	},
+	"smith-machine-decline-wide-grip-bench-press": {
+		"description": "Développé couché décliné prise large à la Smith Machine qui cible le bas et l’extérieur des pectoraux pour la force et l’hypertrophie ; la trajectoire fixe apporte la stabilité pour se concentrer sur la puissance de poussée.",
+		"breathing": "Inspire pendant la descente et expire fort en poussant la barre, en restant gainé tout du long.",
+		"safety": [
+			"Ne prends pas une prise trop large pour ne pas forcer sur les épaules",
+			"Règle les butées de sécurité pour que la barre ne puisse pas t’écraser la poitrine",
+			"Échauffe tes épaules et ta poitrine avant les séries lourdes",
+			"Prends la barre à pleine main, pouces refermés",
+			"Demande l’avis d’un médecin en cas de problème à l’épaule ou à la poitrine",
+			"N’utilise pas la prise sans pouces"
+		],
+		"steps": [
+			"Serre les omoplates et décroche la barre en la faisant pivoter hors des crochets, bras tendus.",
+			"Inspire et descends la barre sous contrôle jusqu’au bas de la poitrine, coudes à 45 degrés.",
+			"Expire et pousse la barre droit vers le haut jusqu’à avoir les bras tendus, sans verrouiller les coudes.",
+			"Serre les pectoraux en haut avant de redescendre.",
+			"Reste en contact avec le banc et garde des appuis solides tout du long.",
+			"Après tes répétitions, raccroche la barre en la faisant pivoter dans les crochets."
+		],
+		"cues": [
+			"Omoplates serrées",
+			"Coudes à 45 degrés",
+			"Pousse avec la poitrine",
+			"Pieds bien ancrés",
+			"Poignets droits",
+			"Ne verrouille pas les coudes"
+		],
+		"mistakes": [
+			"Coudes trop écartés, épaules en danger",
+			"Faire rebondir la barre sur la poitrine",
+			"Bas du dos trop cambré",
+			"Mains pas à la même distance",
+			"Verrouiller les coudes en haut",
+			"Décoller les fesses du banc"
+		]
+	},
+	"smith-machine-front-squat": {
+		"description": "Squat avant à la Smith Machine qui cible les quadriceps et les fessiers pour développer la force et l’hypertrophie du bas du corps ; la trajectoire guidée aide à garder le buste droit et met l’accent sur les quadriceps, pour un entraînement stable.",
+		"breathing": "Inspire profondément pendant la descente en te gainant ; expire pendant la remontée.",
+		"safety": [
+			"Règle toujours les butées de sécurité sous ta position la plus basse",
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de problème aigu au genou ou au poignet",
+			"Garde la colonne neutre pour ne pas forcer sur le dos"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter hors des crochets et recule légèrement.",
+			"Inspire et gaine-toi, puis descends en pliant les genoux et les hanches, buste droit.",
+			"Descends jusqu’à avoir les cuisses parallèles au sol, genoux dans l’axe des pieds.",
+			"Marque une courte pause en bas.",
+			"Expire et pousse dans les talons pour tendre les hanches et les genoux.",
+			"Reviens en position de départ, barre sur les épaules.",
+			"Après tes répétitions, raccroche la barre en la faisant pivoter dans les crochets."
+		],
+		"cues": [
+			"Coudes hauts",
+			"Poitrine sortie",
+			"Genoux dans l’axe des pieds",
+			"Reste gainé",
+			"Pousse dans les talons"
+		],
+		"mistakes": [
+			"Trop se pencher en avant",
+			"Genoux qui rentrent",
+			"Coudes qui tombent",
+			"Remonter avec l’élan"
+		]
+	},
+	"smith-machine-good-morning": {
+		"description": "Charnière de hanche à la Smith Machine qui cible les ischio-jambiers, les fessiers et le bas du dos pour renforcer et stabiliser la chaîne postérieure, avec une trajectoire de barre guidée.",
+		"breathing": "Inspire et gaine-toi avant de te pencher ; expire en poussant les hanches vers l’avant pour revenir au départ.",
+		"safety": [
+			"Règle les butées de sécurité de la Smith Machine juste sous ton point le plus bas.",
+			"Évite cet exercice en cas de douleur aiguë au bas du dos."
+		],
+		"steps": [
+			"Tiens-toi droit, genoux légèrement fléchis et colonne neutre.",
+			"Amorce le mouvement en reculant les hanches le plus loin possible.",
+			"Descends le buste jusqu’à ce qu’il soit presque parallèle au sol ou jusqu’à sentir un bon étirement des ischio-jambiers.",
+			"Garde le dos plat et la barre en contact avec les épaules tout du long.",
+			"Pousse les hanches vers l’avant pour revenir debout en position de départ.",
+			"Serre les fessiers en haut du mouvement."
+		],
+		"cues": [
+			"Hanches en arrière",
+			"Poitrine sortie",
+			"Genoux souples",
+			"Sens l’étirement",
+			"Repousse le sol"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Faire un squat au lieu d’une charnière",
+			"Trop plier les genoux",
+			"Charger trop lourd et perdre la colonne neutre"
+		]
+	},
+	"smith-machine-heel-elevated-squat": {
+		"description": "Squat à la Smith Machine talons surélevés sur des disques ou une cale, qui cible les quadriceps pour la force et l’hypertrophie des jambes ; il permet d’avancer davantage les genoux et de descendre plus bas, avec la stabilité du guidage.",
+		"breathing": "Inspire pendant la descente pour te gainer ; expire fort pendant la remontée.",
+		"safety": [
+			"Règle les butées de sécurité sous ta profondeur maximale",
+			"Commence avec une charge légère",
+			"À éviter en cas de douleur aiguë au genou",
+			"Garde la colonne neutre",
+			"Échauffe tes chevilles et tes genoux"
+		],
+		"steps": [
+			"Gaine-toi et inspire en pliant les genoux pour descendre, en laissant les genoux avancer au-dessus des orteils.",
+			"Descends jusqu’à avoir les cuisses parallèles au sol ou plus bas, buste droit.",
+			"Si tu veux, marque une courte pause en bas.",
+			"Expire et pousse sur le milieu du pied pour tendre les genoux et les hanches et remonter.",
+			"Serre les quadriceps en haut sans verrouiller les genoux.",
+			"Après tes répétitions, raccroche la barre."
+		],
+		"cues": [
+			"Genoux au-dessus des orteils",
+			"Buste droit",
+			"Pousse sur le milieu du pied",
+			"Gainage serré",
+			"Talons posés sur la cale"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Bas du dos qui s’arrondit",
+			"Talons qui décollent",
+			"Descendre trop vite",
+			"Hanches qui montent en premier"
+		]
+	},
+	"smith-machine-hip-thrust": {
+		"description": "Hip thrust à la Smith Machine qui cible les fessiers et les ischio-jambiers pour développer la force et l’hypertrophie du bas du corps ; sa stabilité permet de charger plus lourd qu’avec les variantes en poids libres.",
+		"breathing": "Inspire en descendant les hanches, expire fort en montant et en serrant les fessiers.",
+		"safety": [
+			"Mets un coussin sous la barre pour éviter les bleus",
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Règle correctement les butées de sécurité",
+			"Vérifie que le banc est bien stable"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter hors des crochets.",
+			"Pousse dans les talons pour monter les hanches jusqu’à l’extension complète.",
+			"Serre les fessiers en haut, corps aligné des épaules aux genoux.",
+			"Garde la contraction un court instant.",
+			"Redescends lentement les hanches au départ, sous contrôle.",
+			"Après tes répétitions, raccroche la barre."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Serre fort les fessiers",
+			"Menton rentré",
+			"Colonne toujours neutre",
+			"Genoux à 90 degrés en haut"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Utiliser l’élan",
+			"Pieds trop en avant",
+			"Extension de hanche incomplète",
+			"Barre qui glisse des hanches"
+		]
+	},
+	"smith-machine-incline-bench-press": {
+		"description": "Développé incliné guidé à la Smith Machine qui cible le haut des pectoraux, l’avant des épaules et les triceps pour développer la force de poussée et l’hypertrophie du haut du corps ; idéal pour progresser de façon stable.",
+		"breathing": "Inspire profondément pendant la descente ; gaine-toi et expire fort en poussant.",
+		"safety": [
+			"Règle toujours les butées de sécurité juste au-dessus de la poitrine",
+			"Ne dépasse pas 45 degrés d’inclinaison pour que les épaules ne prennent pas le dessus",
+			"Échauffe tes épaules avant les séries lourdes",
+			"Ne t’entraîne pas si tu as mal à l’épaule"
+		],
+		"steps": [
+			"Inspire et descends la barre sous contrôle jusqu’au haut de la poitrine, coudes à 45 à 75 degrés.",
+			"Touche légèrement la poitrine avec la barre, sans rebond.",
+			"Expire et pousse la barre vers le haut avec la poitrine et les épaules.",
+			"Tends presque complètement les bras sans verrouiller les coudes.",
+			"Garde les omoplates serrées tout du long.",
+			"Fais tes répétitions, puis raccroche la barre en la faisant pivoter."
+		],
+		"cues": [
+			"Poitrine sortie et fière",
+			"Coudes rentrés à 45 degrés",
+			"Serre les omoplates",
+			"Pousse dans les talons",
+			"Yeux sous la barre"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Faire rebondir la barre sur la poitrine",
+			"Verrouiller les coudes en haut",
+			"Dos trop cambré",
+			"Trajectoire de barre irrégulière"
+		]
+	},
+	"smith-machine-inverted-row": {
+		"description": "Tirage horizontal à la barre de la Smith Machine : allongé dessous, tu tires la poitrine vers la barre ; il cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le haut du dos et préparer aux tractions.",
+		"breathing": "Inspire pendant la descente ; expire en tirant et en serrant en haut. Reste gainé tout du long.",
+		"safety": [
+			"Verrouille bien la barre avant de commencer.",
+			"À éviter en cas de douleur aiguë à l’épaule.",
+			"Garde la colonne neutre.",
+			"Place la barre plus haut si tu débutes."
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers pour garder une position de planche bien rigide.",
+			"Inspire et prépare-toi à tirer.",
+			"Expire en serrant les omoplates et tire la poitrine vers la barre, coudes à 45 degrés.",
+			"Serre les omoplates en haut.",
+			"Inspire et redescends sous contrôle jusqu’à avoir les bras tendus.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Serre les omoplates.",
+			"Corps gainé.",
+			"Mène avec la poitrine.",
+			"Coudes ouverts à 45 degrés.",
+			"Menton rentré."
+		],
+		"mistakes": [
+			"Cambrer le bas du dos.",
+			"Tirer uniquement avec les bras.",
+			"Hanches qui tombent.",
+			"Tirer par à-coups."
+		]
+	},
+	"smith-machine-narrow-stance-squat": {
+		"description": "Squat guidé à la machine, pieds rapprochés, qui cible les quadriceps, les fessiers et les adducteurs pour la force et l’hypertrophie du bas du corps ; idéal pour les débutants grâce à sa stabilité, qui permet de se concentrer sur la technique.",
+		"breathing": "Inspire pendant la descente en te gainant ; expire fort pendant la remontée.",
+		"safety": [
+			"Règle les butées de sécurité pour rattraper la barre en bas",
+			"Ne laisse pas les genoux rentrer",
+			"Garde un tempo contrôlé",
+			"Avance les pieds pour suivre la trajectoire de la barre"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter vers l’arrière, gainé et colonne neutre.",
+			"Descends en pliant les genoux et en reculant les hanches, genoux dans l’axe des pieds.",
+			"Descends jusqu’à avoir les cuisses parallèles au sol ou plus bas.",
+			"Pousse dans les talons pour tendre les genoux et les hanches et remonter.",
+			"Après tes répétitions, raccroche la barre en la faisant pivoter vers l’avant."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genoux au-dessus des orteils",
+			"Gainage serré",
+			"Talons au sol"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Bas du dos arrondi",
+			"Barre sur la nuque",
+			"Pas assez profond"
+		]
+	},
+	"smith-machine-reverse-lunge": {
+		"description": "Fente arrière à la Smith Machine qui cible les fessiers, les ischio-jambiers et les quadriceps pour développer la force et la stabilité du bas du corps ; mouvement unilatéral dont la trajectoire fixe améliore le contrôle et l’équilibre.",
+		"breathing": "Inspire en descendant dans la fente ; expire en remontant.",
+		"safety": [
+			"Utilise les butées de sécurité de la machine pour les charges lourdes",
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Recule un pied et pose-le sur l’avant du pied.",
+			"Plie les deux genoux pour descendre jusqu’à avoir la cuisse avant parallèle au sol, genou arrière juste au-dessus du sol.",
+			"Pousse dans le talon avant pour tendre les genoux et les hanches et revenir au départ.",
+			"Ramène le pied arrière pour changer de jambe ou termine la série du même côté."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Genou avant au-dessus des orteils",
+			"Gainé, poitrine sortie",
+			"Buste légèrement penché pour les fessiers"
+		],
+		"mistakes": [
+			"Genou avant qui rentre",
+			"Buste trop enroulé vers l’avant",
+			"Genou arrière qui touche le sol",
+			"Poids mal réparti"
+		]
+	},
+	"smith-machine-reverse-grip-bench-press": {
+		"description": "Développé horizontal à la Smith Machine en prise supination, qui cible le haut des pectoraux et les triceps pour développer la force et l’hypertrophie ; il sollicite davantage les triceps que le développé couché classique.",
+		"breathing": "Inspire pendant la descente pour te gainer, et expire fort en poussant.",
+		"safety": [
+			"Règle les butées de sécurité pour que la barre ne puisse pas t’écraser la poitrine",
+			"Commence léger pour bien assurer ta prise",
+			"À éviter en cas de douleur au poignet ou à l’épaule",
+			"Garde les poignets dans l’alignement des avant-bras",
+			"Ne fais pas rebondir la barre"
+		],
+		"steps": [
+			"Prends la barre en supination, paumes vers toi, à largeur d’épaules.",
+			"Décroche la barre en la faisant pivoter et tiens-la au-dessus de la poitrine, bras tendus.",
+			"Inspire et descends lentement la barre jusqu’au bas de la poitrine, coudes près du corps.",
+			"Marque une courte pause en bas, barre sur la poitrine.",
+			"Expire et pousse la barre jusqu’à avoir les bras tendus, sans verrouiller les coudes.",
+			"Après tes répétitions, raccroche la barre en la faisant pivoter."
+		],
+		"cues": [
+			"Coudes près du corps",
+			"Poignets droits",
+			"Omoplates serrées",
+			"Pousse dans les talons",
+			"Poitrine sortie"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Faire rebondir la barre sur la poitrine",
+			"Prise trop large",
+			"Dos trop cambré",
+			"Verrouiller les coudes en haut"
+		]
+	},
+	"smith-machine-reverse-grip-bent-over-row": {
+		"description": "Tirage horizontal à la Smith Machine en prise supination qui cible les dorsaux, les biceps et le milieu du dos pour la force et l’hypertrophie ; la stabilité de la machine aide à contrôler la technique.",
+		"breathing": "Inspire en descendant la barre ; expire en la tirant vers toi tout en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Règle les butées de sécurité de la machine à hauteur des genoux",
+			"Commence avec une charge légère pour maîtriser la technique",
+			"Demande l’avis d’un médecin en cas de problème de dos",
+			"Place-toi dans le bon sens sur les machines inclinées"
+		],
+		"steps": [
+			"Décroche la barre et laisse-la pendre bras tendus, buste penché en avant à 45 à 60 degrés.",
+			"Tire la barre vers le bas du ventre en serrant les omoplates, coudes près du corps.",
+			"Marque une courte pause en haut pour contracter le dos.",
+			"Redescends lentement la barre jusqu’à avoir les bras tendus, colonne neutre.",
+			"Fais tes répétitions, puis raccroche la barre."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Dos plat",
+			"Coudes près du corps",
+			"Tire avec le dos, pas les bras",
+			"Gainage bien serré"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Se balancer pour prendre de l’élan",
+			"Coudes qui s’écartent",
+			"Amplitude incomplète",
+			"Prise trop serrée"
+		]
+	},
+	"smith-machine-romanian-deadlift": {
+		"description": "Le soulevé de terre roumain à la Smith Machine est une charnière de hanche qui cible les ischio-jambiers et les fessiers pour renforcer la chaîne postérieure et améliorer la mobilité des hanches ; la stabilité en plus en fait un bon exercice pour travailler la technique sous contrôle.",
+		"breathing": "Inspire en descendant la barre, gaine-toi, puis expire en poussant les hanches vers l’avant.",
+		"safety": [
+			"Règle les butées de sécurité pour ne pas descendre trop bas",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Commence avec une charge légère pour maîtriser la technique",
+			"Garde la colonne neutre pour protéger ton dos"
+		],
+		"steps": [
+			"Recule les hanches pour plier aux hanches, genoux légèrement fléchis et dos plat.",
+			"Descends la barre le long des jambes jusqu’à sentir l’étirement des ischio-jambiers, vers mi-tibia.",
+			"Pousse les hanches vers l’avant en appuyant dans les talons pour te redresser, en serrant les fessiers en haut.",
+			"Garde la barre près des jambes pendant tout le mouvement.",
+			"Fais tes répétitions en contrôlant la descente."
+		],
+		"cues": [
+			"Plie d’abord aux hanches",
+			"Tibias verticaux",
+			"Serre les fessiers en haut",
+			"Dos toujours plat",
+			"La barre frôle les jambes"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genoux trop fléchis",
+			"Barre qui part vers l’avant",
+			"Remonter avec l’élan",
+			"Pas de gainage"
+		]
+	},
+	"smith-machine-shrug": {
+		"description": "Le haussement d’épaules à la Smith Machine est un exercice d’isolation qui cible le haut des trapèzes pour les développer et les renforcer ; la trajectoire guidée apporte la stabilité pour se concentrer sur la contraction.",
+		"breathing": "Inspire en descendant la barre, expire en haussant les épaules. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Règle les butées de sécurité pour que la barre ne tombe pas",
+			"Ne te cambre pas en haut",
+			"Utilise des sangles de tirage pour les charges lourdes si ta prise lâche",
+			"Arrête en cas de douleur à la nuque ou à l’épaule"
+		],
+		"steps": [
+			"Monte les épaules droit vers les oreilles, bras tendus.",
+			"Contracte les trapèzes en haut.",
+			"Redescends lentement les épaules sous contrôle jusqu’au départ.",
+			"Garde la colonne neutre et reste gainé tout du long.",
+			"Ne fais pas rouler les épaules vers l’avant ou l’arrière."
+		],
+		"cues": [
+			"Épaules vers le haut et l’arrière",
+			"Serre fort les trapèzes",
+			"Bras tendus",
+			"Pas d’élan"
+		],
+		"mistakes": [
+			"Avancer la tête",
+			"Balancer le corps pour l’élan",
+			"Épaules enroulées",
+			"Trop plier les coudes",
+			"Lâcher la charge trop vite"
+		]
+	},
+	"smith-machine-single-arm-row": {
+		"description": "Tirage horizontal unilatéral à la Smith Machine qui cible les dorsaux, le milieu des trapèzes et les rhomboïdes pour renforcer le dos et corriger les déséquilibres ; la stabilité du guidage permet de charger plus lourd.",
+		"breathing": "Inspire pendant la descente ; expire en tirant la barre tout en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends plus léger en cas de problème à l’épaule",
+			"Reste gainé pour protéger ta colonne",
+			"Ne verrouille pas les genoux",
+			"Vérifie que la barre est bien décrochée"
+		],
+		"steps": [
+			"Décroche la barre en la soulevant et en la faisant pivoter.",
+			"Serre l’omoplate et tire le coude vers l’arrière pour amener la barre à la hanche.",
+			"Contracte le dos en haut et marque une courte pause.",
+			"Tends lentement le bras pour redescendre la barre jusqu’à l’étirement complet.",
+			"Garde la colonne neutre et reste gainé tout du long.",
+			"Fais tes répétitions d’un bras, puis change de côté."
+		],
+		"cues": [
+			"Serre d’abord l’omoplate",
+			"Coude près du corps",
+			"Coude vers le plafond",
+			"Dos plat",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Tirer par à-coups avec l’élan",
+			"Tourner le buste",
+			"Coude qui s’écarte",
+			"Hausser les épaules"
+		]
+	},
+	"smith-machine-skull-crusher": {
+		"description": "Extension des triceps allongé à la Smith Machine qui isole le triceps brachial pour la force et l’hypertrophie ; la trajectoire fixe aide à la stabilité et permet de charger plus lourd.",
+		"breathing": "Inspire pendant la descente, expire pendant l’extension en restant gainé.",
+		"safety": [
+			"Règle les butées de sécurité au niveau de la position basse",
+			"Prends une charge légère pour maîtriser la technique",
+			"Arrête en cas de douleur au coude",
+			"Échauffe tes coudes et tes épaules",
+			"Garde les poignets droits"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter, bras tendus au-dessus de la poitrine, coudes légèrement fléchis.",
+			"Inspire et plie les coudes pour descendre la barre vers le front, haut des bras immobile.",
+			"Étire les triceps en bas.",
+			"Expire et tends les coudes pour remonter la barre, en serrant les triceps en haut.",
+			"Ne verrouille pas les coudes et enchaîne tes répétitions.",
+			"Raccroche la barre après la série."
+		],
+		"cues": [
+			"Coudes rentrés",
+			"Haut des bras immobile",
+			"Serre fort les triceps",
+			"Épaules plaquées sur le banc"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Verrouiller les coudes en haut",
+			"Cambrer le bas du dos",
+			"Monter avec l’élan"
+		]
+	},
+	"smith-machine-split-squat": {
+		"description": "Exercice unilatéral du bas du corps à la Smith Machine qui cible les quadriceps et les fessiers pour développer la force et corriger les déséquilibres ; la trajectoire fixe de la barre aide à la stabilité pour charger plus lourd.",
+		"breathing": "Inspire pendant la descente, gaine-toi, puis expire fort pendant la remontée.",
+		"safety": [
+			"Règle les butées de sécurité sous ton point le plus bas",
+			"Commence avec une charge légère",
+			"À éviter en cas de douleur aiguë au genou",
+			"Échauffe d’abord tes articulations",
+			"Fais-toi parer pour les charges maximales"
+		],
+		"steps": [
+			"Inspire et plie les deux genoux pour descendre les hanches à la verticale.",
+			"Descends jusqu’à avoir la cuisse avant parallèle au sol, genou arrière juste au-dessus du sol.",
+			"Pousse dans le talon avant pour tendre les genoux et les hanches et remonter en position de départ.",
+			"Expire pendant la remontée.",
+			"Garde le buste droit et reste gainé tout du long.",
+			"Change de jambe après tes répétitions et raccroche la barre."
+		],
+		"cues": [
+			"Genoux dans l’axe des pieds",
+			"Pousse dans le talon avant",
+			"Poitrine sortie",
+			"Gainage serré",
+			"Genou qui ne rentre pas"
+		],
+		"mistakes": [
+			"Genou avant qui dépasse beaucoup les orteils",
+			"Dos qui s’arrondit",
+			"Verrouiller les genoux en haut",
+			"Poids mal réparti",
+			"Remonter avec l’élan"
+		]
+	},
+	"smith-machine-sumo-squat": {
+		"description": "Le squat sumo à la Smith Machine se fait pieds écartés pour cibler les fessiers, les adducteurs et les quadriceps, pour la force et l’hypertrophie du bas du corps ; la trajectoire guidée aide la technique et permet de charger plus lourd.",
+		"breathing": "Inspire pendant la descente, expire pendant la remontée en restant gainé.",
+		"safety": [
+			"Règle correctement les butées de sécurité",
+			"Garde la colonne neutre",
+			"Garde les genoux dans l’axe des pieds",
+			"Commence léger pour maîtriser la technique",
+			"Échauffe le bas du corps",
+			"Ne rebondis pas en bas"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter ou en la poussant vers le haut.",
+			"Inspire, gaine-toi, puis plie les genoux et les hanches pour descendre jusqu’à avoir les cuisses parallèles au sol.",
+			"Garde les genoux dans l’axe des pieds et la poitrine sortie.",
+			"Expire et pousse dans les talons pour tendre les hanches et les genoux.",
+			"Serre les fessiers en haut sans verrouiller les genoux.",
+			"Fais tes répétitions, puis raccroche la barre."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genoux vers l’extérieur",
+			"Pousse dans les talons",
+			"Serre les fessiers",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Se pencher en avant",
+			"Genoux qui rentrent",
+			"Pas assez profond",
+			"Pousser sur la pointe des pieds",
+			"Charge trop lourde"
+		]
+	},
+	"smith-machine-upright-row": {
+		"description": "Le tirage vertical à la Smith Machine cible les deltoïdes latéraux et le haut des trapèzes pour renforcer les épaules et le haut du dos ; la trajectoire fixe de la barre permet un mouvement contrôlé.",
+		"breathing": "Inspire pendant la descente, expire en tirant vers le haut en restant gainé.",
+		"safety": [
+			"À éviter en cas de conflit aigu à l’épaule",
+			"Prends la barre à largeur d’épaules ou plus large",
+			"Ne monte pas trop haut pour ménager la coiffe des rotateurs",
+			"Échauffe bien tes épaules"
+		],
+		"steps": [
+			"Décroche la barre en la faisant pivoter hors des crochets.",
+			"Inspire et tire la barre vers le haut en menant avec les coudes, barre près du corps.",
+			"Monte jusqu’à ce que la barre arrive à hauteur de poitrine, coudes plus hauts que les poignets.",
+			"Marque une courte pause en haut en contractant les épaules.",
+			"Expire et redescends la barre sous contrôle jusqu’à la position de départ."
+		],
+		"cues": [
+			"Mène avec les coudes",
+			"Barre près du corps",
+			"Épaules basses et en arrière",
+			"Coudes au-dessus des poignets"
+		],
+		"mistakes": [
+			"Monter la barre trop haut",
+			"Utiliser l’élan",
+			"Prise trop serrée qui provoque un conflit à l’épaule",
+			"Se pencher en arrière"
+		]
+	},
+	"soldier-kick": {
+		"description": "Étirement dynamique au poids du corps qui assouplit les ischio-jambiers et les hanches avec des lancers de jambe tendue contrôlés vers les mains tendues devant soi ; il sollicite les fléchisseurs de hanche et le tronc pour la stabilité, en préparation à l’effort.",
+		"breathing": "Inspire en te préparant et en lançant la jambe, expire en la redescendant tout en restant gainé.",
+		"safety": [
+			"Évite les mouvements brusques pour ne pas te faire d’élongation",
+			"Ne va pas jusqu’à la douleur",
+			"Tiens-toi à un appui si tu as du mal à garder l’équilibre",
+			"Garde la colonne neutre",
+			"Échauffe-toi d’abord légèrement"
+		],
+		"steps": [
+			"Garde la jambe qui lance tendue, cheville fléchie et orteils vers le haut.",
+			"Lance une jambe devant toi vers tes mains, aussi haut que c’est confortable.",
+			"Contrôle la descente de la jambe jusqu’au départ.",
+			"Enchaîne avec l’autre jambe sans pause.",
+			"En variante marchée, avance d’un pas en lançant la jambe arrière."
+		],
+		"cues": [
+			"Jambe tendue",
+			"Tronc engagé",
+			"Orteils vers les mains",
+			"Mouvement contrôlé",
+			"Épaules relâchées"
+		],
+		"mistakes": [
+			"Lancers brusques",
+			"Bas du dos arrondi",
+			"Plier le genou de la jambe qui lance",
+			"Perdre l’équilibre",
+			"Aller trop loin jusqu’à avoir mal"
+		]
+	},
+	"sphinx-pose": {
+		"description": "Posture de yoga en légère extension du dos qui renforce les extenseurs de la colonne et étire le ventre et la poitrine pour gagner en mobilité de la colonne et compenser la position assise prolongée.",
+		"breathing": "Inspire pour monter dans la posture, expire pour accentuer l’étirement ou relâcher ; garde une respiration abdominale régulière.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou d’opération récente de l’abdomen.",
+			"Si tu es enceinte, adapte avec des variantes soutenues.",
+			"Demande l’avis d’un professionnel en cas de blessure à la colonne.",
+			"Relâche en cas de douleur vive.",
+			"Utilise des accessoires pour te soutenir si besoin.",
+			"Garde une extension répartie sur tout le dos, sans tasser les lombaires."
+		],
+		"steps": [
+			"Appuie le dessus des pieds et le pubis dans le tapis pour engager les jambes.",
+			"Inspire et appuie sur les avant-bras pour monter la poitrine et la tête.",
+			"Fais rouler les épaules vers l’arrière et vers le bas, loin des oreilles.",
+			"Décolle le bas du ventre du sol pour soutenir la colonne.",
+			"Garde la nuque neutre, regard devant.",
+			"Respire profondément et tiens la posture.",
+			"Expire pour redescendre la poitrine sur le tapis."
+		],
+		"cues": [
+			"Jambes bien engagées.",
+			"Épaules loin des oreilles.",
+			"Ventre légèrement rentré.",
+			"Allonge le coccyx vers les talons.",
+			"Regard doux devant toi.",
+			"Respire dans la poitrine."
+		],
+		"mistakes": [
+			"Trop cambrer le bas du dos.",
+			"Hausser les épaules.",
+			"Crisper la nuque.",
+			"S’affaisser sur les coudes.",
+			"Jambes pas engagées.",
+			"Bloquer sa respiration."
+		]
+	},
+	"spiderman-lunge": {
+		"description": "Fente dynamique au poids du corps depuis la planche, qui cible les fléchisseurs de hanche, les ischio-jambiers et le tronc pour gagner en souplesse, en mobilité et en stabilité ; souvent utilisée à l’échauffement et en circuit.",
+		"breathing": "Inspire en avançant le pied et en descendant, expire en revenant en planche.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Descends moins bas si tes hanches manquent de mobilité",
+			"Garde le dos plat pour protéger le bas du dos",
+			"Fais des pas plus petits si tu débutes"
+		],
+		"steps": [
+			"Avance le pied droit à l’extérieur de la main droite, genou à 90 degrés et talon au sol.",
+			"Descends les hanches vers le sol pour sentir l’étirement dans la hanche et l’aine.",
+			"Tiens un court instant, puis pousse sur le pied avant pour revenir en planche.",
+			"Passe au côté gauche et recommence.",
+			"Continue à alterner sur le nombre de répétitions ou le temps voulus."
+		],
+		"cues": [
+			"Gainage serré tout du long",
+			"Talon bien au sol",
+			"Hanches de face et à niveau",
+			"Genou dans l’axe des orteils"
+		],
+		"mistakes": [
+			"Aller trop vite",
+			"Laisser les hanches s’ouvrir",
+			"Ne pas se gainer",
+			"Talon qui décolle"
+		]
+	},
+	"split-squat-jump": {
+		"description": "Variante pliométrique et unilatérale de la fente qui cible les quadriceps et les fessiers pour développer l’explosivité et la stabilité du bas du corps ; idéale en préparation physique et pour travailler la réactivité.",
+		"breathing": "Inspire en descendant dans la fente, expire fort pendant le saut explosif et la réception.",
+		"safety": [
+			"Échauffe-toi bien avant",
+			"Maîtrise le squat fendu avant d’ajouter les sauts",
+			"À éviter en cas de douleur aiguë au genou ou à la cheville",
+			"Saute sur un sol souple pour limiter les chocs",
+			"Progresse petit à petit pour éviter les blessures de surmenage",
+			"Demande l’avis d’un professionnel avant de te lancer dans la pliométrie"
+		],
+		"steps": [
+			"Descends en fente jusqu’à avoir la cuisse avant parallèle au sol.",
+			"Saute de façon explosive en poussant dans le talon avant et sur l’avant des pieds.",
+			"Lance les bras vers le haut pour prendre de l’élan.",
+			"Change de jambe en l’air si tu alternes.",
+			"Réceptionne-toi en douceur en fente inversée, genoux fléchis pour amortir.",
+			"Redescends aussitôt dans la fente suivante."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Buste droit",
+			"Réception silencieuse",
+			"Genoux dans l’axe des pieds",
+			"Reste gainé",
+			"Change vite de jambe"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Réceptions lourdes",
+			"Genou avant qui dépasse les orteils",
+			"Se pencher en avant",
+			"Talon arrière qui retombe",
+			"Pas assez gainé"
+		]
+	},
+	"squat-side-kick": {
+		"description": "Exercice polyarticulaire au poids du corps qui associe un squat et un coup de pied latéral pour cibler les quadriceps, les fessiers et les abducteurs de hanche, au service de la force du bas du corps, de l’équilibre, de la coordination et de l’endurance ; idéal à l’échauffement ou en HIIT.",
+		"breathing": "Inspire pendant la descente du squat, expire pendant la remontée et le coup de pied.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Tiens-toi à un appui au début si tu as du mal à garder l’équilibre",
+			"Garde la colonne neutre pour protéger ton dos",
+			"Garde un tempo contrôlé pour ménager tes articulations",
+			"Demande l’avis d’un professionnel en cas de problème existant"
+		],
+		"steps": [
+			"Inspire et descends en squat en reculant les hanches et en pliant les genoux jusqu’à avoir les cuisses parallèles au sol, genoux dans l’axe des pieds.",
+			"Expire et pousse dans les talons pour te relever, en mettant ton poids sur une jambe.",
+			"Lève l’autre jambe sur le côté en coup de pied latéral, pied fléchi, en frappant avec l’extérieur du pied à hauteur de hanche.",
+			"Ramène la jambe en position de départ.",
+			"Redescends aussitôt dans le squat suivant, en alternant les côtés à chaque répétition."
+		],
+		"cues": [
+			"Poitrine sortie, gainé",
+			"Genoux dans l’axe des pieds",
+			"Pousse dans les talons",
+			"Équilibre sur la jambe d’appui",
+			"Ramène la jambe sous contrôle"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Dos rond dans le squat",
+			"Lancer trop haut trop tôt",
+			"Perdre l’équilibre faute de gainage",
+			"Descendre trop vite dans le squat"
+		]
+	},
+	"squat-thrust": {
+		"description": "Le squat thrust au poids du corps enchaîne un squat et des passages explosifs en planche ; il cible les quadriceps, les fessiers, le tronc et les épaules pour développer la force de tout le corps, l’endurance et le cardio en séance de HIIT.",
+		"breathing": "Inspire en descendant en squat et en posant les mains au sol ; expire fort en sautant en planche et en revenant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Fais-le sur un sol souple pour protéger tes poignets",
+			"Arrête quand la fatigue dégrade ta technique",
+			"Échauffe d’abord tes épaules et tes hanches"
+		],
+		"steps": [
+			"Descends en squat et pose les mains au sol, écartées à largeur d’épaules.",
+			"Saute pour lancer les pieds en arrière en planche complète, corps bien droit.",
+			"Saute pour ramener les pieds en squat, près des mains.",
+			"Pousse sur les pieds pour te relever en position de départ."
+		],
+		"cues": [
+			"Gainage bien serré",
+			"Planche bien droite",
+			"Pieds lancés vite en arrière et en avant",
+			"Colonne neutre",
+			"Réception en douceur"
+		],
+		"mistakes": [
+			"Hanches qui tombent en planche",
+			"Cambrer le dos pendant les passages",
+			"Aller trop vite sans contrôle",
+			"Mains posées trop loin devant"
+		]
+	},
+	"squat-tuck-jump": {
+		"description": "Exercice pliométrique au poids du corps qui associe un squat et un saut genoux à la poitrine explosif ; il cible les quadriceps, les fessiers et les ischio-jambiers pour développer l’explosivité du bas du corps, l’agilité et l’endurance cardio.",
+		"breathing": "Inspire en descendant en squat, expire fort pendant le saut et en ramenant les genoux.",
+		"safety": [
+			"Échauffe-toi bien avant",
+			"Maîtrise d’abord les squats et les sauts de base",
+			"À éviter en cas de problème au genou, à la cheville ou au dos",
+			"Saute sur un sol amortissant",
+			"Progresse petit à petit pour que la fatigue ne dégrade pas ta technique"
+		],
+		"steps": [
+			"Descends en squat en pliant les genoux et en reculant les hanches jusqu’à avoir les cuisses parallèles au sol, bras balancés vers l’arrière.",
+			"Saute de façon explosive en tendant les hanches, les genoux et les chevilles, en lançant les bras vers l’avant.",
+			"Ramène les genoux vers la poitrine au sommet du saut, en visant les cuisses parallèles au sol.",
+			"Tends les jambes en redescendant.",
+			"Réceptionne-toi en douceur sur l’avant des pieds, genoux et hanches fléchis en quart de squat.",
+			"Enchaîne aussitôt le squat suivant, sans pause."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Genoux hauts",
+			"Réception en douceur",
+			"Gainage serré",
+			"Lance les bras avec force"
+		],
+		"mistakes": [
+			"Se réceptionner genoux verrouillés",
+			"Cambrer le dos pendant le saut",
+			"Squat pas assez profond",
+			"Réception bruyante"
+		]
+	},
+	"stability-ball-abdominal-twist": {
+		"description": "Exercice de rotation du tronc sur ballon de stabilité qui cible les obliques et le grand droit pour développer la force en rotation, la stabilité et dessiner la sangle abdominale ; on le fait souvent progresser en ajoutant une charge.",
+		"breathing": "Inspire en revenant au centre ; expire pendant la rotation en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Arrête si tu sens une tension dans la colonne",
+			"Réduis l’amplitude si tu as du mal à garder l’équilibre",
+			"Vérifie que le ballon est bien gonflé"
+		],
+		"steps": [
+			"Gaine-toi pour te stabiliser sur le ballon.",
+			"Tourne le buste d’un côté en faisant rouler l’épaule vers le ballon, hanches stables.",
+			"Garde la rotation un court instant en contractant les obliques.",
+			"Reviens au centre sous contrôle.",
+			"Recommence de l’autre côté.",
+			"Alterne les côtés de façon fluide."
+		],
+		"cues": [
+			"Le mouvement part des obliques",
+			"Hanches stables",
+			"Corps bien aligné",
+			"Contrôle la rotation",
+			"Reste gainé tout du long"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec les bras",
+			"Dos voûté",
+			"Hanches qui tombent",
+			"Tourner au-delà du confort",
+			"Pas assez gainé"
+		]
+	}
+}

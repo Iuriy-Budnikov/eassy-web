@@ -21,6 +21,7 @@
 		description,
 		crumbs,
 		jsonLd = [],
+		index = true,
 		placement,
 		children
 	}: {
@@ -29,6 +30,8 @@
 		crumbs: Crumb[];
 		/** Structured data for the page itself (e.g. WebApplication). */
 		jsonLd?: object[];
+		/** False for a page kept out of search (an unindexed exercise). */
+		index?: boolean;
 		/** App Store click placement for analytics, e.g. "tool-1rm". */
 		placement: string;
 		children: Snippet;
@@ -59,7 +62,7 @@
 	<title>{title}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={url} />
-	<meta name="robots" content="index, follow" />
+	<meta name="robots" content={index ? 'index, follow' : 'noindex, follow'} />
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
 	<meta property="og:type" content="website" />

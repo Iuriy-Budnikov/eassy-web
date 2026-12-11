@@ -1,0 +1,1732 @@
+{
+	"stability-ball-bicycle-crunch": {
+		"description": "Fahrrad-Crunch auf dem Stabilitätsball für schräge und gerade Bauchmuskeln, der Kraft und Stabilität im Core aufbaut. Durch die instabile Unterlage arbeiten die Muskeln stärker, und Koordination und Gleichgewicht werden mehr gefordert als bei der Variante auf dem Boden.",
+		"breathing": "Atme beim Zurückgehen in die Ausgangsposition ein; atme beim Crunch mit Drehung aus und halt den Core dabei angespannt.",
+		"safety": [
+			"Wähl die Ballgröße so, dass Hüfte und Knie im 90-Grad-Winkel sind",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Halt den Core angespannt, um die Wirbelsäule zu schützen",
+			"Trainier auf einem festen Untergrund",
+			"Überstreck die Wirbelsäule nicht"
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel zur Wirbelsäule ziehst.",
+			"Atme aus und roll den Oberkörper mit einer Drehung ein, sodass der linke Ellbogen zum rechten Knie geht und das rechte Knie zur Brust.",
+			"Halt die Spannung kurz, atme dann ein und geh kontrolliert zurück in die Ausgangsposition.",
+			"Wiederhol das zur anderen Seite: rechter Ellbogen zum linken Knie, linkes Knie zur Brust.",
+			"Wechsel die Seiten in einer flüssigen Tretbewegung ab.",
+			"Bleib kontrolliert und arbeite ohne Schwung."
+		],
+		"cues": [
+			"Core die ganze Zeit fest",
+			"Drehung aus den schrägen Bauchmuskeln",
+			"Ellbogen zum Knie",
+			"Langsame, kontrollierte Wiederholungen",
+			"Nicht am Nacken ziehen",
+			"Füße stabil am Boden"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten, um schneller zu sein",
+			"Am Nacken ziehen",
+			"Hohlkreuz",
+			"Seiten ungleich im Wechsel",
+			"Hüfte hebt vom Ball ab"
+		]
+	},
+	"stability-ball-crunch": {
+		"description": "Crunch auf dem Stabilitätsball für geraden, queren und schrägen Bauchmuskel, der Kraft, Stabilität und Gleichgewicht im Core aufbaut. Du hast dabei einen größeren Bewegungsumfang als beim Crunch auf dem Boden.",
+		"breathing": "Atme beim Crunch aus; atme beim Absenken ein.",
+		"safety": [
+			"Nimm einen gut aufgepumpten Ball in der passenden Größe.",
+			"Nicht bei akuten Schmerzen im unteren Rücken oder Bandscheibenproblemen.",
+			"Fang ohne Zusatzgewicht an.",
+			"Trainier auf einem rutschfesten Untergrund.",
+			"Lass dich bei Rückenbeschwerden fachlich beraten."
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel zur Wirbelsäule ziehst.",
+			"Atme aus und roll den Oberkörper ein, sodass die Schultern vom Ball abheben und Richtung Oberschenkel gehen.",
+			"Halt oben kurz inne und spann die Bauchmuskeln an.",
+			"Atme ein und senk den Oberkörper langsam zurück in die Ausgangsposition.",
+			"Halt den unteren Rücken in Kontakt mit dem Ball.",
+			"Mach alle Wiederholungen."
+		],
+		"cues": [
+			"Kinn leicht zur Brust, Blick zur Decke.",
+			"Ellbogen weit, nicht am Nacken ziehen.",
+			"Core fest, kein Hohlkreuz.",
+			"Langsam und kontrolliert.",
+			"Füße fest am Boden."
+		],
+		"mistakes": [
+			"Am Nacken ziehen",
+			"Auf dem Ball wippen",
+			"Hohlkreuz",
+			"Ruckartige Bewegungen",
+			"Unvollständiger Bewegungsumfang"
+		]
+	},
+	"stability-ball-dumbbell-chest-press": {
+		"description": "Brustdrücken mit Kurzhanteln auf dem Stabilitätsball für Brust, Schultern und Trizeps, wobei der Core für Stabilität sorgt. Baut Kraft, Gleichgewicht und Kraftausdauer im Oberkörper auf.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken der Hanteln kräftig aus; halt den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis du stabil liegst",
+			"Achte darauf, dass der Ball gut aufgepumpt und für dein Gewicht zugelassen ist",
+			"Nicht bei akuten Beschwerden in Schulter oder unterem Rücken",
+			"Trainier auf einem rutschfesten Untergrund",
+			"Lass dir bei schweren Gewichten beim Hinlegen und Aufstehen helfen"
+		],
+		"steps": [
+			"Atme ein und senk die Kurzhanteln langsam neben die Brust ab, bis die Oberarme etwas unter der Waagerechten sind.",
+			"Halt den Core fest und die Hüfte die ganze Zeit oben.",
+			"Atme aus und drück die Hanteln gerade nach oben Richtung Decke; spann oben die Brust an.",
+			"Lass die Ellbogen oben leicht gebeugt.",
+			"Senk kontrolliert ab, ohne die Hanteln abfedern zu lassen.",
+			"Mach alle Wiederholungen und bleib dabei stabil auf dem Ball."
+		],
+		"cues": [
+			"Hüfte oben, Gesäß angespannt",
+			"Schulterblätter zusammen",
+			"Ellbogen bei 45 Grad zum Körper",
+			"Core fest, nichts sackt durch",
+			"Oben die Brust anspannen"
+		],
+		"mistakes": [
+			"Hüfte sackt ab und belastet den unteren Rücken",
+			"Ellbogen zu weit ausgestellt, was die Schultern belastet",
+			"Mit Schwung statt kontrolliert drücken",
+			"Starkes Hohlkreuz"
+		]
+	},
+	"stability-ball-glute-bridge": {
+		"description": "Variante des Hip Thrust auf dem Stabilitätsball für Gesäßmuskeln und Beinbeuger, die Kraft und Stabilität aufbaut. Die zusätzliche Instabilität fordert den Core stärker und verbessert Koordination und Beckenkontrolle.",
+		"breathing": "Atme beim Absenken der Hüfte ein; atme beim Hochdrücken und Anspannen des Gesäßes aus und halt den Core die ganze Zeit fest.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Brich ab, wenn der Ball wegrutscht oder du die Kontrolle verlierst",
+			"Halte die Wirbelsäule neutral, um Überlastung zu vermeiden",
+			"Leg eine Matte unter die Schultern",
+			"Wärm vorher Hüfte und Core auf"
+		],
+		"steps": [
+			"Spann Core und Gesäß an.",
+			"Drück die Fersen in den Ball und heb die Hüfte vom Boden ab.",
+			"Oben bilden Knie, Hüfte und Schultern eine gerade Linie.",
+			"Halt kurz und lass das Gesäß angespannt.",
+			"Senk die Hüfte langsam und kontrolliert Richtung Boden ab.",
+			"Mach alle Wiederholungen und halt den Ball dabei ruhig."
+		],
+		"cues": [
+			"Gesäß fest anspannen",
+			"Wirbelsäule neutral",
+			"Gleichmäßig über die Fersen drücken",
+			"Core fest",
+			"Kein Hohlkreuz"
+		],
+		"mistakes": [
+			"Starkes Hohlkreuz",
+			"Ball rollt weg",
+			"Hüfte oben überstreckt",
+			"Core nicht angespannt",
+			"Ungleichmäßig hochkommen"
+		]
+	},
+	"stability-ball-hamstring-curl": {
+		"description": "Übung auf dem Stabilitätsball, bei der du mit angehobener Hüfte die Knie beugst und den Ball zum Gesäß rollst. Sie trainiert Beinbeuger, Gesäßmuskeln und Core und baut Kraft, Stabilität und Koordination im Unterkörper auf.",
+		"breathing": "Atme beim Strecken der Beine ein, beim Heranrollen des Balls aus und halt den Core die ganze Zeit fest.",
+		"safety": [
+			"Nicht bei akuten Verletzungen der Beinbeuger oder des unteren Rückens",
+			"Nimm einen Ball in der passenden Größe",
+			"Lass die Knie leicht gebeugt, damit sie nicht überstrecken",
+			"Spann den Core an, um den Rücken zu schützen"
+		],
+		"steps": [
+			"Spann Core und Gesäß an und heb die Hüfte, bis Schultern, Hüfte und Fersen eine gerade Linie bilden.",
+			"Beug die Knie, drück die Fersen in den Ball und roll ihn zum Gesäß; die Hüfte bleibt oben.",
+			"Spann oben, mit dem Ball nah am Gesäß, die Beinbeuger an.",
+			"Streck die Beine langsam und roll den Ball zurück; die Knie bleiben leicht gebeugt.",
+			"Mach alle Wiederholungen und senk dann die Hüfte kontrolliert ab."
+		],
+		"cues": [
+			"Hüfte oben",
+			"Fersen in den Ball",
+			"Core fest",
+			"Ball kontrolliert rollen"
+		],
+		"mistakes": [
+			"Hüfte sackt ab",
+			"Mit Schwung arbeiten",
+			"Knie durchgedrückt"
+		]
+	},
+	"stability-ball-hamstring-squeeze": {
+		"description": "Übung mit dem eigenen Körpergewicht, bei der du in der Hüftbrücke die Knie beugst und den Ball heranrollst. Sie trainiert Beinbeuger und Gesäßmuskeln und baut Kraft im Unterkörper, Stabilität im Core und Koordination auf.",
+		"breathing": "Atme beim Strecken ein, beim Heranrollen aus und halt den Core die ganze Zeit fest.",
+		"safety": [
+			"Brich ab bei Schmerzen in Knie oder Rücken",
+			"Nimm einen gut aufgepumpten Ball",
+			"Trainier auf einem rutschfesten Untergrund",
+			"Lass die Knie beim Strecken leicht gebeugt",
+			"Überstreck den Rücken nicht",
+			"Wähl die Ballgröße passend zu deiner Körperlinie"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, um die Brücke zu halten.",
+			"Atme aus und beug die Knie, bis die Schienbeine senkrecht sind und der Ball am Gesäß ist.",
+			"Halt kurz inne und spann oben die Beinbeuger an.",
+			"Atme ein und streck die Knie, um den Ball wegzurollen; die Hüfte bleibt oben.",
+			"Bleib die ganze Zeit kontrolliert und stabil.",
+			"Mach alle Wiederholungen, ohne die Hüfte abzulegen."
+		],
+		"cues": [
+			"Fersen in den Ball",
+			"Hüfte bleibt oben",
+			"Knie über den Fersen",
+			"Core fest",
+			"Langsam und kontrolliert"
+		],
+		"mistakes": [
+			"Hüfte sackt ab",
+			"Mit Schwung arbeiten",
+			"Hohlkreuz",
+			"Knie durchgedrückt",
+			"Ball rutscht weg"
+		]
+	},
+	"stability-ball-hip-thrust": {
+		"description": "Hip Thrust auf dem Stabilitätsball für Gesäßmuskeln und Beinbeuger, der Kraft in der hinteren Kette aufbaut und die Hüftstreckung verbessert. Die instabile Unterlage fordert den Core stärker; steigern kannst du mit einem Bein oder Zusatzgewicht.",
+		"breathing": "Atme beim Absenken der Hüfte ein und beim Hochdrücken aus; halt den Core dabei fest.",
+		"safety": [
+			"Überstreck die Hüfte nicht, um den unteren Rücken zu schonen",
+			"Spann den Core an, um die Wirbelsäule zu stabilisieren",
+			"Leg den Ball an eine Wand, wenn er wackelt",
+			"Brich ab bei Schmerzen in Rücken oder Knien",
+			"Stell die Füße so, dass die Knie oben im 90-Grad-Winkel sind"
+		],
+		"steps": [
+			"Spann den Core an und kipp das Becken leicht nach hinten.",
+			"Drück dich über die Fersen hoch und heb die Hüfte Richtung Decke.",
+			"Streck die Hüfte, bis Knie, Hüfte und Schultern eine gerade Linie bilden.",
+			"Spann oben das Gesäß an und halt kurz inne.",
+			"Senk die Hüfte langsam Richtung Boden und halt dabei die Spannung im Gesäß.",
+			"Mach alle Wiederholungen, ohne die Hüfte ganz abzulegen."
+		],
+		"cues": [
+			"Über die Fersen drücken",
+			"Oben Gesäß anspannen",
+			"Core fest",
+			"Wirbelsäule neutral",
+			"Knie in Richtung Zehen"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Schwung statt Kontrolle",
+			"Falsche Fußposition belastet die Knie",
+			"Ball rollt unkontrolliert weg"
+		]
+	},
+	"stability-ball-jackknife-sit-up": {
+		"description": "Core-Übung aus dem hohen Stütz mit den Schienbeinen auf dem Stabilitätsball. Du ziehst die Knie zur Brust und trainierst so Bauchmuskeln und Hüftbeuger.",
+		"breathing": "Atme beim Heranziehen der Knie aus; atme beim Strecken der Beine ein.",
+		"safety": [
+			"Achte darauf, dass der Ball gut aufgepumpt ist.",
+			"Brich ab bei stechenden Schmerzen im unteren Rücken.",
+			"Halt die Handgelenke gerade unter den Schultern."
+		],
+		"steps": [
+			"Spann den Core an, sodass dein Körper von Kopf bis Fersen eine gerade Linie bildet.",
+			"Atme aus und zieh die Knie zur Brust; der Ball rollt dabei nach vorn.",
+			"Spann die Bauchmuskeln fest an, wenn die Knie zur Brust kommen.",
+			"Halt oben kurz inne.",
+			"Atme ein und streck die Beine langsam zurück in den Stütz.",
+			"Halte die Wirbelsäule neutral und lass die Hüfte nicht durchhängen."
+		],
+		"cues": [
+			"Hände unter den Schultern",
+			"Rippen unten",
+			"Hüfte nicht durchhängen lassen",
+			"Ball kontrolliert rollen",
+			"Blick zum Boden"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Hüfte zu hoch",
+			"Zu schnelles Tempo",
+			"Schultern wandern nach hinten",
+			"Ellbogen gebeugt"
+		]
+	},
+	"stability-ball-plank": {
+		"description": "Instabile Plank-Variante mit den Unterarmen auf dem Stabilitätsball, die den Core fordert. Sie trainiert Bauchmuskeln, schräge Bauchmuskeln und unteren Rücken für mehr Kraft und Gleichgewicht und wird auf Zeit gehalten.",
+		"breathing": "Atme tief durch die Nase ein und langsam durch den Mund aus; halt den Core angespannt, ohne die Luft anzuhalten.",
+		"safety": [
+			"Nicht bei akuten Rückenschmerzen",
+			"Nimm einen Ball passend zu deiner Größe",
+			"Als Einsteiger die Füße weiter auseinander",
+			"Steigere dich langsam, um Überlastung zu vermeiden"
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel zur Wirbelsäule ziehst.",
+			"Spann das Gesäß an, um das Becken neutral zu halten.",
+			"Halt den Kopf neutral, den Blick zum Boden.",
+			"Atme gleichmäßig weiter, während du die Position hältst.",
+			"Lass die Hüfte nicht durchhängen und mach kein Hohlkreuz."
+		],
+		"cues": [
+			"Core fest",
+			"Gesäß angespannt",
+			"Körper wie ein Brett",
+			"Nichts hängt durch",
+			"Wirbelsäule neutral"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Hohlkreuz",
+			"Kopf fällt nach unten",
+			"Schultern hochgezogen",
+			"Körper nicht in einer Linie"
+		]
+	},
+	"standing-dynamic-chest-stretch": {
+		"description": "Mobilitätsübung mit dem eigenen Körpergewicht, die Brust und Schultern dynamisch dehnt und so Beweglichkeit und Bewegungsumfang verbessert. Gehört oft ins Aufwärmen, um den Oberkörper vorzubereiten und Verletzungen vorzubeugen.",
+		"breathing": "Atme beim Öffnen der Arme ein und beim Überkreuzen aus; atme tief und gleichmäßig weiter.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Brich bei stechenden Schmerzen sofort ab",
+			"Wärm dich vorher mit leichtem Cardio auf",
+			"Überstreck die Schultern nicht"
+		],
+		"steps": [
+			"Schwing die Arme seitlich zu einem T und zieh die Schulterblätter zusammen.",
+			"Führ die Arme so weit nach hinten, wie es angenehm ist, um die Brust zu öffnen.",
+			"Bring die Arme wieder nach vorn und kreuz sie vor der Brust.",
+			"Wechsel flüssig zwischen Öffnen und Überkreuzen.",
+			"Bleib die ganze Zeit aufrecht."
+		],
+		"cues": [
+			"Schultern unten",
+			"Schulterblätter zusammen",
+			"Aufrecht und stabil",
+			"Flüssig bewegen",
+			"Core angespannt"
+		],
+		"mistakes": [
+			"Ruckartiges Armschwingen",
+			"Hohlkreuz",
+			"Über eine leichte Spannung hinausgehen",
+			"Kopf fällt nach vorn"
+		]
+	},
+	"standing-knee-hug": {
+		"description": "Dehnübung mit dem eigenen Körpergewicht für Gesäßmuskeln, Hüftbeuger, Beinbeuger und unteren Rücken, die Beweglichkeit, Gleichgewicht und Haltung verbessert. Oft Teil von Aufwärmen und Yoga.",
+		"breathing": "Atme zur Vorbereitung ein; atme aus, während du das Knie zur Brust ziehst, und spann den Core an.",
+		"safety": [
+			"Nicht bei akuten Verletzungen am Sprunggelenk oder unteren Rücken.",
+			"Drück das Standbein nicht durch.",
+			"Halte die Wirbelsäule gerade, um die Bandscheiben zu schonen.",
+			"Brich ab, wenn du das Gleichgewicht verlierst.",
+			"Lass dich bei Wirbelsäulenproblemen fachlich beraten.",
+			"Bleib innerhalb deiner Grenzen."
+		],
+		"steps": [
+			"Heb das andere Knie zur Brust.",
+			"Umfass mit beiden Händen das Schienbein oder die Stelle unter dem Knie.",
+			"Zieh das Knie sanft näher zur Brust.",
+			"Spann den Core an und halt die Wirbelsäule gerade.",
+			"Halt die Dehnung und balancier auf dem Standbein.",
+			"Senk das Bein langsam ab und wechsel die Seite."
+		],
+		"cues": [
+			"Hüfte gerade nach vorn.",
+			"Core fest.",
+			"Blick nach vorn.",
+			"Schultern locker.",
+			"Standbein leicht gebeugt.",
+			"Ruhig atmen."
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Standbein durchgedrückt",
+			"Knie zu hoch erzwingen",
+			"Oberkörper kippt zur Seite",
+			"Hüfte dreht sich",
+			"Zu schnell loslassen"
+		]
+	},
+	"standing-knee-raise": {
+		"description": "Marschbewegung mit dem eigenen Körpergewicht, die Hüftbeugung und Stabilität im Core betont. Vor allem fürs Aufwärmen, Gleichgewichtstraining und eine bewegliche Hüfte.",
+		"breathing": "Atme zur Vorbereitung ein; atme beim Heben des Knies aus und halt den Core die ganze Zeit fest.",
+		"safety": [
+			"Brich ab bei stechenden Schmerzen im Hüftgelenk oder unteren Rücken.",
+			"Wenn dir das Gleichgewicht schwerfällt, achte auf eine kontrollierte Bewegung statt auf die Höhe."
+		],
+		"steps": [
+			"Spann den Core an, um Oberkörper und Hüfte zu stabilisieren.",
+			"Heb ein Knie Richtung Brust, bis der Oberschenkel parallel zum Boden ist.",
+			"Halt oben kurz inne und konzentrier dich auf Gleichgewicht und eine stabile Hüfte.",
+			"Stell den Fuß langsam und kontrolliert wieder ab.",
+			"Wiederhol die Bewegung direkt mit dem anderen Bein."
+		],
+		"cues": [
+			"Groß und aufrecht stehen.",
+			"Hüfte gerade.",
+			"Knie auf Brusthöhe.",
+			"Kontrolliert absenken."
+		],
+		"mistakes": [
+			"Nach hinten lehnen oder Rücken runden.",
+			"Hüfte dreht sich oder kippt hoch.",
+			"Hektisch und unkontrolliert bewegen."
+		]
+	},
+	"standing-side-bend-stretch": {
+		"description": "Dehnübung mit dem eigenen Körpergewicht, bei der du den Oberkörper zur Seite neigst. Sie zielt auf schräge Bauchmuskeln und den quadratischen Lendenmuskel, für eine beweglichere Wirbelsäule und bessere Haltung; im Yoga beliebt für Mobilität und gegen Verspannungen.",
+		"breathing": "Atme ein, um die Wirbelsäule lang zu machen, und atme aus, um tiefer in die Seitneigung zu gehen; halt den Core dabei angespannt.",
+		"safety": [
+			"Nicht bei akuten Verletzungen an Schulter oder Rippen",
+			"Nicht drehen oder nach vorn lehnen",
+			"Lass nach, wenn stechende Schmerzen auftreten",
+			"Beweg dich kontrolliert"
+		],
+		"steps": [
+			"Atme ein und heb einen Arm über den Kopf.",
+			"Atme aus und neig den Oberkörper zur anderen Seite.",
+			"Schieb die Hüfte für mehr Gleichgewicht etwas in die Gegenrichtung.",
+			"Mach die gedehnte Seite lang und halt den Core angespannt.",
+			"Halt die Position und atme tief.",
+			"Atme ein und richte dich wieder auf.",
+			"Wiederhol das auf der anderen Seite."
+		],
+		"cues": [
+			"Wirbelsäule nach oben lang machen",
+			"Nur zur Seite neigen",
+			"Core fest für Stabilität",
+			"Schultern locker",
+			"Oberkörper nicht verdrehen"
+		],
+		"mistakes": [
+			"Hohlkreuz oder runder Rücken",
+			"Nach vorn lehnen",
+			"Schultern hochziehen",
+			"Über die Wohlfühlgrenze gehen",
+			"In die Seitneigung zusammensacken"
+		]
+	},
+	"standing-single-leg-hamstring-stretch": {
+		"description": "Dehnübung mit dem eigenen Körpergewicht für die Beinbeuger, die die Beweglichkeit verbessert und Verspannungen an der Oberschenkelrückseite löst. Gut fürs Aufwärmen, zur Regeneration und gegen Schmerzen im unteren Rücken.",
+		"breathing": "Atme zur Vorbereitung ein, atme beim Vorbeugen aus Hüfte aus und atme beim Halten tief weiter, um dich in die Dehnung zu entspannen.",
+		"safety": [
+			"Nicht bei akuten Verletzungen der Beinbeuger oder Ischiasbeschwerden",
+			"Lass dich nach Operationen fachlich beraten",
+			"Halt dich bei Gleichgewichtsproblemen irgendwo fest",
+			"Brich ab bei stechenden Schmerzen",
+			"Spann den Core an, um den Rücken zu schützen"
+		],
+		"steps": [
+			"Heb einen Fuß und leg die Ferse mit gestrecktem Bein auf die Erhöhung, die Zehen zeigen nach oben.",
+			"Halt den Rücken gerade, beug dich aus der Hüfte nach vorn und schieb das Gesäß nach hinten.",
+			"Greif mit den Händen Richtung Fuß, soweit es ohne runden Rücken geht.",
+			"Halt die Position, bis du eine leichte Dehnung an der Oberschenkelrückseite spürst.",
+			"Atme 20–30 Sekunden tief weiter.",
+			"Richte dich auf, nimm das Bein runter und wechsel die Seite."
+		],
+		"cues": [
+			"Aus der Hüfte beugen",
+			"Wirbelsäule neutral",
+			"Zehen nach oben",
+			"Core fest",
+			"Nur sanft dehnen"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Knie durchgedrückt",
+			"In der Dehnung wippen",
+			"Aus der Taille vorbeugen",
+			"In den Schmerz hineindehnen"
+		]
+	},
+	"step-jacks": {
+		"description": "Gelenkschonende Cardio-Übung mit dem eigenen Körpergewicht: Du machst abwechselnd einen Schritt zur Seite und hebst die Arme über den Kopf. Trainiert Beine, Schultern und Core für mehr Ausdauer und Koordination.",
+		"breathing": "Atme ruhig und im Rhythmus: ein beim Schritt nach außen, aus beim Zurückgehen zur Mitte; halt den Core leicht angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Sprunggelenk oder Knie.",
+			"Trag stabile Schuhe und trainier auf ebenem Boden.",
+			"Brich ab, wenn dir schwindlig wird.",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen.",
+			"Mach breitere Schritte, wenn dir das Gleichgewicht schwerfällt.",
+			"Lass dich bei Gelenkproblemen ärztlich beraten."
+		],
+		"steps": [
+			"Mach mit dem rechten Fuß einen Schritt zur Seite, weiter als schulterbreit.",
+			"Heb gleichzeitig beide Arme seitlich über den Kopf.",
+			"Stell den rechten Fuß zurück neben den linken und senk die Arme.",
+			"Mach mit dem linken Fuß einen Schritt zur Seite, weiter als schulterbreit.",
+			"Heb wieder beide Arme seitlich über den Kopf.",
+			"Stell den linken Fuß zurück zur Mitte und senk die Arme.",
+			"Wechsel die Seiten in gleichmäßigem Rhythmus weiter ab."
+		],
+		"cues": [
+			"Core fest.",
+			"Aufrecht bleiben.",
+			"Kontrolliert steppen, nicht hüpfen.",
+			"Arme gestreckt über den Kopf.",
+			"Blick nach vorn.",
+			"Weich aufsetzen."
+		],
+		"mistakes": [
+			"Hohlkreuz beim Armheben.",
+			"Seitlich hin und her schwanken.",
+			"Hektische, ungleichmäßige Schritte.",
+			"Zu kleine Schritte, die Muskeln arbeiten weniger.",
+			"Schultern hochziehen.",
+			"Füße nicht sauber ausgerichtet."
+		]
+	},
+	"step-up": {
+		"description": "Einbeinige Übung für den Unterkörper auf einer Plyo-Box, die Quadrizeps und Gesäßmuskeln trainiert und Kraft und Stabilität aufbaut. Steigern kannst du über die Boxhöhe oder Zusatzgewicht.",
+		"breathing": "Atme unten ein; atme aus, während du dich mit dem vorderen Bein hochdrückst.",
+		"safety": [
+			"Achte darauf, dass die Box stabil und rutschfest ist",
+			"Fang mit einer niedrigeren Box an, wenn dir das Gleichgewicht schwerfällt",
+			"Stell den ganzen Fuß auf die Box"
+		],
+		"steps": [
+			"Drück dich kräftig über die Ferse des vorderen Beins hoch und streck Hüfte und Knie.",
+			"Komm hoch, bis das vordere Bein ganz gestreckt ist.",
+			"Tipp mit dem hinteren Fuß auf die Box oder lass ihn neben dem vorderen Fuß in der Luft.",
+			"Senk dich mit dem vorderen Bein kontrolliert ab.",
+			"Setz den hinteren Fuß sanft auf dem Boden auf und wiederhol die Bewegung."
+		],
+		"cues": [
+			"Über die Ferse drücken",
+			"Brust raus",
+			"Kontrolliert absenken",
+			"Nicht mit dem hinteren Bein abstoßen",
+			"Knie in Richtung Zehen"
+		],
+		"mistakes": [
+			"Mit dem hinteren Fuß abstoßen",
+			"Knie fällt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Unkontrolliert runterfallen"
+		]
+	},
+	"superman-hold": {
+		"description": "Statische Halteübung mit dem eigenen Körpergewicht, bei der du Arme, Brust und Beine anhebst. Sie trainiert unteren Rücken, Gesäßmuskeln und Core für eine bessere Haltung und eine stabile Wirbelsäule.",
+		"breathing": "Atme zur Vorbereitung ein, beim Anheben aus und atme beim Halten gleichmäßig weiter.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Überstreck die Wirbelsäule nicht",
+			"Halt den Kopf neutral",
+			"Brich ab bei stechenden Schmerzen",
+			"Lass dich in der Schwangerschaft oder bei Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Spann Core und Gesäß an.",
+			"Atme ein und heb Arme, Brust und Beine ein paar Zentimeter vom Boden.",
+			"Halt Arme und Beine gestreckt, ohne die Gelenke durchzudrücken.",
+			"Halt die Position und atme gleichmäßig weiter.",
+			"Atme aus und senk dich langsam in die Ausgangsposition ab."
+		],
+		"cues": [
+			"Gesäß fest anspannen",
+			"Nacken neutral, Blick nach unten",
+			"Körper gestreckt",
+			"Core voll anspannen",
+			"Weiteratmen"
+		],
+		"mistakes": [
+			"Zu starkes Hohlkreuz",
+			"Nach oben schauen und den Nacken belasten",
+			"Luft anhalten",
+			"Ruckartige, unkontrollierte Bewegungen",
+			"Zu hoch heben und überlasten"
+		]
+	},
+	"supine-lumbar-rotation-stretch": {
+		"description": "Dehnübung in Rückenlage mit dem eigenen Körpergewicht, bei der du die angewinkelten Knie zu einer Seite ablegst. Sie zielt auf schräge Bauchmuskeln und unteren Rücken und verbessert die Beweglichkeit von Wirbelsäule und Hüfte, für eine bessere Haltung und weniger Verletzungen.",
+		"breathing": "Atme zur Vorbereitung ein, atme beim Drehen in die Dehnung aus und atme beim Halten tief weiter.",
+		"safety": [
+			"Nicht bei akuten Rückenschmerzen, Bandscheibenproblemen oder Ischiasbeschwerden",
+			"lass dich fachlich beraten",
+			"Brich bei stechenden Schmerzen oder Einklemmen sofort ab",
+			"Leg ein Kissen unter die Knie, wenn du wenig beweglich bist",
+			"Spann den Core zur Stabilisierung an",
+			"Nicht nach einer kürzlichen Wirbelsäulen-OP"
+		],
+		"steps": [
+			"Spann den Core an, um die Wirbelsäule neutral zu halten.",
+			"Leg die angewinkelten Knie langsam zusammen zu einer Seite ab; die Schultern bleiben am Boden.",
+			"Spür die leichte Dehnung in unterem Rücken und Hüfte und halt sie 5–30 Sekunden.",
+			"Atme tief und entspann dich in die Dehnung.",
+			"Bring die Knie kontrolliert zurück zur Mitte.",
+			"Wiederhol das zur anderen Seite."
+		],
+		"cues": [
+			"Schultern am Boden",
+			"Knie zusammen",
+			"In die Drehung atmen",
+			"Hüfte locker",
+			"Wirbelsäule neutral",
+			"Nur sanft"
+		],
+		"mistakes": [
+			"Schultern heben vom Boden ab",
+			"Drehung über die Wohlfühlgrenze erzwingen",
+			"Wippen oder mit Schwung arbeiten",
+			"Hohlkreuz",
+			"Zu schnell drehen"
+		]
+	},
+	"suspension-trainer-bicep-curl": {
+		"description": "Isolationsübung mit dem eigenen Körpergewicht am Schlingentrainer für den Bizeps. Den Widerstand passt du meist über die Fußposition an.",
+		"breathing": "Atme aus, während du dich hochziehst; atme beim Zurückgehen in die Ausgangsposition ein.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist.",
+			"Trag rutschfeste Schuhe, damit du nicht wegrutschst.",
+			"Brich ab bei stechenden Schmerzen in den Ellbogen."
+		],
+		"steps": [
+			"Halt die Ellbogen die ganze Zeit oben, auf Schulterhöhe.",
+			"Zieh dich hoch, indem du die Ellbogen beugst, und bring die Hände Richtung Stirn.",
+			"Spann oben den Bizeps fest an.",
+			"Lass dich kontrolliert ab, bis die Arme ganz gestreckt sind.",
+			"Halt den Core fest und den Körper gerade; lass die Hüfte nicht durchhängen."
+		],
+		"cues": [
+			"Ellbogen oben",
+			"Körper wie ein Brett",
+			"Bizeps anspannen",
+			"Gurte immer straff"
+		],
+		"mistakes": [
+			"Ellbogen sinken ab",
+			"Hüfte hängt durch",
+			"Mit Schwung arbeiten",
+			"Zum Kinn statt zur Stirn ziehen"
+		]
+	},
+	"suspension-trainer-chest-fly": {
+		"description": "Isolationsübung am Schlingentrainer für Brust und vordere Schultern, die die Brust formt und die Stabilität im Core fordert. Die Schwierigkeit steuerst du meist über den Körperwinkel.",
+		"breathing": "Atme ein, während du die Arme öffnest und dich absenkst; atme aus, während du die Arme wieder zusammenführst.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Lass die Hände nicht hinter die Schultern wandern",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Atme ein und öffne die Arme langsam in einem weiten Bogen zur Seite.",
+			"Lass die Ellbogen die ganze Zeit leicht gebeugt.",
+			"Senk dich ab, bis die Hände auf Schulterhöhe sind.",
+			"Atme aus, spann die Brust an und führ die Griffe wieder zusammen.",
+			"Bleib stabil wie in der Plank, ohne dass die Hüfte durchhängt."
+		],
+		"cues": [
+			"Brust anspannen",
+			"Ellbogen leicht gebeugt",
+			"Core fest",
+			"Arme zum T",
+			"Hüfte hängt nicht durch"
+		],
+		"mistakes": [
+			"Ellbogen zu stark gebeugt",
+			"Unterer Rücken hängt durch",
+			"Mit Schwung arbeiten",
+			"Schultern hochgezogen"
+		]
+	},
+	"suspension-trainer-forearm-plank": {
+		"description": "Core-Übung mit den Füßen in den Schlaufen des Schlingentrainers. Sie trainiert Bauchmuskeln und tiefe Rumpfmuskulatur und baut Kraft gegen die Überstreckung sowie Gleichgewicht auf.",
+		"breathing": "Atme tief und gleichmäßig durch die Nase und spann bei jedem Ausatmen die Bauchmuskeln kräftig an.",
+		"safety": [
+			"Brich ab bei stechenden Schmerzen im unteren Rücken.",
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist.",
+			"Geh zurück zur Plank auf dem Boden, wenn die Technik nachlässt."
+		],
+		"steps": [
+			"Spann den Core an und heb die Knie vom Boden, bis dein Körper eine gerade Linie bildet.",
+			"Drück die Unterarme in den Boden und schieb die Schulterblätter auseinander.",
+			"Spann Gesäß und Oberschenkel an, damit die Hüfte nicht durchhängt.",
+			"Halt die Wirbelsäule fest und neutral und arbeite gegen das Wackeln der Gurte.",
+			"Halt die gewünschte Zeit und leg dann die Knie sanft ab."
+		],
+		"cues": [
+			"Rippen unten",
+			"Gesäß anspannen",
+			"Boden wegdrücken",
+			"Körper wie ein Stahlträger",
+			"Hüfte nicht durchhängen lassen"
+		],
+		"mistakes": [
+			"Hüfte hängt durch (Hohlkreuz)",
+			"Hüfte zu hoch",
+			"Luft anhalten",
+			"Nach oben schauen und den Nacken belasten",
+			"Oberschenkel nicht angespannt"
+		]
+	},
+	"suspension-trainer-hamstring-curl": {
+		"description": "Übung am Schlingentrainer für Beinbeuger und Gesäßmuskeln, die Kraft in der hinteren Kette und Stabilität im Core aufbaut. Wird oft zur Verletzungsprävention und im funktionellen Training eingesetzt.",
+		"breathing": "Atme aus, während du die Fersen heranziehst, und ein, während du die Beine wieder streckst.",
+		"safety": [
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist.",
+			"Brich ab bei stechenden Schmerzen im unteren Rücken.",
+			"Nicht bei einer akuten Zerrung der Beinbeuger."
+		],
+		"steps": [
+			"Drück die Fersen nach unten und heb die Hüfte, bis Schultern, Hüfte und Füße eine gerade Linie bilden.",
+			"Spann den Core an und halt die Hüfte die ganze Zeit oben.",
+			"Beug die Knie und zieh die Fersen zum Gesäß; die Hüfte bleibt oben.",
+			"Spann am Ende der Bewegung die Beinbeuger fest an.",
+			"Streck die Beine kontrolliert zurück in die Brücke mit gestreckten Beinen."
+		],
+		"cues": [
+			"Hüfte oben",
+			"Fersen zum Po",
+			"Rippen unten",
+			"Gesäß anspannen"
+		],
+		"mistakes": [
+			"Hüfte sackt beim Heranziehen ab",
+			"Hohlkreuz",
+			"Zu schnell zurückstrecken",
+			"Gurte scheuern hin und her"
+		]
+	},
+	"suspension-trainer-high-row": {
+		"description": "Zugübung am Schlingentrainer für hintere Schultern und oberen Rücken, die die Haltung verbessert und die Schultern gesund hält. Die Schwierigkeit passt du meist über die Fußposition an.",
+		"breathing": "Atme aus, während du dich hochziehst; atme beim Absenken ein.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Halt den Nacken neutral",
+			"Brich ab bei Schulterschmerzen"
+		],
+		"steps": [
+			"Zieh die Ellbogen weit nach hinten und außen, auf Schulterhöhe.",
+			"Zieh oben die Schulterblätter fest zusammen.",
+			"Bleib stabil wie in der Plank, Gesäß und Core angespannt.",
+			"Lass dich kontrolliert in die Ausgangsposition ab."
+		],
+		"cues": [
+			"Ellbogen hoch und weit",
+			"Oberen Rücken anspannen",
+			"Rippen unten",
+			"Körper in einer Linie"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Ellbogen sinken ab",
+			"Hüfte hängt durch",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"suspension-trainer-jump-squat": {
+		"description": "Plyometrische Kniebeuge am Schlingentrainer für Quadrizeps, Gesäßmuskeln und Waden, für Explosivkraft und Kondition.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme beim Absprung kräftig aus.",
+		"safety": [
+			"Achte auf einen rutschfesten Boden",
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist",
+			"Brich ab bei Gelenkschmerzen in Knien oder Sprunggelenken"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten unten in die Kniebeuge; die Brust bleibt oben.",
+			"Drück dich explosiv über die Füße ab und spring senkrecht nach oben.",
+			"Streck oben Hüfte, Knie und Sprunggelenke ganz durch.",
+			"Lande weich auf den Fußballen und geh direkt in die nächste Wiederholung."
+		],
+		"cues": [
+			"Weich landen",
+			"Boden wegdrücken",
+			"Brust raus",
+			"Knie nach außen",
+			"Explosiv hoch"
+		],
+		"mistakes": [
+			"Mit steifen Beinen landen",
+			"Zu stark mit den Armen ziehen",
+			"Knie fallen nach innen",
+			"Zu weit nach hinten lehnen"
+		]
+	},
+	"suspension-trainer-knee-tuck": {
+		"description": "Core-Übung am Schlingentrainer für Bauchmuskeln und Hüftbeuger, die Stabilität und Kraft aufbaut. Du ziehst die Knie aus dem Stütz mit den Füßen in den Schlaufen zur Brust.",
+		"breathing": "Atme aus, während du die Knie heranziehst; atme ein, während du zurück in den Stütz streckst.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist.",
+			"Brich ab bei Schmerzen im unteren Rücken.",
+			"Halt die Handgelenke gerade."
+		],
+		"steps": [
+			"Spann den Core an, damit die Wirbelsäule gerade bleibt.",
+			"Zieh beide Knie zur Brust, indem du die Hüfte beugst.",
+			"Halt kurz inne, ohne den Rücken zu stark zu runden.",
+			"Streck die Beine kontrolliert zurück in den Stütz."
+		],
+		"cues": [
+			"Core fest",
+			"Hüfte gerade",
+			"Knie zur Brust",
+			"Schultern über den Händen",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Rücken zu stark gerundet",
+			"Mit Schwung arbeiten",
+			"Schultern wandern nach hinten"
+		]
+	},
+	"suspension-trainer-kneeling-tricep-extension": {
+		"description": "Isolationsübung am Schlingentrainer im Knien, die den Trizeps über das Strecken der Ellbogen trainiert. Sie baut Kraft in den Armen auf, fordert den Core zur Stabilisierung, und die Schwierigkeit passt du meist über den Körperwinkel an.",
+		"breathing": "Atme beim Absenken ein und beim Strecken der Arme kräftig aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Brich ab bei stechenden Schmerzen in den Ellbogen",
+			"Leg eine Matte unter die Knie"
+		],
+		"steps": [
+			"Spann den Core an und lehn dich leicht nach vorn, damit die Gurte unter Spannung stehen.",
+			"Beug die Ellbogen und senk den Körper ab, bis die Hände nah an der Stirn sind.",
+			"Halt die Ellbogen die ganze Zeit eng und ruhig.",
+			"Streck die Ellbogen und drück dich zurück in die Ausgangsposition.",
+			"Spann oben den Trizeps an."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Körper wie ein Brett",
+			"Nur die Ellbogen bewegen",
+			"Core fest"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Hüfte hängt durch",
+			"Schultern bewegen sich mit",
+			"Arme nicht ganz gestreckt"
+		]
+	},
+	"suspension-trainer-mountain-climber": {
+		"description": "Dynamische Core-Übung am Schlingentrainer für Bauchmuskeln und Hüftbeuger, die Ausdauer und stabile Schultern aufbaut.",
+		"breathing": "Atme kurz und kräftig aus, wenn du das Knie heranziehst; atme ein, wenn du das Bein zurückstreckst.",
+		"safety": [
+			"Brich ab bei Schmerzen im unteren Rücken",
+			"Achte darauf, dass die Gurte sicher befestigt sind"
+		],
+		"steps": [
+			"Spann den Core an und halt eine feste Plank.",
+			"Zieh mit den Bauchmuskeln ein Knie zur Brust.",
+			"Streck das Bein zurück in die Ausgangsposition.",
+			"Zieh sofort das andere Knie nach vorn.",
+			"Wechsel die Beine kontrolliert und im Rhythmus ab.",
+			"Halt die Hüfte die ganze Zeit gerade und die Schultern stabil."
+		],
+		"cues": [
+			"Hände unter den Schultern",
+			"Rippen unten",
+			"Knie zur Brust",
+			"Hüfte gerade"
+		],
+		"mistakes": [
+			"Hüfte hängt durch oder geht zu hoch",
+			"Vor und zurück schaukeln",
+			"Auf die Füße schauen",
+			"Runder Rücken"
+		]
+	},
+	"suspension-trainer-overhead-squat": {
+		"description": "Overhead-Kniebeuge am Schlingentrainer für Quadrizeps, Gesäßmuskeln und Core, die Kraft im Unterkörper und stabile Schultern aufbaut.",
+		"breathing": "Atme beim Absenken in die Kniebeuge ein und beim Hochdrücken aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Brich ab bei stechenden Schulterschmerzen",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Spann den Core an und halt die Arme gestreckt über dem Kopf.",
+			"Leite die Bewegung ein, indem du die Hüfte nach hinten schiebst und die Knie beugst.",
+			"Geh runter, bis die Oberschenkel parallel zum Boden sind, oder tiefer.",
+			"Halt die Brust oben und die Gurte die ganze Zeit unter Spannung.",
+			"Drück dich über die Füße hoch und streck Hüfte und Knie, um zurück in die Ausgangsposition zu kommen."
+		],
+		"cues": [
+			"Arme gestreckt",
+			"Brust raus",
+			"Knie in Richtung Zehen",
+			"Gurte unter Spannung",
+			"Rippen unten"
+		],
+		"mistakes": [
+			"Ellbogen gebeugt",
+			"Zu weit nach vorn lehnen",
+			"Runder unterer Rücken",
+			"Gurte hängen durch"
+		]
+	},
+	"suspension-trainer-plank": {
+		"description": "Übung am Schlingentrainer gegen die Überstreckung, bei der die Füße in den Schlaufen hängen und so mehr Instabilität entsteht. Sie trainiert gerade und schräge Bauchmuskeln und baut Kraft und Stabilität im Core auf.",
+		"breathing": "Atme zur Vorbereitung ein und dann flach und gleichmäßig durch die Nase weiter, während du die Spannung fest hältst.",
+		"safety": [
+			"Brich ab bei Schmerzen im unteren Rücken",
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Halt den Nacken neutral"
+		],
+		"steps": [
+			"Spann den Core und das Gesäß an.",
+			"Heb die Knie vom Boden und streck die Beine ganz durch.",
+			"Bring den Körper von Kopf bis Fersen in eine gerade Linie.",
+			"Drück die Unterarme in den Boden, damit die Schultern aktiv bleiben.",
+			"Halt die Position, ohne dass die Hüfte durchhängt oder nach oben geht.",
+			"Atme gleichmäßig weiter und halt die Spannung.",
+			"Leg zum Schluss die Knie sanft auf dem Boden ab."
+		],
+		"cues": [
+			"Rippen unten",
+			"Gesäß anspannen",
+			"Boden wegdrücken",
+			"Oberschenkel fest",
+			"Gerade Linie"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Hüfte geht nach oben",
+			"Luft anhalten",
+			"Schultern hochgezogen",
+			"Nach oben schauen"
+		]
+	},
+	"suspension-trainer-power-pull": {
+		"description": "Einarmige Zugübung mit Rotation am Schlingentrainer für Latissimus, oberen Rücken und schräge Bauchmuskeln, die Rotationskraft und Stabilität im Core aufbaut. Die Schwierigkeit passt du meist über die Fußposition an.",
+		"breathing": "Atme ein, während du dich aufdrehst und absenkst; atme kräftig aus, während du ziehst und zurück zur Mitte drehst.",
+		"safety": [
+			"Achte darauf, dass der Schlingentrainer sicher befestigt ist.",
+			"Halt die Wirbelsäule gerade, um den unteren Rücken zu schützen.",
+			"Brich ab bei stechenden Schulterschmerzen."
+		],
+		"steps": [
+			"Lehn dich langsam zurück, streck den Zugarm und dreh den Oberkörper auf, sodass die freie Hand hinter dir Richtung Boden greift.",
+			"Halt den Core fest und den Körper gerade; dein Blick folgt der freien Hand.",
+			"Leite den Zug ein, indem du das Schulterblatt zurückziehst und den Ellbogen nach hinten führst.",
+			"Dreh den Oberkörper zurück zur Mitte und greif mit der freien Hand am Gurt entlang Richtung Aufhängung.",
+			"Spann oben die Rückenmuskeln an und senk dich dann kontrolliert ab."
+		],
+		"cues": [
+			"Nach hinten greifen, nach vorn ziehen",
+			"Blick folgt der Hand",
+			"Hüfte gerade",
+			"Core fest wie in der Plank",
+			"Aus den Rippen drehen"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Mit Schwung hochreißen",
+			"Aus dem unteren Rücken drehen",
+			"Gurt hängt durch",
+			"Schultern hochziehen"
+		]
+	},
+	"suspension-trainer-pull-up": {
+		"description": "Vertikales Ziehen am Schlingentrainer für Latissimus und Bizeps, das Kraft im Oberkörper aufbaut. Erleichtern kannst du die Übung meist mit Unterstützung der Beine.",
+		"breathing": "Atme aus, während du dich hochziehst, und ein, während du dich absenkst.",
+		"safety": [
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist.",
+			"Halt den Nacken neutral."
+		],
+		"steps": [
+			"Zieh die Schulterblätter zurück und die Ellbogen nach unten, um den Zug einzuleiten.",
+			"Zieh den Oberkörper senkrecht hoch, bis die Brust auf Höhe der Griffe ist.",
+			"Spann oben die Rückenmuskeln an.",
+			"Lass dich langsam und kontrolliert ab, bis die Arme ganz gestreckt sind.",
+			"Hilf mit den Beinen nur so viel wie nötig."
+		],
+		"cues": [
+			"Ellbogen nach unten ziehen",
+			"Brust zu den Griffen",
+			"Schultern weg von den Ohren",
+			"Core fest"
+		],
+		"mistakes": [
+			"Zu viel Hilfe aus den Beinen",
+			"Schultern hochziehen",
+			"Mit dem Kinn voraus ziehen",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"suspension-trainer-push-up": {
+		"description": "Liegestütz am Schlingentrainer für Brust, Trizeps und Schultern. Baut Kraft im Oberkörper und Stabilität im Core auf; die Schwierigkeit passt du meist über Fußposition und Körperwinkel an.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Halt die Handgelenke gerade",
+			"Brich ab bei stechenden Schulterschmerzen"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, sodass dein Körper von Kopf bis Fersen eine feste, gerade Linie bildet.",
+			"Beug die Ellbogen, zieh die Schulterblätter zurück und senk die Brust Richtung Griffe.",
+			"Geh runter, bis die Brust auf Höhe der Hände ist.",
+			"Drück dich über die Handflächen hoch, bis die Arme gestreckt sind und du wieder in der Ausgangsposition bist.",
+			"Achte darauf, dass die Gurte dabei nicht an den Armen scheuern."
+		],
+		"cues": [
+			"Körper wie ein Brett",
+			"Core fest",
+			"Ellbogen bei 45 Grad",
+			"Hüfte nicht durchhängen lassen",
+			"Vom Boden wegdrücken"
+		],
+		"mistakes": [
+			"Hüfte hängt durch",
+			"Gurte scheuern an den Armen",
+			"Ellbogen zu weit ausgestellt",
+			"Kopf schiebt sich nach vorn"
+		]
+	},
+	"suspension-trainer-rear-delt-row": {
+		"description": "Zugübung am Schlingentrainer für hintere Schultern und oberen Rücken, die die Muskeln für eine aufrechte Haltung stärkt. Die Schwierigkeit passt du meist über die Fußposition an.",
+		"breathing": "Atme aus, während du dich hochziehst; atme ein, während du zurück in die Ausgangsposition gehst.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Halt die Handgelenke gerade",
+			"Brich ab bei stechenden Schulterschmerzen"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, damit dein Körper eine feste, gerade Linie bildet.",
+			"Zieh die Brust zu den Griffen, indem du die Ellbogen weit nach außen und hinten führst.",
+			"Halt die Ellbogen beim Ziehen die ganze Zeit auf Schulterhöhe.",
+			"Zieh oben die Schulterblätter fest zusammen.",
+			"Lass dich langsam und kontrolliert in die Ausgangsposition ab."
+		],
+		"cues": [
+			"Ellbogen hoch und weit",
+			"Schulterblätter zusammen",
+			"Körper wie ein Brett",
+			"Hüfte hängt nicht durch"
+		],
+		"mistakes": [
+			"Ellbogen sinken ab",
+			"Hüfte hängt durch",
+			"Kinn schiebt sich nach vorn",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"suspension-trainer-reverse-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper am Schlingentrainer, die Quadrizeps und Gesäßmuskeln trainiert und Kraft und Stabilität auf einem Bein aufbaut. Oft fürs Gleichgewichtstraining oder als leichtere Variante genutzt.",
+		"breathing": "Atme beim Schritt nach hinten und Absenken ein; atme beim Hochdrücken in den Stand aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Bleib in einem kontrollierten Tempo",
+			"Lass das Gewicht hauptsächlich auf den Beinen"
+		],
+		"steps": [
+			"Stell dich aufrecht hin, die Füße hüftbreit, und halt die Griffe zur Unterstützung.",
+			"Mach mit einem Fuß einen Schritt nach hinten und senk die Hüfte, bis das hintere Knie knapp über dem Boden ist.",
+			"Achte darauf, dass der vordere Oberschenkel parallel zum Boden ist und das Knie in Richtung Zehen zeigt.",
+			"Drück dich über die vordere Ferse zurück in die Ausgangsposition.",
+			"Mach den ganzen Satz auf einer Seite, bevor du das Bein wechselst."
+		],
+		"cues": [
+			"Brust raus",
+			"Griffe nur locker halten",
+			"Knie über den Zehen",
+			"Über die Ferse drücken"
+		],
+		"mistakes": [
+			"Zu stark mit den Armen ziehen",
+			"Hinteres Knie schlägt auf den Boden",
+			"Zu weit nach hinten lehnen",
+			"Vordere Ferse hebt ab"
+		]
+	},
+	"suspension-trainer-single-arm-row": {
+		"description": "Einarmiges horizontales Ziehen am Schlingentrainer für Latissimus, oberen Rücken und hintere Schultern. Baut Kraft auf und trainiert den Core, einer Rotation standzuhalten.",
+		"breathing": "Atme aus, während du dich hochziehst, und ein, während du zurück in die Ausgangsposition gehst.",
+		"safety": [
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist",
+			"Pass die Schwierigkeit über die Fußposition an",
+			"Brich ab bei stechenden Schulterschmerzen"
+		],
+		"steps": [
+			"Spann Core und Gesäß an und halt eine feste Plank-Position.",
+			"Zieh das Schulterblatt der Arbeitsseite zurück und die Brust zum Griff.",
+			"Halt den Ellbogen nah an den Rippen und lass den Oberkörper nicht mitdrehen.",
+			"Halt oben kurz inne, die Hand nah am Brustkorb.",
+			"Lass dich langsam ab, bis der Arm ganz gestreckt ist, ohne dich zu verdrehen."
+		],
+		"cues": [
+			"Gegen die Drehung halten",
+			"Schultern gerade",
+			"Ellbogen zur Hüfte",
+			"Gesäß angespannt",
+			"Rippen unten"
+		],
+		"mistakes": [
+			"Oberkörper dreht sich",
+			"Hüfte hängt durch",
+			"Schultern hochziehen",
+			"Nur mit dem Bizeps ziehen",
+			"Ellbogen geht nach außen"
+		]
+	},
+	"suspension-trainer-split-squat": {
+		"description": "Einbeinige Ausfallschritt-Variante mit dem hinteren Fuß in der Schlaufe des Schlingentrainers, die Quadrizeps und Gesäßmuskeln trainiert und Kraft und Stabilität aufbaut.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus.",
+		"safety": [
+			"Achte darauf, dass der Schlingentrainer sicher befestigt ist.",
+			"Stell den vorderen Fuß stabil auf."
+		],
+		"steps": [
+			"Steh auf dem vorderen Bein, Oberkörper aufrecht, Core angespannt.",
+			"Beug das vordere Knie und senk die Hüfte ab; das hintere Knie geht Richtung Boden.",
+			"Geh runter, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Drück dich über den vorderen Fuß hoch, streck das Bein und komm zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Brust raus",
+			"Vorderes Knie über den Zehen",
+			"Über die Ferse drücken",
+			"Gleichgewicht halten"
+		],
+		"mistakes": [
+			"Vorderes Knie fällt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Hohlkreuz",
+			"Zu hastig"
+		]
+	},
+	"suspension-trainer-squat": {
+		"description": "Kniebeuge am Schlingentrainer für Quadrizeps und Gesäßmuskeln, die Kraft und Stabilität im Unterkörper aufbaut. Oft als leichtere Variante der normalen Kniebeuge genutzt, um die Technik zu verbessern.",
+		"breathing": "Atme beim Absenken in die Kniebeuge ein und beim Hochdrücken aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Halt die Gurte die ganze Zeit unter Spannung",
+			"Lehn dich nicht zu weit zurück"
+		],
+		"steps": [
+			"Halt die Brust oben und leite die Bewegung ein, indem du die Hüfte nach hinten schiebst und die Knie beugst.",
+			"Geh runter, bis die Oberschenkel mindestens parallel zum Boden sind.",
+			"Halte die Wirbelsäule neutral und nutz die Gurte fürs Gleichgewicht oder als leichte Hilfe.",
+			"Drück dich über die Füße hoch, streck Hüfte und Knie und komm zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Brust raus",
+			"Knie in Richtung Zehen",
+			"Locker greifen",
+			"Nach hinten setzen",
+			"Blick nach vorn"
+		],
+		"mistakes": [
+			"Zu stark mit den Armen ziehen",
+			"Runder Rücken",
+			"Zu weit nach hinten lehnen",
+			"Knie fallen nach innen"
+		]
+	},
+	"suspension-trainer-squat-and-row": {
+		"description": "Mehrgelenksübung am Schlingentrainer, die Kniebeuge und horizontales Rudern verbindet. Sie trainiert Beine und Rücken im Zusammenspiel und fördert die Kondition.",
+		"breathing": "Atme beim Runtergehen in die Kniebeuge ein; atme beim Hochdrücken und Rudern aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Sorg für rutschfesten Stand",
+			"Halt den Core angespannt, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Beug Knie und Hüfte und geh in die Kniebeuge; die Arme bleiben gestreckt, die Gurte unter Spannung.",
+			"Drück dich über die Fersen wieder in den Stand.",
+			"Zieh direkt im Anschluss die Brust zu den Griffen, indem du die Ellbogen nach hinten führst.",
+			"Zieh am Ende des Ruderns die Schulterblätter zusammen.",
+			"Streck die Arme kontrolliert nach vorn und geh zurück in die zurückgelehnte Ausgangsposition."
+		],
+		"cues": [
+			"Gurte straff",
+			"Über die Fersen drücken",
+			"Ellbogen eng an den Rippen",
+			"Oben wie ein Brett",
+			"Flüssige Bewegung"
+		],
+		"mistakes": [
+			"Gurte hängen durch",
+			"Runder Rücken",
+			"Mit den Armen aus der Kniebeuge ziehen",
+			"Hüfte hängt beim Rudern durch"
+		]
+	},
+	"suspension-trainer-tricep-dip": {
+		"description": "Vertikales Drücken am Schlingentrainer für Trizeps, Brust und Schultern, das Kraft und Stabilität im Oberkörper aufbaut. Erleichtern kannst du die Übung meist mit Unterstützung der Beine.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Brich ab bei Schulterschmerzen",
+			"Hilf mit den Füßen, wenn die Kraft nachlässt"
+		],
+		"steps": [
+			"Beug die Ellbogen, lehn dich leicht nach vorn und senk dich ab.",
+			"Halt die Ellbogen nah am Körper, nicht nach außen.",
+			"Geh runter, bis die Oberarme parallel zum Boden sind.",
+			"Drück dich über die Handflächen hoch, bis die Arme wieder gestreckt sind.",
+			"Halt den Core die ganze Zeit stabil und schwing nicht."
+		],
+		"cues": [
+			"Schultern unten",
+			"Ellbogen eng",
+			"Core fest",
+			"Wackeln kontrollieren",
+			"Brust raus"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Schultern hochziehen",
+			"Beine schwingen",
+			"Arme oben nicht ganz gestreckt",
+			"Zu tief runtergehen"
+		]
+	},
+	"suspension-trainer-tricep-extension": {
+		"description": "Übung mit dem eigenen Körpergewicht am Schlingentrainer für den Trizeps, die Kraft in den Oberarmen und Stabilität im Core aufbaut. Die Schwierigkeit passt du meist über den Körperwinkel zur Aufhängung an.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken kräftig aus.",
+		"safety": [
+			"Prüf, ob die Aufhängung sicher befestigt ist",
+			"Brich ab bei akuten Schmerzen im Ellbogen",
+			"Pass die Schwierigkeit über die Fußposition an"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, sodass dein Körper von Kopf bis Fersen eine gerade Linie bildet.",
+			"Beug die Ellbogen und senk dich nach vorn ab, bis die Hände nah an der Stirn sind.",
+			"Lass die Ellbogen die ganze Zeit nach vorn zeigen und ruhig.",
+			"Drück dich über die Handflächen zurück, bis die Ellbogen wieder gestreckt sind.",
+			"Spann oben den Trizeps fest an, ohne die Ellbogen ruckartig durchzudrücken."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Körper wie ein Brett",
+			"Nur die Unterarme bewegen",
+			"Rippen unten"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Hüfte hängt durch",
+			"Schultern bewegen sich mit",
+			"Zu kleiner Bewegungsumfang"
+		]
+	},
+	"suspension-trainer-tricep-kickback": {
+		"description": "Isolationsübung am Schlingentrainer mit Blick zur Aufhängung, die den Trizeps über das Strecken der Ellbogen trainiert. Baut mit dem eigenen Körpergewicht Kraft in den Armen und Stabilität im Core auf.",
+		"breathing": "Atme beim Strecken der Arme aus; atme ein, während du in die Ausgangsposition zurückgehst.",
+		"safety": [
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen.",
+			"Prüf vor dem Start, ob die Aufhängung sicher befestigt ist.",
+			"Brich ab bei stechenden Schmerzen in den Ellbogen."
+		],
+		"steps": [
+			"Spann den Core an und halt den Körper in einer geraden Linie.",
+			"Drück die Griffe nach unten und hinten, bis die Ellbogen ganz gestreckt sind.",
+			"Spann am Ende der Bewegung den Trizeps fest an.",
+			"Geh kontrolliert zurück in die Ausgangsposition.",
+			"Halt die Ellbogen die ganze Zeit fest am Körper."
+		],
+		"cues": [
+			"Ellbogen fest an den Rippen",
+			"Körper wie ein Brett",
+			"Trizeps anspannen",
+			"Schultern unten"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Mit Schwung arbeiten",
+			"Hohlkreuz",
+			"Schultern hochziehen"
+		]
+	},
+	"thread-the-needle-pose": {
+		"description": "Sanfte Yoga-Drehung aus dem Vierfüßlerstand, die oberen Rücken, Schultern und Brust dehnt, Verspannungen löst und die Wirbelsäule beweglicher macht. Ideal zum Entspannen und zur Regeneration.",
+		"breathing": "Atme ein, um den Arm zu heben und dich vorzubereiten; atme aus, um den Arm durchzufädeln und tiefer in die Drehung zu gehen; atme gleichmäßig, um dich weiter zu entspannen.",
+		"safety": [
+			"Nicht bei Verletzungen an Knie, Schulter oder Nacken",
+			"Leg dir etwas unter Knie oder Kopf",
+			"In der Schwangerschaft lieber die Variante an der Wand",
+			"Lass dich bei Rückenschmerzen oder Osteoporose von einer Lehrkraft beraten",
+			"Wärm vorher Schultern und Wirbelsäule auf",
+			"Komm langsam heraus, wenn es unangenehm wird"
+		],
+		"steps": [
+			"Atme ein, heb den rechten Arm Richtung Decke und dreh den Oberkörper nach rechts.",
+			"Atme aus und fädle den rechten Arm unter der linken Achsel durch, die Handfläche zeigt nach oben.",
+			"Leg rechte Schulter und rechtes Ohr auf der Matte ab.",
+			"Streck den linken Arm nach vorn oder stütz dich mit der Hand ab.",
+			"Halt die Hüfte über den Knien und bleib einige Atemzüge in der Position.",
+			"Atme ein, zieh den rechten Arm heraus und heb ihn zur Decke.",
+			"Atme aus, senk die Hand ab und wiederhol das auf der linken Seite."
+		],
+		"cues": [
+			"Hüfte über den Knien",
+			"Blick weich nach unten",
+			"Schulter auf die Matte sinken lassen",
+			"In die Drehung atmen",
+			"Kein Druck auf den Kopf"
+		],
+		"mistakes": [
+			"Hüfte verschiebt sich zur Seite",
+			"Nacken belasten",
+			"Mit dem Gewicht auf den Kopf sacken",
+			"Tiefere Drehung erzwingen",
+			"Hastig atmen"
+		]
+	},
+	"toe-touches": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht, bei der du die Wirbelsäule einrollst. Sie trainiert geraden und schrägen Bauchmuskel, baut Kraft im Bauch auf und verbessert die Beweglichkeit der Beinbeuger.",
+		"breathing": "Atme beim Einrollen und Greifen aus; atme beim Absenken ein. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder Bandscheibenvorfall",
+			"Halt den Nacken neutral",
+			"überlaste dich nicht",
+			"Brich ab bei Schmerzen in Rücken oder Hüfte",
+			"Beug die Knie, wenn deine Beinbeuger verkürzt sind",
+			"Lass dich bei Vorerkrankungen ärztlich beraten",
+			"Trainier auf einer weichen Unterlage, um die Wirbelsäule zu schützen"
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel zur Wirbelsäule ziehst.",
+			"Atme aus und roll Kopf, Schultern und oberen Rücken vom Boden ab.",
+			"Greif mit den Händen zu den Zehen; die Beine bleiben senkrecht.",
+			"Halt oben kurz inne, wenn die Hände so nah wie möglich an den Zehen sind.",
+			"Atme ein und senk den oberen Rücken langsam und kontrolliert ab.",
+			"Halt die Bauchmuskeln die ganze Zeit angespannt."
+		],
+		"cues": [
+			"Mit der Brust führen",
+			"Beine gestreckt und ruhig",
+			"Arme lang machen",
+			"Unteren Rücken in den Boden drücken",
+			"Mit dem Bauch hochkommen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Mit dem Nacken statt mit dem Bauch ziehen",
+			"Mit Schwung hochreißen",
+			"Unterer Rücken hebt vom Boden ab",
+			"Beine schwingen",
+			"Nur halb einrollen",
+			"Berührung erzwingen, obwohl die Beweglichkeit fehlt"
+		]
+	},
+	"toes-to-bar": {
+		"description": "Übung im Hang an der Klimmzugstange, bei der du die gestreckten Beine hebst, bis die Zehen die Stange berühren. Sie trainiert Bauchmuskeln, Hüftbeuger und Griffkraft für mehr Kraft und Ausdauer im Core; wird strikt oder mit Kipping-Schwung ausgeführt.",
+		"breathing": "Atme beim Schwung in die Bogenspannung ein; atme beim Beugen der Hüfte und Heben der Beine kräftig aus, damit der Core fest bleibt.",
+		"safety": [
+			"Greif sicher zu, damit du nicht abrutschst",
+			"Bau stabile Schultern auf, bevor du mit Kipping arbeitest",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Leg eine Matte unter die Stange, falls du fällst",
+			"Fang mit Knieheben an, wenn du noch nicht beweglich genug bist"
+		],
+		"steps": [
+			"Geh in die Bogenspannung, indem du die Stange nach unten drückst und die Beine nach hinten streckst.",
+			"Schwing nach vorn in die Hohlkörperspannung, zieh die Schultern weg von den Ohren und runde den Rumpf.",
+			"Beug vorn am Ende des Schwungs kräftig die Hüfte, zieh die Knie an und streck dann die Beine, bis die Zehen die Stange berühren.",
+			"Senk die Beine kontrolliert ab und zieh dich dabei zurück in die Bogenspannung, um den Schwung neu aufzubauen.",
+			"Wiederhol den Ablauf im Rhythmus, ohne wild zu zappeln."
+		],
+		"cues": [
+			"Aktiv hängen",
+			"Hohlkörper",
+			"Aus der Hüfte",
+			"Zehen hochschnellen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Unkontrolliertes Schwingen",
+			"Schultern hochziehen",
+			"Beine nicht ganz hoch",
+			"Core nicht angespannt",
+			"Kipping ohne Rhythmus"
+		]
+	},
+	"trap-bar-shrug": {
+		"description": "Shrug mit der Trap Bar, der den oberen Trapezmuskel isoliert trainiert und Kraft und Masse im oberen Rücken aufbaut. Der neutrale Griff ist angenehmer und erlaubt mehr Bewegungsumfang als Shrugs mit der Langhantel.",
+		"breathing": "Atme beim Absenken ein und beim Hochziehen der Schultern aus.",
+		"safety": [
+			"Keine schweren Gewichte bei Schmerzen in Schulter oder Nacken",
+			"Wärm die Schultern vor schweren Sätzen auf",
+			"Brich ab, wenn Anzeichen einer Sehnenreizung am Trapezmuskel auftreten",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Nimm Zughilfen, wenn der Griff vor dem Trapez aufgibt"
+		],
+		"steps": [
+			"Atme ein und spann den Core an.",
+			"Zieh die Schultern gerade nach oben Richtung Ohren; die Arme bleiben gestreckt.",
+			"Spann oben den Trapezmuskel an und halt kurz.",
+			"Atme aus und senk die Schultern langsam ab, bis du die volle Dehnung spürst.",
+			"Mach alle Wiederholungen kontrolliert."
+		],
+		"cues": [
+			"Gerade nach oben ziehen",
+			"Oben anspannen",
+			"Schultern nicht kreisen",
+			"Arme gestreckt",
+			"Unten voll dehnen"
+		],
+		"mistakes": [
+			"Mit Schwung hochziehen",
+			"Schultern nach vorn oder hinten kreisen",
+			"Kopf schiebt sich nach vorn",
+			"Zu fest greifen und verkrampfen",
+			"Unvollständiger Bewegungsumfang"
+		]
+	},
+	"tuck-jump": {
+		"description": "Explosiver Sprung mit dem eigenen Körpergewicht, bei dem du die Knie anziehst. Trainiert Quadrizeps, Gesäßmuskeln und Waden für Schnellkraft, Tempo und Kondition; oft im HIIT und Athletiktraining.",
+		"breathing": "Atme beim Ausholen ein und beim Absprung und Anziehen der Knie kräftig aus.",
+		"safety": [
+			"Nicht bei Gelenkschmerzen in Knien, Sprunggelenken oder unterem Rücken",
+			"Wärm dich vorher gründlich auf",
+			"Trainier auf einem gedämpften Boden, um die Gelenke zu schonen",
+			"Steigere dich langsam, ausgehend von einfachen Sprüngen",
+			"Lass dich bei Übergewicht oder Verletzungen ärztlich beraten"
+		],
+		"steps": [
+			"Geh in eine Viertelkniebeuge und schwing die Arme zum Ausholen nach hinten.",
+			"Spring explosiv ab, streck dabei Hüfte, Knie und Sprunggelenke gleichzeitig und schwing die Arme nach vorn.",
+			"Zieh in der Luft die Knie schnell zur Brust, bis die Oberschenkel parallel zum Boden sind.",
+			"Streck die Beine im Fallen wieder nach unten.",
+			"Lande weich auf den Fußballen und fang die Landung mit Hüfte und Knien ab.",
+			"Geh zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Über die Fußballen abdrücken",
+			"Knie in Richtung Zehen",
+			"Knie hoch und schnell anziehen",
+			"Leise und kontrolliert landen",
+			"Core fest",
+			"Arme explosiv schwingen"
+		],
+		"mistakes": [
+			"Mit durchgedrückten Knien landen",
+			"Knie fallen nach innen",
+			"Hohlkreuz",
+			"Knie nicht hoch genug",
+			"Harte Landung auf den Fersen"
+		]
+	},
+	"up-downs": {
+		"description": "Dynamischer Wechsel mit dem eigenen Körpergewicht vom Stand in den hohen Stütz und zurück. Trainiert Beine, Core und Oberkörper für Kondition und Schnellkraft; ohne Liegestütz und Sprung auch zum Aufwärmen geeignet.",
+		"breathing": "Atme beim Runtergehen in die Hocke ein und beim Aufstehen kräftig aus; halt den Core die ganze Zeit fest.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Handgelenk oder Schulter",
+			"Bei Gelenkproblemen die Beine nach hinten setzen statt springen",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Steig lieber, wenn die Sprünge den Knien zu schaffen machen"
+		],
+		"steps": [
+			"Geh in die Hocke und setz die Hände neben den Füßen auf den Boden.",
+			"Spring mit den Füßen explosiv nach hinten in den hohen Stütz.",
+			"Spann den Core an, damit dein Körper eine gerade Linie bildet.",
+			"Spring mit den Füßen wieder nach vorn zu den Händen in die Hocke.",
+			"Streck Hüfte und Knie und richte dich ganz auf.",
+			"Mach alle Wiederholungen."
+		],
+		"cues": [
+			"Core fest",
+			"Wirbelsäule immer neutral",
+			"Kraft aus den Beinen",
+			"Weich landen",
+			"Hände unter den Schultern"
+		],
+		"mistakes": [
+			"Hüfte hängt im Stütz durch",
+			"Runder Rücken beim Wechsel",
+			"Kontrolle beim Zurückspringen verlieren",
+			"Nicht tief genug in die Hocke",
+			"Nur Schwung, keine Spannung"
+		]
+	},
+	"v-sit": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht, bei der du Oberkörper und Beine zu einem V anhebst. Sie trainiert geraden und schrägen Bauchmuskel sowie Hüftbeuger für Stabilität und Kraft und wird auf Zeit gehalten.",
+		"breathing": "Atme zur Vorbereitung tief ein, atme beim Anspannen und Anheben aus und atme beim Halten gleichmäßig weiter.",
+		"safety": [
+			"Nicht bei akuten Rücken- oder Nackenschmerzen",
+			"Lass dich bei Wirbelsäulenproblemen ärztlich beraten",
+			"Brich ab bei stechenden Schmerzen",
+			"Ab dem zweiten Schwangerschaftsdrittel nur abgewandelt ausführen",
+			"Saubere Technik geht vor Haltezeit"
+		],
+		"steps": [
+			"Lehn den Oberkörper zurück und heb die gestreckten Beine auf 45 Grad, sodass du auf dem Steißbein ein V bildest.",
+			"Streck die Arme parallel zum Boden nach vorn oder greif Richtung Schienbeine.",
+			"Halt die Position mit geradem Rücken und angespanntem Core.",
+			"Atme gleichmäßig weiter und bleib ruhig.",
+			"Senk Oberkörper und Beine kontrolliert ab und halt dabei die Spannung."
+		],
+		"cues": [
+			"Rücken gerade",
+			"Ganzen Core anspannen",
+			"Auf dem Steißbein balancieren",
+			"Schultern weg von den Ohren",
+			"Blick nach vorn",
+			"Beine gestreckt und geschlossen"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Hochgezogene Schultern",
+			"Mit Schwung hochkommen",
+			"Luft anhalten",
+			"Beine sinken zu tief"
+		]
+	},
+	"v-up": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht, bei der du Wirbelsäule und Hüfte gleichzeitig beugst. Sie trainiert geraden Bauchmuskel und Hüftbeuger für Kraft und Koordination; leichter wird sie mit gebeugten Knien.",
+		"breathing": "Atme aus, während du hochkommst und zu den Zehen greifst; atme beim Absenken ein.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Halt den unteren Rücken am Anfang neutral oder in den Boden gedrückt"
+		],
+		"steps": [
+			"Heb Beine und Oberkörper gleichzeitig an; Arme und Beine bleiben gestreckt.",
+			"Greif mit den Händen zu den Zehen und balancier oben auf dem Gesäß.",
+			"Spann in der zusammengeklappten Position die Bauchmuskeln voll an.",
+			"Senk Beine und Oberkörper kontrolliert wieder auf den Boden ab."
+		],
+		"cues": [
+			"Zuklappen wie ein Buch",
+			"Beine gestreckt",
+			"Kontrolliert absenken",
+			"Rippen unten"
+		],
+		"mistakes": [
+			"Knie zu stark gebeugt",
+			"Mit Schwung hochkommen",
+			"Hohlkreuz unten",
+			"Nacken belasten"
+		]
+	},
+	"walking-quadricep-stretch": {
+		"description": "Dynamische Dehnung mit dem eigenen Körpergewicht, bei der du gehst und dabei die Ferse zum Gesäß ziehst. Sie zielt vor allem auf Quadrizeps und Hüftbeuger, verbessert die Beweglichkeit und bereitet den Unterkörper aufs Training vor.",
+		"breathing": "Atme tief und gleichmäßig weiter; halt die Luft weder in der Dehnung noch beim Wechsel an.",
+		"safety": [
+			"Brich bei stechenden Knieschmerzen sofort ab.",
+			"Zieh nur so weit, wie die Dehnung angenehm ist, nie bis zum Schmerz.",
+			"Sorg für einen freien Weg, damit du beim Gehen nicht stolperst."
+		],
+		"steps": [
+			"Mach mit einem Bein einen Schritt nach vorn, als würdest du losgehen.",
+			"Beug das Knie des hinteren Beins und greif mit der Hand derselben Seite nach hinten.",
+			"Fass Knöchel oder Schienbein und zieh die Ferse sanft zum Gesäß.",
+			"Spür die Dehnung vorn am Oberschenkel und an der Hüfte.",
+			"Lass den Fuß los und mach direkt den nächsten Schritt.",
+			"Wechsel zum anderen Bein und geh so den ganzen Satz weiter."
+		],
+		"cues": [
+			"Groß und aufrecht",
+			"Ferse zum Gesäß",
+			"Hüfte gerade",
+			"Seiten flüssig wechseln"
+		],
+		"mistakes": [
+			"Oberkörper kippt nach vorn",
+			"Starkes Hohlkreuz",
+			"Zu hastig zwischen den Schritten",
+			"Gleichgewicht in der Dehnung verlieren"
+		]
+	},
+	"wall-pectoral-stretch": {
+		"description": "Statische Dehnung an der Wand für Brustmuskeln und vordere Schultern, die die Brust beweglicher macht und die Haltung verbessert. Halt sie 20–30 Sekunden pro Seite, um Verspannungen nach dem Oberkörpertraining zu lösen.",
+		"breathing": "Atme zur Vorbereitung ein und langsam aus, um tiefer in die Dehnung zu gehen; halt den Core dabei angespannt.",
+		"safety": [
+			"Brich ab bei stechenden Schmerzen",
+			"Nicht nach einer kürzlichen Schulterverletzung",
+			"Lass nach, wenn es im Arm kribbelt",
+			"Wärm dich vorher auf",
+			"Lass dich bei Vorerkrankungen ärztlich beraten",
+			"Beweg dich kontrolliert"
+		],
+		"steps": [
+			"Halt die Füße fest am Boden und den Oberkörper aufrecht.",
+			"Dreh den Körper langsam von der Wand weg, bis du eine leichte Dehnung in der Brust spürst.",
+			"Mach bei Bedarf mit dem äußeren Fuß einen kleinen Schritt nach vorn, um die Dehnung zu verstärken.",
+			"Halt die Position ruhig, ohne zu wippen.",
+			"Atme tief und entspann dich in die Dehnung.",
+			"Dreh dich zurück in die Ausgangsposition.",
+			"Wechsel die Seite."
+		],
+		"cues": [
+			"Schulterblatt nach hinten unten",
+			"Brust offen, Blick nach vorn",
+			"Ellbogen locker, nicht durchgedrückt",
+			"In die Dehnung atmen",
+			"Nicht wippen",
+			"Nur in der Brust spüren"
+		],
+		"mistakes": [
+			"Zu weit drehen, bis es wehtut",
+			"Schulter zieht nach oben",
+			"Wippen oder ruckartig bewegen",
+			"Luft anhalten",
+			"Starkes Hohlkreuz",
+			"Weiterdehnen, obwohl es taub wird"
+		]
+	},
+	"wall-shoulder-stretch": {
+		"description": "Dehnung an der Wand für Schultern und Brust, die Beweglichkeit und Bewegungsumfang verbessert und Verspannungen löst, damit du dich im Alltag und im Training freier bewegst.",
+		"breathing": "Atme zur Vorbereitung ein und atme aus, während du tiefer in die Dehnung gehst; halt den Core dabei angespannt.",
+		"safety": [
+			"Brich ab bei stechenden Schmerzen",
+			"Nicht bei einer akuten Schulterverletzung",
+			"Halt den Nacken neutral",
+			"Nicht wippen oder ruckartig bewegen"
+		],
+		"steps": [
+			"Geh mit den Füßen langsam nach hinten; die Hände bleiben an der Wand.",
+			"Beug dich aus der Hüfte und senk die Brust Richtung Boden.",
+			"Halt den Rücken gerade und die Ellbogen leicht gebeugt.",
+			"Zieh die Schulterblätter nach hinten unten.",
+			"Atme tief, um die Dehnung zu vertiefen.",
+			"Halt die Position 20–30 Sekunden.",
+			"Geh mit den Füßen wieder nach vorn, um die Dehnung zu lösen."
+		],
+		"cues": [
+			"Wirbelsäule neutral",
+			"Schultern weg von den Ohren",
+			"Brust öffnen",
+			"Ruhig atmen",
+			"Nicht wippen"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Schultern hochziehen",
+			"Über eine leichte Spannung hinausgehen",
+			"Rücken krumm machen",
+			"Luft anhalten"
+		]
+	},
+	"warrior-3-pose": {
+		"description": "Balancehaltung aus dem Yoga, bei der du auf einem Bein stehst und den Körper parallel zum Boden streckst. Sie kräftigt Core, Gesäß und Beine und fördert Stabilität und Konzentration.",
+		"breathing": "Atme zur Vorbereitung ein, atme beim Vorbeugen und Anheben aus und atme beim Halten ruhig und tief weiter, um das Gleichgewicht zu halten.",
+		"safety": [
+			"Nicht bei Bluthochdruck, Herzproblemen oder nach einer kürzlichen Knie- oder Rücken-OP",
+			"Nutz Hilfsmittel, wenn dir das Gleichgewicht schwerfällt, damit du nicht stürzt",
+			"Drück das Standbein nicht durch",
+			"Spann den Core an, um den unteren Rücken zu schonen",
+			"Lass dich in der Schwangerschaft oder bei Migräne ärztlich beraten"
+		],
+		"steps": [
+			"Atme aus, beug dich aus der Hüfte des Standbeins nach vorn und heb das hintere Bein gestreckt nach hinten.",
+			"Streck Oberkörper und Arme nach vorn, bis dein Körper eine gerade Linie parallel zum Boden bildet.",
+			"Spann den Core an, damit die Hüfte gerade und die Wirbelsäule neutral bleibt.",
+			"Schieb die Ferse des angehobenen Beins aktiv nach hinten; das Knie bleibt gestreckt.",
+			"Richte den Blick auf einen festen Punkt vor dir am Boden.",
+			"Halt 5–10 Atemzüge und komm dann langsam zurück in den Stand.",
+			"Wiederhol das auf der anderen Seite."
+		],
+		"cues": [
+			"Standfuß fest in den Boden",
+			"Hüfte parallel zum Boden",
+			"Core fest, um die Wirbelsäule zu schützen",
+			"Ferse aktiv nach hinten schieben",
+			"Von Kopf bis Ferse lang machen",
+			"Blick ruhig nach vorn"
+		],
+		"mistakes": [
+			"Starkes Hohlkreuz",
+			"Hüfte des angehobenen Beins dreht nach oben",
+			"Standbein durchgedrückt",
+			"Ohne Core-Spannung zu weit nach vorn lehnen",
+			"Brust sinkt ab oder Schultern runden sich"
+		]
+	},
+	"weighted-decline-sit-up": {
+		"description": "Sit-up auf der Negativbank mit Zusatzgewicht, bei dem du eine Hantelscheibe oder Kurzhantel an die Brust hältst. Trainiert geraden Bauchmuskel und Hüftbeuger für mehr Kraft und Muskelaufbau im Core.",
+		"breathing": "Atme beim Hochkommen kräftig aus und beim Absenken tief ein.",
+		"safety": [
+			"Fang mit leichtem Gewicht an, bis die Technik sitzt",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Achte darauf, dass die Füße fest unter den Polstern sitzen"
+		],
+		"steps": [
+			"Spann den Core an und halt das Gewicht eng am Körper.",
+			"Spann die Bauchmuskeln an und roll den Oberkörper Richtung Knie hoch.",
+			"Komm hoch, bis der Oberkörper aufrecht ist, und halt das Gewicht dabei ruhig.",
+			"Halt oben kurz inne, um die Bauchmuskeln maximal anzuspannen.",
+			"Senk den Oberkörper kontrolliert ab und arbeite gegen die Schwerkraft."
+		],
+		"cues": [
+			"Gewicht fest an der Brust",
+			"Kontrolliert absenken",
+			"Rippen unten",
+			"Kinn zur Brust",
+			"Aus dem Bauch starten"
+		],
+		"mistakes": [
+			"Mit Schwung hochkommen",
+			"Gewicht wandert von der Brust weg",
+			"Starkes Hohlkreuz",
+			"Nur mit den Hüftbeugern ziehen"
+		]
+	},
+	"weighted-hanging-knee-raise": {
+		"description": "Hängendes Knieheben mit Zusatzgewicht für unteren Bauch, schräge Bauchmuskeln und Hüftbeuger, das Kraft und Stabilität im Core aufbaut. Die Steigerung der Variante ohne Gewicht für Fortgeschrittene.",
+		"breathing": "Atme beim Heben der Knie aus und spann den Core an; atme beim Absenken der Beine ein.",
+		"safety": [
+			"Nicht bei akuten Problemen mit Schulter oder Griff",
+			"Mach zuerst die Variante ohne Gewicht",
+			"Halt den Boden unter dir frei, falls das Gewicht fällt",
+			"Spann die Schultern an, um die Gelenke zu schützen",
+			"Brich ab, wenn der untere Rücken überlastet wird",
+			"Nimm Zughilfen, wenn der Griff die Technik begrenzt"
+		],
+		"steps": [
+			"Spann den Core an, kipp das Becken nach hinten und spann das Gesäß leicht an.",
+			"Atme aus und heb die Knie Richtung Brust; die Bauchmuskeln steuern die Bewegung.",
+			"Geh hoch, bis die Oberschenkel parallel zum Boden sind oder höher.",
+			"Halt oben kurz und spann voll an.",
+			"Atme ein und senk die Beine langsam und ohne Schwung ab.",
+			"Halt die ganze Zeit die Hohlkörperspannung."
+		],
+		"cues": [
+			"Hohlkörper",
+			"Knie gerade hoch",
+			"Kein Schwung",
+			"Becken nach hinten kippen",
+			"Fest greifen",
+			"Schultern unten"
+		],
+		"mistakes": [
+			"Mit Schwung pendeln",
+			"Hohlkreuz",
+			"Nur mit den Hüftbeugern arbeiten",
+			"Lockerer Griff, Hände rutschen ab",
+			"Oben nicht hoch genug",
+			"Füße gehen auseinander, Gewicht fällt"
+		]
+	},
+	"weighted-seated-calf-raise": {
+		"description": "Isolationsübung im Sitzen an der Maschine oder mit Gewicht auf den Knien, die den Schollenmuskel trainiert und Kraft und Masse in den Waden aufbaut. Verbessert außerdem Ausdauer und Stabilität im Unterschenkel.",
+		"breathing": "Atme beim Absenken der Fersen ein; atme beim Hochdrücken aus und spann den Core an.",
+		"safety": [
+			"Nicht bei akuter Achillessehnenreizung",
+			"Fang leicht an, bis die Technik sitzt",
+			"Leg die Gewichte sicher auf",
+			"Brich ab bei Schmerzen in Knie oder Sprunggelenk",
+			"Halt die Beine gerade ausgerichtet"
+		],
+		"steps": [
+			"Senk die Fersen langsam unter die Höhe der Plattform ab, bis du die volle Dehnung spürst.",
+			"Drück dich über die Fußballen hoch und heb die Fersen so weit wie möglich.",
+			"Spann oben die Waden 1 Sekunde lang an.",
+			"Senk die Fersen kontrolliert zurück in die Dehnung.",
+			"Mach alle Wiederholungen und halt den Rücken dabei gerade.",
+			"Leg nach dem Satz den Sicherheitshebel wieder ein."
+		],
+		"cues": [
+			"Über die Zehen drücken",
+			"Oben anspannen",
+			"Knie bleiben fest",
+			"Kontrolliert absenken",
+			"Wirbelsäule neutral",
+			"Unten voll dehnen"
+		],
+		"mistakes": [
+			"Unten federn",
+			"Unvollständiger Bewegungsumfang",
+			"Hohlkreuz",
+			"Gewichte rutschen von den Knien",
+			"Zehen zeigen nach außen",
+			"Mit Schwung hochdrücken"
+		]
+	}
+}

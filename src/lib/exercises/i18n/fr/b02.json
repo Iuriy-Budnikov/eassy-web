@@ -1,0 +1,2172 @@
+{
+	"barbell-lunge": {
+		"name": "Fente avant, barre sur le dos",
+		"description": "Exercice unilatéral du bas du corps, barre posée sur le haut du dos, qui cible les quadriceps et les fessiers pour développer la force, la puissance et l’équilibre ; on alterne les jambes pour corriger les déséquilibres.",
+		"breathing": "Inspire en descendant, gaine-toi, expire en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Prends moins lourd si tu as du mal à garder l’équilibre",
+			"Règle les barres de sécurité du rack pour les charges lourdes",
+			"Consulte un médecin en cas de problème articulaire"
+		],
+		"steps": [
+			"Fais un pas en avant avec un pied, buste droit.",
+			"Descends en pliant les deux genoux jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le genou avant au-dessus des orteils et le genou arrière près du sol.",
+			"Pousse dans le talon avant pour revenir en position de départ.",
+			"Ramène les pieds l’un à côté de l’autre ou enchaîne avec l’autre jambe.",
+			"Alterne les jambes à chaque répétition."
+		],
+		"cues": [
+			"Buste droit",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Genou avant qui dépasse les orteils",
+			"Buste penché en avant",
+			"Genou qui rentre",
+			"Pas trop court"
+		]
+	},
+	"barbell-power-clean": {
+		"description": "Mouvement d’haltérophilie explosif qui amène la barre du sol jusqu’aux épaules, réceptionnée en demi-squat ; il sollicite tout le corps pour développer la puissance, la vitesse, la force et la coordination des athlètes.",
+		"breathing": "Inspire profondément pour te gainer avant le tirage ; expire pendant la réception et le redressement en restant gainé.",
+		"safety": [
+			"À éviter en cas de blessure aiguë au dos ou à l’épaule",
+			"Utilise des disques bumper pour pouvoir lâcher la barre",
+			"Entraîne-toi d’abord avec la barre à vide",
+			"Garde la colonne neutre",
+			"Vérifie que tes poignets et tes chevilles sont assez mobiles",
+			"Ne lâche la barre que sur une plateforme, si c’est autorisé"
+		],
+		"steps": [
+			"Pousse avec les hanches et les genoux pour décoller la barre, en la gardant près des tibias.",
+			"Avance les hanches sous la barre au passage des genoux pour l’amener à mi-cuisses.",
+			"Explose en triple extension : hanches, genoux et chevilles complètement tendus.",
+			"Hausse les épaules pour propulser la barre vers le haut.",
+			"Tire-toi sous la barre et monte vite les coudes pour la réceptionner sur les épaules en demi-squat.",
+			"Redresse-toi complètement, puis redescends la barre sous contrôle ou lâche-la en sécurité."
+		],
+		"cues": [
+			"Repousse le sol",
+			"Barre près du corps",
+			"Triple extension explosive",
+			"Coudes hauts et rapides",
+			"Gainage toujours serré",
+			"Haussement d’épaules franc"
+		],
+		"mistakes": [
+			"Dos rond pendant le tirage",
+			"Bras qui plient trop tôt",
+			"Barre qui part vers l’avant",
+			"Extension incomplète",
+			"Coudes bas à la réception",
+			"Poignets trop raides qui font lâcher la réception"
+		]
+	},
+	"barbell-preacher-curl": {
+		"description": "Exercice d’isolation à la barre sur pupitre qui cible le biceps brachial pour l’hypertrophie et la force des bras ; il limite l’élan pour garder la tension sur les muscles.",
+		"breathing": "Inspire pendant la descente et expire pendant la montée.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de blessure au coude",
+			"Prends moins lourd et maîtrise la technique avant de progresser",
+			"Ne verrouille pas les coudes pour ménager l’articulation",
+			"Échauffe d’abord tes coudes et tes poignets"
+		],
+		"steps": [
+			"Expire et monte la barre en contractant les biceps, le haut des bras immobile.",
+			"Serre les biceps en haut quand la barre arrive à hauteur d’épaules.",
+			"Inspire et redescends lentement la barre en position de départ, sous contrôle.",
+			"Garde les coudes légèrement fléchis en bas pour maintenir la tension sur les biceps.",
+			"Fais le nombre de répétitions prévu sans te balancer."
+		],
+		"cues": [
+			"Coudes collés au pupitre",
+			"Serre fort les biceps",
+			"Contrôle la descente",
+			"Poignets neutres",
+			"Pas d’élan"
+		],
+		"mistakes": [
+			"Trop de charge et balancement",
+			"Coudes en hyperextension en bas",
+			"Coudes qui décollent du pupitre",
+			"Prise trop serrée qui fatigue les poignets"
+		]
+	},
+	"barbell-push-press": {
+		"description": "Le push press à la barre s’aide de la poussée des jambes pour développer au-dessus de la tête ; il cible les épaules, les triceps, les quadriceps et les fessiers pour gagner en puissance explosive et en force globale.",
+		"breathing": "Inspire pendant la flexion, gaine-toi et expire fort pendant l’impulsion et la poussée.",
+		"safety": [
+			"À éviter en cas de problème aigu à l’épaule ou au poignet",
+			"Utilise les barres de sécurité du rack pour les séries lourdes",
+			"Échauffe tes épaules et ton gainage",
+			"Commence avec des charges légères",
+			"Demande l’avis d’un professionnel si tu as mal au dos"
+		],
+		"steps": [
+			"Fléchis les genoux et les hanches en un court quart de squat, buste droit.",
+			"Pousse fort dans les talons pour tendre complètement les chevilles, les genoux et les hanches.",
+			"Développe la barre au-dessus de la tête pendant que les jambes se tendent, coudes verrouillés en haut, barre au-dessus du milieu du pied.",
+			"Ramène la barre sous contrôle sur les épaules en fléchissant légèrement les genoux pour l’amortir.",
+			"Enchaîne tes répétitions en gardant le buste vertical."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Barre bien droite vers le haut",
+			"Coudes vers l’avant au départ",
+			"Tête neutre au verrouillage"
+		],
+		"mistakes": [
+			"Flexion trop profonde",
+			"Trop se pencher en arrière",
+			"Verrouillage incomplet",
+			"Coudes écartés à la descente",
+			"Gainage insuffisant"
+		]
+	},
+	"barbell-reverse-lunge": {
+		"description": "Exercice unilatéral du bas du corps, barre posée sur le haut du dos, qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force et l’équilibre et corriger les asymétries ; il sollicite moins les genoux que la fente avant.",
+		"breathing": "Inspire en descendant dans la fente ; expire en remontant par la jambe avant. Reste gainé tout du long.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Utilise les barres de sécurité du rack pour les charges lourdes",
+			"À éviter en cas de douleur aiguë au genou",
+			"Échauffe tes hanches et tes chevilles",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Fais un pas en arrière avec un pied, buste droit.",
+			"Plie les deux genoux et descends jusqu’à ce que le genou arrière frôle le sol.",
+			"Cuisse avant parallèle au sol, genou avant au-dessus de la cheville.",
+			"Pousse dans le talon avant pour tendre le genou et la hanche.",
+			"Ramène le pied arrière en position de départ.",
+			"Alterne les jambes ou fais toutes tes répétitions d’un côté."
+		],
+		"cues": [
+			"Buste droit",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon",
+			"Gainage serré",
+			"Pas assez long pour des genoux à 90 degrés"
+		],
+		"mistakes": [
+			"Trop se pencher en avant",
+			"Genou avant qui rentre",
+			"Pas trop court ou trop long",
+			"Descente précipitée",
+			"Barre mal placée sur la nuque"
+		]
+	},
+	"barbell-seated-shoulder-press": {
+		"description": "Développé vertical assis à la barre qui cible les deltoïdes et les triceps pour gagner en force et en volume aux épaules ; le dossier soutient le dos pour concentrer la poussée sur le haut du corps, sans aide des jambes.",
+		"breathing": "Inspire pendant la descente et expire fort pendant la poussée, en restant gainé.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial ou d’instabilité de l’épaule",
+			"Mets des stop-disques sur la barre",
+			"Règle les barres de sécurité juste sous la position de départ",
+			"Échauffe bien tes épaules",
+			"Arrête en cas de douleur articulaire"
+		],
+		"steps": [
+			"Assieds-toi, dos contre le dossier et pieds à plat au sol.",
+			"Sors la barre du rack en tendant les bras et tiens-la à hauteur du haut de la poitrine.",
+			"Inspire et gaine-toi.",
+			"Pousse la barre bien droit au-dessus de la tête jusqu’à avoir les bras presque tendus.",
+			"Hausse légèrement les épaules en haut pour plus de stabilité.",
+			"Expire et redescends la barre sous contrôle en position de départ.",
+			"Repose la barre sur le rack après tes répétitions."
+		],
+		"cues": [
+			"Coudes légèrement vers l’avant",
+			"Pousse les talons dans le sol",
+			"Barre en ligne droite",
+			"Rentre le menton au passage de la barre",
+			"Dos collé au dossier",
+			"Hausse légèrement les épaules en haut"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Bas du dos qui décolle du banc",
+			"Faire rebondir la barre avec l’élan",
+			"Pousser derrière la nuque",
+			"Amplitude incomplète",
+			"Prise trop serrée"
+		]
+	},
+	"barbell-shrug": {
+		"name": "Shrug à la barre",
+		"description": "Le shrug à la barre est un exercice d’isolation qui cible le haut des trapèzes pour gagner en force et en volume dans le haut du dos, et améliore la posture et la prise ; on le place souvent dans les séances épaules et dos pour l’hypertrophie.",
+		"breathing": "Inspire en descendant la barre, expire en haussant les épaules ; gaine-toi à chaque répétition.",
+		"safety": [
+			"Ne charge pas pour l’ego, tu risques l’élongation.",
+			"Utilise des sangles si ta prise lâche.",
+			"Garde la nuque neutre pour ne pas la crisper.",
+			"Règle les barres de sécurité du rack pour les charges lourdes."
+		],
+		"steps": [
+			"Monte les épaules bien droit vers les oreilles, bras tendus.",
+			"Contracte les trapèzes en haut et tiens un court instant.",
+			"Redescends lentement la barre en position de départ en étirant les trapèzes.",
+			"Enchaîne tes répétitions sans faire rouler les épaules.",
+			"Garde la colonne neutre tout du long."
+		],
+		"cues": [
+			"Épaules vers le haut, pas vers l’avant.",
+			"Bras toujours tendus.",
+			"Serre en haut.",
+			"Gainage serré.",
+			"Pas d’élan."
+		],
+		"mistakes": [
+			"Faire rouler les épaules, au risque d’un conflit.",
+			"Plier les coudes et tirer avec les biceps.",
+			"Trop de charge et mouvements saccadés.",
+			"Tête qui part vers l’avant.",
+			"Mauvaise posture, dos rond."
+		]
+	},
+	"barbell-skull-crusher": {
+		"description": "Exercice d’isolation à la barre, allongé sur un banc, qui cible les triceps pour prendre du volume et gagner en force de verrouillage sur les développés.",
+		"breathing": "Inspire pendant la descente et expire en tendant les bras.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Passe à la barre EZ si tes poignets souffrent",
+			"À éviter en cas de douleur aiguë au coude",
+			"Reste gainé pour stabiliser la colonne",
+			"Ne laisse pas tomber la barre sur ta tête"
+		],
+		"steps": [
+			"Garde le haut des bras immobile et les coudes serrés.",
+			"Plie lentement les coudes pour descendre la barre vers le front, en inspirant.",
+			"Marque une courte pause en bas pour étirer les triceps.",
+			"Tends les bras pour remonter la barre, en expirant et en contractant les triceps.",
+			"Ne verrouille pas les coudes en haut pour garder la tension."
+		],
+		"cues": [
+			"Coudes bien serrés",
+			"Haut des bras perpendiculaire au sol",
+			"Serre les triceps en haut",
+			"Contrôle la descente",
+			"Omoplates serrées"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Descente trop rapide",
+			"Trop cambrer le bas du dos",
+			"Coudes verrouillés en haut",
+			"Remonter avec l’élan"
+		]
+	},
+	"barbell-stiff-leg-deadlift": {
+		"description": "Charnière de hanche à la barre, jambes tendues, qui cible les ischio-jambiers, les fessiers et le bas du dos pour renforcer la chaîne postérieure et améliorer la mobilité des hanches ; utilisé pour l’hypertrophie et le travail technique.",
+		"breathing": "Inspire pendant la descente, gaine-toi et expire en poussant les hanches vers l’avant pour te redresser.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends léger pour maîtriser la technique",
+			"Ne force pas l’amplitude au-delà de ta souplesse",
+			"Gaine-toi pour protéger ta colonne",
+			"Demande l’avis d’un professionnel si tu as des antécédents de blessure"
+		],
+		"steps": [
+			"Plie aux hanches en reculant les fessiers, barre près des jambes.",
+			"Descends la barre en pliant aux hanches jusqu’à sentir un étirement marqué des ischio-jambiers, dos neutre.",
+			"Marque une courte pause en bas.",
+			"Pousse les hanches vers l’avant pour te redresser complètement, en serrant les fessiers.",
+			"Garde les tibias verticaux et les genoux légèrement fléchis tout du long.",
+			"Ramène la barre en position de départ, près du corps."
+		],
+		"cues": [
+			"Recule d’abord les hanches",
+			"Barre au-dessus des pieds",
+			"Dos toujours neutre",
+			"Serre les fessiers pour remonter",
+			"Genoux souples et fixes",
+			"Poitrine sortie tout du long"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genoux trop fléchis",
+			"Barre qui part vers l’avant",
+			"Genoux en hyperextension",
+			"Descente précipitée",
+			"Pas de gainage"
+		]
+	},
+	"barbell-sumo-deadlift": {
+		"description": "Variante du soulevé de terre à la barre, pieds très écartés, qui cible les fessiers, les quadriceps et les ischio-jambiers pour développer la force et la puissance du bas du corps ; le tirage, mené par les hanches avec le buste droit, sollicite moins le bas du dos.",
+		"breathing": "Inspire profondément pour te gainer avant le tirage, expire progressivement jusqu’au verrouillage.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou de conflit de hanche",
+			"Mets une ceinture sur les séries lourdes",
+			"Vérifie que tes hanches sont assez mobiles",
+			"Commence léger pour maîtriser la technique",
+			"Porte des chaussures plates pour la stabilité",
+			"Demande conseil à un coach pour les charges lourdes"
+		],
+		"steps": [
+			"Gaine-toi et mets la barre en tension.",
+			"Pousse dans les talons, écarte les genoux et tends les hanches et les genoux en même temps.",
+			"La barre frôle les tibias, buste droit.",
+			"Tire jusqu’à ce que les hanches et les genoux soient complètement tendus en haut.",
+			"Serre les fessiers sans cambrer le dos.",
+			"Pour redescendre, plie d’abord aux hanches, puis les genoux.",
+			"Repose bien la barre au sol avant la répétition suivante."
+		],
+		"cues": [
+			"Genoux ouverts au-dessus des orteils",
+			"Barre près des tibias",
+			"Poitrine sortie tout du long",
+			"Pousse les hanches vers l’avant",
+			"Gainage bien serré",
+			"Jamais le dos rond"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genoux qui rentrent",
+			"Barre qui part vers l’avant",
+			"Hyperextension en haut",
+			"Pas de vraie remise en place au sol",
+			"Prise trop lâche, la barre glisse"
+		]
+	},
+	"barbell-wide-grip-bench-press": {
+		"description": "Le développé couché prise large à la barre est une poussée horizontale qui met l’accent sur l’extérieur et le milieu des pectoraux, avec l’aide de l’avant des épaules et des triceps, pour développer la force et la masse du haut du corps ; un classique de la musculation pour les pectoraux.",
+		"breathing": "Inspire pendant la descente et expire fort pendant la poussée, en restant gainé.",
+		"safety": [
+			"Fais-toi parer sur les séries lourdes",
+			"Règle les barres de sécurité à hauteur de poitrine",
+			"Ne prends pas plus large que ce que tes épaules supportent",
+			"Échauffe bien tes épaules",
+			"Arrête en cas de douleur à l’épaule"
+		],
+		"steps": [
+			"Prends la barre en pronation, mains plus écartées que les épaules, poignets droits.",
+			"Sors la barre avec l’aide de ton pareur et place-la au-dessus du milieu de la poitrine, bras tendus.",
+			"Inspire et descends la barre sous contrôle jusqu’au milieu de la poitrine, coudes légèrement écartés, à 75 à 80 degrés.",
+			"Expire et pousse la barre bien droit jusqu’à la position de départ, en poussant les pieds dans le sol.",
+			"Enchaîne tes répétitions sans verrouiller les coudes en haut.",
+			"Repose bien la barre sur les supports."
+		],
+		"cues": [
+			"Omoplates serrées",
+			"Poignets droits",
+			"Coudes modérément écartés",
+			"Pousse dans les talons",
+			"La barre effleure la poitrine"
+		],
+		"mistakes": [
+			"Faire rebondir la barre sur la poitrine",
+			"Coudes trop écartés",
+			"Perdre la tension du haut du dos",
+			"Poignets cassés en arrière",
+			"Nuque en hyperextension"
+		]
+	},
+	"barbell-wide-grip-decline-bench-press": {
+		"description": "Le développé décliné prise large à la barre cible le bas des pectoraux pour la force et l’hypertrophie ; l’inclinaison vers le bas met l’accent sur les pectoraux tout en ménageant les épaules.",
+		"breathing": "Inspire pendant la descente ; gaine-toi et expire fort pendant la poussée.",
+		"safety": [
+			"Fais-toi parer sur les séries lourdes",
+			"Cale bien tes pieds pour ne pas glisser",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Garde les poignets neutres",
+			"Pas de tentative maximale sans sécurité"
+		],
+		"steps": [
+			"Sors la barre et place-la au-dessus du bas de la poitrine, bras tendus.",
+			"Inspire et descends la barre sous contrôle jusqu’au bas de la poitrine.",
+			"Marque une courte pause en bas, sans rebond.",
+			"Expire et pousse la barre avec force.",
+			"Serre les pectoraux en haut sans verrouiller les coudes.",
+			"Enchaîne tes répétitions, puis repose la barre avec l’aide de ton pareur."
+		],
+		"cues": [
+			"Omoplates serrées",
+			"Coudes à 45 à 75 degrés",
+			"Pousse avec la poitrine",
+			"Poignets droits",
+			"Pieds bien calés"
+		],
+		"mistakes": [
+			"Faire rebondir la barre sur la poitrine",
+			"Coudes trop écartés",
+			"Bas du dos cambré",
+			"Prise sans pouces",
+			"Glisser sur le banc"
+		]
+	},
+	"bench-dips": {
+		"description": "Les dips sur banc au poids du corps consistent à descendre puis remonter le corps en tendant les bras, mains au bord d’un banc ; ils ciblent les triceps et sollicitent les épaules et la poitrine pour la force et l’endurance du haut du corps.",
+		"breathing": "Inspire en descendant, expire en poussant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial ou de douleur à l’épaule",
+			"Ne verrouille pas les coudes en haut",
+			"Arrête si tes épaules tirent",
+			"Plie les genoux pour une version plus facile"
+		],
+		"steps": [
+			"Plie les coudes pour descendre jusqu’à ce que le haut des bras soit parallèle au sol.",
+			"Garde les coudes vers l’arrière, près du corps.",
+			"Marque une courte pause en bas.",
+			"Pousse dans les paumes pour tendre les coudes et remonter.",
+			"Serre les triceps en haut sans verrouiller les coudes.",
+			"Reste gainé, colonne neutre, tout du long.",
+			"Fais le nombre de répétitions voulu en contrôlant le mouvement."
+		],
+		"cues": [
+			"Coudes serrés",
+			"Épaules basses et en arrière",
+			"Gainage serré",
+			"Poitrine sortie",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Hausser les épaules",
+			"Descendre trop bas, au-delà de 90 degrés",
+			"Prendre de l’élan",
+			"Dos cambré"
+		]
+	},
+	"bicycle-crunch": {
+		"description": "Exercice de gainage au poids du corps qui associe flexion et rotation du tronc à un pédalage alterné des jambes pour cibler le grand droit et les obliques, et travailler force, stabilité et condition physique.",
+		"breathing": "Expire pendant l’enroulement et la rotation ; inspire en revenant au centre.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au dos ou à la nuque.",
+			"Consulte un médecin en cas de problème de colonne.",
+			"Arrête si ta nuque tire.",
+			"Adapte l’exercice pendant la grossesse après le premier trimestre.",
+			"Contrôle tes mouvements pour éviter de te blesser.",
+			"Garde le bas du dos en contact avec le sol."
+		],
+		"steps": [
+			"Gaine-toi et décolle les omoplates du sol.",
+			"Expire et tourne le buste pour amener le coude gauche vers le genou droit, en tendant la jambe gauche.",
+			"Inspire et change de côté : coude droit vers le genou gauche, jambe droite tendue.",
+			"Continue d’alterner en pédalant sous contrôle.",
+			"Garde le bas du dos plaqué au sol tout du long.",
+			"Garde un rythme lent et appliqué, sans élan."
+		],
+		"cues": [
+			"Bas du dos plaqué au sol.",
+			"Tourne avec les côtes, pas avec la nuque.",
+			"Coudes bien ouverts.",
+			"Jambes en l’air au-dessus des hanches.",
+			"Pense à serrer les obliques.",
+			"Respire régulièrement."
+		],
+		"mistakes": [
+			"Tirer sur la nuque.",
+			"Cambrer le bas du dos.",
+			"Prendre de l’élan.",
+			"Coudes qui se referment.",
+			"Lever la tête trop haut.",
+			"Poser la jambe tendue au sol."
+		]
+	},
+	"bird-dog": {
+		"description": "Exercice de stabilité du tronc au poids du corps, à quatre pattes, où l’on tend le bras et la jambe opposés ; il cible les érecteurs du rachis, les abdominaux et les fessiers pour travailler l’équilibre, la coordination et la stabilité de la colonne, idéal pour la posture et la prévention du mal de dos.",
+		"breathing": "Inspire pour te préparer, expire en tendant le bras et la jambe, et respire calmement pendant le maintien.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au dos ou à l’épaule",
+			"Arrête à la moindre douleur",
+			"Demande l’avis d’un professionnel si tu as des antécédents de blessure",
+			"Utilise un tapis pour protéger tes genoux",
+			"Mise sur le contrôle pour éviter les tensions"
+		],
+		"steps": [
+			"Gaine-toi en rentrant le nombril vers la colonne.",
+			"Tends le bras droit vers l’avant, parallèle au sol, biceps près de l’oreille.",
+			"En même temps, tends la jambe gauche vers l’arrière, parallèle au sol.",
+			"Tiens 3 à 5 secondes en gardant les hanches et les épaules à niveau.",
+			"Ramène lentement le bras et la jambe en position de départ.",
+			"Change : bras gauche et jambe droite.",
+			"Fais le nombre de répétitions voulu de chaque côté."
+		],
+		"cues": [
+			"Colonne neutre",
+			"Hanches face au sol",
+			"Allonge-toi, ne monte pas haut",
+			"Gainage serré tout du long",
+			"Regard vers le sol",
+			"Épaules à niveau"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Hanches ou épaules qui tournent",
+			"Bras et jambe trop hauts",
+			"Mouvement précipité",
+			"Dos qui s’affaisse pendant le maintien",
+			"Bloquer sa respiration"
+		]
+	},
+	"bodyweight-calf-raise": {
+		"description": "Exercice d’isolation au poids du corps qui cible les gastrocnémiens et le soléaire pour gagner en force et en endurance aux mollets et en stabilité des chevilles ; idéal pour débuter, il se fait debout sur un sol plat.",
+		"breathing": "Inspire pendant la descente et expire pendant la montée, en restant gainé.",
+		"safety": [
+			"Évite l’hyperextension des genoux",
+			"Arrête en cas de douleur au tendon d’Achille",
+			"Tiens-toi à un appui pour l’équilibre",
+			"Échauffe d’abord tes mollets"
+		],
+		"steps": [
+			"Pousse sur l’avant des pieds pour monter les talons le plus haut possible.",
+			"Contracte les mollets en haut et tiens un court instant.",
+			"Redescends lentement les talons sous contrôle.",
+			"Enchaîne tes répétitions, genoux tendus sans être verrouillés."
+		],
+		"cues": [
+			"Pousse sur les orteils",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Genoux souples",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Rebondir en bas",
+			"Amplitude partielle",
+			"Genoux verrouillés",
+			"Se pencher en avant"
+		]
+	},
+	"bodyweight-deep-squat": {
+		"description": "Squat au poids du corps en amplitude complète, sous la parallèle, qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force du bas du corps, améliorer la mobilité des hanches, des genoux et des chevilles, et gagner en stabilité au quotidien.",
+		"breathing": "Inspire en descendant, gaine-toi, expire fort en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou au dos",
+			"Reste dans une amplitude sans douleur",
+			"Échauffe tes articulations avant de commencer"
+		],
+		"steps": [
+			"Recule les hanches et plie les genoux pour amorcer la descente.",
+			"Pousse les genoux vers l’extérieur, dans l’axe des orteils, en descendant.",
+			"Descends jusqu’à ce que les hanches passent sous les genoux, talons à plat.",
+			"Pousse dans les talons pour tendre les hanches et les genoux.",
+			"Reviens debout, colonne neutre."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genoux dans l’axe des orteils",
+			"Talons au sol",
+			"Gainage serré",
+			"Pousse sur le milieu du pied"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Talons qui décollent",
+			"Bas du dos arrondi",
+			"Pas assez profond"
+		]
+	},
+	"box-calf-stretch": {
+		"description": "Étirement des mollets debout sur une surface surélevée qui cible les gastrocnémiens et le soléaire pour améliorer la flexion dorsale de la cheville et la souplesse ; tiens 30 à 60 secondes par jambe, genou tendu ou fléchi.",
+		"breathing": "Inspire pour te préparer, expire pour accentuer l’étirement et relâcher le mollet.",
+		"safety": [
+			"Échauffe-toi d’abord",
+			"À éviter en cas de blessure aiguë au tendon d’Achille",
+			"Tiens-toi à un appui pour l’équilibre",
+			"Demande l’avis d’un professionnel en cas de problème de santé"
+		],
+		"steps": [
+			"Garde le genou tendu pour cibler les gastrocnémiens, ou légèrement fléchi pour le soléaire.",
+			"Descends lentement le talon sous le niveau de la marche jusqu’à sentir un léger étirement.",
+			"Tiens la position en respirant profondément et en te relâchant dans l’étirement.",
+			"Au bout de 30 à 60 secondes, remonte le talon et change de jambe.",
+			"Répète 2 à 4 fois de chaque côté."
+		],
+		"cues": [
+			"Talon bien descendu",
+			"Genou dans l’axe",
+			"Relâche-toi dans l’étirement",
+			"Respire régulièrement"
+		],
+		"mistakes": [
+			"Faire des à-coups",
+			"S’étirer jusqu’à la douleur",
+			"Pied mal placé",
+			"Équilibre instable"
+		]
+	},
+	"box-jump": {
+		"description": "Saut pliométrique explosif sur une box qui cible les quadriceps, les fessiers, les ischio-jambiers et les mollets pour développer la puissance du bas du corps et la détente verticale ; utilisé pour la performance athlétique, le conditionnement et le travail des fibres rapides.",
+		"breathing": "Inspire pendant la flexion d’élan, gaine-toi et expire fort pendant le saut et la réception.",
+		"safety": [
+			"Utilise une box stable et antidérapante pour qu’elle ne bascule pas",
+			"Commence avec une box basse pour maîtriser la technique",
+			"Redescends en marchant plutôt qu’en sautant pour ménager le tendon d’Achille",
+			"À éviter en cas de douleur articulaire ou de fatigue",
+			"Échauffe-toi avec des mouvements dynamiques avant de commencer",
+			"Consulte un médecin en cas de blessure au bas du corps ou de grossesse"
+		],
+		"steps": [
+			"Fléchis les genoux et les hanches en quart de squat en lançant les bras vers l’arrière pour prendre de l’élan.",
+			"Tends hanches, genoux et chevilles de façon explosive pour sauter vers le haut, en lançant les bras vers l’avant.",
+			"Remonte légèrement les genoux pendant la montée pour passer au-dessus de la box.",
+			"Atterris en douceur sur la box, les deux pieds en même temps, en amortissant en quart de squat.",
+			"Redresse-toi complètement sur la box en tendant les hanches et les genoux.",
+			"Redescends un pied après l’autre en position de départ."
+		],
+		"cues": [
+			"Pousse sur l’avant des pieds",
+			"Lance les bras pour l’élan",
+			"Atterris en silence, sous contrôle",
+			"Genoux dans l’axe des orteils",
+			"Hanches complètement tendues",
+			"Regard devant"
+		],
+		"mistakes": [
+			"Atterrir jambes tendues",
+			"Redescendre en sautant en arrière",
+			"Talons dans le vide au bord de la box",
+			"Genoux qui rentrent",
+			"Pas assez d’élan avec les bras",
+			"Réception en squat trop profond"
+		]
+	},
+	"butterfly-stretch": {
+		"description": "Étirement assis, plantes des pieds l’une contre l’autre et genoux ouverts sur les côtés, qui cible l’intérieur des cuisses et les hanches pour gagner en souplesse et en mobilité ; courant en yoga, à l’échauffement comme au retour au calme.",
+		"breathing": "Inspire pour allonger la colonne, expire pour descendre plus loin dans l’étirement en restant légèrement gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’aine ou au genou",
+			"Relâche doucement en cas de gêne vive",
+			"Ne fais pas de rebonds et ne force pas l’amplitude",
+			"Échauffe-toi avant les étirements statiques",
+			"Aide-toi d’accessoires si besoin"
+		],
+		"steps": [
+			"Plie les genoux et colle les plantes des pieds l’une contre l’autre.",
+			"Rapproche les talons du bassin, sans forcer.",
+			"Tiens tes pieds avec les mains, doigts croisés, ou attrape tes chevilles.",
+			"Grandis-toi, épaules relâchées.",
+			"Si tu veux, appuie les coudes sur les genoux ou penche-toi en avant depuis les hanches.",
+			"Respire profondément et tiens la position.",
+			"Relâche en tendant les jambes devant toi."
+		],
+		"cues": [
+			"Assieds-toi bien droit",
+			"Genoux ouverts",
+			"Penche-toi depuis les hanches",
+			"Respire calmement",
+			"Épaules relâchées"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Forcer sur les genoux",
+			"Faire des rebonds",
+			"Hanches pas alignées"
+		]
+	},
+	"cable-bar-bicep-curl": {
+		"description": "Le curl à la barre à la poulie est un exercice d’isolation, avec une barre fixée sur la poulie, qui cible les biceps pour la force et l’hypertrophie, avec une tension constante sur toute l’amplitude.",
+		"breathing": "Expire en montant la barre ; inspire en la redescendant. Reste gainé tout du long.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Évite l’élan pour ménager ton dos",
+			"Arrête en cas de douleur au coude ou au poignet",
+			"Échauffe tes coudes et tes poignets avant tes séries",
+			"Tiens-toi droit pour protéger le bas du dos"
+		],
+		"steps": [
+			"Tends complètement les bras, barre au niveau des cuisses.",
+			"Garde les coudes collés au corps.",
+			"Monte la barre en contractant les biceps, en pliant uniquement les coudes.",
+			"Serre les biceps en haut, barre près des épaules.",
+			"Marque une courte pause en contraction maximale.",
+			"Redescends lentement la barre en position de départ, coudes légèrement fléchis."
+		],
+		"cues": [
+			"Coudes bien serrés",
+			"Haut des bras immobile",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Poignets droits"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Se balancer pour prendre de l’élan",
+			"Amplitude incomplète",
+			"Descente précipitée",
+			"Prise trop serrée qui fatigue les poignets"
+		]
+	},
+	"cable-bar-straight-arm-pull-down": {
+		"description": "Tirage vertical bras tendus à la poulie qui cible les dorsaux et l’arrière des épaules pour l’hypertrophie du dos ; il isole l’extension de l’épaule avec une trajectoire des bras contrôlée.",
+		"breathing": "Expire en tirant la barre vers le bas ; inspire en revenant en position de départ.",
+		"safety": [
+			"Garde la colonne neutre tout du long",
+			"Évite de te balancer avec une charge lourde",
+			"Arrête en cas de douleur à l’épaule"
+		],
+		"steps": [
+			"Prends la barre en pronation, mains un peu plus écartées que les épaules.",
+			"Gaine-toi et abaisse les omoplates.",
+			"Tire la barre vers le bas en arc de cercle, jusqu’aux cuisses.",
+			"Garde les bras tendus, coudes à peine fléchis.",
+			"Contracte fort les dorsaux en bas.",
+			"Ramène lentement la barre en position de départ, au-dessus de la tête."
+		],
+		"cues": [
+			"Bras tendus",
+			"Épaules basses",
+			"Penche-toi depuis les hanches",
+			"Les coudes mènent le mouvement",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Coudes trop pliés",
+			"Se balancer pour prendre de l’élan",
+			"Hausser les épaules",
+			"Bas du dos arrondi"
+		]
+	},
+	"cable-chest-press": {
+		"description": "Poussée horizontale à la poulie qui cible la poitrine, l’avant des épaules et les triceps pour la force et l’hypertrophie du haut du corps ; la tension reste constante et les articulations sont ménagées, en complément du développé couché.",
+		"breathing": "Inspire pendant le retour ; expire en poussant vers l’avant, en restant gainé.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Garde la colonne neutre pour ménager ton dos",
+			"Garde les omoplates serrées pour éviter le conflit à l’épaule",
+			"En version debout, place un pied devant l’autre pour la stabilité"
+		],
+		"steps": [
+			"Gaine-toi et garde la poitrine sortie.",
+			"Expire en poussant les poignées vers l’avant, bras tendus sans verrouiller les coudes.",
+			"Serre les pectoraux en contraction maximale.",
+			"Inspire et ramène lentement les poignées en position de départ, en résistant aux câbles.",
+			"Contrôle tout le mouvement pour garder une tension constante."
+		],
+		"cues": [
+			"Serre les pectoraux",
+			"Épaules bien calées",
+			"Coudes légèrement rentrés",
+			"Pousse depuis le milieu de la poitrine",
+			"N’hausse pas les épaules"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec le corps",
+			"Coudes verrouillés en bout de mouvement",
+			"Épaules qui partent vers l’avant",
+			"Câbles qui tirent de façon inégale"
+		]
+	},
+	"cable-face-pull": {
+		"description": "Exercice à la poulie où l’on tire une corde vers le visage ; il cible l’arrière des épaules, les rhomboïdes et le milieu des trapèzes pour renforcer le haut du dos et stabiliser les épaules, idéal pour la posture et la santé des épaules.",
+		"breathing": "Inspire en tendant les bras ; expire en tirant et en serrant.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Garde les coudes hauts pour ne pas coincer l’épaule",
+			"Garde la colonne neutre, sans cambrer",
+			"Arrête à la moindre douleur à l’épaule"
+		],
+		"steps": [
+			"Gaine-toi, poitrine sortie et épaules en arrière.",
+			"Tire la corde vers ton visage, à hauteur des yeux, coudes hauts et ouverts.",
+			"Écarte les extrémités de la corde en serrant les omoplates.",
+			"Tiens brièvement la contraction.",
+			"Tends lentement les bras vers l’avant en position de départ, sans perdre la tension."
+		],
+		"cues": [
+			"Coudes hauts et ouverts",
+			"Serre les omoplates comme pour pincer un crayon",
+			"Tire avec l’arrière des épaules",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Tirer trop bas, vers le menton",
+			"Coudes qui tombent",
+			"Prendre de l’élan avec le buste",
+			"Épaules enroulées vers l’avant"
+		]
+	},
+	"cable-fly-high": {
+		"description": "Exercice d’isolation à la poulie qui cible le bas des pectoraux pour l’hypertrophie ; la trajectoire en arc, du haut vers le bas, garde une tension constante sur le faisceau sternal.",
+		"breathing": "Expire en rapprochant les poignées ; inspire en revenant en position de départ.",
+		"safety": [
+			"Garde les coudes légèrement fléchis pour protéger l’articulation",
+			"N’étire pas trop l’épaule en haut"
+		],
+		"steps": [
+			"Garde les coudes légèrement fléchis et fixes.",
+			"Tire les poignées vers le bas et vers l’intérieur, devant les hanches.",
+			"Contracte fort le bas des pectoraux quand les mains se rejoignent.",
+			"Contrôle le retour en position de départ.",
+			"Garde le même angle de coude tout du long."
+		],
+		"cues": [
+			"Côtes basses",
+			"Ramène les coudes vers l’intérieur",
+			"Serre sous les aisselles",
+			"Contrôle l’arc"
+		],
+		"mistakes": [
+			"Pousser au lieu d’écarter",
+			"Hausser les épaules",
+			"Trop d’élan",
+			"Coudes trop pliés"
+		]
+	},
+	"cable-fly-low": {
+		"description": "Exercice d’isolation à la poulie qui cible le haut des pectoraux et l’avant des épaules pour dessiner les muscles ; on tire les poignées depuis le bas vers le haut, en arc de cercle.",
+		"breathing": "Expire en montant et en rapprochant les poignées ; inspire en les redescendant.",
+		"safety": [
+			"Évite de trop t’étirer en bas",
+			"Contrôle la charge à la descente",
+			"Reste gainé pour protéger le bas du dos"
+		],
+		"steps": [
+			"Garde les coudes légèrement fléchis et la poitrine sortie.",
+			"Tire les poignées vers le haut et vers l’intérieur en un large arc, jusqu’à ce que les mains se rejoignent à hauteur de poitrine.",
+			"Contracte fort le haut des pectoraux en haut du mouvement.",
+			"Redescends lentement les poignées en position de départ par le même chemin.",
+			"Garde les câbles en tension pendant toute la répétition."
+		],
+		"cues": [
+			"Poitrine en avant",
+			"Remonte vers le haut et vers l’intérieur",
+			"Coudes fixes",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Prendre de l’élan",
+			"Coudes trop pliés",
+			"Hausser les épaules",
+			"Bas du dos cambré"
+		]
+	},
+	"cable-fly-mid": {
+		"description": "Exercice d’isolation à la poulie qui cible le grand pectoral pour dessiner la poitrine et gagner en volume ; on l’adapte souvent en réglant la hauteur de la poulie ou la position des pieds.",
+		"breathing": "Expire en rapprochant les poignées ; inspire en revenant en position de départ.",
+		"safety": [
+			"N’étire pas trop l’épaule vers l’arrière en début de mouvement.",
+			"Reste bien gainé pour protéger le bas du dos."
+		],
+		"steps": [
+			"Expire et rapproche les poignées devant ta poitrine en un large arc.",
+			"Contracte fort les pectoraux au centre.",
+			"Inspire et reviens lentement en position de départ.",
+			"Garde les coudes légèrement fléchis tout du long."
+		],
+		"cues": [
+			"Comme si tu enlaçais un arbre",
+			"Coudes fixes",
+			"Poitrine sortie",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Pousser au lieu d’écarter",
+			"Trop d’élan",
+			"Hausser les épaules",
+			"Coudes verrouillés"
+		]
+	},
+	"cable-hammer-grip-wide-seated-row": {
+		"description": "Variante du tirage assis à la poulie avec une poignée large en prise marteau, qui cible les dorsaux, le milieu des trapèzes et l’arrière des épaules pour épaissir le haut du dos et améliorer la posture.",
+		"breathing": "Inspire en tendant les bras vers l’avant ; expire en tirant la charge vers toi.",
+		"safety": [
+			"Garde la colonne neutre pour protéger le bas du dos.",
+			"Ne donne pas d’à-coup pour lancer le tirage."
+		],
+		"steps": [
+			"Serre les omoplates et tire les poignées vers le bas du ventre.",
+			"Ramène les coudes vers l’arrière, assez écartés du buste.",
+			"Contracte fort les muscles du dos en fin de mouvement.",
+			"Ramène la charge sous contrôle en position de départ, en laissant les dorsaux s’étirer.",
+			"Garde la colonne neutre, sans trop te pencher."
+		],
+		"cues": [
+			"Coudes vers l’arrière",
+			"Poitrine sortie",
+			"Serre les omoplates",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Trop se pencher en arrière",
+			"Prendre de l’élan",
+			"Hausser les épaules"
+		]
+	},
+	"cable-lat-pull-down-v-grip-narrow-hammer": {
+		"description": "Variante du tirage vertical avec une poignée en V qui cible les dorsaux et les biceps pour développer la force du haut du corps ; souvent utilisée pour progresser vers les tractions.",
+		"breathing": "Expire en tirant vers le bas ; inspire en revenant en position de départ.",
+		"safety": [
+			"Serre bien les boudins de cuisses pour ne pas décoller du siège.",
+			"Ne donne pas d’à-coup en bas du mouvement."
+		],
+		"steps": [
+			"Penche-toi légèrement en arrière et gaine-toi.",
+			"Tire les coudes vers le bas et vers l’arrière, en direction des hanches.",
+			"Tire la poignée jusqu’à toucher le haut de la poitrine.",
+			"Contracte les dorsaux et serre les omoplates en bas.",
+			"Remonte lentement la charge sous contrôle jusqu’à avoir les bras tendus."
+		],
+		"cues": [
+			"Tire avec les coudes",
+			"Poitrine sortie",
+			"Serre en bas",
+			"Contrôle l’étirement"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Épaules enroulées vers l’avant",
+			"Tirer trop bas, vers le ventre",
+			"Trop se pencher en arrière"
+		]
+	},
+	"cable-lat-pull-down-wide-hammer": {
+		"description": "Tirage vertical avec une poignée large en prise neutre qui cible les dorsaux et le haut du dos. Il élargit le dos et renforce, en sollicitant moins les épaules qu’une barre droite.",
+		"breathing": "Expire en tirant vers le bas ; inspire en revenant en position de départ.",
+		"safety": [
+			"Garde la colonne neutre tout du long.",
+			"Ne donne pas d’à-coup en bas du mouvement."
+		],
+		"steps": [
+			"Penche-toi légèrement en arrière et abaisse les omoplates.",
+			"Tire les coudes vers le bas, en direction des hanches.",
+			"Tire la barre jusqu’à frôler le haut de la poitrine.",
+			"Contracte fort les dorsaux en bas.",
+			"Remonte la charge sous contrôle jusqu’à l’étirement complet."
+		],
+		"cues": [
+			"Tire avec les coudes",
+			"Poitrine sortie",
+			"Épaules basses et en arrière",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Hausser les épaules",
+			"Tirer trop bas sur le buste",
+			"Dos rond"
+		]
+	},
+	"cable-pallof-press": {
+		"description": "Poussée anti-rotation à la poulie qui cible les obliques et le grand droit pour gagner en stabilité du tronc et résister à la rotation de la colonne ; utile pour la posture, l’équilibre et le soutien du bas du dos.",
+		"breathing": "Expire en poussant ; inspire en ramenant, en restant gainé.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde la colonne neutre pour protéger ton dos",
+			"Garde les genoux légèrement fléchis",
+			"Allège la charge si ton buste tourne"
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers.",
+			"Pousse la poignée droit devant toi jusqu’à avoir les bras tendus.",
+			"Tiens 1 à 2 secondes en résistant à la rotation.",
+			"Ramène lentement la poignée contre ta poitrine.",
+			"Garde le buste stable tout du long.",
+			"Enchaîne tes répétitions, puis change de côté."
+		],
+		"cues": [
+			"Gaine-toi comme pour encaisser un coup",
+			"Hanches et épaules bien de face",
+			"Regard devant, sans tourner",
+			"Pousse dans les pieds",
+			"Serre les omoplates"
+		],
+		"mistakes": [
+			"Laisser le buste tourner",
+			"Pousser trop vite",
+			"Trop cambrer le bas du dos",
+			"Genoux verrouillés",
+			"Se pencher vers la poulie"
+		]
+	},
+	"cable-reverse-grip-bar-tricep-pushdown": {
+		"description": "Exercice d’isolation à la poulie qui cible les triceps en prise inversée pour mettre l’accent sur le chef médial, pour la prise de muscle et la stabilité du coude.",
+		"breathing": "Expire en poussant la barre vers le bas et inspire en revenant en position de départ.",
+		"safety": [
+			"Évite les charges trop lourdes qui font partir les épaules vers l’avant.",
+			"Assure bien ta prise pour que la barre ne glisse pas."
+		],
+		"steps": [
+			"Colle les coudes contre les côtes.",
+			"Garde les genoux légèrement fléchis et la colonne neutre.",
+			"Pousse la barre vers le bas en tendant les coudes jusqu’à avoir les bras tendus.",
+			"Contracte fort les triceps en bas du mouvement.",
+			"Remonte lentement la barre jusqu’à ce que les coudes soient à 90 degrés.",
+			"Garde les épaules immobiles pendant toute la répétition."
+		],
+		"cues": [
+			"Coudes collés",
+			"Serre les triceps",
+			"Épaules en arrière",
+			"Retour contrôlé"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Prendre de l’élan ou balancer le buste",
+			"Amplitude incomplète en bas",
+			"Barre qui remonte trop haut et perte de tension"
+		]
+	},
+	"cable-reverse-grip-pull-down": {
+		"description": "Tirage vertical à la poulie en supination qui cible les dorsaux et les biceps pour élargir le dos et prendre du bras ; on l’adapte en réglant la charge.",
+		"breathing": "Expire en tirant la barre vers le bas ; inspire en revenant en position de départ.",
+		"safety": [
+			"Ne donne pas d’à-coups à la charge",
+			"Garde les poignets neutres tout du long",
+			"Arrête si tu ressens une douleur vive à l’épaule"
+		],
+		"steps": [
+			"Penche-toi légèrement en arrière et gaine-toi.",
+			"Tire les coudes vers le bas et vers l’arrière pour amener la barre au haut de la poitrine.",
+			"Contracte les dorsaux et les biceps en bas.",
+			"Remonte lentement la barre sous contrôle jusqu’à avoir les bras tendus.",
+			"Enchaîne sans prendre d’élan."
+		],
+		"cues": [
+			"Coudes vers le bas",
+			"Poitrine sortie",
+			"Serre sous les aisselles",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Balancer le buste",
+			"Tirer trop bas sur le buste",
+			"Hausser les épaules",
+			"Coudes qui s’écartent"
+		]
+	},
+	"cable-rope-bicep-curl": {
+		"description": "Le curl à la corde à la poulie est un exercice d’isolation à la poulie basse qui cible les biceps et le brachial pour l’hypertrophie et la force, avec une tension constante.",
+		"breathing": "Inspire pendant la descente (phase excentrique) ; expire pendant la montée (phase concentrique) et la contraction.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au coude ou au poignet",
+			"Échauffe tes épaules et tes coudes",
+			"Prends léger pour soigner la technique",
+			"Garde le dos droit, sans cambrer"
+		],
+		"steps": [
+			"Gaine-toi et garde les coudes collés au corps.",
+			"Expire et monte la corde vers les épaules en pliant les coudes.",
+			"Serre les biceps en haut en écartant légèrement les extrémités de la corde.",
+			"Inspire et redescends lentement la corde en position de départ.",
+			"Garde les coudes légèrement fléchis en bas."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Serre fort les biceps",
+			"Contrôle la descente",
+			"Prise neutre tout du long",
+			"Pas de balancement"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec les hanches",
+			"Coudes qui s’écartent",
+			"Amplitude incomplète en bas",
+			"Coudes complètement verrouillés"
+		]
+	},
+	"cable-rope-overhead-tricep-extension-high": {
+		"description": "Exercice d’isolation à la corde, poulie haute, qui cible les triceps, en particulier le chef long, pour le volume et la force des bras.",
+		"breathing": "Expire en tendant les bras ; inspire en revenant en position de départ.",
+		"safety": [
+			"Garde la colonne neutre",
+			"À éviter en cas de douleur aiguë à l’épaule"
+		],
+		"steps": [
+			"Gaine-toi et penche légèrement le buste vers l’avant.",
+			"Tends les coudes pour pousser les mains vers l’avant jusqu’à avoir les bras tendus.",
+			"Contracte fort les triceps en extension complète.",
+			"Ramène la corde sous contrôle jusqu’à ce que les avant-bras touchent les biceps.",
+			"Garde le haut des bras immobile tout du long."
+		],
+		"cues": [
+			"Coudes serrés",
+			"Côtes basses",
+			"Étirement complet",
+			"Serre en fin de mouvement"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Prendre de l’élan avec le corps",
+			"Bas du dos cambré",
+			"Haut des bras qui bouge"
+		]
+	},
+	"cable-single-arm-bicep-curl": {
+		"description": "Exercice d’isolation à la poulie qui cible le biceps brachial avec une tension constante, pour la force et l’hypertrophie des bras ; idéal pour finir une séance haut du corps.",
+		"breathing": "Expire pendant la montée et inspire en redescendant la poignée, en restant gainé.",
+		"safety": [
+			"Évite les charges trop lourdes qui dégradent la technique",
+			"Arrête en cas de douleur au coude ou au poignet",
+			"Échauffe d’abord tes coudes et tes poignets"
+		],
+		"steps": [
+			"Expire et monte la poignée vers l’épaule en pliant le coude.",
+			"Serre le biceps en haut.",
+			"Inspire et redescends lentement la poignée en position de départ.",
+			"Garde le haut du bras immobile tout du long.",
+			"Garde le coude légèrement fléchi en bas pour la tension."
+		],
+		"cues": [
+			"Coude collé au corps",
+			"Serre au sommet",
+			"Contrôle la descente",
+			"Pas de balancement"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Coude qui s’écarte",
+			"Laisser retomber la charge",
+			"Dos rond"
+		]
+	},
+	"cable-single-arm-row": {
+		"description": "Tirage unilatéral à la poulie avec une poignée simple qui cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le dos et corriger les déséquilibres ; il améliore aussi la stabilité du tronc, qui doit résister à la rotation.",
+		"breathing": "Inspire en tendant le bras ; expire en tirant la poignée vers le buste. Reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule ou au dos",
+			"Prends léger pour maîtriser la technique",
+			"Garde la colonne neutre pour ménager ton dos"
+		],
+		"steps": [
+			"Serre l’omoplate pour amorcer le tirage.",
+			"Tire la poignée vers le buste, coude près du corps.",
+			"Contracte le dos en fin de mouvement.",
+			"Tends complètement le bras pour revenir, en contrôlant la charge.",
+			"Change de côté après tes répétitions.",
+			"Garde le buste stable, sans rotation."
+		],
+		"cues": [
+			"Tire avec le coude",
+			"Serre les omoplates",
+			"Gainage serré",
+			"Ne tourne pas le buste",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Tourner le corps vers la poulie",
+			"Hausser les épaules",
+			"Tirer avec le bras et l’élan",
+			"Haut du dos arrondi",
+			"Étirement incomplet au retour"
+		]
+	},
+	"cable-v-bar-tricep-pushdown-extension": {
+		"description": "Exercice d’isolation à la poulie avec une barre en V qui cible les triceps pour prendre du bras et gagner en force de poussée, avec une tension constante.",
+		"breathing": "Expire en poussant la charge vers le bas ; inspire en revenant en position de départ.",
+		"safety": [
+			"Ne verrouille pas les coudes brutalement",
+			"Garde les poignets neutres"
+		],
+		"steps": [
+			"Gaine-toi, buste droit ou légèrement penché en avant.",
+			"Pousse la barre en V vers le bas en tendant les coudes jusqu’à avoir les bras complètement tendus.",
+			"Contracte fort les triceps en bas.",
+			"Remonte lentement la charge en position de départ, coudes immobiles."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Serre en bas",
+			"Contrôle la remontée",
+			"Pas de balancement"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Pousser avec l’élan",
+			"Épaules qui partent vers l’avant",
+			"Amplitude incomplète"
+		]
+	},
+	"cable-wide-grip-seated-row": {
+		"description": "Tirage assis à la poulie en prise large qui cible les dorsaux, les rhomboïdes et le milieu des trapèzes pour élargir et renforcer le haut du dos ; utilisé pour l’hypertrophie et la posture.",
+		"breathing": "Inspire en tendant les bras, expire en tirant la barre vers toi. Gaine-toi avant chaque tirage.",
+		"safety": [
+			"Ne t’arrondis pas et ne te cambre pas",
+			"Ne donne pas d’à-coups à la charge",
+			"Fais des mouvements contrôlés",
+			"Commence léger pour maîtriser la technique",
+			"Demande l’avis d’un professionnel si tu as des problèmes d’épaule ou de dos"
+		],
+		"steps": [
+			"Expire et tire la barre vers le bas de la poitrine en ramenant les coudes en arrière et en serrant les omoplates.",
+			"Tiens la contraction une seconde, poitrine sortie.",
+			"Inspire et tends lentement les bras jusqu’à l’étirement complet, en laissant les omoplates s’écarter.",
+			"Enchaîne tes répétitions en gardant la colonne neutre."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Poitrine sortie, dos droit",
+			"Tire avec le dos, pas avec les bras",
+			"Coudes vers l’arrière et vers le bas"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Tirer avec l’élan",
+			"Hausser les épaules",
+			"Amplitude incomplète"
+		]
+	},
+	"chair-pose": {
+		"description": "Squat de yoga au poids du corps qui cible les quadriceps, les fessiers et la sangle abdominale pour développer la force, la stabilité et l’endurance du bas du corps ; souvent tenu pendant les enchaînements pour faire monter la chaleur et la concentration.",
+		"breathing": "Inspire en levant les bras, expire en pliant les genoux pour descendre ; respire profondément et calmement pendant le maintien.",
+		"safety": [
+			"À éviter en cas de douleur au genou ou au bas du dos",
+			"Adosse-toi à un mur si tu as du mal à garder l’équilibre",
+			"Ne crispe pas la nuque",
+			"Pendant la grossesse, adapte la posture"
+		],
+		"steps": [
+			"Expire et plie les genoux en reculant les hanches comme pour t’asseoir sur une chaise.",
+			"Reporte le poids sur les talons, genoux au-dessus des chevilles.",
+			"Gaine-toi pour garder la colonne neutre.",
+			"Soulève la poitrine et abaisse les omoplates.",
+			"Regarde devant toi et tiens la position.",
+			"Pour sortir, inspire en tendant les jambes et baisse les bras."
+		],
+		"cues": [
+			"Poids sur les talons",
+			"Genoux dans l’axe des orteils",
+			"Gainage actif",
+			"Poitrine haute",
+			"Colonne neutre"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genoux qui dépassent les orteils",
+			"Épaules remontées vers les oreilles",
+			"Respiration courte",
+			"Trop se pencher en avant"
+		]
+	},
+	"childs-pose-to-downward-facing-dog-pose-flow": {
+		"description": "Enchaînement de yoga de la posture de l’enfant au chien tête en bas qui étire les ischio-jambiers, les mollets et le dos tout en développant force et souplesse dans tout le corps ; utilisé pour l’échauffement, la mobilité et la synchronisation avec le souffle.",
+		"breathing": "Inspire pour monter en chien tête en bas, expire pour redescendre en posture de l’enfant ; reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas d’hypertension ou de problème aux poignets",
+			"Sinon, garde les genoux fléchis.",
+			"Mets une couverture sous les genoux en posture de l’enfant si besoin.",
+			"Répartis bien le poids dans les mains pour protéger tes poignets.",
+			"Ne force pas les talons au sol si tes ischio-jambiers sont raides.",
+			"Consulte un médecin en cas de blessure aux yeux ou à l’épaule."
+		],
+		"steps": [
+			"Expire et penche le buste vers l’avant en posture de l’enfant, front sur le tapis.",
+			"Inspire et monte à quatre pattes, sur les mains et les genoux.",
+			"Expire, retourne les orteils et monte les hanches en chien tête en bas, en V inversé.",
+			"Pousse les talons vers le sol en gardant les genoux légèrement fléchis si besoin.",
+			"Gaine-toi et allonge la colonne du coccyx jusqu’à la tête.",
+			"Expire, plie les genoux et redescends en posture de l’enfant.",
+			"Répète l’enchaînement au rythme de ton souffle."
+		],
+		"cues": [
+			"Doigts bien écartés.",
+			"Colonne bien allongée.",
+			"Talons vers le sol.",
+			"Gainage actif.",
+			"Tête relâchée.",
+			"Genoux souples."
+		],
+		"mistakes": [
+			"Dos rond en chien tête en bas.",
+			"Coudes verrouillés.",
+			"Nuque crispée.",
+			"Forcer au-delà de la souplesse des ischio-jambiers.",
+			"Poids mal réparti dans les mains."
+		]
+	},
+	"childs-pose-with-arms-on-side": {
+		"description": "Posture de yoga réparatrice : à genoux, tu te penches en avant sur les cuisses, bras le long du corps, pour étirer en douceur les hanches, les cuisses, le bas du dos et les épaules, et te détendre.",
+		"breathing": "Inspire profondément pour ouvrir le dos, expire pour relâcher les tensions et descendre plus loin.",
+		"safety": [
+			"En cas de blessure au genou ou à la cheville, ajoute un rembourrage.",
+			"Mets un support sous le front si ta nuque tire.",
+			"À éviter après une chirurgie abdominale récente.",
+			"Écarte les genoux pendant la grossesse.",
+			"Arrête en cas de douleur au dos ou aux hanches."
+		],
+		"steps": [
+			"Recule les hanches vers les talons.",
+			"Expire et pose le buste sur les cuisses.",
+			"Pose le front au sol ou sur un support.",
+			"Relâche les bras le long du corps, paumes vers le haut.",
+			"Respire profondément et relâche-toi dans la posture.",
+			"Tiens de 30 secondes à plusieurs minutes.",
+			"Pour sortir, appuie les mains au sol et relève lentement le buste."
+		],
+		"cues": [
+			"Épaules loin des oreilles.",
+			"Nuque longue et neutre.",
+			"Respire dans le bas du dos.",
+			"Laisse la gravité faire le travail.",
+			"Paumes vers le haut, pour s’ouvrir."
+		],
+		"mistakes": [
+			"Rentrer le menton et crisper la nuque.",
+			"Forcer le front au sol sans support.",
+			"Bloquer sa respiration.",
+			"Trop arrondir le haut du dos.",
+			"Ignorer une gêne aux genoux."
+		]
+	},
+	"cross-body-mountain-climber": {
+		"description": "Exercice dynamique au poids du corps en planche, où l’on amène chaque genou vers le coude opposé ; il cible les obliques, les abdominaux et les fléchisseurs de hanche pour la force, la stabilité du tronc et le cardio, et s’adapte avec la vitesse ou une surélévation.",
+		"breathing": "Inspire en tendant la jambe vers l’arrière ; expire en amenant le genou vers l’avant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule, au poignet ou au bas du dos",
+			"Utilise un tapis pour protéger tes poignets et tes genoux",
+			"Arrête si ton bas du dos se cambre",
+			"Demande l’avis d’un professionnel si tu as une blessure"
+		],
+		"steps": [
+			"Gaine-toi en rentrant le nombril vers la colonne.",
+			"Amène le genou droit vers le coude gauche en tournant légèrement le buste.",
+			"Ramène le pied droit en position de planche.",
+			"Enchaîne aussitôt : genou gauche vers le coude droit.",
+			"Alterne les côtés à un rythme contrôlé.",
+			"Garde les hanches à niveau et le dos plat tout du long."
+		],
+		"cues": [
+			"Tourne depuis le tronc, pas les épaules",
+			"Genou vers le coude",
+			"Hanches de face",
+			"Dos bien plat",
+			"Respire régulièrement"
+		],
+		"mistakes": [
+			"Hanches qui montent ou s’affaissent",
+			"Mouvements saccadés",
+			"Tourner les épaules plutôt que le buste",
+			"Oublier de se gainer",
+			"Aller vite au détriment de la technique"
+		]
+	},
+	"dead-bug": {
+		"description": "Exercice de gainage au poids du corps qui cible le transverse et le grand droit pour gagner en stabilité contre l’extension et en coordination ; adapté aux débutants qui veulent mieux contrôler leur colonne.",
+		"breathing": "Inspire en tendant le bras et la jambe, expire en revenant en position de départ, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de blessure au bas du dos",
+			"Arrête en cas de douleur vive",
+			"Consulte un médecin en cas de problème de colonne",
+			"Adapte l’exercice pendant la grossesse",
+			"Ne cambre pas le dos"
+		],
+		"steps": [
+			"Inspire et tends lentement le bras droit derrière la tête vers le sol, en tendant la jambe gauche vers le sol.",
+			"Garde le bas du dos plaqué au sol et le buste stable.",
+			"Expire et ramène le bras droit et la jambe gauche en position de départ.",
+			"Recommence avec le bras gauche et la jambe droite.",
+			"Alterne les côtés sous contrôle.",
+			"Continue jusqu’au nombre de répétitions prévu."
+		],
+		"cues": [
+			"Bas du dos plaqué au sol",
+			"Gainage serré",
+			"Lentement, sous contrôle",
+			"Ne tourne pas le buste",
+			"Respire régulièrement"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Prendre de l’élan",
+			"Buste qui bascule",
+			"Bloquer sa respiration",
+			"Tendre trop loin trop tôt"
+		]
+	},
+	"dead-hang": {
+		"description": "Maintien isométrique au poids du corps, suspendu à une barre de traction, qui renforce la prise et les avant-bras et étire les dorsaux et les épaules pour gagner en mobilité et en endurance du haut du corps.",
+		"breathing": "Inspire profondément par le nez et expire calmement par la bouche pour rester détendu et stable.",
+		"safety": [
+			"Vérifie que la barre supporte tout ton poids",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Commence par des suspensions courtes",
+			"Aide-toi d’un support pour monter et descendre",
+			"Demande l’avis d’un professionnel si tu es hyperlaxe"
+		],
+		"steps": [
+			"Attrape fermement la barre, paumes vers l’avant.",
+			"Décolle les pieds du sol pour te suspendre.",
+			"Relâche les épaules pour un étirement passif, ou abaisse les omoplates pour une suspension active.",
+			"Garde la colonne neutre et reste légèrement gainé.",
+			"Tiens la position sans te balancer.",
+			"Remets les pieds sur le support avant de lâcher la barre."
+		],
+		"cues": [
+			"Serre bien la barre",
+			"Épaules relâchées",
+			"Gainage actif",
+			"Corps immobile",
+			"Respire régulièrement"
+		],
+		"mistakes": [
+			"Balancer les jambes",
+			"Coudes verrouillés et raides",
+			"Hausser fort les épaules",
+			"Trop cambrer le dos",
+			"Lâcher la barre d’un coup"
+		]
+	},
+	"decline-sit-up": {
+		"description": "Redressement assis sur banc décliné qui cible le grand droit et les fléchisseurs de hanche pour renforcer et stabiliser le tronc ; plus difficile qu’à plat, il travaille davantage les abdominaux.",
+		"breathing": "Expire en montant, inspire en descendant ; gaine-toi pour stabiliser la colonne.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou de hernie",
+			"Demande l’avis d’un professionnel de santé si tu as un problème existant",
+			"Privilégie la technique plutôt que le nombre de répétitions"
+		],
+		"steps": [
+			"Gaine-toi et expire en enroulant le buste vers le haut.",
+			"Monte jusqu’à ce que les épaules soient au-dessus des hanches.",
+			"Marque une courte pause en haut en contractant les abdominaux.",
+			"Inspire et redescends le buste sous contrôle.",
+			"Ne cambre pas trop le dos."
+		],
+		"cues": [
+			"Enroule la colonne avec les abdos",
+			"Menton rentré",
+			"Ne tire pas sur la nuque",
+			"Contrôle la descente",
+			"Gainage complet"
+		],
+		"mistakes": [
+			"Monter avec l’élan",
+			"Tirer sur la nuque",
+			"Laisser les fléchisseurs de hanche faire le travail",
+			"Bas du dos trop cambré"
+		]
+	},
+	"donkey-kicks": {
+		"description": "Extension de hanche au poids du corps, à quatre pattes, qui cible les fessiers pour la force et la stabilité ; idéale pour activer le bas du corps et améliorer l’extension de hanche.",
+		"breathing": "Inspire en descendant la jambe ; expire en la montant et en serrant le fessier.",
+		"safety": [
+			"À éviter en cas de douleur au genou ou au bas du dos",
+			"Protège tes genoux et tes poignets avec un tapis",
+			"Arrête si tu sens une tension dans les hanches ou la colonne",
+			"Demande l’avis d’un professionnel pendant la grossesse ou en cas de problème articulaire"
+		],
+		"steps": [
+			"Gaine-toi et garde le dos plat.",
+			"Plie un genou à 90 degrés, pied fléchi.",
+			"Serre le fessier pour monter la jambe vers l’arrière et vers le plafond.",
+			"Garde les hanches à niveau, face au sol.",
+			"Marque une courte pause en haut, fessier contracté.",
+			"Redescends lentement la jambe sans poser le genou au sol.",
+			"Change de côté après tes répétitions sur une jambe."
+		],
+		"cues": [
+			"Lance le mouvement avec les fessiers",
+			"Hanches de face",
+			"Colonne neutre",
+			"Pied fléchi",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Hanches qui tournent",
+			"Prendre de l’élan",
+			"Genou qui touche le sol",
+			"Épaules qui s’affaissent"
+		]
+	},
+	"doorway-chest-stretch": {
+		"description": "Étirement statique dans l’encadrement d’une porte qui cible la poitrine et l’avant des épaules pour gagner en souplesse et améliorer la posture, en compensant les épaules enroulées par le travail de bureau.",
+		"breathing": "Inspire profondément par le nez, expire lentement par la bouche pour te relâcher davantage dans l’étirement ; reste légèrement gainé.",
+		"safety": [
+			"Arrête en cas de douleur vive ou de fourmillements",
+			"Garde le dos droit",
+			"Reste gainé",
+			"Penche-toi progressivement, sous contrôle",
+			"À éviter en cas de blessure aiguë à l’épaule",
+			"Garde la nuque neutre"
+		],
+		"steps": [
+			"Monte les bras sur les côtés et pose les avant-bras à plat contre le chambranle.",
+			"Abaisse les omoplates et ramène-les en arrière.",
+			"Fais un petit pas en avant avec un pied.",
+			"Avance la poitrine jusqu’à sentir un léger étirement dans la poitrine et les épaules.",
+			"Tiens la position en respirant profondément.",
+			"Recule lentement pour relâcher.",
+			"Répète 2 à 3 fois après une pause."
+		],
+		"cues": [
+			"Épaules basses et en arrière",
+			"Légèrement gainé",
+			"Avance avec la poitrine",
+			"Respire dans l’étirement",
+			"Nuque neutre"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Entrer dans l’étirement par à-coups",
+			"Menton qui avance",
+			"S’étirer jusqu’à la douleur",
+			"Coudes trop hauts ou trop bas"
+		]
+	},
+	"doorway-front-deltoid-stretch": {
+		"description": "Étirement statique dans l’encadrement d’une porte qui cible l’avant des épaules, la poitrine et les biceps pour améliorer la mobilité des épaules, ouvrir la poitrine et corriger une posture enroulée après les exercices de poussée.",
+		"breathing": "Inspire profondément par le nez, expire par la bouche ; respire calmement pour te relâcher dans l’étirement.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de blessure à l’épaule.",
+			"Ne t’étire pas jusqu’à la douleur vive.",
+			"Échauffe-toi avant de t’étirer.",
+			"Demande l’avis d’un professionnel si tu as un problème existant."
+		],
+		"steps": [
+			"Monte les bras à hauteur d’épaules, coudes pliés à 90 degrés.",
+			"Pose les avant-bras contre le chambranle, de chaque côté.",
+			"Fais un petit pas en avant avec un pied.",
+			"Penche doucement le corps vers l’avant jusqu’à sentir l’étirement dans la poitrine et l’avant des épaules.",
+			"Tiens la position en respirant profondément.",
+			"Au bout de 20 à 30 secondes, recule pour relâcher."
+		],
+		"cues": [
+			"Épaules basses et relâchées.",
+			"Dos droit.",
+			"Respire dans l’étirement.",
+			"Dose ton inclinaison."
+		],
+		"mistakes": [
+			"Faire des rebonds dans l’étirement.",
+			"Trop cambrer le bas du dos.",
+			"Se pencher trop loin, jusqu’à la douleur.",
+			"Épaules crispées."
+		]
+	},
+	"dumbbell-alternate-lateral-raise": {
+		"description": "Les élévations latérales alternées aux haltères isolent le faisceau moyen des deltoïdes pour élargir et dessiner les épaules, et améliorent l’esthétique du haut du corps et la posture par une abduction contrôlée.",
+		"breathing": "Inspire en descendant l’haltère ; expire en le montant.",
+		"safety": [
+			"Prends des haltères légers pour garder le contrôle",
+			"Arrête en cas de douleur à l’épaule",
+			"Échauffe d’abord tes épaules",
+			"Demande l’avis d’un professionnel si tu as déjà un problème d’épaule"
+		],
+		"steps": [
+			"Gaine-toi et garde le buste droit.",
+			"Monte un haltère sur le côté, coude légèrement fléchi, en menant avec le coude.",
+			"Monte jusqu’à ce que le bras soit parallèle au sol, pouce vers le haut.",
+			"Marque une courte pause en haut en contractant le deltoïde.",
+			"Redescends lentement l’haltère en position de départ, en freinant la descente.",
+			"Passe à l’autre bras et recommence."
+		],
+		"cues": [
+			"Les coudes mènent",
+			"Comme si tu versais une carafe",
+			"Gainage serré",
+			"N’hausse pas les épaules"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Pencher le buste d’un côté à l’autre",
+			"Coudes verrouillés",
+			"Monter au-dessus de l’horizontale"
+		]
+	},
+	"dumbbell-alternate-shoulder-press": {
+		"description": "Développé unilatéral au-dessus de la tête, aux haltères et en alternant les bras, qui cible les épaules et les triceps pour la force du haut du corps tout en sollicitant la stabilité du tronc ; se fait debout pour travailler l’équilibre et corriger les déséquilibres.",
+		"breathing": "Expire en poussant au-dessus de la tête ; inspire en redescendant l’haltère.",
+		"safety": [
+			"Évite les charges lourdes si tes épaules manquent de mobilité",
+			"Ne pousse pas derrière la nuque",
+			"Arrête si tu sens un conflit à l’épaule",
+			"Prends plus léger debout si tu manques d’équilibre",
+			"Consulte un médecin en cas de problème aigu au dos ou à l’épaule"
+		],
+		"steps": [
+			"Pousse un haltère au-dessus de la tête en tendant complètement le bras, buste droit.",
+			"En haut, aligne l’haltère, le poignet, le coude et l’épaule à la verticale.",
+			"Redescends l’haltère sous contrôle à hauteur d’épaule.",
+			"Pousse aussitôt l’autre haltère au-dessus de la tête de la même façon.",
+			"Alterne les bras en continu, sans pause.",
+			"Reste gainé et ne te penche pas tout du long."
+		],
+		"cues": [
+			"Gainage bien serré",
+			"Pousse bien droit vers le haut",
+			"Épaules basses",
+			"Ne cambre pas le dos",
+			"Coudes légèrement vers l’avant"
+		],
+		"mistakes": [
+			"Pencher le buste sur le côté",
+			"Hausser les épaules",
+			"Pousser avec l’élan",
+			"Coudes trop écartés",
+			"Pas de gainage"
+		]
+	},
+	"dumbbell-alternating-bench-press": {
+		"description": "Développé unilatéral aux haltères sur banc plat qui cible la poitrine, l’avant des épaules et les triceps tout en sollicitant le tronc pour la stabilité ; utilisé pour la force unilatérale, la correction des déséquilibres et l’hypertrophie.",
+		"breathing": "Inspire en descendant l’haltère, expire fort en poussant ; reste gainé tout du long.",
+		"safety": [
+			"Commence avec des charges légères",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Mets des stop-disques sur les haltères si besoin",
+			"Garde les pieds bien ancrés au sol",
+			"Ne cambre pas trop le dos",
+			"Arrête si tu perds en stabilité"
+		],
+		"steps": [
+			"Pousse les deux haltères bras tendus au-dessus de la poitrine.",
+			"Garde un bras tendu et stable pendant que tu descends l’autre haltère à hauteur de poitrine, en arc contrôlé.",
+			"Repousse l’haltère jusqu’à avoir le bras tendu.",
+			"Change de côté en descendant cette fois l’haltère resté en haut.",
+			"Fais le nombre de répétitions voulu en gardant le buste stable.",
+			"Descends les deux haltères sur la poitrine, puis redresse-toi en t’aidant des genoux."
+		],
+		"cues": [
+			"Omoplates serrées",
+			"Coudes à 45 degrés",
+			"Gainage serré",
+			"Bras au repos verrouillé",
+			"Descente contrôlée",
+			"Poignets neutres"
+		],
+		"mistakes": [
+			"Buste qui tourne",
+			"Coudes trop écartés",
+			"Bras au repos qui s’affaisse",
+			"Phase excentrique précipitée",
+			"Pas assez de poussée dans les pieds",
+			"Haltères qui se cognent en haut"
+		]
+	},
+	"dumbbell-alternating-hammer-curl": {
+		"name": "Curl marteau alterné aux haltères",
+		"description": "Curl marteau alterné aux haltères qui cible les biceps, le brachial et les avant-bras pour épaissir les bras et renforcer la prise ; la prise neutre favorise un développement équilibré et corrige les déséquilibres.",
+		"breathing": "Inspire pendant la descente ; expire en montant. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au coude ou au poignet",
+			"Prends plus léger si tu débutes",
+			"Arrête si tes articulations tirent",
+			"Garde la colonne neutre pour ménager ton dos"
+		],
+		"steps": [
+			"Expire et monte un haltère vers l’épaule en pliant le coude, le haut du bras immobile.",
+			"Serre le biceps en haut et tiens un court instant.",
+			"Inspire et redescends lentement l’haltère jusqu’à avoir le bras tendu.",
+			"Passe à l’autre bras et recommence.",
+			"Alterne les bras jusqu’à la fin de tes répétitions.",
+			"Tiens-toi droit tout du long."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Poignets neutres et droits",
+			"Contrôle la descente",
+			"Pas de balancement",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Balancer les haltères avec l’élan",
+			"Coudes qui s’écartent",
+			"Charge trop lourde",
+			"Mauvaise posture, buste en arrière",
+			"Amplitude incomplète"
+		]
+	},
+	"dumbbell-arnold-press": {
+		"description": "Variante du développé épaules aux haltères avec rotation des poignets, qui cible les trois faisceaux des deltoïdes pour une force et une stabilité complètes des épaules ; souvent faite assis pour mieux contrôler le mouvement.",
+		"breathing": "Inspire en descendant les haltères ; expire en poussant et en tournant vers le haut. Reste gainé tout du long.",
+		"safety": [
+			"Échauffe tes épaules avec des développés légers.",
+			"Prends léger pour maîtriser la rotation.",
+			"À éviter en cas de douleur aiguë à l’épaule.",
+			"Vérifie que tes épaules ont toute leur mobilité avant de t’y mettre.",
+			"Ne tourne pas au-delà de 180 degrés."
+		],
+		"steps": [
+			"Pousse les haltères vers le haut en tournant les poignets vers l’extérieur, paumes vers l’avant en haut.",
+			"Tends les bras presque complètement au-dessus de la tête, coudes légèrement fléchis.",
+			"Redescends les haltères en arc contrôlé en tournant les poignets vers l’intérieur, paumes à nouveau face à toi.",
+			"Ramène les coudes en position de départ, sous les épaules.",
+			"Enchaîne tes répétitions en restant gainé."
+		],
+		"cues": [
+			"Tourne les poignets en poussant.",
+			"Coudes légèrement vers l’avant.",
+			"Coudes légèrement fléchis en haut.",
+			"Gainage bien serré.",
+			"Contrôle la descente."
+		],
+		"mistakes": [
+			"Donner des à-coups pendant la rotation.",
+			"Coudes trop écartés.",
+			"Coudes verrouillés en haut.",
+			"Cambrer le dos au lieu de se gainer.",
+			"Rotation incomplète."
+		]
+	},
+	"dumbbell-bulgarian-split-squat": {
+		"description": "Exercice unilatéral du bas du corps, pied arrière surélevé sur un banc et haltères en main, qui cible les quadriceps et les fessiers pour développer la force, la stabilité et l’équilibre ; il corrige les déséquilibres entre les jambes.",
+		"breathing": "Inspire en descendant ; expire et gaine-toi en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Vérifie que le banc est stable",
+			"Commence au poids du corps si tu manques d’équilibre",
+			"Ne laisse pas trop le genou dépasser les orteils"
+		],
+		"steps": [
+			"Gaine-toi et garde la poitrine sortie.",
+			"Plie le genou et la hanche avant pour descendre.",
+			"Descends le genou arrière vers le sol jusqu’à ce que la cuisse avant soit parallèle.",
+			"Pousse dans le talon avant pour tendre le genou et la hanche.",
+			"Reviens en position de départ.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Genoux dans l’axe des orteils",
+			"Pousse dans le talon avant",
+			"Buste droit",
+			"Tibia avant vertical"
+		],
+		"mistakes": [
+			"Genou avant qui rentre",
+			"Trop se pencher en avant",
+			"Pousser avec la jambe arrière",
+			"Monter sur la pointe du pied avant"
+		]
+	},
+	"dumbbell-chest-supported-row": {
+		"description": "Rowing poitrine en appui aux haltères qui cible les dorsaux et le haut du dos pour l’épaisseur ; le buste calé sur un banc incliné ménage le bas du dos.",
+		"breathing": "Expire en tirant les haltères ; inspire en les redescendant.",
+		"safety": [
+			"Vérifie que le banc est stable avant de commencer",
+			"Garde la nuque neutre pour ne pas la crisper"
+		],
+		"steps": [
+			"Serre les omoplates et tire les coudes vers l’arrière, en direction des hanches.",
+			"Tire les haltères jusqu’à ce que les coudes dépassent le buste.",
+			"Contracte le haut du dos en haut.",
+			"Redescends les haltères sous contrôle jusqu’à avoir les bras tendus."
+		],
+		"cues": [
+			"Tire avec les coudes",
+			"Poitrine sur le banc",
+			"Serre en haut",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Décoller la poitrine du banc",
+			"Prendre de l’élan",
+			"Hausser les épaules",
+			"Amplitude incomplète"
+		]
+	},
+	"dumbbell-concentration-curl": {
+		"description": "Exercice d’isolation assis qui cible le biceps brachial, coude calé contre l’intérieur de la cuisse pour limiter l’élan et développer la force et le volume du biceps.",
+		"breathing": "Inspire pendant la descente et expire en montant l’haltère, en restant gainé.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë au coude",
+			"Évite l’hyperextension du coude"
+		],
+		"steps": [
+			"Prends l’haltère en supination et tends complètement le bras vers le sol.",
+			"Garde le haut du bras calé contre la cuisse et expire en montant l’haltère vers l’épaule.",
+			"Serre le biceps en haut et marque une courte pause.",
+			"Inspire et redescends lentement l’haltère jusqu’à avoir le bras tendu, sans verrouiller le coude.",
+			"Change de bras après tes répétitions d’un côté."
+		],
+		"cues": [
+			"Coude calé sur la cuisse",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Pas de balancement"
+		],
+		"mistakes": [
+			"Monter avec l’élan",
+			"Balancer le buste vers l’avant",
+			"Coude verrouillé en bas",
+			"Phase excentrique précipitée"
+		]
+	},
+	"dumbbell-crunch": {
+		"description": "Variante lestée du crunch qui cible le grand droit et les obliques pour renforcer et dessiner les abdominaux ; tiens un haltère contre la poitrine en enroulant le haut du corps.",
+		"breathing": "Expire en montant et inspire en redescendant le buste, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou après une chirurgie abdominale récente.",
+			"Commence léger pour maîtriser la technique.",
+			"Contrôle tes mouvements pour éviter les tensions."
+		],
+		"steps": [
+			"Gaine-toi et plaque le bas du dos contre le tapis.",
+			"Expire en décollant la tête, les épaules et le haut du dos du sol.",
+			"Contracte les abdominaux en haut et marque une courte pause.",
+			"Inspire en redescendant lentement le haut du corps.",
+			"Garde le bas du dos en contact avec le sol tout du long."
+		],
+		"cues": [
+			"Menton rentré, comme si tu tenais un œuf.",
+			"Côtes vers le bassin.",
+			"Bas du dos plaqué au sol.",
+			"Descente lente et contrôlée."
+		],
+		"mistakes": [
+			"Tirer sur la nuque avec les mains.",
+			"Monter avec l’élan.",
+			"Décoller le bas du dos du sol.",
+			"Laisser la tête tomber en arrière."
+		]
+	},
+	"dumbbell-decline-bench-press": {
+		"description": "Développé aux haltères sur banc décliné qui cible le bas des pectoraux, l’avant des épaules et les triceps pour la force et l’hypertrophie du haut du corps ; l’amplitude plus grande favorise un développement équilibré.",
+		"breathing": "Inspire pendant la descente et expire fort pendant la poussée ; reste gainé tout du long.",
+		"safety": [
+			"Fais-toi parer sur les séries lourdes",
+			"Commence avec des charges légères",
+			"Cale bien tes pieds pour ne pas glisser",
+			"À éviter en cas de douleur à l’épaule",
+			"Échauffe d’abord tes épaules",
+			"Consulte un médecin en cas d’hypertension ou de glaucome"
+		],
+		"steps": [
+			"Inspire et descends lentement les haltères de chaque côté du bas de la poitrine, coudes à 45 degrés.",
+			"Marque une courte pause en bas pour étirer les pectoraux.",
+			"Expire et pousse les haltères avec force en serrant les pectoraux en haut.",
+			"Tends complètement les bras sans verrouiller les coudes.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Coudes rentrés à 45 degrés",
+			"Omoplates serrées et basses",
+			"Pousse avec la poitrine",
+			"Pieds bien calés",
+			"N’écarte pas les coudes"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Faire rebondir les haltères sur la poitrine",
+			"Trop cambrer le dos",
+			"Coudes verrouillés en haut",
+			"Décoller les hanches du banc"
+		]
+	},
+	"dumbbell-fly-low-to-high-incline-bench": {
+		"description": "Exercice d’isolation sur banc incliné qui cible le haut des pectoraux et l’avant des épaules par adduction horizontale, pour dessiner les muscles et favoriser l’hypertrophie.",
+		"breathing": "Inspire profondément en descendant les haltères ; expire en les ramenant vers le haut en serrant.",
+		"safety": [
+			"Ne descends pas trop bas pour protéger tes épaules",
+			"Fais-toi parer sur les séries lourdes",
+			"Garde les poignets neutres"
+		],
+		"steps": [
+			"Descends les haltères en un large arc jusqu’à sentir l’étirement des pectoraux.",
+			"Garde les coudes légèrement fléchis et fixes tout du long.",
+			"Contracte le haut des pectoraux pour ramener les haltères l’un vers l’autre en haut.",
+			"Arrête-toi juste avant que les haltères se touchent pour garder la tension."
+		],
+		"cues": [
+			"Comme si tu enlaçais un arbre",
+			"Coudes souples",
+			"Serre le haut des pectoraux",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Plier les coudes et transformer l’écarté en développé",
+			"Haltères qui se touchent en haut",
+			"Trop d’élan",
+			"Trop cambrer le dos"
+		]
+	},
+	"dumbbell-front-raise": {
+		"description": "Exercice d’isolation aux haltères qui cible l’avant des deltoïdes par flexion de l’épaule, pour renforcer et stabiliser l’avant des épaules sur les mouvements de poussée ; idéal pour l’hypertrophie et la définition.",
+		"breathing": "Expire en montant les haltères ; inspire en les redescendant. Reste gainé tout du long.",
+		"safety": [
+			"Commence avec des charges légères pour maîtriser la technique",
+			"À éviter en cas de douleur ou de conflit à l’épaule",
+			"Garde les poignets neutres",
+			"Ne prends pas une charge trop lourde pour rester maître du mouvement",
+			"Demande l’avis d’un professionnel si tu as déjà un problème d’épaule"
+		],
+		"steps": [
+			"Lance le mouvement en montant les deux haltères vers l’avant et vers le haut, avec les épaules.",
+			"Garde les bras presque tendus, coudes légèrement fléchis tout du long.",
+			"Monte jusqu’à ce que les bras soient parallèles au sol, à hauteur d’épaules.",
+			"Marque une courte pause en haut en contractant l’avant des épaules.",
+			"Redescends lentement les haltères sous contrôle en position de départ."
+		],
+		"cues": [
+			"Monte avec les épaules, pas avec l’élan.",
+			"Coudes légèrement fléchis.",
+			"Colonne neutre.",
+			"Serre en haut.",
+			"Contrôle la descente."
+		],
+		"mistakes": [
+			"Se balancer ou prendre de l’élan avec le corps",
+			"Cambrer le dos",
+			"Coudes complètement verrouillés",
+			"Monter au-dessus des épaules",
+			"Négliger la phase excentrique"
+		]
+	},
+	"dumbbell-glute-bridge": {
+		"description": "Variante lestée du pont fessier, haltère posé sur les hanches pour ajouter de la résistance, qui cible les fessiers et les ischio-jambiers pour l’hypertrophie et la force.",
+		"breathing": "Inspire en bas ; expire fort en montant les hanches.",
+		"safety": [
+			"Vérifie que l’haltère est stable avant de monter",
+			"Mets un coussin ou une serviette sous l’haltère s’il te fait mal aux os des hanches"
+		],
+		"steps": [
+			"Gaine-toi et tiens fermement l’haltère contre tes hanches.",
+			"Pousse dans les talons pour monter les hanches vers le plafond.",
+			"Contracte fort les fessiers en haut, le corps aligné des épaules aux genoux.",
+			"Marque une courte pause en contraction.",
+			"Redescends les hanches sous contrôle en position de départ."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Serre les fessiers en haut",
+			"Côtes basses",
+			"Haltère bien stable"
+		],
+		"mistakes": [
+			"Hyperextension du bas du dos",
+			"Haltère posé sur le ventre au lieu des hanches",
+			"Talons qui décollent du sol"
+		]
+	},
+	"dumbbell-goblet-reverse-lunge": {
+		"description": "Exercice unilatéral du bas du corps, haltère tenu contre la poitrine, où l’on recule en fente ; il cible les quadriceps et les fessiers pour développer la force, l’équilibre et la stabilité.",
+		"breathing": "Inspire en reculant et en descendant dans la fente ; expire en remontant en position de départ.",
+		"safety": [
+			"Vérifie que le sol n’est pas glissant",
+			"Commence plus léger pour maîtriser l’équilibre",
+			"Arrête si tu ressens une douleur vive au genou"
+		],
+		"steps": [
+			"Fais un pas en arrière avec un pied, en te posant sur l’avant du pied.",
+			"Descends les hanches jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Garde le buste droit et reste gainé tout du long.",
+			"Pousse dans le talon avant pour tendre la hanche et le genou et revenir en position de départ.",
+			"Recommence du même côté ou alterne les jambes, jusqu’au nombre de répétitions voulu."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Coudes serrés",
+			"Pousse dans le talon avant",
+			"Contrôle la descente",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Buste penché en avant",
+			"Genou avant qui rentre",
+			"Genou arrière qui tape le sol",
+			"Pas trop court"
+		]
+	},
+	"dumbbell-goblet-split-squat": {
+		"description": "Exercice unilatéral du bas du corps, haltère tenu à la verticale contre la poitrine, qui cible les quadriceps, les fessiers et la sangle abdominale pour développer la force sur une jambe, l’équilibre et la stabilité ; idéal pour les athlètes.",
+		"breathing": "Inspire en descendant pour te gainer ; expire fort en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou de problème au bas du dos",
+			"Prends plus léger si tu manques d’équilibre",
+			"Contrôle le mouvement pour ménager tes articulations",
+			"Arrête en cas de douleur vive aux genoux ou au dos",
+			"Travaille sur une surface stable pour ne pas glisser"
+		],
+		"steps": [
+			"Inspire et plie les deux genoux pour descendre bien droit.",
+			"Garde le buste droit et le genou avant au-dessus des orteils.",
+			"Descends jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière approche du sol.",
+			"Expire et pousse dans le talon avant pour tendre les deux genoux.",
+			"Reviens en position de départ sans décaler les hanches.",
+			"Change de jambe après tes répétitions d’un côté."
+		],
+		"cues": [
+			"Buste grand",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon",
+			"Gainage serré",
+			"Pied avant à plat"
+		],
+		"mistakes": [
+			"Se pencher en avant",
+			"Genou qui rentre",
+			"Amplitude partielle",
+			"Rebondir en bas",
+			"Hanches qui partent sur le côté"
+		]
+	},
+	"dumbbell-hammer-forearm-curl": {
+		"description": "Exercice d’isolation aux haltères en prise neutre qui cible le brachial et les avant-bras pour épaissir les bras ; souvent utilisé pour l’hypertrophie et la force de prise.",
+		"breathing": "Expire en montant les haltères, inspire en les redescendant.",
+		"safety": [
+			"Garde les poignets neutres pour ne pas les fatiguer",
+			"Ne te penche pas en arrière pour monter la charge"
+		],
+		"steps": [
+			"Garde les coudes collés au corps tout du long.",
+			"Monte les haltères vers les épaules en gardant la prise neutre.",
+			"Contracte les biceps et les avant-bras en haut.",
+			"Redescends les haltères sous contrôle jusqu’à avoir les bras tendus."
+		],
+		"cues": [
+			"Pouces vers le haut",
+			"Coudes collés",
+			"Contrôle la descente",
+			"Prise neutre"
+		],
+		"mistakes": [
+			"Balancer le corps",
+			"Coudes qui s’écartent",
+			"Plier les poignets",
+			"Prendre de l’élan"
+		]
+	},
+	"dumbbell-hammer-grip-shoulder-press": {
+		"description": "Développé au-dessus de la tête aux haltères en prise neutre qui cible l’avant et le milieu des deltoïdes ainsi que les triceps pour la force et l’hypertrophie des épaules ; il ménage davantage les articulations que la prise en pronation.",
+		"breathing": "Inspire pendant la descente ; expire pendant la poussée en restant gainé.",
+		"safety": [
+			"Échauffe d’abord tes épaules",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Choisis une charge qui te permet de garder la technique",
+			"Ne cambre pas le dos à l’excès"
+		],
+		"steps": [
+			"Expire et pousse les haltères au-dessus de la tête jusqu’à avoir les bras presque tendus.",
+			"Marque une courte pause en haut en contractant les épaules.",
+			"Inspire et redescends lentement les haltères à hauteur d’épaules.",
+			"Reste gainé, dos neutre, tout du long.",
+			"Garde la prise neutre, paumes face à face."
+		],
+		"cues": [
+			"Coudes vers l’avant",
+			"Pousse bien droit vers le haut",
+			"Gainage serré",
+			"Poignets neutres",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Coudes trop écartés",
+			"Prendre de l’élan",
+			"Coudes verrouillés",
+			"Tête qui part vers l’avant"
+		]
+	},
+	"dumbbell-hip-thrust": {
+		"description": "Hip thrust aux haltères qui cible les fessiers et les ischio-jambiers pour la force et l’hypertrophie du bas du corps ; se fait le haut du dos en appui sur un banc, et on progresse en ajoutant du poids.",
+		"breathing": "Inspire en descendant les hanches, expire fort en montant et en serrant les fessiers.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou à la hanche",
+			"Mets un coussin sous l’haltère pour le confort",
+			"Vérifie que le banc est stable",
+			"Commence léger pour maîtriser la technique",
+			"Demande l’avis d’un professionnel en cas de blessure"
+		],
+		"steps": [
+			"Gaine-toi et pousse les hanches vers le haut dans les talons.",
+			"Serre les fessiers et monte jusqu’à ce que le buste et les cuisses soient alignés.",
+			"Marque une courte pause en haut, hanches complètement tendues.",
+			"Redescends lentement les hanches vers le sol, sous contrôle.",
+			"Garde le menton rentré et la colonne neutre tout du long."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Serre fort les fessiers",
+			"Gainage serré",
+			"Dos toujours neutre",
+			"Genoux à 90 degrés en haut"
+		],
+		"mistakes": [
+			"Bas du dos cambré",
+			"Prendre de l’élan",
+			"Pieds trop en avant",
+			"Haltère qui bouge",
+			"Extension de hanche incomplète"
+		]
+	},
+	"dumbbell-incline-bicep-curl": {
+		"description": "Curl d’isolation sur banc incliné qui étire et cible le chef long du biceps pour l’hypertrophie et la force ; les haltères permettent une flexion du coude contrôlée.",
+		"breathing": "Inspire pendant la descente (phase excentrique) ; expire pendant la montée (phase concentrique) en restant gainé.",
+		"safety": [
+			"Prends une charge que tu contrôles parfaitement.",
+			"À éviter en cas de douleur au coude ou à l’épaule.",
+			"Garde les poignets neutres.",
+			"Consulte un médecin si tu as un problème existant."
+		],
+		"steps": [
+			"Garde le haut des bras immobile, contre le banc.",
+			"Expire et monte les haltères vers les épaules en tournant les paumes vers le haut.",
+			"Serre les biceps en haut.",
+			"Inspire et redescends lentement les haltères jusqu’à avoir les bras tendus.",
+			"Garde le contrôle tout du long.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Coudes fixes, le long du corps.",
+			"Serre au sommet.",
+			"Contrôle la descente.",
+			"Paumes vers le haut."
+		],
+		"mistakes": [
+			"Balancer les haltères avec l’élan.",
+			"Coudes qui s’écartent.",
+			"Étirement incomplet en bas.",
+			"Dos qui décolle du banc."
+		]
+	},
+	"dumbbell-incline-fly": {
+		"description": "Exercice d’isolation aux haltères sur banc incliné qui cible le haut des pectoraux par adduction horizontale, pour prendre du muscle et améliorer la posture.",
+		"breathing": "Inspire pendant la descente ; expire en serrant et en remontant les haltères, en restant gainé.",
+		"safety": [
+			"Commence avec des charges légères pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Ne descends pas au-delà d’un étirement confortable",
+			"Garde les pieds à plat pour la stabilité",
+			"Échauffe tes épaules avant tes séries"
+		],
+		"steps": [
+			"Inspire et descends les haltères sur les côtés en un large arc, jusqu’à un léger étirement des pectoraux.",
+			"Garde les coudes légèrement fléchis tout du long.",
+			"Expire et serre les pectoraux pour ramener les haltères au-dessus de la poitrine.",
+			"Garde les omoplates serrées.",
+			"Ne fais pas se toucher les haltères en haut pour garder la tension.",
+			"Enchaîne tes répétitions, puis redresse-toi prudemment."
+		],
+		"cues": [
+			"Comme si tu enlaçais un arbre",
+			"Serre fort les pectoraux",
+			"Coudes légèrement fléchis",
+			"Omoplates bien calées",
+			"Contrôle l’arc"
+		],
+		"mistakes": [
+			"Trop étirer les épaules",
+			"Coudes verrouillés",
+			"Prendre de l’élan",
+			"Dos trop cambré",
+			"Trajectoires des bras inégales"
+		]
+	},
+	"dumbbell-incline-hammer-curl": {
+		"description": "Curl aux haltères assis sur banc incliné, en prise neutre, qui cible le brachial, le chef long du biceps et les avant-bras pour épaissir et renforcer les bras ; l’étirement plus important favorise l’hypertrophie.",
+		"breathing": "Inspire pendant la descente et expire en montant les haltères. Reste gainé tout du long.",
+		"safety": [
+			"Choisis une charge que tu contrôles parfaitement",
+			"Ne t’aide pas du dos pour monter",
+			"Garde une inclinaison de 45 à 60 degrés pour ménager les tendons",
+			"Arrête en cas de douleur vive au coude ou à l’épaule"
+		],
+		"steps": [
+			"Garde le haut des bras immobile et les coudes serrés.",
+			"Expire et monte les haltères vers les épaules en pliant les coudes.",
+			"Contracte les biceps et les avant-bras en haut.",
+			"Inspire et redescends lentement les haltères jusqu’à avoir les bras tendus.",
+			"Marque une courte pause en bas avant la répétition suivante."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Garde la prise neutre",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Étirement complet en bas"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Coudes qui s’écartent",
+			"Étirement incomplet en bas",
+			"Prise trop serrée qui fatigue les poignets"
+		]
+	}
+}

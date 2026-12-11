@@ -1,5 +1,5 @@
 import type { Lang } from '$lib/i18n';
-import EXERCISES from '$lib/exercises/data/exercises.json';
+import DATA from '$lib/exercises/data/exercises.json';
 import TERMS from '$lib/exercises/data/terms.json';
 import type { Exercise } from '$lib/exercises';
 
@@ -11,16 +11,39 @@ import type { Exercise } from '$lib/exercises';
  * and equipment terms are the app's own. The text is translated from the
  * app's English in ../exercises/i18n/<lang>.json, keyed by the English slug:
  * the app has description, breathing and safety in English only, and its
- * translated steps and tips mix formal and informal address and have typos,
- * so the site's translation wins where it has one. The build stops on an
- * exercise without one.
+ * translated steps and tips mix formal and informal address and have typos.
+ * Indexed exercises are in every Site language and the build stops on one
+ * without a translation; the rest are English only (docs/seo-sitemap.md).
  */
 
-type Raw = (typeof EXERCISES)[number];
-type Tips = { formCues: string[]; commonMistakes: string[] };
+/** One exercise as scripts/sync-exercises.mjs writes it. */
+interface Raw {
+	id: string;
+	slug: Partial<Record<Lang, string>> & { en: string };
+	name: Partial<Record<Lang, string>> & { en: string };
+	aliases: string[];
+	popularity: number;
+	indexed: boolean;
+	difficulty: string | null;
+	equipment: string[];
+	muscles: { muscle: string; activation: number }[];
+	reps: { min: number; max: number } | null;
+	rest: { min: number; max: number } | null;
+	description: string;
+	breathing: string;
+	safety: string[];
+	steps: string[];
+	cues: string[];
+	mistakes: string[];
+}
+
+// Typed by hand: inferring a type from 1,742 entries is slow and loose.
+const EXERCISES = DATA as unknown as Raw[];
 
 /** What the site's own translations hold for one exercise. */
 interface Ours {
+	/** Only where the app gives this name to another exercise too. */
+	name?: string;
 	description: string;
 	breathing: string;
 	safety: string[];
@@ -29,10 +52,30 @@ interface Ours {
 	mistakes?: string[];
 }
 
-const I18N = import.meta.glob<Record<string, Ours>>('../exercises/i18n/*.json', {
+// One folder per language, in batches: merged into one map per language.
+const FILES = import.meta.glob<Record<string, Ours>>('../exercises/i18n/*/*.json', {
 	eager: true,
 	import: 'default'
 });
+const I18N: Record<string, Record<string, Ours>> = {};
+for (const [file, entries] of Object.entries(FILES)) {
+	const lang = file.split('/').at(-2)!;
+	Object.assign((I18N[lang] ??= {}), entries);
+}
+
+/**
+ * The app splits safety notes at semicolons, and a few of its notes have a
+ * semicolon mid-sentence: an item starting in lower case goes back onto the
+ * one before it.
+ */
+function notes(items: string[]): string[] {
+	const out: string[] = [];
+	for (const item of items) {
+		if (out.length && /^\p{Ll}/u.test(item)) out[out.length - 1] += `; ${item}`;
+		else out.push(item);
+	}
+	return out;
+}
 
 /** A muscle or piece of equipment by the app's name for it in a language. */
 function term(kind: 'muscles' | 'equipment', key: string, lang: Lang): string {
@@ -41,7 +84,7 @@ function term(kind: 'muscles' | 'equipment', key: string, lang: Lang): string {
 }
 
 function ours(slug: string, lang: Lang): Ours | undefined {
-	return I18N[`../exercises/i18n/${lang}.json`]?.[slug];
+	return I18N[lang]?.[slug];
 }
 
 function view(e: Raw, lang: Lang): Exercise {
@@ -49,16 +92,13 @@ function view(e: Raw, lang: Lang): Exercise {
 	const own = lang === 'en' ? undefined : ours(slug, lang);
 	if (lang !== 'en' && !own) throw new Error(`No ${lang} translation for exercise ${slug}`);
 
-	// The site's own translation first: the app's are uneven (#16).
-	const steps = own?.steps ?? (e.steps as Record<string, string[]>)[lang];
-	const tips = (e.tips as Record<string, Tips>)[lang];
-	const cues = own?.cues ?? tips?.formCues;
-	const mistakes = own?.mistakes ?? tips?.commonMistakes;
-	if (!steps || !cues || !mistakes) throw new Error(`No ${lang} steps or tips for exercise ${slug}`);
+	const steps = own?.steps ?? e.steps;
+	const cues = own?.cues ?? e.cues;
+	const mistakes = own?.mistakes ?? e.mistakes;
 
 	return {
 		slug,
-		name: (e.name as Record<string, string>)[lang] ?? e.name.en,
+		name: own?.name ?? e.name[lang] ?? e.name.en,
 		english: e.name.en,
 		aliases: lang === 'en' ? e.aliases : [],
 		description: own?.description ?? e.description,
@@ -67,26 +107,32 @@ function view(e: Raw, lang: Lang): Exercise {
 		muscles: e.muscles.map((m) => ({ name: term('muscles', m.muscle, lang), activation: m.activation })),
 		reps: e.reps,
 		rest: e.rest,
-		steps,
+		steps: notes(steps),
 		cues,
 		mistakes,
 		breathing: own?.breathing ?? e.breathing,
-		safety: own?.safety ?? e.safety,
-		popularity: e.popularity
+		safety: notes(own?.safety ?? e.safety),
+		popularity: e.popularity,
+		indexed: e.indexed
 	};
 }
 
 /** Every exercise's English slug: the Exercise pages to prerender. */
 export const EXERCISE_SLUGS = EXERCISES.map((e) => e.slug.en);
 
+/** Whether an exercise has a page in a language: indexed ones are in all six. */
+const inLanguage = (e: Raw, lang: Lang) => lang === 'en' || e.indexed;
+
 /** One exercise in a language, or undefined if there is none by that slug. */
 export function exercise(slug: string, lang: Lang): Exercise | undefined {
 	const found = EXERCISES.find((e) => e.slug.en === slug);
-	return found && view(found, lang);
+	return found && inLanguage(found, lang) ? view(found, lang) : undefined;
 }
 
-/** Every exercise in a language, most popular first: the /exercises/ hub. */
+/** The indexed exercises in a language, most popular first: the /exercises/ hub. */
 export function exercises(lang: Lang): Exercise[] {
-	return EXERCISES.map((e) => view(e, lang)).sort((a, b) => b.popularity - a.popularity);
+	return EXERCISES.filter((e) => e.indexed)
+		.map((e) => view(e, lang))
+		.sort((a, b) => b.popularity - a.popularity);
 }
 

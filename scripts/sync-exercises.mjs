@@ -18,11 +18,11 @@
  * - static/media/exercises/<slug>-{480,960}.webp — each image re-encoded,
  *   skipped when it already exists (needs `cwebp`).
  *
- * The fields the app has only in English are translated in this repo, in
- * src/lib/exercises/i18n/<lang>.json; this script never touches those.
+ * Only the app's English text is kept: the site translates it itself, in
+ * src/lib/exercises/i18n/<lang>/*.json, which this script never touches.
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -32,28 +32,44 @@ const LANGS = ['uk', 'de', 'es', 'fr', 'pt'];
 const SIZES = [480, 960];
 
 /**
- * The exercises the site shows. The first Exercise pages (#16) are a few of
- * the app's most popular lifts; #17 opens this to every exercise.
+ * Every exercise in the app gets an Exercise page. Those with popularityScore
+ * ≥ 7 are indexed and come in every Site language; the rest are English
+ * only and `noindex` (docs/seo-sitemap.md).
  */
-const SEED = [
-	'Barbell Deadlift',
-	'Barbell Back Squat',
-	'Barbell Bench Press',
-	'Barbell Overhead Press',
-	'Barbell Romanian Deadlift',
-	'Pull-Up',
-	'Push-Up',
-	'Dumbbell Bicep Curl'
-];
+const INDEXED = 7;
 
 const all = JSON.parse(readFileSync(join(SENTIFF, 'scripts/exercises.json'), 'utf8'));
 const strings = JSON.parse(readFileSync(join(SENTIFF, 'eassy/Localizable.xcstrings'), 'utf8')).strings;
 
-const chosen = SEED.map((name) => {
-	const found = all.find((e) => e.name === name);
-	if (!found) throw new Error(`No exercise named ${name}`);
-	return found;
-});
+// Most popular first, so the plainest slug goes to the exercise people
+// search for when two names collide.
+const chosen = [...all].sort(
+	(a, b) => b.popularityScore - a.popularityScore || a.name.localeCompare(b.name)
+);
+
+// A published slug never changes (a renamed one needs a 301): the last
+// sync's slugs are kept for the same exercises.
+const dataDir = join(ROOT, 'src/lib/exercises/data');
+const previous = existsSync(join(dataDir, 'exercises.json'))
+	? new Map(
+			JSON.parse(readFileSync(join(dataDir, 'exercises.json'), 'utf8')).map((e) => [e.id, e.slug])
+		)
+	: new Map();
+
+// Where the app gives one name to two exercises in a language, the site's
+// translation names this one itself (src/lib/exercises/i18n), and the slug
+// follows that name.
+const i18nDir = join(ROOT, 'src/lib/exercises/i18n');
+const renamed = Object.fromEntries(LANGS.map((l) => [l, {}]));
+for (const lang of LANGS) {
+	const dir = join(i18nDir, lang);
+	if (!existsSync(dir)) continue;
+	for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+		for (const [slug, t] of Object.entries(JSON.parse(readFileSync(join(dir, file), 'utf8')))) {
+			if (t.name) renamed[lang][slug] = t.name;
+		}
+	}
+}
 
 // ---- Slugs ----------------------------------------------------------------
 
@@ -101,6 +117,8 @@ const GERMAN = { ä: 'ae', ö: 'oe', ü: 'ue', Ä: 'Ae', Ö: 'Oe', Ü: 'Ue' };
 function slugFor(name, lang) {
 	if (lang === 'uk') return slugify(transliterate(name));
 	if (lang === 'de') return slugify(name.replace(/[äöüÄÖÜ]/g, (c) => GERMAN[c]));
+	// French elision splits words: "d’épaule" → "d-epaule", not "depaule".
+	if (lang === 'fr') return slugify(name.replace(/['’]/g, '-'));
 	return slugify(name);
 }
 
@@ -120,6 +138,9 @@ function term(key) {
 // ---- Exercises ------------------------------------------------------------
 
 const used = Object.fromEntries(['en', ...LANGS].map((l) => [l, new Set()]));
+for (const slug of previous.values()) {
+	for (const [lang, value] of Object.entries(slug)) used[lang].add(value);
+}
 const unique = (slug, lang) => {
 	let s = slug;
 	for (let n = 2; used[lang].has(s); n++) s = `${slug}-${n}`;
@@ -131,9 +152,20 @@ const muscles = new Set();
 const equipment = new Set();
 
 const exercises = chosen.map((e) => {
-	const name = { en: e.name, ...e.localizedNames };
-	const slug = { en: unique(slugFor(e.name, 'en'), 'en') };
-	for (const lang of LANGS) slug[lang] = unique(slugFor(name[lang] ?? e.name, lang), lang);
+	const indexed = e.popularityScore >= INDEXED;
+	// The site writes the typographic apostrophe in every language but English.
+	const local = Object.fromEntries(
+		Object.entries(indexed ? e.localizedNames : {}).map(([l, n]) => [l, n.replace(/'/g, '’')])
+	);
+	const name = { en: e.name, ...local };
+	const kept = previous.get(e.id);
+	const slug = { en: kept?.en ?? unique(slugFor(e.name, 'en'), 'en') };
+	if (indexed) {
+		for (const lang of LANGS) {
+			const own = renamed[lang][slug.en] ?? name[lang] ?? e.name;
+			slug[lang] = kept?.[lang] ?? unique(slugFor(own, lang), lang);
+		}
+	}
 
 	e.muscleBreakdown.forEach((m) => muscles.add(m.muscle));
 	e.equipment.forEach((q) => equipment.add(q));
@@ -144,21 +176,22 @@ const exercises = chosen.map((e) => {
 		name,
 		aliases: e.aliases ?? [],
 		popularity: e.popularityScore,
+		indexed,
 		difficulty: e.difficulty?.[0] ?? null,
 		equipment: e.equipment,
 		muscles: e.muscleBreakdown,
 		reps: e.repRange ?? null,
 		rest: e.restBetweenSets ?? null,
-		// In English only in the app; translated in ../i18n.
+		// The app's English; the site's own translations are in ../i18n.
 		description: e.description,
 		breathing: e.breathing ?? '',
 		safety: (e.safety?.keyNotes ?? '')
 			.split(';')
 			.map((s) => s.trim())
 			.filter(Boolean),
-		// In the app's languages; a language it lacks is translated in ../i18n.
-		steps: { en: e.howToPerform, ...e.localizedHowToPerform },
-		tips: { en: e.coachingTips, ...e.localizedCoachingTips }
+		steps: e.howToPerform,
+		cues: e.coachingTips?.formCues ?? [],
+		mistakes: e.coachingTips?.commonMistakes ?? []
 	};
 });
 
@@ -167,14 +200,20 @@ const terms = {
 	equipment: Object.fromEntries([...equipment].sort().map((k) => [k, term(k)]))
 };
 
-const dataDir = join(ROOT, 'src/lib/exercises/data');
 mkdirSync(dataDir, { recursive: true });
 writeFileSync(join(dataDir, 'exercises.json'), JSON.stringify(exercises, null, '\t') + '\n');
 writeFileSync(join(dataDir, 'terms.json'), JSON.stringify(terms, null, '\t') + '\n');
-// Just the slugs, for src/lib/i18n/pages.ts, which every page loads.
+// Just the slugs, for src/lib/i18n/pages.ts, which every page loads: the
+// indexed exercises' slugs in uk, de, es, fr, pt, and the English-only ones.
 writeFileSync(
 	join(dataDir, 'slugs.json'),
-	JSON.stringify(Object.fromEntries(exercises.map((e) => [e.slug.en, e.slug])), null, '\t') + '\n'
+	JSON.stringify({
+		languages: LANGS,
+		indexed: Object.fromEntries(
+			exercises.filter((e) => e.indexed).map((e) => [e.slug.en, LANGS.map((l) => e.slug[l])])
+		),
+		english: exercises.filter((e) => !e.indexed).map((e) => e.slug.en)
+	}) + '\n'
 );
 
 // ---- Images ---------------------------------------------------------------
@@ -193,4 +232,5 @@ for (const e of exercises) {
 	}
 }
 
-console.log(`${exercises.length} exercises, ${encoded} images encoded`);
+const indexed = exercises.filter((e) => e.indexed).length;
+console.log(`${exercises.length} exercises (${indexed} indexed), ${encoded} images encoded`);

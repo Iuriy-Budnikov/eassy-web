@@ -1,0 +1,2197 @@
+{
+	"bodyweight-squat": {
+		"description": "Sentadilla con el peso corporal que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza en el tren inferior y mejorar la movilidad y el equilibrio; el punto de partida ideal para principiantes.",
+		"breathing": "Inspira al bajar y suelta el aire al subir. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla, cadera o espalda",
+			"Calienta antes las articulaciones",
+			"Para si se te levantan los talones"
+		],
+		"steps": [
+			"Lleva la cadera atrás para empezar a bajar.",
+			"Dobla las rodillas manteniendo el pecho arriba.",
+			"Baja hasta que los muslos queden paralelos al suelo.",
+			"Empuja con los talones para extender cadera y rodillas.",
+			"Ponte bien erguido y aprieta los glúteos arriba."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodillas en línea con los pies",
+			"Talones en el suelo",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Rodillas hacia dentro",
+			"No bajar lo suficiente",
+			"Bloquear las rodillas arriba"
+		]
+	},
+	"crunch": {
+		"description": "Ejercicio con el peso corporal que trabaja el recto abdominal para ganar fuerza y estabilidad en el core; se hace tumbado en el suelo con las rodillas dobladas, flexionando la columna con control.",
+		"breathing": "Suelta el aire al subir para contraer el abdomen; inspira al bajar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda o cuello.",
+			"Para si la zona lumbar se despega del suelo.",
+			"Consulta a un profesional si tienes alguna patología previa."
+		],
+		"steps": [
+			"Activa el core metiendo el ombligo hacia la columna.",
+			"Suelta el aire y despega la parte alta de la espalda del suelo, llevando los hombros hacia las rodillas.",
+			"Haz una breve pausa arriba apretando el abdomen.",
+			"Inspira y baja despacio la parte alta de la espalda al suelo.",
+			"Mantén la zona lumbar pegada al suelo en todo momento."
+		],
+		"cues": [
+			"Lleva las costillas hacia la cadera.",
+			"Cuello neutro.",
+			"Sube con el abdomen, no con impulso.",
+			"Core siempre en tensión."
+		],
+		"mistakes": [
+			"Tirar del cuello.",
+			"Arquear la zona lumbar.",
+			"Subir con impulso.",
+			"Meter demasiado la barbilla."
+		]
+	},
+	"downward-facing-dog": {
+		"description": "Postura básica de yoga en forma de V invertida que estira isquiotibiales, gemelos y espalda, y fortalece hombros, brazos y core para ganar flexibilidad, estabilidad y fuerza.",
+		"breathing": "Inspira hondo por la nariz para alargar la columna; suelta el aire para profundizar el estiramiento y activar el core.",
+		"safety": [
+			"Evítalo si tienes la tensión alta o glaucoma",
+			"Si te duelen las muñecas, usa bloques o apóyate en los antebrazos",
+			"Si eres hiperlaxo, mantén los codos ligeramente flexionados",
+			"Consulta al médico si tienes problemas cardíacos o estás embarazada",
+			"No encojas el cuello",
+			"Dobla las rodillas para proteger los isquiotibiales"
+		],
+		"steps": [
+			"Apoya bien las palmas en la esterilla con los dedos muy separados.",
+			"Sube la cadera hacia el techo manteniendo la columna larga.",
+			"Lleva el pecho hacia los muslos y relaja la cabeza entre los brazos.",
+			"Dobla un poco las rodillas si lo necesitas para mantener la espalda recta.",
+			"Lleva los talones hacia el suelo sin forzar que lo toquen.",
+			"Activa el core y los cuádriceps para estabilizarte.",
+			"Respira hondo y mantén la postura."
+		],
+		"cues": [
+			"Dedos bien separados",
+			"Alarga la columna",
+			"Talones hacia el suelo",
+			"Cuello relajado",
+			"Core activo",
+			"Abre las clavículas"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Bloquear los codos",
+			"Encoger los hombros",
+			"Forzar las piernas rectas",
+			"Tensar el cuello",
+			"Hundir el pecho"
+		]
+	},
+	"dumbbell-bench-press": {
+		"description": "Ejercicio compuesto para el tren superior, con mancuernas en banco plano, que trabaja pecho, hombros y tríceps para ganar fuerza y masa muscular; permite más recorrido que la versión con barra.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al empujar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro",
+			"Usa menos peso si tienes problemas de muñeca",
+			"No dejes caer las mancuernas sobre el pecho"
+		],
+		"steps": [
+			"Retrae las escápulas y tensa el core.",
+			"Inspira y baja las mancuernas hasta la mitad del pecho, con los codos a 45–60 grados.",
+			"Suelta el aire y empuja las mancuernas hacia arriba en un ligero arco hasta extender los brazos.",
+			"Deja los codos un poco flexionados arriba.",
+			"Haz las repeticiones controlando la bajada."
+		],
+		"cues": [
+			"Codos cerrados a 45 grados",
+			"Empuja con el pecho",
+			"Muñecas rectas",
+			"Escápulas abajo"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar las mancuernas en el pecho",
+			"Bloquear del todo los codos",
+			"Arquear demasiado la espalda"
+		]
+	},
+	"dumbbell-curl": {
+		"description": "El curl con mancuerna es un ejercicio de aislamiento para el bíceps y el braquial que da fuerza y volumen a los brazos; consiste en doblar los codos para subir las mancuernas desde la cintura hasta la altura de los hombros.",
+		"breathing": "Inspira al bajar y suelta el aire al subir las mancuernas, con el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo o una lesión de codo",
+			"Usa menos peso si te falla el agarre",
+			"Para si notas molestias en el hombro",
+			"Mantén la columna neutra para no cargar la espalda"
+		],
+		"steps": [
+			"Suelta el aire y sube las mancuernas hacia los hombros doblando los codos.",
+			"Mantén los brazos fijos y aprieta los bíceps arriba.",
+			"Haz una breve pausa para contraer del todo los bíceps.",
+			"Inspira y baja las mancuernas despacio hasta extender del todo los brazos.",
+			"Controla toda la bajada sin bloquear los codos."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Aprieta fuerte el bíceps",
+			"Controla la bajada",
+			"Muñecas rectas",
+			"Sin balanceos",
+			"Estira del todo abajo"
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso",
+			"Abrir los codos",
+			"Bloquear los codos abajo",
+			"Usar demasiado peso",
+			"Recorrido incompleto",
+			"Doblar las muñecas"
+		]
+	},
+	"dumbbell-single-arm-row": {
+		"description": "Tirón horizontal a un brazo con mancuerna y banco plano que trabaja dorsales y parte alta de la espalda para ganar grosor; se suele ajustar cambiando el peso o el tempo.",
+		"breathing": "Suelta el aire al subir el peso; inspira al bajarlo.",
+		"safety": [
+			"Mantén la columna neutra durante todo el movimiento",
+			"Asegúrate de que la mano y la rodilla de apoyo estén estables",
+			"No hiperextiendas el cuello"
+		],
+		"steps": [
+			"Retrae un poco la escápula para activar la espalda.",
+			"Lleva la mancuerna hacia la cadera tirando del codo hacia atrás.",
+			"Aprieta la espalda al final del recorrido.",
+			"Baja la mancuerna con control hasta extender del todo el brazo.",
+			"Haz todas las repeticiones de un lado antes de cambiar."
+		],
+		"cues": [
+			"Codo a la cadera",
+			"Espalda recta",
+			"Controla la bajada",
+			"No gires el torso"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Dar tirones con impulso",
+			"Tirar demasiado alto, hacia el pecho",
+			"Girar demasiado el torso"
+		]
+	},
+	"elliptical": {
+		"description": "Máquina estática que imita el movimiento de caminar, correr y subir escaleras para hacer cardio de bajo impacto con todo el cuerpo; trabaja cuádriceps, glúteos, isquiotibiales y tren superior, mejora la resistencia y quema calorías sin castigar las articulaciones.",
+		"breathing": "Inspira en la fase de recuperación de cada pedalada y suelta el aire al empujar; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Empieza a baja intensidad para no sobrecargarte",
+			"Usa calzado que sujete bien",
+			"Despeja la zona de obstáculos",
+			"Para si te mareas o notas dolor",
+			"Calienta 5 minutos",
+			"Varía la rutina para evitar descompensaciones"
+		],
+		"steps": [
+			"Activa el core y ponte bien erguido.",
+			"Empuja los pedales hacia delante con un movimiento elíptico fluido, apoyando los talones.",
+			"Coordina los brazos tirando y empujando las asas al contrario que las piernas.",
+			"Mantén las rodillas un poco flexionadas y el peso repartido por igual en los pies.",
+			"Sube la velocidad o la resistencia poco a poco para ganar intensidad.",
+			"Sigue pedaleando a ritmo constante sin bloquear las rodillas.",
+			"Baja el ritmo para volver a la calma antes de parar.",
+			"Bájate con cuidado cuando los pedales se hayan parado."
+		],
+		"cues": [
+			"Erguido",
+			"Core tenso",
+			"Empuja con los talones",
+			"Brazos coordinados",
+			"Ritmo fluido",
+			"Sin inclinarte"
+		],
+		"mistakes": [
+			"Apoyarse en las asas",
+			"Encorvarse",
+			"Bloquear las rodillas",
+			"Levantar demasiado los talones",
+			"Agarrar las asas con demasiada fuerza",
+			"Pedalear de forma irregular"
+		]
+	},
+	"jumping-jacks": {
+		"description": "Ejercicio de calistenia con el peso corporal en el que se saltan las piernas hacia fuera mientras se suben los brazos por encima de la cabeza; implica a todo el cuerpo, sube las pulsaciones, mejora la coordinación y da resistencia cardiovascular.",
+		"breathing": "Inspira al abrir las piernas y subir los brazos; suelta el aire al cerrar las piernas y bajar los brazos.",
+		"safety": [
+			"Hazlo sobre una superficie que amortigüe.",
+			"Usa calzado que sujete bien.",
+			"Evítalo si tienes dolor agudo en las articulaciones.",
+			"Calienta antes las articulaciones.",
+			"Para si te mareas."
+		],
+		"steps": [
+			"Dobla un poco las rodillas y salta abriendo los pies más allá del ancho de los hombros.",
+			"A la vez, sube los brazos por los lados hasta encima de la cabeza, casi juntando las manos.",
+			"Aterriza suave sobre la parte delantera del pie, con las rodillas flexionadas para amortiguar.",
+			"Salta enseguida para volver a juntar los pies.",
+			"Baja los brazos a los costados.",
+			"Repite en un movimiento continuo y fluido."
+		],
+		"cues": [
+			"Aterriza suave sobre la parte delantera del pie.",
+			"Core activo todo el tiempo.",
+			"Brazos hasta arriba del todo.",
+			"Ritmo constante.",
+			"Mirada al frente, columna neutra."
+		],
+		"mistakes": [
+			"Caer de golpe sobre los talones.",
+			"Mover los brazos sin control.",
+			"Arquear la zona lumbar.",
+			"Saltar sin control.",
+			"Encoger los hombros."
+		]
+	},
+	"machine-front-pull-down": {
+		"description": "Tirón vertical en máquina de jalón que trabaja dorsales y parte alta de la espalda para ganar amplitud; se suele ajustar cambiando el ancho de agarre.",
+		"breathing": "Suelta el aire al bajar la barra al pecho; inspira mientras la acompañas de vuelta arriba.",
+		"safety": [
+			"No bajes la barra por detrás de la nuca.",
+			"Mantén la columna neutra durante todo el movimiento.",
+			"No des un tirón para arrancar."
+		],
+		"steps": [
+			"Empieza el movimiento bajando las escápulas.",
+			"Lleva los codos hacia la cadera para bajar la barra.",
+			"Baja la barra con suavidad hasta la parte alta del pecho.",
+			"Aprieta bien los dorsales abajo.",
+			"Controla la subida hasta extender del todo los brazos."
+		],
+		"cues": [
+			"Codos abajo",
+			"Pecho arriba",
+			"Hombros lejos de las orejas",
+			"Aprieta abajo"
+		],
+		"mistakes": [
+			"Echarse demasiado atrás",
+			"Tirar con impulso",
+			"Encoger los hombros",
+			"Bajar demasiado la barra"
+		]
+	},
+	"plank": {
+		"description": "Ejercicio isométrico de core que trabaja abdominales, oblicuos y músculos estabilizadores para ganar estabilidad y resistencia; se suele aguantar por tiempo, sobre los antebrazos o con los brazos extendidos.",
+		"breathing": "Respira hondo y a ritmo constante; tensa el core sin aguantar la respiración.",
+		"safety": [
+			"Evítalo si tienes una lesión aguda de hombro o espalda",
+			"Para si te duele la zona lumbar",
+			"Prioriza la técnica sobre el tiempo",
+			"Consulta al médico si estás embarazada",
+			"Calienta antes"
+		],
+		"steps": [
+			"Apóyate en los antebrazos y las puntas de los pies para despegar el cuerpo del suelo.",
+			"Forma una línea recta de la cabeza a los talones.",
+			"Activa el core metiendo el ombligo hacia la columna.",
+			"Aprieta glúteos y cuádriceps para estabilizarte.",
+			"Mantén los hombros abajo, lejos de las orejas.",
+			"Mantén la cabeza neutra, mirando al suelo.",
+			"Aguanta la posición respirando con calma."
+		],
+		"cues": [
+			"Core tenso",
+			"Glúteos apretados",
+			"Línea recta",
+			"Hombros abajo",
+			"Ombligo dentro"
+		],
+		"mistakes": [
+			"Cadera hundida",
+			"Espalda arqueada",
+			"Cabeza caída",
+			"Hombros encogidos",
+			"Aguantar la respiración"
+		]
+	},
+	"seated-leg-press": {
+		"description": "Empuje horizontal en máquina que trabaja cuádriceps y glúteos para ganar fuerza y masa en el tren inferior, con la espalda bien apoyada.",
+		"breathing": "Inspira al acercar el peso hacia ti y suelta el aire con fuerza al empujar la plataforma.",
+		"safety": [
+			"Comprueba que los topes de seguridad están puestos",
+			"Mantén las manos en las asas laterales",
+			"No empujes con las manos sobre las rodillas"
+		],
+		"steps": [
+			"Coge las asas y quita los seguros si la máquina los tiene.",
+			"Baja la plataforma despacio doblando las rodillas hacia el pecho.",
+			"Para cuando las rodillas estén a unos noventa grados, sin despegar la zona lumbar.",
+			"Empuja con el medio pie y los talones para extender las piernas.",
+			"Para justo antes de bloquear las rodillas arriba.",
+			"Haz las repeticiones que quieras."
+		],
+		"cues": [
+			"Pies planos en la plataforma",
+			"Espalda pegada al respaldo",
+			"No bloquees las rodillas",
+			"Empuja con los talones"
+		],
+		"mistakes": [
+			"Bloquear las rodillas arriba",
+			"Despegar la zona lumbar del respaldo",
+			"Levantar los talones de la plataforma",
+			"Bajar tanto que se mueve la pelvis"
+		]
+	},
+	"sit-up": {
+		"description": "Ejercicio con el peso corporal que flexiona la columna y la cadera y trabaja recto abdominal, oblicuos y flexores de cadera para ganar fuerza y resistencia en el core; se suele progresar con peso o en banco declinado.",
+		"breathing": "Inspira al bajar el torso y suelta el aire al subir, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Adáptalo si tienes los flexores de cadera acortados",
+			"Para si notas tensión en el cuello",
+			"Calienta antes la columna"
+		],
+		"steps": [
+			"Activa el core metiendo el ombligo hacia la columna.",
+			"Suelta el aire y despega del suelo la cabeza, luego los hombros y después el torso, hacia las rodillas.",
+			"Sigue hasta que el pecho se acerque a los muslos.",
+			"Haz una breve pausa arriba con el abdomen apretado.",
+			"Inspira y baja el torso despacio, vértebra a vértebra.",
+			"Mantén la zona lumbar pegada al suelo en todo momento."
+		],
+		"cues": [
+			"Enrolla la columna poco a poco",
+			"No tires del cuello",
+			"Pies en el suelo",
+			"Core siempre activo"
+		],
+		"mistakes": [
+			"Subir de un tirón",
+			"Tirar del cuello",
+			"Arquear la zona lumbar",
+			"Levantar los pies"
+		]
+	},
+	"treadmill-run": {
+		"description": "Carrera en interior sobre una cinta motorizada que trabaja cuádriceps, isquiotibiales, glúteos y gemelos para ganar resistencia cardiovascular y forma física; la velocidad y la inclinación se ajustan para simular distintos terrenos.",
+		"breathing": "Respira a un ritmo constante por la nariz y la boca: inspira durante 2–3 pasos y suelta el aire durante otros 2–3, sin perder el ritmo.",
+		"safety": [
+			"Engánchate siempre la pinza de seguridad.",
+			"Calienta caminando 5–10 minutos.",
+			"Usa zapatillas de correr que sujeten bien.",
+			"Deja espacio libre detrás de la cinta.",
+			"Reduce la velocidad poco a poco antes de bajarte."
+		],
+		"steps": [
+			"Mantente erguido, con el core activo y la mirada al frente.",
+			"Mueve los brazos con naturalidad a 90 grados, sin agarrarte a las barras.",
+			"Apoya los pies bajo la cadera con zancadas cortas y rápidas.",
+			"Impúlsate con la parte delantera del pie.",
+			"Sube la velocidad o la inclinación poco a poco cuando lo necesites."
+		],
+		"cues": [
+			"Erguido, sin inclinarte.",
+			"Brazos de delante a atrás.",
+			"Pies bajo el cuerpo.",
+			"Cadencia alta, 170–180 pasos por minuto.",
+			"Core tenso."
+		],
+		"mistakes": [
+			"Agarrarse a las barras y perder la técnica.",
+			"Zancada demasiado larga, que frena.",
+			"Mirar abajo y cargar el cuello.",
+			"Empezar demasiado rápido sin calentar.",
+			"Bajarse con la cinta en marcha."
+		]
+	},
+	"treadmill-walk": {
+		"description": "Caminar en cinta es un ejercicio de cardio de bajo impacto sobre una cinta motorizada que trabaja cuádriceps, isquiotibiales, glúteos y gemelos para ganar resistencia, quemar calorías y mejorar la salud cardiovascular; se ajusta con la velocidad y la inclinación.",
+		"breathing": "Respira hondo y a ritmo constante por la nariz y la boca; suelta el aire al impulsarte e inspira en los pasos de recuperación.",
+		"safety": [
+			"Engánchate la pinza de seguridad a la ropa",
+			"Usa calzado que sujete bien",
+			"Deja espacio libre alrededor de la cinta",
+			"Para si te mareas",
+			"Calienta poco a poco",
+			"Consulta al médico si tienes alguna patología"
+		],
+		"steps": [
+			"Camina erguido, con la cabeza alta y la mirada al frente.",
+			"Mueve los brazos con naturalidad, al contrario que las piernas.",
+			"Apoya del talón a la punta en cada paso, sin alargar demasiado la zancada.",
+			"Mantén un ritmo constante y sube la velocidad o la inclinación poco a poco cuando lo necesites.",
+			"Mantén el core activo para sujetar la columna.",
+			"Bájate solo cuando la cinta se haya parado."
+		],
+		"cues": [
+			"Erguido",
+			"Brazos sueltos",
+			"Core tenso",
+			"Del talón a la punta",
+			"Mirada al frente",
+			"Sin inclinarte"
+		],
+		"mistakes": [
+			"Agarrarse fuerte a las barras",
+			"Zancada demasiado larga",
+			"Inclinarse hacia delante",
+			"Mirar al suelo",
+			"Empezar demasiado rápido",
+			"No ponerse la pinza de seguridad"
+		]
+	},
+	"barbell-bent-over-row": {
+		"description": "Remo inclinado con barra que trabaja dorsales, trapecio y romboides para ganar grosor en la espalda y fuerza de tirón; se usa mucho para ganar músculo y mejorar la postura.",
+		"breathing": "Inspira al bajar la barra; suelta el aire al subirla, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Pon cierres en la barra",
+			"Para si te mareas"
+		],
+		"steps": [
+			"Lleva los codos atrás para subir la barra a la parte alta del abdomen.",
+			"Junta las escápulas arriba.",
+			"Baja la barra despacio hasta extender del todo los brazos.",
+			"Mantén la columna neutra en todo momento.",
+			"No muevas el torso.",
+			"Tensa el core antes de cada repetición."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Junta las escápulas como si sujetaras un lápiz",
+			"Bisagra de cadera, no de espalda",
+			"Pecho arriba, mirada al frente"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Coger impulso con el torso",
+			"Abrir demasiado los codos",
+			"No extender del todo los brazos"
+		]
+	},
+	"barbell-bicep-curl": {
+		"description": "Curl con barra que trabaja el bíceps para ganar volumen y fuerza en los brazos; un ejercicio de aislamiento básico del culturismo para hipertrofia y fuerza de tirón.",
+		"breathing": "Inspira al bajar y suelta el aire al subir la barra, con el core tenso.",
+		"safety": [
+			"No cojas impulso, para no cargar la espalda",
+			"Usa menos peso si notas molestias en la muñeca",
+			"Para si notas un dolor punzante en el codo"
+		],
+		"steps": [
+			"Suelta el aire y sube la barra hacia el pecho doblando los codos.",
+			"Mantén los brazos fijos y los codos pegados a los costados.",
+			"Aprieta los bíceps arriba, cuando la barra llegue a los hombros.",
+			"Inspira y baja la barra despacio hasta extender del todo los brazos.",
+			"Controla la bajada sin perder la tensión en los bíceps."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Aprieta fuerte el bíceps",
+			"Controla la excéntrica",
+			"Sin balancear el cuerpo"
+		],
+		"mistakes": [
+			"Balancear el torso para coger impulso",
+			"Abrir los codos",
+			"Bajar la barra demasiado rápido"
+		]
+	},
+	"barbell-hip-thrust": {
+		"description": "Hip thrust con barra que trabaja glúteos e isquiotibiales para ganar fuerza y masa; con la parte alta de la espalda apoyada en un banco, permite más extensión de cadera y más activación que el puente desde el suelo.",
+		"breathing": "Inspira al bajar; suelta el aire con fuerza al subir la cadera, con el core tenso.",
+		"safety": [
+			"Usa una almohadilla en la barra para proteger la cadera",
+			"Fija el banco para que no se desplace",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Mantén los pies bien apoyados, sin ponerte de puntillas"
+		],
+		"steps": [
+			"Tensa el core y mete la barbilla.",
+			"Empuja con los talones para subir la cadera.",
+			"Extiende del todo la cadera apretando los glúteos.",
+			"Forma una línea recta de los hombros a las rodillas.",
+			"Haz una breve pausa arriba.",
+			"Baja la cadera con control hasta la posición inicial."
+		],
+		"cues": [
+			"Aprieta fuerte los glúteos",
+			"Empuja con los talones",
+			"Barbilla metida",
+			"Arriba, costillas abajo",
+			"Columna siempre neutra"
+		],
+		"mistakes": [
+			"Arquear demasiado la zona lumbar",
+			"Pies demasiado lejos de los glúteos",
+			"La barra se sale de la cadera",
+			"Empujar con los brazos",
+			"No extender del todo la cadera"
+		]
+	},
+	"barbell-incline-bench-press": {
+		"description": "El press de banca inclinado con barra es un empuje compuesto para el tren superior que trabaja la parte alta del pecho, la parte delantera del hombro y el tríceps para ganar fuerza y masa en pecho y hombros; se hace en un banco inclinado a 30–45 grados para cargar más la parte alta del pectoral.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al empujar, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"Pide que alguien te asista en las series pesadas",
+			"Coloca las barras de seguridad justo por debajo del pecho",
+			"No uses el agarre suicida",
+			"Mantén el cuello neutro"
+		],
+		"steps": [
+			"Coge la barra un poco más abierta que los hombros, rodeándola con los pulgares.",
+			"Saca la barra extendiendo los brazos y sujétala sobre la parte alta del pecho.",
+			"Inspira y baja la barra con control a la parte alta del pecho, con los codos a 45 grados.",
+			"Haz una breve pausa cuando la barra toque el pecho.",
+			"Suelta el aire y empuja la barra en arco hasta extender del todo los brazos.",
+			"Deja la barra en los soportes al terminar las repeticiones."
+		],
+		"cues": [
+			"Escápulas abajo y atrás.",
+			"Codos cerrados a 45 grados.",
+			"Empuja con los talones.",
+			"Empuja con el pecho.",
+			"Glúteos en el banco."
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar la barra en el pecho",
+			"Arquear demasiado la espalda",
+			"Despegar los glúteos del banco",
+			"Recorrido incompleto"
+		]
+	},
+	"barbell-overhead-press-military-press": {
+		"name": "Press militar estricto con barra",
+		"description": "Press de pie con barra que trabaja hombros y tríceps para ganar fuerza en el tren superior; un empuje vertical estricto, sin ayudarse con las piernas.",
+		"breathing": "Inspira abajo para tensar el core; suelta el aire con fuerza cerca del final del empuje.",
+		"safety": [
+			"Mantén la columna neutra para proteger la zona lumbar",
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"Asegúrate de tener buena movilidad por encima de la cabeza antes de cargar mucho peso"
+		],
+		"steps": [
+			"Inspira hondo y tensa el core y los glúteos.",
+			"Empuja la barra en vertical, echando la cabeza atrás para que pase por delante de la cara.",
+			"Sube la barra por encima de la cabeza hasta extender del todo los codos.",
+			"Adelanta la cabeza cuando la barra pase la frente.",
+			"Bloquea arriba con la barra justo encima del medio pie.",
+			"Baja la barra con control a la posición inicial."
+		],
+		"cues": [
+			"Costillas abajo",
+			"Aprieta los glúteos",
+			"Mete la cabeza",
+			"Bíceps junto a las orejas",
+			"Empuja hacia el techo"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Ayudarse con las piernas",
+			"Abrir demasiado los codos",
+			"Empujar la barra hacia delante",
+			"Doblar las muñecas hacia atrás"
+		]
+	},
+	"bodyweight-glute-bridge": {
+		"description": "Puente de glúteos con el peso corporal que trabaja glúteos, isquiotibiales y core para ganar fuerza y estabilidad en la cadera; ideal para principiantes que quieren mejorar la postura y aliviar la tensión en la zona lumbar.",
+		"breathing": "Inspira al bajar la cadera; suelta el aire al subir y apretar los glúteos.",
+		"safety": [
+			"No subas demasiado la cadera, para no cargar la espalda",
+			"Para si te duele la zona lumbar",
+			"Usa una esterilla si el suelo es duro"
+		],
+		"steps": [
+			"Activa el core y bascula un poco la pelvis.",
+			"Empuja con los talones y aprieta los glúteos para subir la cadera.",
+			"Arriba, forma una línea recta de las rodillas a los hombros.",
+			"Haz una pausa y contrae del todo los glúteos.",
+			"Baja la cadera despacio y con control hasta el suelo."
+		],
+		"cues": [
+			"Aprieta fuerte los glúteos",
+			"Empuja con los talones",
+			"Core tenso",
+			"Columna neutra"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Empujar con las puntas de los pies",
+			"Rodillas hacia dentro"
+		]
+	},
+	"bodyweight-lunge": {
+		"description": "Ejercicio unilateral para el tren inferior, solo con el peso corporal, que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza, equilibrio y coordinación; ideal para entrenar las piernas de forma funcional y para los movimientos del día a día.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire al subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Alinea bien la rodilla para proteger las articulaciones",
+			"Activa el core para no cargar la espalda",
+			"Si te cuesta mantener el equilibrio, empieza apoyándote en algo",
+			"Ajusta la longitud del paso para estar cómodo"
+		],
+		"steps": [
+			"Da un paso adelante con un pie, apoyándolo entero, con el talón bajo la rodilla.",
+			"Baja doblando las dos rodillas hasta que el muslo de delante quede paralelo al suelo.",
+			"Mantén la rodilla de delante sobre el tobillo y la de atrás justo por encima del suelo.",
+			"Empuja con el talón de delante para extender las piernas y volver al inicio.",
+			"Alterna las piernas o haz todas las repeticiones de un lado antes de cambiar."
+		],
+		"cues": [
+			"Rodilla en línea con los pies",
+			"Torso erguido",
+			"Core tenso",
+			"Empuja con el talón",
+			"Paso suficientemente largo"
+		],
+		"mistakes": [
+			"Rodilla más allá de la punta del pie",
+			"Inclinarse hacia delante",
+			"Pasos cortos",
+			"Espalda arqueada",
+			"Perder el equilibrio"
+		]
+	},
+	"burpee": {
+		"description": "Ejercicio dinámico de cuerpo completo que combina sentadilla, plancha, flexión y salto explosivo; trabaja cuádriceps, glúteos, pecho, core y más para ganar fuerza, resistencia y forma cardiovascular.",
+		"breathing": "Inspira en la sentadilla y al bajar en la flexión; suelta el aire con fuerza al subir de la flexión y al saltar.",
+		"safety": [
+			"Evítalo si tienes una lesión aguda de espalda u hombro",
+			"Consulta al médico si tienes problemas cardíacos",
+			"Asegúrate de tener buena movilidad de muñeca para la plancha",
+			"Controla los movimientos para no castigar las articulaciones",
+			"Para si te duelen las rodillas o la espalda"
+		],
+		"steps": [
+			"Baja en sentadilla y apoya las manos en el suelo delante de los pies.",
+			"Lanza los pies atrás hasta quedar en plancha alta.",
+			"Baja el pecho al suelo doblando los codos y vuelve a subir.",
+			"Salta con los pies hacia delante hasta la posición de sentadilla.",
+			"Salta hacia arriba con fuerza, con los brazos por encima de la cabeza.",
+			"Aterriza suave con las rodillas flexionadas."
+		],
+		"cues": [
+			"Core siempre tenso",
+			"Columna neutra en la plancha",
+			"Rodillas en línea con los pies",
+			"Aterriza suave",
+			"Explota desde la cadera"
+		],
+		"mistakes": [
+			"Cadera hundida en la plancha",
+			"Ir con prisas entre fases",
+			"Zona lumbar arqueada",
+			"Rodillas hacia dentro",
+			"Caer de golpe tras el salto"
+		]
+	},
+	"cable-bar-seated-row": {
+		"description": "Tirón horizontal en polea con barra recta que trabaja la parte alta de la espalda, los dorsales y el deltoides posterior para mejorar la postura y ganar grosor en la espalda.",
+		"breathing": "Suelta el aire al llevar la barra hacia el torso; inspira al volver a la posición inicial.",
+		"safety": [
+			"Mantén la columna neutra durante todo el movimiento.",
+			"No balancees demasiado el torso.",
+			"No bloquees del todo las rodillas."
+		],
+		"steps": [
+			"Tensa el core y retrae las escápulas.",
+			"Lleva la barra hacia la parte alta del abdomen tirando de los codos hacia atrás.",
+			"Aprieta bien la espalda al final del recorrido.",
+			"Acompaña el peso de vuelta a la posición inicial hasta extender del todo los brazos.",
+			"Al final de la repetición, deja que las escápulas se separen un poco sin redondear la zona lumbar."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Codos atrás",
+			"Junta las escápulas",
+			"Controla la vuelta",
+			"Muñecas rectas"
+		],
+		"mistakes": [
+			"Echarse demasiado atrás",
+			"Tirar con impulso",
+			"Encoger los hombros",
+			"Redondear la zona lumbar",
+			"Tirar solo con los bíceps"
+		]
+	},
+	"cable-bar-tricep-pushdown-extension": {
+		"description": "Ejercicio de aislamiento en polea con barra recta que trabaja el tríceps para ganar fuerza y masa en los brazos; se suele ajustar cambiando el peso o el accesorio.",
+		"breathing": "Suelta el aire al bajar la barra; inspira mientras la acompañas de vuelta arriba.",
+		"safety": [
+			"Mantén la columna neutra",
+			"No balancees el cuerpo con peso alto",
+			"Para si notas un dolor punzante en el codo"
+		],
+		"steps": [
+			"Tensa el core e inclínate un poco hacia delante desde la cadera.",
+			"Baja la barra hacia los muslos extendiendo los codos.",
+			"Aprieta fuerte el tríceps abajo.",
+			"Sube la barra despacio hasta la altura del pecho, con los codos pegados a los costados."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Aprieta abajo",
+			"Muñecas rectas",
+			"Sin impulso"
+		],
+		"mistakes": [
+			"Abrir los codos",
+			"Empujar con el peso del cuerpo",
+			"Doblar las muñecas",
+			"Adelantar los codos"
+		]
+	},
+	"cable-lat-pull-down-wide-grip": {
+		"description": "Tirón vertical en polea con agarre prono abierto que trabaja dorsales y redondo mayor; se usa mucho para ganar amplitud de espalda y fuerza en el tren superior.",
+		"breathing": "Suelta el aire al bajar la barra; inspira al devolverla a la posición inicial.",
+		"safety": [
+			"No bajes la barra por detrás de la cabeza",
+			"Mantén la zona lumbar neutra",
+			"No dejes que las placas choquen entre repeticiones"
+		],
+		"steps": [
+			"Baja las escápulas y llévalas atrás.",
+			"Lleva la barra hacia la parte alta del pecho.",
+			"Tira de los codos hacia abajo y un poco hacia atrás.",
+			"Aprieta bien los dorsales abajo.",
+			"Controla la barra de vuelta arriba hasta extender del todo los brazos."
+		],
+		"cues": [
+			"Codos abajo",
+			"Pecho arriba",
+			"Hombros lejos de las orejas",
+			"Tira con los codos"
+		],
+		"mistakes": [
+			"Echarse demasiado atrás",
+			"Dar tirones con impulso",
+			"Bajar la barra por detrás de la nuca",
+			"Encoger los hombros arriba"
+		]
+	},
+	"cable-rope-tricep-pushdown-extension": {
+		"description": "Ejercicio de aislamiento en polea que trabaja el tríceps para ganar volumen en los brazos y fuerza de empuje; la cuerda permite más recorrido abajo.",
+		"breathing": "Suelta el aire al bajar la cuerda; inspira al volver a la posición inicial.",
+		"safety": [
+			"Mantén las muñecas neutras para no sobrecargarlas",
+			"No uses tanto peso que pierdas la técnica"
+		],
+		"steps": [
+			"Tensa el core y pega los codos a los costados.",
+			"Extiende los codos para bajar la cuerda hasta tener los brazos totalmente rectos.",
+			"Abre los extremos de la cuerda abajo para contraer al máximo.",
+			"Haz una breve pausa y vuelve despacio a la posición inicial.",
+			"No muevas los codos durante todo el movimiento."
+		],
+		"cues": [
+			"Codos pegados a las costillas",
+			"Abre la cuerda",
+			"Aprieta el tríceps",
+			"Sin balanceos"
+		],
+		"mistakes": [
+			"Abrir los codos",
+			"Tirar con impulso",
+			"Adelantar los hombros",
+			"Acortar el recorrido"
+		]
+	},
+	"cable-v-handle-seated-row": {
+		"description": "Tirón horizontal en polea con agarre en V que trabaja dorsales y la zona media de la espalda para ganar grosor y fuerza en el tren superior.",
+		"breathing": "Suelta el aire al llevar el agarre hacia el torso; inspira al extender los brazos de vuelta a la posición inicial.",
+		"safety": [
+			"Mantén la columna neutra",
+			"No des tirones",
+			"Para si notas un dolor punzante en la zona lumbar"
+		],
+		"steps": [
+			"Tensa el core y mantén el pecho erguido.",
+			"Lleva el agarre hacia la parte baja del abdomen tirando de los codos hacia atrás.",
+			"Junta las escápulas al final del recorrido.",
+			"Haz una breve pausa y acompaña el peso de vuelta al inicio.",
+			"Deja que los brazos se extiendan del todo y que los hombros se estiren hacia delante."
+		],
+		"cues": [
+			"Codos atrás",
+			"Pecho arriba",
+			"Aprieta la espalda",
+			"Controla la vuelta",
+			"Hombros abajo"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Echarse demasiado atrás",
+			"Tirar con impulso",
+			"Encoger los hombros",
+			"Recorrido incompleto"
+		]
+	},
+	"cat-cow-pose": {
+		"description": "Secuencia suave de yoga que alterna flexión y extensión de la columna para ganar flexibilidad en la espalda y activar el core; se usa para calentar, ganar movilidad y aliviar el estrés.",
+		"breathing": "Inspira hondo al pasar a la vaca para abrir el pecho y suelta todo el aire al pasar al gato para activar el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda o cuello",
+			"Si te molestan las muñecas, apóyate en los puños o en bloques",
+			"Muévete siempre sin dolor",
+			"Consulta a un profesional si tienes lesiones recientes"
+		],
+		"steps": [
+			"Inspira y deja caer el abdomen hacia el suelo, arqueando la espalda y subiendo el coxis mientras miras hacia arriba.",
+			"Suelta el aire y redondea la columna hacia el techo, metiendo el coxis y llevando la barbilla al pecho.",
+			"Pasa de una postura a otra con fluidez, al ritmo de la respiración, durante 5–10 ciclos.",
+			"Reparte el peso por igual entre manos y rodillas en todo momento.",
+			"Termina volviendo a la posición neutra a cuatro patas."
+		],
+		"cues": [
+			"Empieza desde el coxis",
+			"Muévete al ritmo de la respiración",
+			"Cuello largo",
+			"Reparte el peso en las manos"
+		],
+		"mistakes": [
+			"Ir con prisas entre posturas",
+			"Forzar el cuello",
+			"Hundir los hombros",
+			"Aguantar la respiración"
+		]
+	},
+	"childs-pose": {
+		"description": "Postura de yoga restaurativa que estira con suavidad la espalda, la cadera y los muslos para relajarse y aliviar el estrés; se suele usar para descansar entre posturas o para recuperarse.",
+		"breathing": "Inspira hondo llevando el abdomen contra los muslos y suelta el aire para soltar tensión y hundirte más.",
+		"safety": [
+			"Si te duelen las rodillas, pon algo acolchado debajo",
+			"Apoya la cabeza en algo si la frente no llega al suelo",
+			"Evítalo si tienes una lesión aguda de espalda",
+			"Consulta a un profesional",
+			"En el embarazo, separa las rodillas para no presionar el abdomen",
+			"No lo hagas justo después de comer",
+			"Relaja el cuello para no cargarlo"
+		],
+		"steps": [
+			"Suelta el aire y lleva el torso hacia delante entre los muslos.",
+			"Apoya la frente en la esterilla o en un soporte.",
+			"Estira los brazos hacia delante con las palmas abajo o déjalos junto al cuerpo con las palmas arriba.",
+			"Relaja todo el cuerpo en la postura.",
+			"Respira hondo y mantén la postura de 30 segundos a varios minutos.",
+			"Inspira y sube el torso despacio hasta quedar de rodillas."
+		],
+		"cues": [
+			"Hombros lejos de las orejas",
+			"Respira hacia la espalda",
+			"Mirada suave hacia abajo",
+			"Cuello neutro",
+			"Deja caer la cadera",
+			"Muslos suaves contra el abdomen"
+		],
+		"mistakes": [
+			"Forzar la frente al suelo y cargar el cuello",
+			"Redondear demasiado la parte alta de la espalda",
+			"Tensar los hombros",
+			"Rodillas demasiado juntas que aprietan el abdomen",
+			"Aguantar la respiración en vez de relajarse",
+			"Seguir pese a las molestias en las rodillas"
+		]
+	},
+	"chin-up": {
+		"description": "Tirón vertical con el peso corporal y agarre supino en barra de dominadas que trabaja dorsales y bíceps para ganar fuerza y músculo en el tren superior; se usa mucho en calistenia para hipertrofia y fuerza de tirón.",
+		"breathing": "Inspira al bajar y suelta el aire al subir, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o codo",
+			"Comprueba que la barra aguanta tu peso",
+			"Progresa poco a poco desde las versiones asistidas",
+			"Mantén la columna neutra para no hiperextender",
+			"Para si el agarre falla de repente"
+		],
+		"steps": [
+			"Tensa el core y lleva los hombros abajo y atrás.",
+			"Tira de los codos hacia abajo para llevar el pecho a la barra.",
+			"Sigue hasta que la barbilla pase la barra.",
+			"Haz una breve pausa arriba.",
+			"Baja con control hasta extender del todo los brazos.",
+			"Repite sin balancearte."
+		],
+		"cues": [
+			"Pecho a la barra",
+			"Codos a las costillas",
+			"Hombros lejos de las orejas",
+			"Core tenso, sin balanceo",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Balancearse para coger impulso",
+			"No bajar hasta colgar del todo",
+			"Estirar el cuello para pasar la barra",
+			"Adelantar los hombros",
+			"Arquear demasiado la zona lumbar"
+		]
+	},
+	"dips": {
+		"description": "Empuje vertical con el peso corporal en paralelas que trabaja tríceps y pecho para ganar fuerza en el tren superior; la inclinación del torso cambia el énfasis entre pecho y tríceps.",
+		"breathing": "Inspira hondo al bajar; suelta el aire con fuerza al subir.",
+		"safety": [
+			"Para si notas un dolor punzante en la articulación del hombro",
+			"Comprueba que las barras son estables antes de subirte",
+			"No bajes demasiado si tienes poca movilidad de hombro"
+		],
+		"steps": [
+			"Retrae las escápulas y tensa el core para estabilizar el torso.",
+			"Baja doblando los codos hasta que los hombros queden por debajo de los codos.",
+			"Mantén los codos bastante cerca del cuerpo, sin abrirlos demasiado.",
+			"Inclínate un poco hacia delante para trabajar el pecho o mantente erguido para el tríceps.",
+			"Empuja con las palmas para extender los brazos y volver a la posición inicial."
+		],
+		"cues": [
+			"Hombros abajo y atrás",
+			"Codos cerrados",
+			"Pecho arriba",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Encoger los hombros hacia las orejas",
+			"Abrir demasiado los codos",
+			"Coger impulso o balancear las piernas",
+			"Recorrido incompleto"
+		]
+	},
+	"dumbbell-alternating-curl": {
+		"description": "El curl alterno con mancuernas aísla el bíceps flexionando un codo cada vez con supinación, para ganar fuerza y masa en los brazos y corregir descompensaciones; se suele hacer de pie.",
+		"breathing": "Inspira al bajar y suelta el aire al subir la mancuerna; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"No uses mucho peso si te duele el codo",
+			"Calienta antes hombros y codos",
+			"Para si notas un dolor punzante en muñecas o codos",
+			"Usa poco peso hasta dominar la técnica"
+		],
+		"steps": [
+			"Mantén los brazos fijos y los codos pegados al torso.",
+			"Suelta el aire y sube una mancuerna hacia el hombro, girando la muñeca para que la palma mire hacia arriba.",
+			"Aprieta el bíceps arriba y haz una breve pausa.",
+			"Inspira y baja la mancuerna despacio hasta extender del todo el brazo, deshaciendo el giro de muñeca.",
+			"Sube enseguida el otro brazo y ve alternando."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Gira la muñeca al subir",
+			"Aprieta arriba",
+			"Controla la bajada",
+			"Sin balancear el cuerpo"
+		],
+		"mistakes": [
+			"Balancearse para coger impulso",
+			"Abrir los codos",
+			"Recorrido incompleto",
+			"Echarse atrás para ayudarse",
+			"No girar del todo la muñeca"
+		]
+	},
+	"dumbbell-bent-over-row": {
+		"description": "Remo inclinado con mancuernas que trabaja dorsales, romboides y trapecio para ganar fuerza en la espalda y mejorar la postura; ideal para ganar fuerza y músculo en los ejercicios de tirón.",
+		"breathing": "Inspira al bajar; suelta el aire al tirar y apretar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la zona lumbar",
+			"Mantén la columna neutra para no cargar la espalda",
+			"Usa un tempo controlado",
+			"Activa el core para ganar estabilidad",
+			"No subas tanto el peso que pierdas la técnica"
+		],
+		"steps": [
+			"Tensa el core e inspira.",
+			"Lleva las mancuernas hacia las costillas tirando de los codos hacia atrás.",
+			"Junta las escápulas arriba.",
+			"Haz una breve pausa.",
+			"Suelta el aire y baja las mancuernas con control hasta extender del todo los brazos.",
+			"Haz todas las repeticiones.",
+			"Ponte de pie para recolocarte."
+		],
+		"cues": [
+			"Tira con los codos",
+			"Junta las escápulas",
+			"Columna siempre neutra",
+			"Core tenso",
+			"Bisagra de cadera"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Tirar con impulso",
+			"Abrir los codos",
+			"No extender del todo los brazos",
+			"Cargar el cuello por la posición de la cabeza"
+		]
+	},
+	"dumbbell-fly": {
+		"description": "Ejercicio de aislamiento con mancuernas en banco plano que trabaja el pectoral mayor mediante aducción horizontal, para ganar masa en el pecho y mejorar la movilidad del hombro.",
+		"breathing": "Inspira hondo al bajar las mancuernas; suelta el aire con fuerza al volver a juntarlas.",
+		"safety": [
+			"No bajes demasiado si has tenido problemas de hombro.",
+			"Controla el movimiento",
+			"No rebotes abajo."
+		],
+		"steps": [
+			"Inspira y baja las mancuernas abriendo los brazos en un arco amplio.",
+			"Para cuando los brazos queden paralelos al suelo o notes un buen estiramiento en el pecho.",
+			"Suelta el aire y aprieta el pecho para cerrar los brazos y volver a la posición inicial.",
+			"Mantén el mismo ángulo de codo durante todo el movimiento."
+		],
+		"cues": [
+			"Como si abrazaras un árbol",
+			"Codos fijos",
+			"Aprieta arriba",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Convertirlo en un press doblando los codos",
+			"Chocar las mancuernas arriba",
+			"Bajar demasiado y cargar los hombros",
+			"Tirar con impulso"
+		]
+	},
+	"dumbbell-goblet-squat": {
+		"description": "Variante de sentadilla con carga delante, con una mancuerna sujeta contra el pecho, que trabaja cuádriceps y glúteos para ganar fuerza y estabilidad en el tren inferior; ayuda a mantener el torso erguido y a aprender bien la técnica de sentadilla.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire al subir.",
+		"safety": [
+			"No te inclines demasiado hacia delante, para proteger la espalda",
+			"Usa poco peso hasta dominar la técnica",
+			"Para si te duelen las rodillas"
+		],
+		"steps": [
+			"Lleva la cadera atrás y dobla las rodillas para bajar, con el torso erguido.",
+			"Baja hasta que los muslos queden paralelos al suelo o hasta donde te permita tu movilidad.",
+			"Empuja con los talones y el medio pie para extender cadera y rodillas y ponerte bien erguido.",
+			"Aprieta los glúteos arriba sin arquear la espalda."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodillas en línea con los pies",
+			"Core tenso",
+			"Codos por dentro de las rodillas"
+		],
+		"mistakes": [
+			"Rodillas hacia dentro",
+			"Redondear la zona lumbar",
+			"Levantar los talones"
+		]
+	},
+	"dumbbell-hammer-curl": {
+		"description": "Curl martillo con mancuernas y agarre neutro que trabaja el braquial y el braquiorradial para ganar grosor en los brazos y fuerza de agarre; un ejercicio de aislamiento de pie para desarrollar los brazos.",
+		"breathing": "Inspira al bajar las mancuernas y suelta el aire al subirlas, con el core tenso.",
+		"safety": [
+			"No uses mucho peso si te duele el codo",
+			"Usa menos peso para no sobrecargar las muñecas",
+			"Relaja los hombros para que no trabaje el trapecio"
+		],
+		"steps": [
+			"Mantén los brazos fijos y los codos pegados a los costados.",
+			"Dobla los codos para subir las mancuernas hacia los hombros.",
+			"Aprieta antebrazos y braquial arriba durante un segundo.",
+			"Extiende los codos despacio para bajar las mancuernas a la posición inicial.",
+			"Mantén el agarre neutro durante todo el movimiento."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Palmas enfrentadas",
+			"Controla la bajada",
+			"Aprieta arriba",
+			"Sin balancear el cuerpo"
+		],
+		"mistakes": [
+			"Balancear el torso para coger impulso",
+			"Abrir los codos",
+			"Recorrido incompleto",
+			"Apretar demasiado el agarre abajo"
+		]
+	},
+	"dumbbell-incline-bench-press": {
+		"description": "Press inclinado con mancuernas que trabaja la parte alta del pecho, el deltoides anterior y el tríceps para ganar fuerza y masa muscular en el tren superior; se suele ajustar con el peso y la inclinación del banco.",
+		"breathing": "Inspira al bajar; suelta el aire con fuerza al empujar y mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Usa un peso que puedas controlar del todo",
+			"Mantén el banco a 30–45 grados",
+			"Activa el core para proteger la espalda",
+			"No dejes caer las mancuernas",
+			"Consulta a un profesional si tienes problemas de hombro"
+		],
+		"steps": [
+			"Retrae las escápulas y tensa el core.",
+			"Inspira y baja las mancuernas a los lados de la parte alta del pecho, con los codos a 45 grados.",
+			"Haz una breve pausa abajo.",
+			"Suelta el aire y empuja las mancuernas hacia arriba apretando el pecho.",
+			"Deja los codos un poco flexionados arriba.",
+			"Haz todas las repeticiones y apoya las mancuernas en los muslos para incorporarte."
+		],
+		"cues": [
+			"Codos a 45 grados",
+			"Junta las escápulas",
+			"Empuja con el pecho",
+			"Pies bien apoyados",
+			"No arquees la espalda"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar las mancuernas en el pecho",
+			"Empujar con impulso",
+			"Encoger los hombros",
+			"Arquear demasiado la zona lumbar"
+		]
+	},
+	"dumbbell-lateral-raise": {
+		"description": "Ejercicio de aislamiento con mancuernas que trabaja el deltoides lateral para ganar anchura y estabilidad en los hombros; se suele programar para hipertrofia y estética del tren superior.",
+		"breathing": "Inspira al bajar las mancuernas; suelta el aire al subirlas, con el core tenso.",
+		"safety": [
+			"No uses mucho peso, para no coger impulso ni sobrecargarte",
+			"Para si te duele el hombro",
+			"Gira el hombro un poco hacia fuera para proteger el manguito rotador",
+			"Mantén la columna neutra",
+			"Empieza con poco peso hasta dominar la técnica"
+		],
+		"steps": [
+			"Activa el core y retrae las escápulas.",
+			"Suelta el aire y sube las mancuernas hacia los lados, guiando con los codos.",
+			"Arriba, gira un poco los pulgares hacia arriba.",
+			"Haz una breve pausa cuando los brazos queden paralelos al suelo.",
+			"Inspira y baja las mancuernas despacio y con control hasta el inicio.",
+			"Mantén la tensión en los hombros sin balancearte."
+		],
+		"cues": [
+			"Guía con los codos",
+			"Codos un poco flexionados",
+			"Pulgares arriba al final",
+			"Hombros abajo",
+			"Core tenso",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Balancearse para coger impulso",
+			"Encoger los hombros",
+			"Bloquear los codos",
+			"Subir demasiado",
+			"Girar los hombros hacia dentro",
+			"Arquear la espalda"
+		]
+	},
+	"dumbbell-lunge": {
+		"description": "Zancada con mancuernas que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza en el tren inferior, equilibrio y potencia funcional; se suele alternar de pierna para entrenar cada lado por separado.",
+		"breathing": "Inspira al bajar en la zancada; suelta el aire al empujar para volver de pie, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla o cadera",
+			"Usa menos peso si te cuesta mantener el equilibrio",
+			"Consulta a un profesional si tienes problemas articulares previos",
+			"Mantén la columna neutra para no cargar la espalda",
+			"Si eres principiante, empieza con el peso corporal"
+		],
+		"steps": [
+			"Inspira y da un paso adelante con un pie, apoyando primero el talón.",
+			"Dobla las dos rodillas para bajar la cadera hasta que el muslo de delante quede paralelo al suelo y la rodilla de atrás quede justo por encima.",
+			"Mantén la rodilla de delante sobre el tobillo y el torso erguido.",
+			"Suelta el aire y empuja con el talón de delante para extender las rodillas y volver al inicio.",
+			"Lleva el pie de delante junto al de atrás.",
+			"Alterna las piernas en cada repetición."
+		],
+		"cues": [
+			"Rodillas en línea con los pies",
+			"Core tenso, pecho arriba",
+			"Empuja con el talón de delante",
+			"Paso en línea con la cadera",
+			"Torso erguido"
+		],
+		"mistakes": [
+			"Rodilla hacia dentro",
+			"Inclinarse demasiado hacia delante",
+			"Rodilla de delante más allá de la punta del pie",
+			"Pasos de distinta longitud",
+			"Perder el equilibrio por ir con prisas"
+		]
+	},
+	"dumbbell-row": {
+		"description": "Tirón horizontal a un brazo con mancuerna y apoyo en banco que trabaja dorsales y parte alta de la espalda para ganar fuerza y corregir descompensaciones.",
+		"breathing": "Suelta el aire al subir el peso; inspira al bajarlo.",
+		"safety": [
+			"Asegúrate de que el banco es estable",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Lleva la mancuerna hacia la cadera tirando del codo hacia atrás.",
+			"Arriba, lleva la escápula hacia la columna.",
+			"Baja el peso con control hasta extender del todo el brazo.",
+			"Mantén el torso estable, sin girarlo."
+		],
+		"cues": [
+			"Codo atrás",
+			"Espalda recta",
+			"No gires el torso",
+			"Aprieta arriba"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Tirar con impulso",
+			"Tirar demasiado alto",
+			"Girar el torso"
+		]
+	},
+	"dumbbell-shoulder-press": {
+		"description": "Empuje vertical con mancuernas que trabaja el deltoides anterior y el tríceps para ganar fuerza por encima de la cabeza; se suele hacer sentado para tener más estabilidad y aislar mejor.",
+		"breathing": "Inspira al bajar las mancuernas a la altura de los hombros y suelta el aire con fuerza al empujar hacia arriba.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"Pon el respaldo muy inclinado o a 90 grados",
+			"Empieza con poco peso hasta dominar la estabilidad",
+			"No adelantes el cuello en exceso"
+		],
+		"steps": [
+			"Tensa el core y empuja las mancuernas en vertical hasta extender del todo los brazos.",
+			"Arriba, acerca un poco las mancuernas sin que lleguen a tocarse.",
+			"Baja las mancuernas con control hasta que los pulgares lleguen a la altura de las orejas.",
+			"Mantén los antebrazos verticales durante toda la bajada.",
+			"Haz las repeticiones que quieras."
+		],
+		"cues": [
+			"Costillas abajo",
+			"Bíceps junto a las orejas",
+			"Empuja hacia el techo",
+			"Controla la bajada",
+			"Muñecas sobre los codos"
+		],
+		"mistakes": [
+			"Arquear demasiado la zona lumbar",
+			"Abrir demasiado los codos",
+			"Ayudarse con las piernas (si estás sentado)",
+			"Recortar el recorrido",
+			"Chocar las mancuernas arriba"
+		]
+	},
+	"easy-pose": {
+		"description": "Postura básica de yoga, sentado con las piernas cruzadas de forma cómoda, que mejora la movilidad de cadera y la alineación de la columna; se usa a menudo para meditar y ganar estabilidad.",
+		"breathing": "Inspira para alargar la columna; suelta el aire para asentar la cadera y mantén el core activo mientras sostienes la postura.",
+		"safety": [
+			"Si te duelen las rodillas, eleva más la cadera con algún soporte.",
+			"No fuerces las rodillas hacia el suelo."
+		],
+		"steps": [
+			"Alarga la columna, llevando la coronilla hacia el techo.",
+			"Relaja los hombros hacia abajo y atrás, lejos de las orejas.",
+			"Apoya las manos en los muslos o júntalas en Anjali Mudra (posición de oración).",
+			"Mantén la pelvis neutra y respira hondo hacia el abdomen.",
+			"Mantén la postura el tiempo que quieras."
+		],
+		"cues": [
+			"Espalda erguida",
+			"Hombros abajo",
+			"Rodillas por debajo de la cadera",
+			"Cuello largo",
+			"Apoya bien los isquiones"
+		],
+		"mistakes": [
+			"Encorvar la parte alta de la espalda",
+			"Encoger los hombros",
+			"Rodillas más altas que la cadera (sin soporte)",
+			"Aguantar la respiración"
+		]
+	},
+	"floor-board-straight-leg-calf-stretch": {
+		"description": "Estiramiento de pie contra la pared que trabaja el gastrocnemio para ganar flexibilidad en los gemelos y flexión dorsal del tobillo; se suele usar en el calentamiento, en rutinas de movilidad o después de entrenar para soltar tensión.",
+		"breathing": "Inspira hondo por la nariz y suelta el aire despacio por la boca mientras te relajas en el estiramiento; respira de forma constante para no tensarte.",
+		"safety": [
+			"Calienta antes con una actividad suave",
+			"Para si notas un dolor punzante",
+			"Consulta a un profesional si tienes lesiones",
+			"Evítalo si tienes una rotura de gemelo reciente"
+		],
+		"steps": [
+			"Dobla la rodilla de delante y lleva la cadera hacia delante.",
+			"Mantén la pierna de atrás recta y el talón en el suelo.",
+			"Nota el estiramiento en el gemelo de la pierna de atrás.",
+			"Mantén la posición sin moverte.",
+			"Respira hondo y relájate en el estiramiento.",
+			"Suelta y cambia de pierna."
+		],
+		"cues": [
+			"Talón en el suelo",
+			"Pierna de atrás recta",
+			"Inclínate desde la cadera",
+			"Respira con calma",
+			"Hombros relajados"
+		],
+		"mistakes": [
+			"Rebotar en el estiramiento",
+			"Levantar el talón",
+			"Doblar la rodilla de atrás",
+			"Inclinarse con demasiada fuerza",
+			"Aguantar la respiración"
+		]
+	},
+	"hand-release-push-up": {
+		"description": "Variante de empuje horizontal con el peso corporal que trabaja pecho, hombros y tríceps para ganar fuerza en el tren superior y estabilidad en el core; al despegar las manos abajo se elimina el impulso y se hace el recorrido completo.",
+		"breathing": "Inspira al bajar; suelta el aire con fuerza al empujar; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de muñeca u hombro",
+			"Calienta hombros y muñecas",
+			"Para si pierdes la técnica",
+			"Si eres principiante, hazlas con las rodillas apoyadas"
+		],
+		"steps": [
+			"Inspira y dobla los codos para bajar el pecho al suelo, con los codos a 45 grados del torso.",
+			"Cuando el pecho toque el suelo, retrae las escápulas y despega un momento las manos.",
+			"Vuelve a apoyar las manos bajo los hombros.",
+			"Suelta el aire y empuja con las manos hasta extender del todo los brazos, subiendo el cuerpo como un bloque.",
+			"Mantén el cuerpo en línea recta en todo momento.",
+			"Haz todas las repeticiones."
+		],
+		"cues": [
+			"Cuerpo rígido",
+			"Codos a 45 grados",
+			"Aprieta el pecho arriba",
+			"Sin hundir la cadera",
+			"Mirada abajo, cuello neutro"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Cadera hundida",
+			"Subir haciendo la ola",
+			"No despegar del todo las manos",
+			"Arquear la zona lumbar"
+		]
+	},
+	"high-knees": {
+		"description": "Ejercicio dinámico de cardio con el peso corporal que consiste en subir las rodillas alternas y rápido hasta la altura del pecho; trabaja el tren inferior y el core para ganar resistencia cardiovascular y coordinación, ideal para calentar y para HIIT.",
+		"breathing": "Inspira por la nariz al bajar la rodilla; suelta el aire con fuerza al subirla y mover el brazo.",
+		"safety": [
+			"Usa calzado que sujete bien, sobre una superficie firme.",
+			"Para si te duelen las articulaciones.",
+			"Evítalo si tienes una lesión aguda en el tren inferior.",
+			"Progresa poco a poco desde la marcha.",
+			"Consulta al médico si las molestias persisten."
+		],
+		"steps": [
+			"Sube con fuerza la rodilla derecha hacia el pecho, hasta la horizontal.",
+			"Lleva el brazo izquierdo adelante hasta la altura de la barbilla.",
+			"Apoya suave el pie derecho sobre la parte delantera y cambia a la rodilla izquierda.",
+			"Sube la rodilla izquierda mientras llevas adelante el brazo derecho.",
+			"Alterna rápido, con apoyos cortos y ligeros.",
+			"Mantén el core tenso y el cuerpo erguido en todo momento."
+		],
+		"cues": [
+			"Rodillas bien arriba.",
+			"Brazos enérgicos.",
+			"Apoyos ligeros.",
+			"Erguido.",
+			"Core tenso."
+		],
+		"mistakes": [
+			"Encorvarse hacia delante.",
+			"Pisar fuerte.",
+			"Rodillas demasiado bajas.",
+			"Cruzar los brazos por delante del cuerpo.",
+			"Balancearse de lado a lado."
+		]
+	},
+	"kettlebell-swing": {
+		"description": "Bisagra de cadera balística con kettlebell que trabaja glúteos e isquiotibiales para ganar potencia explosiva y forma física; muy usado en entrenamiento funcional.",
+		"breathing": "Inspira rápido cuando la kettlebell pasa hacia atrás entre las piernas; suelta el aire con fuerza (con un siseo) al lanzar la cadera adelante.",
+		"safety": [
+			"Mantén la columna neutra en todo momento",
+			"Asegura bien el agarre antes de llevar la kettlebell atrás",
+			"Para si la técnica empeora por el cansancio"
+		],
+		"steps": [
+			"Lleva la kettlebell atrás entre las piernas, bien arriba hacia la ingle, con los antebrazos cerca de los muslos.",
+			"Lanza la cadera adelante con fuerza y aprieta los glúteos para impulsar la kettlebell hasta la altura del pecho.",
+			"Mantén los brazos rectos y sueltos; deja que el impulso de la cadera mueva el peso.",
+			"Deja que la kettlebell caiga sola y espera hasta el último momento para llevar la cadera atrás.",
+			"Absorbe el peso con los isquiotibiales y la cadera para enlazar directamente con la siguiente repetición."
+		],
+		"cues": [
+			"La cadera empuja, los brazos guían",
+			"Cadera explosiva",
+			"Plancha arriba",
+			"Pies bien plantados",
+			"Brazos pegados al llevarla atrás"
+		],
+		"mistakes": [
+			"Hacer sentadilla en vez de bisagra",
+			"Subir con los hombros",
+			"Redondear la zona lumbar",
+			"Hiperextender la cadera arriba"
+		]
+	},
+	"lying-hamstring-stretch": {
+		"description": "Estiramiento con el peso corporal que alarga los isquiotibiales para mejorar la movilidad de cadera y rodilla y reducir el riesgo de lesión; mantenlo 20–30 segundos por lado.",
+		"breathing": "Inspira hondo para relajarte y suelta el aire para profundizar el estiramiento con suavidad.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda",
+			"Para si notas un dolor punzante",
+			"Calienta antes",
+			"Consulta al médico si tienes lesiones",
+			"Deja la rodilla un poco flexionada para proteger la articulación"
+		],
+		"steps": [
+			"Dobla una rodilla y llévala hacia el pecho.",
+			"Coloca las manos detrás del muslo, justo por encima de la rodilla.",
+			"Estira la pierna levantada hacia el techo, con la rodilla un poco flexionada.",
+			"Acerca la pierna con suavidad hasta notar el estiramiento en los isquiotibiales.",
+			"Mantén la zona lumbar pegada al suelo.",
+			"Mantén la posición respirando hondo.",
+			"Baja la pierna y cambia de lado."
+		],
+		"cues": [
+			"Espalda pegada al suelo",
+			"Rodilla suelta, sin bloquear",
+			"Cadera nivelada",
+			"Respira con calma",
+			"Relájate en el estiramiento"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Rebotar o dar tirones",
+			"Forzar la pierna demasiado arriba",
+			"Aguantar la respiración",
+			"Redondear los hombros"
+		]
+	},
+	"machine-lat-pull-down-wide-grip": {
+		"description": "Tirón vertical en máquina de jalón con agarre prono abierto que trabaja los dorsales para ganar amplitud y fuerza en la espalda; se usa mucho para hipertrofia y como progresión hacia las dominadas.",
+		"breathing": "Inspira al extender los brazos arriba; suelta el aire al bajar la barra, con el core tenso.",
+		"safety": [
+			"Evítalo si tienes un pinzamiento agudo de hombro.",
+			"Usa un agarre que no te cargue los hombros.",
+			"Mantén el torso estable para no cargar la zona lumbar.",
+			"Extiende del todo los brazos sin bloquear los codos."
+		],
+		"steps": [
+			"Baja las escápulas y lleva la barra hacia la parte alta del pecho.",
+			"Tira de los codos hacia abajo y atrás para activar los dorsales.",
+			"Junta las escápulas abajo.",
+			"Haz una breve pausa para contraer al máximo.",
+			"Extiende los brazos despacio para devolver la barra arriba.",
+			"Mantén una ligera inclinación atrás sin coger impulso."
+		],
+		"cues": [
+			"Tira con los dorsales, no con los brazos.",
+			"Codos a los costados.",
+			"Pecho arriba, costillas abajo.",
+			"Hombros abajo antes de tirar.",
+			"Controla la subida."
+		],
+		"mistakes": [
+			"Echarse demasiado atrás para coger impulso.",
+			"Bajar la barra por detrás de la nuca.",
+			"Agarrar demasiado abierto y perder recorrido.",
+			"Encoger los hombros arriba.",
+			"Tirar sobre todo con los bíceps."
+		]
+	},
+	"machine-leg-extension": {
+		"description": "Ejercicio de aislamiento en máquina que trabaja los cuádriceps extendiendo la rodilla para ganar fuerza, masa y estabilidad en la rodilla; ideal para aislar la parte delantera del muslo sin implicar otros músculos.",
+		"breathing": "Inspira al bajar el peso y suelta el aire al extender las piernas. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"No bloquees del todo las rodillas, para no cargar la articulación",
+			"Ajusta bien la máquina para alinear las rodillas",
+			"Usa un peso moderado para reducir el cizallamiento en las rodillas",
+			"Consulta a un profesional si tienes lesiones de rodilla"
+		],
+		"steps": [
+			"Suelta el aire y extiende las piernas contrayendo los cuádriceps.",
+			"Estira las piernas hasta casi extenderlas del todo, sin bloquear las rodillas.",
+			"Haz una breve pausa arriba y aprieta los cuádriceps.",
+			"Inspira y baja la palanca despacio y con control.",
+			"Haz las repeticiones que quieras sin perder la técnica."
+		],
+		"cues": [
+			"Aprieta los cuádriceps arriba",
+			"Espalda pegada al respaldo",
+			"Controla la bajada",
+			"Rodillas alineadas con el eje"
+		],
+		"mistakes": [
+			"Bloquear las rodillas arriba",
+			"Subir con impulso",
+			"Despegar la espalda del asiento",
+			"Rodillo mal colocado en las espinillas"
+		]
+	},
+	"machine-leg-press": {
+		"description": "Empuje en máquina para el tren inferior que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza y masa en las piernas; con la espalda apoyada, permite cargar pesado con más seguridad que la sentadilla con peso libre.",
+		"breathing": "Inspira al bajar la plataforma, suelta el aire con fuerza al empujarla y mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla o una lesión en la zona lumbar",
+			"Usa menos peso si tienes poca movilidad",
+			"No rebotes nunca el peso abajo",
+			"Ajusta la posición de los pies para cargar menos las rodillas",
+			"Consulta a un profesional si tienes alguna patología previa",
+			"Usa siempre los seguros de la máquina"
+		],
+		"steps": [
+			"Inspira y dobla las rodillas para bajar la plataforma hasta que los muslos queden paralelos al suelo.",
+			"Suelta el aire y empuja con los talones para extender las piernas y alejar la plataforma.",
+			"Mantén las rodillas en línea con los pies durante todo el movimiento.",
+			"Deja las rodillas un poco flexionadas al extender para no bloquearlas.",
+			"Controla la bajada sin dejar que las rodillas se vayan hacia dentro.",
+			"Tensa el core para mantener glúteos y espalda pegados al respaldo.",
+			"Vuelve a poner los seguros después de cada serie."
+		],
+		"cues": [
+			"Empuja con los talones",
+			"Espalda recta",
+			"Rodillas en línea con los pies",
+			"No bloquees las rodillas",
+			"Core bien tenso",
+			"Talones apoyados"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Bloquear las rodillas arriba",
+			"Empujar solo con las puntas",
+			"Dejar que las rodillas se vayan hacia dentro",
+			"Dejar caer el peso al bajar",
+			"Despegar la cadera del respaldo"
+		]
+	},
+	"machine-leg-press-moving-chair": {
+		"description": "Ejercicio compuesto en máquina que trabaja cuádriceps y glúteos para ganar fuerza en el tren inferior. Se suele usar como alternativa a la sentadilla con menos carga en la columna.",
+		"breathing": "Suelta el aire al empujar el peso e inspira al volver a la posición inicial.",
+		"safety": [
+			"No bloquees las rodillas al extender del todo",
+			"Pon los seguros al terminar",
+			"Para si la zona lumbar se despega del respaldo"
+		],
+		"steps": [
+			"Tensa el core y empuja con los talones para extender las piernas.",
+			"Para justo antes de bloquear las rodillas arriba.",
+			"Baja el peso con control hasta que las rodillas formen un ángulo de 90 grados.",
+			"Mantén la cadera bien apoyada en el asiento durante toda la repetición."
+		],
+		"cues": [
+			"Empuja con los talones",
+			"Rodillas en línea con los pies",
+			"Espalda pegada al respaldo",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Bloquear las rodillas al extender",
+			"Despegar la cadera del asiento",
+			"Empujar con las puntas",
+			"Recorrido incompleto"
+		]
+	},
+	"machine-low-row": {
+		"description": "Remo en máquina de discos con apoyo de pecho que trabaja la zona media y baja de los dorsales y los romboides para ganar grosor y fuerza en la espalda.",
+		"breathing": "Inspira al estirar los brazos hacia delante y suelta el aire al llevar los agarres hacia la cintura.",
+		"safety": [
+			"Comprueba que el asiento está bien fijado",
+			"No estires de más el hombro al empezar la repetición"
+		],
+		"steps": [
+			"Coge los agarres con agarre neutro y los brazos extendidos.",
+			"Empieza el tirón llevando los codos atrás, hacia la cadera.",
+			"Junta las escápulas al final del recorrido.",
+			"Tira hasta que los codos queden un poco por detrás del torso.",
+			"Acompaña el peso de vuelta al inicio notando el estiramiento en los dorsales.",
+			"Mantén el pecho apoyado en el respaldo durante toda la serie."
+		],
+		"cues": [
+			"Codos a la cadera",
+			"Junta las escápulas",
+			"Manos como ganchos",
+			"Pecho en el apoyo"
+		],
+		"mistakes": [
+			"Separar el pecho del apoyo",
+			"Encoger los hombros al tirar",
+			"Agarrar demasiado fuerte",
+			"Tirar con impulso"
+		]
+	},
+	"machine-row": {
+		"description": "Tirón horizontal en máquina que trabaja dorsales y trapecio para ganar grosor en la espalda; se suele hacer con agarre neutro para hipertrofia.",
+		"breathing": "Suelta el aire al tirar de los agarres hacia ti; inspira al extender los brazos hacia delante.",
+		"safety": [
+			"Mantén el pecho apoyado en el respaldo para proteger la zona lumbar.",
+			"No hiperextiendas la columna al final del tirón."
+		],
+		"steps": [
+			"Siéntate erguido con el pecho bien apoyado en el respaldo.",
+			"Lleva los codos atrás hasta pasar el torso.",
+			"Junta las escápulas al final del recorrido.",
+			"Haz una breve pausa para contraer al máximo la espalda.",
+			"Extiende los brazos despacio hacia delante hasta la posición inicial.",
+			"Al final, deja que los hombros se adelanten un poco para estirar del todo."
+		],
+		"cues": [
+			"Codos atrás",
+			"Pecho en el apoyo",
+			"Junta las escápulas",
+			"Hombros abajo",
+			"Controla la vuelta"
+		],
+		"mistakes": [
+			"Echarse demasiado atrás",
+			"Encoger los hombros",
+			"Dar tirones con impulso",
+			"Redondear la zona lumbar"
+		]
+	},
+	"machine-seated-chest-press": {
+		"description": "Empuje horizontal guiado en máquina que trabaja pecho, deltoides anterior y tríceps para ganar fuerza en el tren superior; ideal para hipertrofia, con una resistencia estable y controlada.",
+		"breathing": "Suelta el aire al empujar el peso hacia delante; inspira al volver a la posición inicial.",
+		"safety": [
+			"Comprueba que el asiento está bien fijado",
+			"No hiperextiendas los codos",
+			"Para si notas un dolor punzante en el hombro"
+		],
+		"steps": [
+			"Retrae las escápulas y tensa el core.",
+			"Empuja los agarres hacia delante extendiendo los codos hasta tener los brazos rectos.",
+			"Aprieta el pecho al final del recorrido.",
+			"Vuelve despacio a la posición inicial sin que las placas lleguen a tocarse."
+		],
+		"cues": [
+			"Empuja con las palmas",
+			"Espalda recta",
+			"Controla la excéntrica",
+			"Hombros abajo"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Encoger los hombros",
+			"Bloquear los codos de golpe",
+			"Empujar con impulso"
+		]
+	},
+	"pigeon-pose": {
+		"description": "Estiramiento de yoga para abrir la cadera que trabaja flexores de cadera, glúteos, piramidal y zona lumbar para ganar movilidad, soltar tensión y contrarrestar los efectos de estar sentado.",
+		"breathing": "Inspira para alargar la columna y abrir el pecho; suelta el aire para profundizar el estiramiento de cadera y soltar tensión.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla, cadera o zona lumbar",
+			"Usa soportes para nivelar la cadera",
+			"Flexiona el pie de delante para proteger la rodilla",
+			"Calienta antes la cadera",
+			"Consulta a un profesional si tienes lesiones",
+			"Adáptalo si tienes ciática o estás embarazada"
+		],
+		"steps": [
+			"Inspira y sube la pierna derecha al perro de tres patas.",
+			"Suelta el aire, dobla la rodilla y llévala detrás de la muñeca derecha, con el pie hacia la cadera izquierda.",
+			"Desliza la pierna izquierda recta hacia atrás, con el empeine en la esterilla.",
+			"Cuadra la cadera al frente y, si hace falta, pon un soporte bajo la cadera de delante.",
+			"Levanta el pecho y alarga la columna, o inclínate hacia delante sobre la pierna de delante.",
+			"Mantén 5–10 respiraciones, respirando hondo.",
+			"Para salir, apoya las manos, mete los dedos del pie de atrás y vuelve al perro boca abajo."
+		],
+		"cues": [
+			"Cadera cuadrada al frente",
+			"Pie de delante flexionado",
+			"Alarga la columna",
+			"Core activo",
+			"Respira hacia la cadera",
+			"Pierna de atrás neutra"
+		],
+		"mistakes": [
+			"Dejar que la cadera gire",
+			"Cargar el peso en la rodilla de delante",
+			"Forzar la espinilla en paralelo",
+			"Rotar la pierna de atrás hacia fuera",
+			"Redondear la espalda al inclinarte",
+			"Seguir pese a un dolor punzante"
+		]
+	},
+	"rowing-machine": {
+		"description": "Ejercicio cardiovascular de cuerpo completo en máquina de remo que trabaja piernas, espalda, core y brazos para ganar resistencia, fortalecer los músculos y quemar calorías imitando el gesto de remar.",
+		"breathing": "Suelta el aire con fuerza en la fase de tracción, al empujar y tirar; inspira en la recuperación, al extender los brazos e inclinarte hacia delante. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"No redondees la zona lumbar para no cargarla",
+			"Sujeta bien los pies para que no resbalen",
+			"No bloquees las rodillas para proteger las articulaciones",
+			"Consulta al médico si tienes problemas de espalda o de corazón",
+			"Progresa poco a poco para no pasarte",
+			"Mantén las muñecas rectas para no sobrecargarlas"
+		],
+		"steps": [
+			"Empuja con los talones hasta extender del todo las piernas, con el core activo.",
+			"Cuando las piernas estén casi extendidas, echa el torso 10–15 grados atrás desde la cadera.",
+			"Lleva el agarre a la parte baja de las costillas, con los codos cerca del cuerpo.",
+			"Estira los brazos hacia delante hasta extenderlos del todo.",
+			"Inclina el torso hacia delante desde la cadera, solo un poco.",
+			"Dobla las rodillas y desliza el asiento hacia delante con suavidad para volver al inicio."
+		],
+		"cues": [
+			"Primero las piernas",
+			"Luego el cuerpo",
+			"Al final los brazos",
+			"Columna neutra",
+			"Recuperación el doble de larga que la tracción",
+			"Agarre firme pero relajado"
+		],
+		"mistakes": [
+			"Tirar con los brazos demasiado pronto",
+			"Redondear la espalda en el ataque",
+			"Ir con prisas en la recuperación",
+			"Bloquear las rodillas al final",
+			"Encorvar los hombros",
+			"Echarse demasiado atrás"
+		]
+	},
+	"side-plank": {
+		"description": "Ejercicio isométrico de core que trabaja oblicuos y transverso del abdomen para ganar estabilidad lateral y equilibrio; se suele ajustar con el tiempo o apoyando la rodilla.",
+		"breathing": "Inspira por la nariz y suelta el aire por la boca; respira a ritmo constante sin aguantar el aire.",
+		"safety": [
+			"Evítalo si tienes una lesión de hombro o muñeca",
+			"Para si te duele la espalda o la cadera",
+			"Prioriza la técnica sobre el tiempo",
+			"Cuello neutro para no cargarlo",
+			"Usa una esterilla para apoyar cómodo el codo"
+		],
+		"steps": [
+			"Activa el core y aprieta los glúteos.",
+			"Suelta el aire y sube la cadera hasta formar una línea recta de la cabeza a los talones.",
+			"Empuja el suelo con el antebrazo para alinear un hombro sobre el otro.",
+			"Mantén el cuello neutro, en línea con la columna.",
+			"Respira con calma mientras aguantas la posición.",
+			"Baja la cadera con control y cambia de lado."
+		],
+		"cues": [
+			"Core tenso",
+			"Glúteos apretados",
+			"Hombros alineados",
+			"Cuerpo recto",
+			"Respira con calma"
+		],
+		"mistakes": [
+			"Cadera hundida",
+			"Hombros encogidos",
+			"Cabeza desalineada",
+			"Aguantar la respiración",
+			"Codo fuera de la línea del hombro"
+		]
+	},
+	"spinning-stationary-biking": {
+		"description": "Ejercicio en bicicleta estática que trabaja cuádriceps, isquiotibiales y glúteos para ganar resistencia cardiovascular; se suele ajustar con la resistencia y la cadencia.",
+		"breathing": "Respira hondo y a ritmo constante, inspirando por la nariz y soltando el aire por la boca.",
+		"safety": [
+			"Asegura bien los pies en las correas o calas",
+			"Para enseguida si te mareas",
+			"Mete los cordones para que no cuelguen"
+		],
+		"steps": [
+			"Empieza a pedalear con un ritmo circular y fluido.",
+			"Empuja con fuerza con la parte delantera del pie al bajar el pedal.",
+			"Tira un poco del pedal hacia arriba para activar los isquiotibiales.",
+			"Mantén la cadera estable en el sillín y el tren superior relajado.",
+			"Gira la rueda de resistencia para subir la intensidad cuando lo necesites."
+		],
+		"cues": [
+			"Rodillas en línea con los pies",
+			"Hombros relajados",
+			"Pedalada redonda",
+			"Core activo"
+		],
+		"mistakes": [
+			"Bloquear las rodillas abajo",
+			"Encorvarse sobre el manillar",
+			"Botar en el sillín",
+			"Agarrar el manillar con demasiada fuerza"
+		]
+	},
+	"stair-climber": {
+		"description": "Máquina de cardio estática que imita subir escaleras y trabaja cuádriceps, glúteos y gemelos; se usa para ganar resistencia cardiovascular y aguante en el tren inferior.",
+		"breathing": "Respira hondo y a ritmo constante, inspirando por la nariz y soltando el aire por la boca.",
+		"safety": [
+			"Usa la pinza de parada de emergencia si la hay",
+			"Bájate solo cuando la máquina se haya parado del todo",
+			"Átate bien los cordones"
+		],
+		"steps": [
+			"Mantente erguido, con la mirada al frente.",
+			"Apoya el pie entero en cada escalón.",
+			"Empuja con el talón para subir el peso del cuerpo.",
+			"Mantén la cadera neutra y no te inclines demasiado.",
+			"Coge un ritmo constante que vaya con la velocidad de la máquina."
+		],
+		"cues": [
+			"No te abraces a la consola",
+			"Empuja con los talones",
+			"Erguido",
+			"Roza las barras, no te apoyes",
+			"Mirada al frente"
+		],
+		"mistakes": [
+			"Apoyarse mucho en las barras",
+			"Pisar solo con las puntas",
+			"Encorvar los hombros hacia delante",
+			"Poner la velocidad demasiado alta"
+		]
+	},
+	"standing-quadricep-stretch": {
+		"description": "Estiramiento con el peso corporal que trabaja los cuádriceps para ganar flexibilidad y soltar la tensión en la parte delantera del muslo; se suele usar después de entrenar para recuperarse, ganar movilidad y prevenir lesiones.",
+		"breathing": "Inspira hondo para relajarte y suelta el aire para profundizar el estiramiento sin perder la tensión del core.",
+		"safety": [
+			"Calienta antes",
+			"Evítalo si te duele la rodilla",
+			"Apóyate en algo si te cuesta mantener el equilibrio",
+			"Consulta a un profesional si tienes lesiones",
+			"Debes notar un tirón suave, no dolor"
+		],
+		"steps": [
+			"Levanta un pie hacia atrás doblando la rodilla.",
+			"Coge el tobillo o el pie con la mano del mismo lado.",
+			"Alinea la rodilla doblada con la de apoyo.",
+			"Bascula la pelvis y activa el core.",
+			"Lleva el talón hacia el glúteo hasta notar el estiramiento en el muslo.",
+			"Mantén 20–30 segundos respirando hondo.",
+			"Suelta y cambia de lado."
+		],
+		"cues": [
+			"Rodillas juntas",
+			"Pelvis basculada",
+			"Core activo",
+			"Respira con calma",
+			"Sin arquear la espalda"
+		],
+		"mistakes": [
+			"Abrir la rodilla hacia fuera",
+			"Arquear la zona lumbar",
+			"Tirar con demasiada fuerza",
+			"Aguantar la respiración",
+			"Perder el equilibrio sin apoyo"
+		]
+	},
+	"sun-salutation": {
+		"description": "Secuencia dinámica de posturas de yoga enlazadas que implica a todo el cuerpo, fortalece core, hombros y piernas y mejora la flexibilidad y la coordinación; se usa como calentamiento, como entrenamiento o como práctica meditativa.",
+		"breathing": "Inspira en las extensiones y al subir, suelta el aire en las flexiones y al bajar; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes lesiones agudas de espalda, hombro, muñeca o rodilla",
+			"En el embarazo, adáptalo saltándote las flexiones profundas",
+			"Consulta al médico si tienes la tensión alta o problemas cardíacos",
+			"Practícalo con el estómago vacío",
+			"Usa soportes si tienes los isquiotibiales acortados"
+		],
+		"steps": [
+			"Inspira y sube los brazos por encima de la cabeza al saludo hacia arriba, arqueando un poco la espalda.",
+			"Suelta el aire e inclínate desde la cadera a la flexión hacia delante de pie, doblando las rodillas si hace falta.",
+			"Inspira y sube a media altura con la espalda recta, con las manos en las espinillas o en el suelo.",
+			"Suelta el aire y lleva los pies atrás a la plancha, con el cuerpo recto de la cabeza a los talones.",
+			"Baja a chaturanga o apoya rodillas, pecho y barbilla, con los codos pegados a las costillas.",
+			"Inspira y pasa al perro boca arriba o a la cobra, levantando el pecho.",
+			"Suelta el aire y pasa al perro boca abajo, llevando los talones al suelo y alargando la columna.",
+			"Inspira y adelanta los pies para subir a media altura; suelta el aire y vuelve a la flexión hacia delante.",
+			"Inspira y sube los brazos al saludo hacia arriba; suelta el aire y termina en la postura de la montaña."
+		],
+		"cues": [
+			"Core activo en la plancha",
+			"Columna larga en las flexiones",
+			"Hombros lejos de las orejas",
+			"Muévete al ritmo de la respiración",
+			"Muñecas bajo los hombros"
+		],
+		"mistakes": [
+			"Ir con prisas sin seguir la respiración",
+			"Cadera hundida en la plancha",
+			"Forzar las piernas rectas en la flexión hacia delante",
+			"Abrir los codos en chaturanga",
+			"Forzar el cuello al mirar demasiado arriba"
+		]
+	},
+	"triangle-pose": {
+		"description": "Postura básica de yoga de pie que estira isquiotibiales, cadera y costado y fortalece piernas y core para mejorar el equilibrio, la flexibilidad y la movilidad de la columna.",
+		"breathing": "Inspira para alargarte y subir, suelta el aire para inclinarte y profundizar el estiramiento lateral, respirando hondo y de forma regular en todo momento.",
+		"safety": [
+			"Evítalo si tienes la tensión alta o baja, salvo con adaptaciones",
+			"Precaución si tienes lesiones de espalda o hernias discales",
+			"Si te duele el cuello, mira hacia abajo",
+			"Usa soportes si tienes los isquiotibiales acortados, para no sobrecargarlos",
+			"Evítalo en el embarazo sin la guía de un instructor",
+			"No lo hagas si te han operado hace poco de la cadera o la rodilla"
+		],
+		"steps": [
+			"Inspira y estira los brazos en paralelo al suelo, a la altura de los hombros.",
+			"Suelta el aire e inclínate desde la cadera de delante, alargando el torso sobre la pierna de delante.",
+			"Baja la mano de delante a la espinilla, al tobillo o a un bloque por fuera del pie de delante.",
+			"Estira el otro brazo hacia arriba, con un hombro sobre el otro.",
+			"Gira el pecho hacia el techo manteniendo la columna larga.",
+			"Activa el core y empuja con los pies para estabilizarte.",
+			"Mantén 3–5 respiraciones y vuelve a subir."
+		],
+		"cues": [
+			"Alarga los dos lados de la cintura",
+			"Abre el pecho al techo",
+			"Empuja con el borde exterior del pie de atrás",
+			"Columna larga y recta",
+			"Un hombro sobre el otro",
+			"Mete el abdomen para sujetar el core"
+		],
+		"mistakes": [
+			"Doblarse por la cintura en vez de por la cadera",
+			"Bloquear la rodilla de delante",
+			"Hundir el pecho hacia delante",
+			"Llevar la cadera de atrás demasiado atrás",
+			"Redondear la columna",
+			"Forzar la mano hasta el suelo"
+		]
+	},
+	"warrior-2-pose": {
+		"description": "Postura de yoga de pie, con una zancada amplia y los brazos extendidos, que fortalece piernas, core y hombros y abre la cadera y el pecho para ganar equilibrio y estabilidad.",
+		"breathing": "Inspira para estirar los brazos y alargar la columna; suelta el aire para doblar la rodilla y activar el core. Respira hondo y a ritmo constante mientras mantienes la postura.",
+		"safety": [
+			"Evítalo si tienes lesiones de rodilla, cadera o tobillo",
+			"No lo hagas si tienes la tensión alta",
+			"Si tienes una lesión de cuello, cambia la dirección de la mirada",
+			"No dejes que la rodilla se vaya hacia dentro",
+			"Mantén la columna neutra para no cargar la zona lumbar",
+			"Usa soportes si te cuesta mantener el equilibrio"
+		],
+		"steps": [
+			"Gira el pie de delante 90 grados hacia fuera y el de atrás 45 grados hacia dentro, con el talón de delante alineado con el arco del pie de atrás.",
+			"Inspira y estira los brazos a los lados a la altura de los hombros, con las palmas hacia abajo.",
+			"Suelta el aire y dobla la rodilla de delante a 90 grados, con la rodilla sobre el tobillo.",
+			"Mantén la pierna de atrás recta y empuja con el borde exterior del pie.",
+			"Activa el core, alarga la columna y abre la cadera hacia el lado.",
+			"Mira por encima de los dedos de la mano de delante.",
+			"Mantén 3–5 respiraciones, estira la pierna de delante y repite al otro lado."
+		],
+		"cues": [
+			"Rodilla en línea con el pie",
+			"Cadera abierta al lado",
+			"Hombros lejos de las orejas",
+			"Empuja con los pies",
+			"Core activo",
+			"Mirada suave al frente"
+		],
+		"mistakes": [
+			"Rodilla de delante más allá del tobillo",
+			"Girar la cadera hacia delante",
+			"Inclinar el torso sobre la pierna de delante",
+			"Hundir el arco del pie de atrás",
+			"Encoger los hombros",
+			"No bajar el muslo hasta la horizontal"
+		]
+	},
+	"ankle-circles": {
+		"description": "Ejercicio de movilidad con el peso corporal que consiste en girar el pie en círculos para ganar flexibilidad y estabilidad en el tobillo, los gemelos, el sóleo y los músculos de alrededor; ideal para calentar, para rehabilitación y para prevenir lesiones.",
+		"breathing": "Inspira durante el círculo y suelta el aire al volver al punto de partida; respira con suavidad.",
+		"safety": [
+			"Para si notas dolor",
+			"No fuerces el movimiento",
+			"Si lo haces de pie, apóyate en algo para no perder el equilibrio",
+			"Consulta al médico si te han operado"
+		],
+		"steps": [
+			"Levanta un pie del suelo.",
+			"Apunta los dedos hacia abajo.",
+			"Gira el tobillo en el sentido de las agujas del reloj haciendo un círculo completo, 10–15 repeticiones.",
+			"Cambia de sentido y haz los círculos al revés.",
+			"No muevas el muslo.",
+			"Cambia de pierna y repite."
+		],
+		"cues": [
+			"Despacio y con control.",
+			"Mueve solo el tobillo.",
+			"Círculos lo más amplios posible.",
+			"Pierna estable."
+		],
+		"mistakes": [
+			"Movimientos bruscos",
+			"Mover la rodilla o la cadera",
+			"Recorrido incompleto",
+			"Hacer los círculos con prisas"
+		]
+	},
+	"arm-circles": {
+		"description": "Giros de hombro con el peso corporal que trabajan los deltoides y el manguito rotador para ganar movilidad y calentar; se hacen hacia delante y hacia atrás para activar la circulación y reducir el riesgo de lesión.",
+		"breathing": "Respira hondo y con suavidad durante todo el movimiento, inspirando en los círculos hacia delante y soltando el aire en los círculos hacia atrás.",
+		"safety": [
+			"Para si te duele el hombro",
+			"Evítalo si tienes una lesión aguda de hombro",
+			"Haz círculos más pequeños si tienes poca movilidad",
+			"Consulta a un profesional si tienes problemas en el manguito rotador",
+			"Empieza despacio para ver cómo lo toleras",
+			"No añadas peso sin dominar la técnica"
+		],
+		"steps": [
+			"Haz círculos pequeños hacia delante con los dos brazos a la vez.",
+			"Agranda poco a poco los círculos hasta un tamaño medio sin perder el control.",
+			"Pasa a círculos grandes, centrándote en que el hombro gire con fluidez.",
+			"Cambia de sentido y haz círculos hacia atrás, empezando por los pequeños.",
+			"Pasa a círculos medianos y luego grandes hacia atrás.",
+			"Baja los brazos y repite las series que necesites."
+		],
+		"cues": [
+			"Mueve desde el hombro",
+			"Core tenso",
+			"Codos rectos",
+			"Controla el movimiento",
+			"No te encorves",
+			"Respira con calma"
+		],
+		"mistakes": [
+			"Movimientos bruscos o rápidos",
+			"Encoger los hombros",
+			"Arquear la espalda",
+			"Círculos de distinto tamaño",
+			"Aguantar la respiración",
+			"No activar el core"
+		]
+	},
+	"back-extension-hyperextension": {
+		"description": "Bisagra de cadera en banco de hiperextensiones que trabaja erectores de la columna, glúteos e isquiotibiales para fortalecer la cadena posterior; se usa mucho para cuidar la zona lumbar y ganar estabilidad.",
+		"breathing": "Inspira al bajar el torso; suelta el aire al subir de vuelta a la posición inicial.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de espalda",
+			"Para en la posición neutra",
+			"Comprueba que los apoyos están bien fijados"
+		],
+		"steps": [
+			"Cruza los brazos sobre el pecho o sujeta un disco contra él.",
+			"Flexiona la cadera para bajar el torso hacia el suelo con la columna neutra.",
+			"Baja hasta notar el estiramiento en los isquiotibiales o hasta los 90 grados.",
+			"Activa glúteos e isquiotibiales para subir hasta quedar en línea recta.",
+			"Haz una pausa arriba sin hiperextender la zona lumbar."
+		],
+		"cues": [
+			"Bisagra de cadera",
+			"Columna neutra",
+			"Aprieta los glúteos arriba",
+			"No arquees de más",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Hiperextender arriba",
+			"Redondear la espalda",
+			"Subir con impulso",
+			"Apoyo demasiado alto"
+		]
+	},
+	"barbell-close-grip-bench-press": {
+		"description": "Variante de press de banca con barra y agarre cerrado que trabaja el tríceps para ganar fuerza y masa, implicando también pecho y hombros; mejora la fuerza en el bloqueo y en los empujes del tren superior.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al empujar, con el core tenso.",
+		"safety": [
+			"Pide que alguien te asista en las series pesadas",
+			"Evítalo si tienes dolor agudo de codo u hombro",
+			"Pon cierres en la barra",
+			"Empieza con poco peso hasta dominar la técnica"
+		],
+		"steps": [
+			"Inspira y baja la barra a la parte baja del pecho, con los codos cerrados a 45 grados.",
+			"Haz una breve pausa abajo sin rebotar.",
+			"Suelta el aire y empuja la barra en vertical con los tríceps.",
+			"Extiende del todo los brazos sin bloquear los codos.",
+			"Mantén las escápulas retraídas y el core tenso en todo momento."
+		],
+		"cues": [
+			"Codos cerrados",
+			"Empuja con los tríceps",
+			"Muñecas rectas",
+			"Junta las escápulas",
+			"Empuja el suelo con los pies"
+		],
+		"mistakes": [
+			"Abrir los codos",
+			"Rebotar la barra en el pecho",
+			"Agarrar demasiado cerrado",
+			"Despegar la cadera del banco",
+			"Doblar las muñecas hacia atrás"
+		]
+	},
+	"barbell-decline-bench-press": {
+		"description": "Press con barra en banco declinado que trabaja la parte baja del pecho, el tríceps y la parte delantera del hombro para ganar fuerza y masa en el tren superior; carga más la porción esternal del pectoral.",
+		"breathing": "Inspira en la fase excéntrica, al bajar; tensa el core y suelta el aire con fuerza en la fase concéntrica, al empujar.",
+		"safety": [
+			"Pide que alguien te asista para sacar la barra y en las series pesadas",
+			"Evítalo si tienes un pinzamiento de hombro",
+			"Sujeta bien los pies para no resbalar",
+			"No rebotes la barra en el pecho",
+			"Calienta bien los hombros"
+		],
+		"steps": [
+			"Inspira y baja la barra con control a la parte baja del pecho, con los codos a 45 grados.",
+			"Suelta el aire y empuja la barra con fuerza hasta extender del todo los brazos.",
+			"Aprieta el pecho arriba, con los codos un poco flexionados.",
+			"Haz todas las repeticiones con la espalda apoyada en el banco.",
+			"Deja la barra en los soportes con ayuda de quien te asiste."
+		],
+		"cues": [
+			"Codos cerrados a 45 grados",
+			"Junta las escápulas",
+			"Empuja con el pecho",
+			"Muñecas rectas",
+			"Pies bien sujetos"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar la barra en el pecho",
+			"Arquear demasiado la espalda",
+			"Agarrar demasiado cerrado",
+			"Despegar la cadera"
+		]
+	},
+	"barbell-front-squat": {
+		"description": "Variante de sentadilla con la barra apoyada sobre la parte delantera de los hombros que trabaja cuádriceps, glúteos y core para ganar fuerza, potencia y movilidad en el tren inferior; exige mantener el torso erguido y tener buena flexibilidad de muñeca.",
+		"breathing": "Inspira hondo para tensar el core antes de bajar y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Usa las barras de seguridad para frenar las repeticiones fallidas",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Evítalo si tienes poca movilidad de muñeca u hombro",
+			"Mantén la columna neutra para proteger la zona lumbar",
+			"Ajusta la altura del rack para no sacar la barra de puntillas",
+			"No uses el agarre con los brazos cruzados con cargas pesadas"
+		],
+		"steps": [
+			"Tensa el core, saca la barra del rack poniéndote de pie y da un paso atrás.",
+			"Inspira y baja llevando la cadera atrás y abajo, con el torso erguido y los codos altos.",
+			"Baja hasta que los muslos queden paralelos al suelo o más abajo, con las rodillas en línea con los pies.",
+			"Haz una breve pausa abajo sin rebotar.",
+			"Empuja con los talones para extender cadera y rodillas con fuerza.",
+			"Suelta el aire al llegar arriba, manteniéndote erguido.",
+			"Avanza y deja la barra bien colocada en el rack."
+		],
+		"cues": [
+			"Codos bien altos",
+			"Torso erguido",
+			"Empuja con los talones",
+			"Rodillas en línea con los pies",
+			"Core bien tenso",
+			"Saca pecho"
+		],
+		"mistakes": [
+			"Dejar caer los codos",
+			"Redondear la parte alta de la espalda",
+			"Rodillas hacia dentro",
+			"Rebotar abajo",
+			"Inclinarse demasiado hacia delante",
+			"Mala posición de muñecas"
+		]
+	},
+	"barbell-incline-close-grip-bench-press": {
+		"description": "Press con barra en banco inclinado y agarre cerrado que trabaja el tríceps y la parte alta del pecho para ganar fuerza y masa en los empujes del tren superior, con el deltoides anterior como músculo secundario.",
+		"breathing": "Inspira hondo al bajar la barra, tensa el core y suelta el aire con fuerza al empujar.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o codo",
+			"Pide que alguien te asista en las series pesadas",
+			"Empieza con la barra vacía para practicar la técnica",
+			"Asegura los discos con cierres",
+			"Mantén las muñecas neutras"
+		],
+		"steps": [
+			"Coge la barra un poco más cerrada que el ancho de hombros, rodeándola con los pulgares.",
+			"Saca la barra y sujétala sobre la parte alta del pecho con los brazos extendidos.",
+			"Inspira y baja la barra hasta tocar la parte baja del esternón, con los codos cerrados a 45 grados.",
+			"Haz una breve pausa abajo sin rebotar.",
+			"Suelta el aire y empuja la barra en vertical hasta extender del todo los brazos, empujando con los talones.",
+			"Haz todas las repeticiones y deja la barra bien colocada en los soportes."
+		],
+		"cues": [
+			"Codos cerrados",
+			"Talones contra el suelo",
+			"Junta las escápulas",
+			"Muñecas rectas",
+			"Empuja en línea recta"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar la barra en el pecho",
+			"Arquear demasiado la espalda",
+			"Agarre desigual",
+			"Bajar la barra demasiado rápido"
+		]
+	}
+}

@@ -1,0 +1,2224 @@
+{
+	"quadruped-t-spine-rotation": {
+		"description": "Exercice de mobilité au poids du corps, à quatre pattes, qui vise à gagner en rotation et en extension de la colonne thoracique. Il améliore la posture du haut du dos et la santé de la colonne.",
+		"breathing": "Inspire en tournant vers le bas ; expire fort en tournant vers le haut jusqu’à l’extension et la rotation maximales. Reste gainé.",
+		"safety": [
+			"Arrête immédiatement en cas de douleur vive à la nuque ou au bas du dos.",
+			"Garde une amplitude douce et contrôlée."
+		],
+		"steps": [
+			"Inspire et amène le coude vers le poignet d’appui en tournant vers le bas.",
+			"Expire et tourne lentement le buste vers le haut, en menant avec le coude et le regard.",
+			"Monte le coude vers le plafond pour aller au bout de la rotation thoracique.",
+			"Garde les hanches et le bas du dos stables pendant tout le mouvement.",
+			"Reviens en position de départ et fais le nombre de répétitions voulu."
+		],
+		"cues": [
+			"Mène avec le coude.",
+			"Hanches à niveau.",
+			"Ouvre la poitrine.",
+			"Regarde là où tu tournes."
+		],
+		"mistakes": [
+			"Laisser les hanches bouger ou tourner trop.",
+			"Aller trop vite ou prendre de l’élan.",
+			"Plier le coude d’appui."
+		]
+	},
+	"quick-feet": {
+		"description": "Exercice d’agilité au poids du corps, avec de petits appuis rapides sur place, qui cible les quadriceps et les mollets pour gagner en vitesse de pieds et en coordination ; très utilisé en échauffement et en préparation physique dans les sports.",
+		"breathing": "Inspire régulièrement par le nez ; expire pendant les appuis ; garde un rythme régulier.",
+		"safety": [
+			"Échauffe d’abord tes articulations",
+			"Porte des chaussures qui maintiennent bien",
+			"Fais-le sur une surface souple",
+			"Commence lentement pour garder le contrôle",
+			"À éviter en cas de douleur aiguë à la cheville",
+			"Surveille l’apparition d’une périostite tibiale"
+		],
+		"steps": [
+			"Fléchis légèrement les genoux et penche-toi en avant depuis les hanches.",
+			"Lève les pieds en alternance, très vite, de 3 à 8 cm au-dessus du sol.",
+			"Pousse sur l’avant des pieds pour des appuis rapides.",
+			"Balance les bras en opposition aux jambes.",
+			"Garde le haut du corps stable et reste gainé."
+		],
+		"cues": [
+			"Reste léger sur l’avant des pieds",
+			"Bras dynamiques",
+			"Gainage serré",
+			"Pieds rapides",
+			"Regard devant",
+			"Centre de gravité bas"
+		],
+		"mistakes": [
+			"Talons qui retombent trop",
+			"Haut du corps qui rebondit",
+			"Bras pas synchronisés",
+			"Genoux verrouillés",
+			"Genoux montés trop haut",
+			"Perte d’équilibre"
+		]
+	},
+	"reclined-bound-angle-pose": {
+		"description": "Posture de yoga restauratrice, allongé sur le dos, plantes des pieds jointes, qui étire les adducteurs et les fléchisseurs de la hanche. On la pratique pour se relâcher profondément, gagner en mobilité de hanches et ouvrir la poitrine.",
+		"breathing": "Inspire profondément pour gonfler la poitrine et le ventre ; expire lentement pour te relâcher davantage et libérer les tensions dans les hanches.",
+		"safety": [
+			"En cas de douleur au genou",
+			"place des briques ou des coussins sous l’extérieur des cuisses pour les soutenir.",
+			"À éviter en cas de blessure récente au genou ou à l’aine.",
+			"Utilise un support si l’étirement est trop intense."
+		],
+		"steps": [
+			"Rapproche doucement les talons du bassin jusqu’à sentir un étirement confortable.",
+			"Laisse la gravité descendre les genoux vers le sol.",
+			"Relâche complètement l’intérieur des cuisses et les hanches.",
+			"Tiens la posture le temps voulu",
+			"en respirant profondément",
+			"et lentement.",
+			"Pour sortir de la posture",
+			"rapproche doucement les genoux avec les mains."
+		],
+		"cues": [
+			"Relâche l’intérieur des cuisses.",
+			"Plantes des pieds jointes.",
+			"Respire profondément dans le ventre.",
+			"Épaules lourdes au sol."
+		],
+		"mistakes": [
+			"Forcer les genoux vers le bas.",
+			"Crisper la nuque ou les épaules.",
+			"Bloquer la respiration pendant l’étirement."
+		]
+	},
+	"reclining-pigeon-pose": {
+		"description": "Étirement de yoga sur le dos qui ouvre les hanches et cible les fessiers, le piriforme et les ischio-jambiers pour gagner en mobilité et relâcher les tensions ; une posture restauratrice idéale pour les débutants.",
+		"breathing": "Inspire pour te préparer, expire pour accentuer l’étirement en restant gainé.",
+		"safety": [
+			"À éviter en cas de blessure au genou ou à la hanche",
+			"Arrête si la douleur sciatique s’aggrave",
+			"Soutiens ta tête si la nuque décolle",
+			"Adapte l’exercice pendant la grossesse",
+			"Fléchis le pied pour protéger le genou"
+		],
+		"steps": [
+			"Plie le genou droit et pose la cheville droite sur la cuisse gauche, au-dessus du genou, pied droit fléchi.",
+			"Passe le bras droit entre les jambes et le bras gauche autour de la cuisse gauche, puis croise les mains derrière la cuisse gauche.",
+			"Décolle le pied gauche du sol et ramène le genou gauche vers la poitrine.",
+			"Tiens 5 à 10 respirations en te relâchant davantage à chaque expiration.",
+			"Relâche doucement, repose le pied gauche, décroise les jambes et change de côté."
+		],
+		"cues": [
+			"Pied croisé fléchi",
+			"Bas du dos à plat",
+			"Respire dans les hanches",
+			"Épaules relâchées",
+			"Colonne neutre",
+			"Tire en douceur"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Forcer le genou vers la poitrine",
+			"Nuque qui force vers le haut",
+			"Hanches pas alignées",
+			"Écourter le maintien"
+		]
+	},
+	"resistance-band-alternating-chest-fly": {
+		"description": "L’écarté alterné à l’élastique est un exercice d’isolation des pectoraux sous tension constante, qui reproduit l’écarté à la poulie par adduction horizontale. Il développe la masse et la force de la poitrine ; idéal à la maison ou en fin de séance à la salle.",
+		"breathing": "Inspire en revenant à la position de départ ; expire pendant la contraction en restant gainé.",
+		"safety": [
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Reste gainé pour garder ta stabilité",
+			"Ne laisse pas l’élastique claquer",
+			"contrôle chaque phase"
+		],
+		"steps": [
+			"Amène un bras devant toi en arc de cercle vers le centre du corps.",
+			"Serre les pectoraux en fin de contraction.",
+			"Marque une courte pause en contractant les pectoraux.",
+			"Ramène lentement le bras en résistant à la tension de l’élastique.",
+			"Change de bras.",
+			"Reste gainé et bien droit."
+		],
+		"cues": [
+			"Serre fort les pectoraux",
+			"Coudes légèrement fléchis",
+			"Arc de cercle, pas en ligne droite",
+			"Contrôle le retour",
+			"Reste stable, sans tourner"
+		],
+		"mistakes": [
+			"Coudes verrouillés",
+			"Balancer les bras pour prendre de l’élan",
+			"Bras trop loin en arrière",
+			"Balancer le corps pour s’aider",
+			"Ancrage mal fixé"
+		]
+	},
+	"resistance-band-alternating-lateral-raise": {
+		"description": "Exercice d’isolation à l’élastique qui cible les deltoïdes latéraux pour élargir et renforcer les épaules ; en alterné, il sollicite davantage la stabilité du tronc et garde une tension contrôlée.",
+		"breathing": "Inspire en descendant le bras ; expire en le montant. Reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de conflit à l’épaule",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"Arrête en cas de gêne articulaire",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi bien droit.",
+			"Monte un bras sur le côté, en menant avec le coude, jusqu’à hauteur d’épaule.",
+			"Marque une courte pause en haut.",
+			"Redescends lentement le bras.",
+			"Change de bras.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Mène avec les coudes",
+			"Épaules basses",
+			"Coudes légèrement fléchis",
+			"Contrôle la descente",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Balancer les bras",
+			"Hausser les épaules",
+			"Monter trop haut",
+			"Cambrer le dos",
+			"Serrer trop fort les poignées"
+		]
+	},
+	"resistance-band-assisted-chin-up": {
+		"description": "Tirage vertical assisté à l’élastique, en prise supination, qui cible les dorsaux et les biceps pour développer la force et l’endurance du haut du corps et progresser vers les tractions supination sans aide.",
+		"breathing": "Inspire pendant la descente, gaine-toi, et expire fort en montant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Attache bien l’élastique à la barre",
+			"Ne verrouille pas complètement les coudes",
+			"Arrête en cas de douleur à l’épaule ou au coude",
+			"Utilise une box pour t’installer sans forcer"
+		],
+		"steps": [
+			"Abaisse les omoplates et serre-les vers le bas.",
+			"Tire les coudes vers le bas et l’arrière pour lancer le tirage.",
+			"Monte jusqu’à ce que le menton passe au-dessus de la barre.",
+			"Serre le dos en haut et marque une courte pause.",
+			"Redescends lentement, sous contrôle, jusqu’à avoir les bras tendus.",
+			"Garde le corps bien aligné tout du long."
+		],
+		"cues": [
+			"Mène avec les coudes",
+			"Épaules basses",
+			"Gainage serré",
+			"Contrôle la descente",
+			"Poitrine vers la barre"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Hausser les épaules",
+			"Amplitude incomplète en bas",
+			"Faire du kipping au lieu d’un tirage strict",
+			"Prise trop large au départ"
+		]
+	},
+	"resistance-band-assisted-dip": {
+		"description": "Dips assistés aux barres parallèles avec un élastique, qui ciblent la poitrine, les épaules et les triceps pour développer la force et la stabilité du haut du corps ; adaptés aux débutants qui progressent vers les dips sans aide.",
+		"breathing": "Inspire pendant la descente en te gainant ; expire en remontant.",
+		"safety": [
+			"Attache bien l’élastique aux barres.",
+			"Arrête en cas de douleur à l’épaule ou au coude.",
+			"Prends un élastique plus épais si tu as besoin de plus d’aide.",
+			"Évite l’hyperextension des coudes.",
+			"Privilégie la technique plutôt que la profondeur."
+		],
+		"steps": [
+			"Gaine-toi et garde la poitrine sortie.",
+			"Inspire et plie les coudes pour descendre lentement.",
+			"Descends jusqu’à ce que le haut des bras soit parallèle au sol.",
+			"Expire et pousse dans les paumes pour tendre les bras.",
+			"Remonte en position de départ.",
+			"Ne verrouille pas les coudes en haut.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Coudes près du corps.",
+			"Gainage serré tout du long.",
+			"Regard devant.",
+			"Côtes basses.",
+			"Pousse dans les paumes."
+		],
+		"mistakes": [
+			"Coudes trop écartés.",
+			"Rebondir en bas.",
+			"Trop se pencher en avant.",
+			"Verrouiller les coudes en haut.",
+			"Épaules qui s’affaissent."
+		]
+	},
+	"resistance-band-assisted-hammer-grip-pull-up": {
+		"description": "Tirage vertical assisté à l’élastique, en prise marteau neutre, qui cible les dorsaux, les biceps et le haut du dos pour développer la force du haut du corps et progresser vers les tractions sans aide.",
+		"breathing": "Inspire pendant la descente et expire fort en tirant, en restant gainé.",
+		"safety": [
+			"Fixe bien l’élastique pour qu’il ne glisse pas.",
+			"À éviter en cas de douleur aiguë à l’épaule.",
+			"Échauffe d’abord tes épaules et ta prise.",
+			"Ne verrouille pas les coudes en bas."
+		],
+		"steps": [
+			"Gaine-toi et abaisse les épaules.",
+			"Tire les coudes vers le bas et l’arrière pour te hisser.",
+			"Monte le menton au-dessus de la barre en serrant le dos.",
+			"Marque une courte pause en haut.",
+			"Redescends lentement jusqu’à avoir les bras tendus.",
+			"Enchaîne sans te balancer."
+		],
+		"cues": [
+			"Mène avec les coudes.",
+			"Corps gainé.",
+			"Serre les omoplates."
+		],
+		"mistakes": [
+			"Prendre de l’élan ou faire du kipping.",
+			"Amplitude incomplète.",
+			"Coudes qui s’écartent."
+		]
+	},
+	"resistance-band-assisted-wide-grip-pull-up": {
+		"description": "Tirage vertical assisté par un élastique passé autour de la barre de traction, qui cible les dorsaux et le haut du dos pour développer la force de tirage et la largeur du dos ; on fait progresser la charge en changeant de résistance.",
+		"breathing": "Inspire pendant la descente, expire fort en montant ; reste gainé tout du long.",
+		"safety": [
+			"Fixe bien l’élastique pour qu’il ne glisse pas.",
+			"Choisis une tension qui te permet 5 à 8 répétitions contrôlées.",
+			"Évite les à-coups pour protéger tes épaules.",
+			"Reste gainé pour ménager ton dos.",
+			"Demande l’avis d’un médecin en cas de problème à l’épaule ou au coude."
+		],
+		"steps": [
+			"Serre les omoplates et engage les dorsaux.",
+			"Tire les coudes vers le bas et l’arrière pour te hisser.",
+			"Monte le menton au-dessus de la barre en gardant le corps droit.",
+			"Marque une courte pause en haut et serre le dos.",
+			"Redescends lentement, sous contrôle, jusqu’à avoir les bras tendus.",
+			"Enchaîne tes répétitions en gardant une bonne technique."
+		],
+		"cues": [
+			"Tire avec le dos, pas avec les bras.",
+			"Corps gainé, sans balancement.",
+			"Coudes le long du corps.",
+			"Épaules basses et en arrière."
+		],
+		"mistakes": [
+			"Prendre de l’élan ou faire du kipping.",
+			"Amplitude incomplète en haut ou en bas.",
+			"Hausser les épaules.",
+			"Cambrer le bas du dos."
+		]
+	},
+	"resistance-band-barbell-deadlift": {
+		"description": "Variante du soulevé de terre à la barre avec élastiques, dont la résistance augmente au fil du mouvement, qui cible les fessiers, les ischio-jambiers et le bas du dos pour développer la force et la puissance de la chaîne postérieure, avec un verrouillage explosif.",
+		"breathing": "Inspire profondément pour te gainer avant de soulever, expire fort au verrouillage et reste gainé pendant la descente.",
+		"safety": [
+			"Vérifie que les élastiques ne sont pas déchirés avant de t’en servir",
+			"Commence léger pour t’habituer à la tension",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Utilise un plateau pour bien ancrer les élastiques",
+			"Contrôle la descente pour que les élastiques ne te ramènent pas brutalement"
+		],
+		"steps": [
+			"Pousse dans les talons pour tendre les genoux et les hanches en même temps, en gardant la barre près des tibias.",
+			"Accélère vers le haut à mesure que la tension augmente, en gardant une trajectoire verticale.",
+			"Tends complètement les hanches et les genoux en haut, en serrant les fessiers sans cambrer.",
+			"Recule les hanches et redescends la barre sous contrôle le long des cuisses et des tibias.",
+			"Plie les genoux une fois la barre passée et repose-la au sol, dos plat."
+		],
+		"cues": [
+			"Barre près du corps",
+			"Hanches plus basses que les épaules",
+			"Pousse dans les talons",
+			"Serre les fessiers en haut",
+			"Dos neutre"
+		],
+		"mistakes": [
+			"Dos rond pendant le tirage",
+			"Barre qui part vers l’avant",
+			"Tension inégale des élastiques",
+			"Hyperextension au verrouillage",
+			"Extension des hanches incomplète"
+		]
+	},
+	"resistance-band-bench-press": {
+		"name": "Développé couché à l’élastique",
+		"description": "Le développé couché à l’élastique est un exercice de poussée du haut du corps qui cible la poitrine, les triceps et l’avant des épaules pour gagner en force au verrouillage et en explosivité, avec une résistance variable qui ménage les articulations.",
+		"breathing": "Inspire pendant la descente et expire fort pendant la poussée.",
+		"safety": [
+			"Vérifie que les élastiques ne sont pas abîmés avant de t’en servir",
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"Commence avec une résistance légère",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Prends un pareur pour les variantes lourdes à la barre"
+		],
+		"steps": [
+			"Saisis les extrémités de l’élastique paumes vers l’avant, mains un peu plus écartées que les épaules.",
+			"Inspire et descends les mains au milieu de la poitrine, coudes à 45 degrés.",
+			"Expire et pousse les mains vers le haut de façon explosive jusqu’à ce que les bras soient presque tendus.",
+			"Serre les pectoraux en haut en restant gainé.",
+			"Contrôle la descente sans laisser l’élastique te ramener d’un coup.",
+			"Enchaîne tes répétitions en gardant les pieds bien ancrés au sol."
+		],
+		"cues": [
+			"Coudes à 45 degrés",
+			"Omoplates serrées",
+			"Pousse dans les talons",
+			"Serre fort les pectoraux",
+			"Contrôle l’excentrique"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Dos trop cambré",
+			"Laisser l’élastique claquer à la descente",
+			"Tension inégale de l’élastique",
+			"Épaules qui remontent"
+		]
+	},
+	"resistance-band-bent-over-row": {
+		"description": "Tirage horizontal à l’élastique qui cible les dorsaux, les trapèzes et les rhomboïdes pour renforcer le haut du dos et améliorer la posture ; on l’adapte en changeant la tension de l’élastique, idéal à la maison.",
+		"breathing": "Inspire en tendant les bras ; expire en tirant l’élastique vers le buste, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Choisis une résistance adaptée",
+			"Cale bien l’élastique sous les pieds",
+			"Arrête en cas de gêne à l’épaule",
+			"Échauffe d’abord tes hanches et ton dos"
+		],
+		"steps": [
+			"Gaine-toi et serre les omoplates.",
+			"Tire l’élastique vers le bas des côtes en ramenant les coudes en arrière.",
+			"Serre les omoplates l’une contre l’autre en haut.",
+			"Marque une courte pause pour sentir la contraction.",
+			"Tends lentement les bras pour revenir en position de départ.",
+			"Garde la colonne neutre tout du long.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Coudes près du corps",
+			"Dos plat, gainage serré",
+			"Tire avec le dos, pas avec les bras",
+			"Regard vers le sol, nuque neutre"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Tirer avec l’élan",
+			"Coudes trop écartés",
+			"Laisser l’élastique revenir d’un coup",
+			"Épaules qui remontent"
+		]
+	},
+	"resistance-band-bent-over-rear-delt-fly": {
+		"description": "Exercice d’isolation buste penché, à l’élastique, qui cible les deltoïdes postérieurs et le haut du dos pour renforcer les épaules et améliorer la posture ; efficace pour l’équilibre musculaire et la santé des épaules.",
+		"breathing": "Inspire en descendant les bras, expire en les montant, et reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Cale bien l’élastique sous les pieds",
+			"Pas d’à-coups ni d’élan",
+			"Garde la colonne neutre pour protéger ton dos",
+			"Commence léger pour maîtriser la technique",
+			"Garde la nuque dans l’axe de la colonne"
+		],
+		"steps": [
+			"Expire et monte les bras sur les côtés, coudes légèrement fléchis.",
+			"Serre les omoplates l’une contre l’autre en haut.",
+			"Marque une courte pause en contractant les deltoïdes postérieurs.",
+			"Inspire et redescends lentement les bras en position de départ.",
+			"Garde le dos droit tout du long.",
+			"Enchaîne tes répétitions en résistant à l’élastique à la descente."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Dos plat",
+			"Mène avec les coudes",
+			"Gaine-toi",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Balancer les bras",
+			"Cambrer le dos",
+			"Coudes verrouillés",
+			"Tête projetée en avant",
+			"Trop étirer l’élastique"
+		]
+	},
+	"resistance-band-bulgarian-split-squat": {
+		"name": "Squat bulgare à l’élastique",
+		"description": "Exercice unilatéral du bas du corps, avec un élastique et le pied arrière surélevé, qui cible les quadriceps et les fessiers pour développer la force, la stabilité et la masse musculaire ; il met l’accent sur l’équilibre et le travail d’une jambe à la fois.",
+		"breathing": "Inspire pendant la descente, puis expire fort en remontant, en restant gainé.",
+		"safety": [
+			"Fixe bien l’élastique pour qu’il ne glisse pas",
+			"Commence avec une résistance légère pour maîtriser la technique",
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Utilise un support surélevé stable",
+			"Progresse petit à petit pour éviter les élongations"
+		],
+		"steps": [
+			"Gaine-toi et garde la poitrine sortie.",
+			"Inspire et plie le genou avant pour descendre jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le genou avant dans l’axe des orteils, sans qu’il rentre.",
+			"Expire et pousse dans le talon avant pour tendre le genou et la hanche et revenir en position de départ.",
+			"Serre les fessiers en haut du mouvement.",
+			"Change de jambe une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Genou dans l’axe des orteils",
+			"Gainage serré, poitrine sortie",
+			"Buste un peu penché pour les fessiers",
+			"Genou pas au-delà des orteils"
+		],
+		"mistakes": [
+			"Genou avant qui rentre",
+			"Trop se pencher en avant",
+			"Pied arrière qui glisse du banc",
+			"Pas assez profond",
+			"Pas assez gainé pour l’équilibre"
+		]
+	},
+	"resistance-band-chest-press": {
+		"name": "Développé poitrine à l’élastique",
+		"description": "Poussée horizontale à l’élastique qui cible la poitrine, les épaules et les triceps pour développer la force et l’endurance du haut du corps ; idéal à la maison ou en déplacement, avec une résistance variable.",
+		"breathing": "Inspire pendant le retour ; expire fort en poussant vers l’avant, en restant gainé.",
+		"safety": [
+			"Vérifie que l’ancrage est solide pour qu’il ne glisse pas",
+			"Choisis une tension qui te permet de garder une bonne technique",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Garde les coudes près du corps pour protéger tes épaules"
+		],
+		"steps": [
+			"Gaine-toi et serre les omoplates.",
+			"Expire et pousse les poignées vers l’avant jusqu’à ce que les bras soient presque tendus, en serrant les pectoraux.",
+			"Inspire et ramène lentement les poignées en position de départ, coudes pliés à 90 degrés.",
+			"Garde le contrôle face à la résistance de l’élastique tout du long.",
+			"Fais le nombre de répétitions voulu en restant bien droit."
+		],
+		"cues": [
+			"Serre les pectoraux bras tendus",
+			"Coudes à 45 degrés",
+			"Gainage serré, côtes basses",
+			"Pousse depuis le milieu de la poitrine"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Cambrer le bas du dos",
+			"Laisser l’élastique revenir trop vite",
+			"Ancrage mal fixé"
+		]
+	},
+	"resistance-band-crossover": {
+		"description": "Croisé à l’élastique qui cible le grand pectoral pour la force et l’hypertrophie de la poitrine ; il reproduit l’écarté à la poulie et met l’accent sur l’adduction horizontale.",
+		"breathing": "Inspire pendant le retour excentrique ; expire et gaine-toi pendant le croisé concentrique.",
+		"safety": [
+			"Vérifie que les élastiques ne sont pas abîmés avant de t’en servir",
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"N’étire pas les élastiques à plus de 2,5 fois leur longueur",
+			"Commence avec une résistance légère pour maîtriser la technique",
+			"Arrête en cas de douleur à l’épaule"
+		],
+		"steps": [
+			"Expire et tire les poignées en un large arc devant toi, vers le centre.",
+			"Serre les pectoraux en fin de contraction, mains jointes devant toi.",
+			"Inspire et ramène lentement les bras en position de départ, sous contrôle.",
+			"Garde les coudes légèrement fléchis et le buste un peu penché en avant tout du long.",
+			"Croise les mains en alternant à chaque répétition pour une amplitude complète."
+		],
+		"cues": [
+			"Serre fort les pectoraux",
+			"Coudes légèrement fléchis",
+			"Mène avec les coudes, pas les mains",
+			"Reste grand, colonne neutre",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Tirer les élastiques par à-coups",
+			"Épaules qui remontent",
+			"Cambrer le dos au lieu de se gainer",
+			"Laisser les élastiques revenir trop vite",
+			"Amplitude incomplète, sans adduction complète"
+		]
+	},
+	"resistance-band-curtsy-lunge": {
+		"description": "Fente croisée à l’élastique qui cible les quadriceps, les fessiers et les adducteurs pour renforcer le bas du corps et stabiliser les hanches ; on l’adapte en jouant sur la tension de l’élastique ou en ajoutant des charges.",
+		"breathing": "Inspire en descendant, expire en remontant, en restant gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Fixe bien l’élastique pour qu’il ne claque pas",
+			"Tiens-toi à un appui si besoin pour l’équilibre",
+			"Arrête en cas de tension dans le bas du dos"
+		],
+		"steps": [
+			"Recule une jambe en diagonale, derrière et de l’autre côté de la jambe avant, orteils vers l’extérieur.",
+			"Descends les hanches en pliant les deux genoux jusqu’à ce que le genou arrière frôle le sol.",
+			"Garde le genou avant au-dessus de la cheville et le buste droit.",
+			"Marque une courte pause en bas.",
+			"Pousse dans le talon avant pour revenir en position de départ, pieds joints.",
+			"Change de côté après tes répétitions, ou alterne."
+		],
+		"cues": [
+			"Hanches face à l’avant",
+			"Genoux dans l’axe des orteils",
+			"Serre les fessiers en haut",
+			"Gainage serré",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Croiser trop loin derrière",
+			"Buste penché en avant",
+			"Élastique qui remonte sur les jambes"
+		]
+	},
+	"resistance-band-donkey-kick": {
+		"description": "Extension de hanche à quatre pattes, avec une mini-bande au-dessus des genoux, qui cible les fessiers et les ischio-jambiers pour renforcer et tonifier le bas du corps ; une option sans impact pour activer les muscles en ménageant les articulations.",
+		"breathing": "Expire en montant la jambe et en serrant le fessier ; inspire en la redescendant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde un mouvement contrôlé pour éviter les élongations",
+			"Vérifie que l’élastique est bien en place pour qu’il ne claque pas",
+			"Ne monte pas la jambe au-dessus de la hanche"
+		],
+		"steps": [
+			"Gaine-toi et garde le dos neutre.",
+			"Plie un genou à 90 degrés et décolle la jambe du sol, talon poussé vers le plafond.",
+			"Serre le fessier en haut en gardant les hanches à niveau.",
+			"Fléchis le pied et garde l’élastique en tension.",
+			"Redescends lentement la jambe sans poser le genou.",
+			"Enchaîne tes répétitions d’un côté avant de changer."
+		],
+		"cues": [
+			"Serre fort les fessiers",
+			"Hanches de face",
+			"Colonne toujours neutre",
+			"Talon vers le plafond",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Balancer la jambe",
+			"Hanches qui tournent",
+			"Poser le genou au sol",
+			"Prendre de l’élan"
+		]
+	},
+	"resistance-band-face-pull": {
+		"description": "Tirage horizontal à l’élastique qui cible les deltoïdes postérieurs, les rhomboïdes et le milieu des trapèzes pour stabiliser les épaules et améliorer la posture ; idéal pour compenser les déséquilibres dus aux exercices de poussée.",
+		"breathing": "Inspire en tendant les bras devant toi ; expire en tirant et en serrant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Fixe bien l’ancrage",
+			"À éviter si la rotation externe fait mal à l’épaule",
+			"Garde la colonne neutre",
+			"Arrête en cas d’engourdissement",
+			"Prends un élastique plus léger pour privilégier la technique"
+		],
+		"steps": [
+			"Serre les omoplates et tire l’élastique vers le visage, coudes hauts et écartés.",
+			"Tourne les épaules vers l’extérieur, pouces vers les oreilles, pour former un « W ».",
+			"Serre les omoplates l’une contre l’autre en fin de contraction.",
+			"Tiens brièvement, puis tends lentement les bras pour revenir.",
+			"Résiste à la tension de l’élastique pendant tout le retour."
+		],
+		"cues": [
+			"Mène avec les coudes",
+			"Serre les omoplates",
+			"Épaules basses",
+			"Pouces vers les oreilles",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Tirer par à-coups",
+			"Tirer l’élastique droit vers le visage",
+			"Trop se pencher en arrière",
+			"Prise qui glisse"
+		]
+	},
+	"resistance-band-front-raise": {
+		"description": "Exercice d’isolation à l’élastique qui cible l’avant des épaules pour gagner en force et en contrôle ; la tension constante permet de travailler la flexion de l’épaule en ménageant l’articulation, à l’échauffement ou en exercice complémentaire.",
+		"breathing": "Inspire avant de monter, expire en redescendant l’élastique.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Arrête en cas de douleur vive à l’épaule",
+			"Ne cambre pas le bas du dos",
+			"Garde les poignets droits et neutres"
+		],
+		"steps": [
+			"Inspire et gaine-toi.",
+			"Monte lentement les bras devant toi jusqu’à hauteur d’épaules, coudes légèrement fléchis.",
+			"Marque une courte pause en haut en contractant l’avant des épaules.",
+			"Expire et redescends l’élastique sous contrôle.",
+			"Enchaîne tes répétitions en gardant une tension constante."
+		],
+		"cues": [
+			"Coudes légèrement fléchis.",
+			"Mène avec les poignets, pas les épaules.",
+			"Dos plat.",
+			"Épaules basses, loin des oreilles."
+		],
+		"mistakes": [
+			"Balancer le buste pour prendre de l’élan",
+			"Hausser les épaules",
+			"Coudes verrouillés",
+			"Laisser l’élastique revenir d’un coup"
+		]
+	},
+	"resistance-band-front-squat": {
+		"description": "Variante du squat avant à l’élastique qui cible les quadriceps, les fessiers et le tronc pour renforcer et stabiliser le bas du corps ; elle met l’accent sur un buste droit et une tension qui augmente au fil du mouvement.",
+		"breathing": "Inspire pendant la descente pour te gainer ; expire fort en remontant pour rester stable.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Cale l’élastique sous le milieu des pieds",
+			"Garde l’élastique en tension pour qu’il ne glisse pas",
+			"Garde la colonne neutre pour protéger ton dos",
+			"Commence avec une résistance légère pour la technique"
+		],
+		"steps": [
+			"Inspire, recule les hanches et plie les genoux pour descendre jusqu’à ce que les cuisses soient parallèles au sol.",
+			"Garde les coudes hauts et les genoux dans l’axe des orteils.",
+			"Expire et pousse dans les talons pour tendre les hanches et les genoux et te redresser.",
+			"Serre les fessiers en haut sans te pencher en arrière.",
+			"Enchaîne tes répétitions en contrôlant la descente."
+		],
+		"cues": [
+			"Coudes hauts",
+			"Poitrine sortie",
+			"Genoux vers l’extérieur",
+			"Pousse dans les talons",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Coudes qui tombent",
+			"Genoux qui rentrent",
+			"Dos rond",
+			"Élastique détendu"
+		]
+	},
+	"resistance-band-glute-bridge": {
+		"description": "Pont fessier à l’élastique qui cible les fessiers, les ischio-jambiers et le tronc pour la force et la stabilité ; la tension constante renforce l’extension et l’abduction de la hanche.",
+		"breathing": "Inspire en descendant les hanches ; expire en montant et serre en haut, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou au genou",
+			"Ne cambre pas excessivement le bas du dos",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"Reste gainé pour protéger ta colonne",
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Demande l’avis d’un professionnel en cas de doute"
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers.",
+			"Pousse dans les talons pour monter les hanches vers le plafond, en poussant les genoux vers l’extérieur contre l’élastique.",
+			"En haut, forme une ligne droite des épaules aux genoux.",
+			"Tiens la contraction une seconde.",
+			"Redescends lentement les hanches vers le sol en gardant l’élastique en tension.",
+			"Garde les fessiers engagés sans les relâcher complètement."
+		],
+		"cues": [
+			"Serre fort les fessiers",
+			"Genoux vers l’extérieur",
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Ne cambre pas"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Cambrer le bas du dos",
+			"Prendre de l’élan au lieu de contrôler",
+			"Monter trop haut, en hyperextension",
+			"Ne pas se gainer",
+			"Pousser sur les orteils au lieu des talons"
+		]
+	},
+	"resistance-band-good-morning": {
+		"description": "Charnière de hanche à l’élastique qui cible les ischio-jambiers et les fessiers pour renforcer la chaîne postérieure et améliorer la mécanique des hanches ; la tension variable en fait un bon exercice de renforcement.",
+		"breathing": "Inspire en te penchant, gaine-toi, et expire en poussant les hanches vers l’avant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde les genoux légèrement fléchis",
+			"Reste gainé pour protéger ta colonne",
+			"Mets une serviette sur la nuque pour plus de confort",
+			"Commence avec un élastique léger pour apprendre la technique"
+		],
+		"steps": [
+			"Recule les hanches pour te pencher en avant, dos plat et poitrine sortie.",
+			"Descends le buste jusqu’à l’horizontale ou jusqu’à sentir l’étirement des ischio-jambiers.",
+			"Marque une courte pause en bas si tu veux.",
+			"Serre les fessiers pour pousser les hanches vers l’avant.",
+			"Redresse-toi en gardant la colonne neutre.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Hanches en arrière d’abord",
+			"Dos toujours plat",
+			"Serre les fessiers pour remonter",
+			"Genoux souples",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Genoux verrouillés",
+			"Remonter avec le bas du dos",
+			"Laisser glisser l’élastique",
+			"Mouvements saccadés"
+		]
+	},
+	"resistance-band-hammer-curl": {
+		"description": "Curl marteau à l’élastique, en prise neutre, qui cible les biceps et les avant-bras pour gagner en force et en définition ; la tension constante favorise l’hypertrophie et l’élastique se transporte facilement pour s’entraîner à la maison.",
+		"breathing": "Inspire pendant la descente ; expire en montant, en restant gainé tout du long.",
+		"safety": [
+			"Choisis une tension qui te permet des répétitions complètes avec une bonne technique.",
+			"À éviter en cas de douleur aiguë au coude.",
+			"Garde les poignets neutres pour éviter les tensions."
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi droit, épaules en arrière.",
+			"Inspire et monte les mains vers les épaules en pliant les coudes, sans bouger le haut des bras.",
+			"Serre les biceps en haut, mains près des épaules.",
+			"Expire et redescends lentement jusqu’à avoir les bras tendus, en résistant à l’élastique.",
+			"Enchaîne tes répétitions en gardant la prise neutre tout du long."
+		],
+		"cues": [
+			"Coudes près du corps.",
+			"Paumes face à face.",
+			"Contrôle la descente.",
+			"Serre en haut."
+		],
+		"mistakes": [
+			"Prendre de l’élan avec le corps.",
+			"Coudes qui s’écartent.",
+			"Bras pas tendus en bas.",
+			"Poignets qui se cassent pendant le curl."
+		]
+	},
+	"resistance-band-hammer-grip-pull-up": {
+		"description": "Tirage vertical assisté à l’élastique, en prise neutre, qui cible les dorsaux et les biceps pour renforcer le dos et les bras ; il aide les débutants à progresser vers les tractions sans aide, en ménageant les articulations.",
+		"breathing": "Inspire en descendant, expire fort en montant, en restant gainé.",
+		"safety": [
+			"Choisis un élastique qui te permet 8 à 12 répétitions contrôlées",
+			"Vérifie que l’élastique n’est pas usé avant de t’en servir",
+			"À éviter en cas de douleur aiguë à l’épaule ou au coude",
+			"Utilise une box pour monter et descendre en sécurité",
+			"Ne touche pas la barre avec les pieds",
+			"Arrête si ta prise lâche en pleine série"
+		],
+		"steps": [
+			"Suspends-toi bras tendus, gainé, le corps droit.",
+			"Abaisse les omoplates et serre-les pour lancer le tirage.",
+			"Tire les coudes vers les hanches pour monter jusqu’à ce que le menton passe la barre.",
+			"Serre le dos en haut et marque une courte pause.",
+			"Redescends lentement jusqu’à avoir les bras tendus, en résistant à l’élastique.",
+			"Garde le contrôle sans te balancer tout du long."
+		],
+		"cues": [
+			"Épaules basses",
+			"Coudes vers les hanches",
+			"Gainage serré, pas de balancement",
+			"Bras tendus en bas",
+			"Serre en haut",
+			"Poignets neutres"
+		],
+		"mistakes": [
+			"Kipping ou balancement pour l’élan",
+			"Hausser les épaules",
+			"Amplitude incomplète",
+			"Coudes qui s’écartent",
+			"Prise trop serrée ou trop large",
+			"Relâcher le gainage"
+		]
+	},
+	"resistance-band-hamstring-curl": {
+		"description": "Le curl ischios à l’élastique isole les ischio-jambiers par une flexion du genou contrôlée, pour gagner en force, en endurance et en stabilité et prévenir les blessures, à la maison comme à la salle.",
+		"breathing": "Expire pendant la flexion et inspire au retour ; reste gainé tout du long.",
+		"safety": [
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"À éviter en cas de douleur aiguë au genou",
+			"Contrôle la phase excentrique pour éviter les élongations",
+			"Mets une protection si l’élastique irrite la peau"
+		],
+		"steps": [
+			"Expire et plie le genou pour ramener le talon vers les fessiers, en serrant les ischio-jambiers.",
+			"Marque une courte pause en fin de contraction.",
+			"Inspire et tends lentement la jambe pour revenir, en contrôlant l’élastique.",
+			"Garde les hanches stables et ne cambre pas le dos.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Serre les ischios en haut",
+			"Contrôle le retour",
+			"Hanches basses et stables",
+			"Genou dans l’axe",
+			"Gainage serré",
+			"Talon vers les fessiers"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Laisser la jambe revenir d’un coup",
+			"Prendre de l’élan",
+			"Décoller les hanches",
+			"Amplitude incomplète"
+		]
+	},
+	"resistance-band-high-chest-fly": {
+		"description": "Exercice d’isolation à l’élastique qui cible le bas des pectoraux par une adduction du haut vers le bas, pour développer la force et la masse des pectoraux sous tension constante.",
+		"breathing": "Inspire pendant le retour ; expire en tirant et en serrant.",
+		"safety": [
+			"Fixe bien l’ancrage pour qu’il ne claque pas.",
+			"À éviter en cas de conflit aigu à l’épaule.",
+			"Prends un élastique plus léger si la technique se dégrade.",
+			"N’étire pas les épaules au-delà d’un étirement confortable de la poitrine.",
+			"Gaine-toi pour ne pas cambrer le bas du dos."
+		],
+		"steps": [
+			"Contracte les pectoraux pour tirer les poignées vers le bas et vers le centre, en arc de cercle.",
+			"Joins les mains à hauteur du bas de la poitrine et serre les pectoraux.",
+			"Reviens lentement en position de départ en gardant la tension.",
+			"Reste gainé et stable tout du long.",
+			"Enchaîne tes répétitions sans élan."
+		],
+		"cues": [
+			"Serre les pectoraux en bas.",
+			"Coudes fixes et souples.",
+			"Arc de cercle, pas en ligne droite.",
+			"Épaules basses et en arrière.",
+			"Sens l’étirement dans la poitrine."
+		],
+		"mistakes": [
+			"Coudes verrouillés qui forcent sur l’articulation.",
+			"Prendre de l’élan ou se balancer.",
+			"Épaules trop loin en arrière.",
+			"Épaules qui s’enroulent au retour.",
+			"Serrer trop fort les poignées."
+		]
+	},
+	"resistance-band-high-to-low-wood-chop": {
+		"description": "Rotation du haut vers le bas à l’élastique qui cible les obliques, les abdominaux et les épaules pour développer la force en rotation et la stabilité du tronc ; utilisée en entraînement fonctionnel et en prévention des blessures.",
+		"breathing": "Expire pendant la rotation ; inspire pendant le retour contrôlé.",
+		"safety": [
+			"Vérifie l’élastique et l’ancrage avant de t’en servir",
+			"Ne lâche pas l’élastique quand il est tendu",
+			"Privilégie la technique plutôt que la résistance",
+			"Garde des appuis stables"
+		],
+		"steps": [
+			"Tourne le buste et les hanches pour tirer l’élastique en diagonale vers le bas, de l’autre côté du corps.",
+			"Garde les bras presque tendus et lance le mouvement depuis le tronc.",
+			"Termine les mains au niveau du genou opposé, le corps tourné à l’opposé de l’ancrage.",
+			"Reviens lentement en résistant à la traction de l’élastique.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Tourne depuis le tronc",
+			"Bras tendus",
+			"Hanches et buste tournent ensemble",
+			"Abdos gainés tout du long"
+		],
+		"mistakes": [
+			"Tirer l’élastique par à-coups",
+			"Mouvement mené par les bras",
+			"Pas assez gainé",
+			"Rotation irrégulière"
+		]
+	},
+	"resistance-band-horizontal-shrug": {
+		"name": "Haussement d’épaules horizontal à l’élastique",
+		"description": "Exercice à l’élastique qui rapproche les omoplates pour cibler les rhomboïdes et le milieu des trapèzes, pour une meilleure posture et des omoplates plus stables ; un tirage horizontal sans élever les bras.",
+		"breathing": "Inspire en revenant ; expire en écartant l’élastique.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la nuque ou à l’épaule.",
+			"Prends un élastique léger pour maîtriser la technique.",
+			"Garde la colonne neutre pour éviter les tensions."
+		],
+		"steps": [
+			"Serre les omoplates pour lancer le tirage.",
+			"Écarte l’élastique à l’horizontale devant la poitrine, bras tendus.",
+			"Rapproche complètement les omoplates, jusqu’à ce que les bras forment un T.",
+			"Marque une courte pause pour sentir la contraction dans le haut du dos.",
+			"Ramène lentement l’élastique en laissant les omoplates s’écarter.",
+			"Garde la tension et recommence."
+		],
+		"cues": [
+			"Serre les omoplates comme pour pincer un crayon.",
+			"Bras tendus, le mouvement vient du dos.",
+			"Ne hausse pas les épaules.",
+			"Regard devant, poitrine sortie."
+		],
+		"mistakes": [
+			"Trop plier les coudes, ce qui en fait un tirage.",
+			"Hausser les épaules vers les oreilles.",
+			"Prendre de l’élan au lieu de contrôler.",
+			"Cambrer le bas du dos."
+		]
+	},
+	"resistance-band-incline-chest-press": {
+		"description": "Exercice à l’élastique qui reproduit le développé incliné et cible le haut des pectoraux, l’avant des épaules et les triceps pour développer la force et la masse du haut du corps ; réglable pour s’entraîner à la maison.",
+		"breathing": "Inspire pendant le retour ; expire fort en poussant pour te gainer.",
+		"safety": [
+			"Vérifie que les élastiques ne sont pas abîmés avant de t’en servir",
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"À éviter en cas de conflit aigu à l’épaule",
+			"Commence avec un élastique plus léger pour maîtriser la technique",
+			"Échauffe d’abord tes épaules et ta poitrine"
+		],
+		"steps": [
+			"Expire et pousse les mains vers l’avant et vers le haut, à 45 degrés, jusqu’à ce que les bras soient presque tendus.",
+			"Serre le haut des pectoraux en haut.",
+			"Inspire et ramène lentement les mains à hauteur de poitrine, en résistant à l’élastique.",
+			"Reste gainé, les appuis stables, tout du long.",
+			"Enchaîne tes répétitions sans verrouiller les coudes."
+		],
+		"cues": [
+			"Épaules basses et en arrière",
+			"Pousse avec le haut des pectoraux",
+			"Coudes à 45 degrés",
+			"Poignets droits",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Cambrer le bas du dos",
+			"Prendre de l’élan",
+			"Épaules qui remontent",
+			"Amplitude incomplète au retour"
+		]
+	},
+	"resistance-band-kneeling-lat-pull-down": {
+		"description": "Tirage vertical à l’élastique qui cible les dorsaux et le haut du dos pour gagner en force ; souvent utilisé à la maison à la place du tirage vertical à la poulie.",
+		"breathing": "Inspire en tendant les bras vers le haut, et expire en tirant l’élastique vers le bas.",
+		"safety": [
+			"Vérifie que le point d’ancrage est solide avant de tirer",
+			"Vérifie que l’élastique n’est pas déchiré ni usé",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers pour rester bien droit à genoux.",
+			"Lance le tirage en ramenant les coudes vers le bas et l’arrière.",
+			"Tire l’élastique jusqu’à ce que les mains arrivent à hauteur d’épaules.",
+			"Serre les omoplates en bas.",
+			"Tends lentement les bras pour revenir en position de départ.",
+			"Garde l’élastique en tension pendant tout le mouvement."
+		],
+		"cues": [
+			"Coudes vers les poches",
+			"Poitrine sortie",
+			"Côtes basses",
+			"Serre les dorsaux"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Hausser les épaules",
+			"Prendre de l’élan",
+			"S’asseoir sur les talons"
+		]
+	},
+	"resistance-band-kneeling-pallof-press": {
+		"description": "Exercice d’anti-rotation à genoux, à l’élastique, qui cible les obliques et les muscles profonds du tronc pour gagner en stabilité et résister aux forces de rotation ; il améliore la posture et la performance sportive.",
+		"breathing": "Inspire pour te préparer, expire en poussant, et reste gainé en continu pour résister à la rotation.",
+		"safety": [
+			"Vérifie que l’ancrage est solide pour qu’il ne se décroche pas.",
+			"Choisis une tension qui ne dégrade pas ta technique.",
+			"Arrête en cas de douleur vive au dos ou aux épaules.",
+			"Mets-toi à genoux sur une surface souple pour protéger tes genoux.",
+			"Garde la colonne neutre pour éviter les tensions."
+		],
+		"steps": [
+			"Gaine-toi et tends les bras droit devant la poitrine.",
+			"Résiste à la traction de l’élastique pour que le buste ne tourne pas, hanches et épaules de face.",
+			"Tiens la position bras tendus 1 à 2 secondes.",
+			"Ramène lentement les mains à la poitrine en restant stable.",
+			"Enchaîne tes répétitions, puis change de côté."
+		],
+		"cues": [
+			"Gaine-toi comme pour encaisser un coup.",
+			"Épaules basses et en arrière.",
+			"Hanches et épaules de face.",
+			"Côtes basses, sans cambrer.",
+			"Regard devant."
+		],
+		"mistakes": [
+			"Laisser le buste tourner vers l’ancrage.",
+			"Cambrer ou arrondir le dos.",
+			"Hausser les épaules.",
+			"Prendre de l’élan au lieu de contrôler.",
+			"Gainage incomplet."
+		]
+	},
+	"resistance-band-lat-pull-down": {
+		"description": "Tirage vertical avec des élastiques ancrés en hauteur qui cible les dorsaux et le haut du dos pour gagner en force ; idéal pour s’entraîner à la maison avec peu de matériel.",
+		"breathing": "Inspire en tendant les bras vers le haut ; expire en tirant l’élastique vers le bas.",
+		"safety": [
+			"Vérifie que le point d’ancrage est solide",
+			"Vérifie que l’élastique n’est pas déchiré avant de t’en servir",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Abaisse les omoplates et serre-les vers l’arrière.",
+			"Tire l’élastique vers le haut de la poitrine en ramenant les coudes le long du corps.",
+			"Serre fort les dorsaux en bas.",
+			"Tends lentement les bras pour revenir, en résistant à la traction.",
+			"Garde la poitrine sortie et reste gainé tout du long."
+		],
+		"cues": [
+			"Coudes vers le bas",
+			"Poitrine sortie",
+			"Épaules loin des oreilles",
+			"Serre sous les aisselles"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Prendre de l’élan",
+			"Trop se pencher en arrière",
+			"Coudes trop écartés"
+		]
+	},
+	"resistance-band-lateral-raise": {
+		"description": "Exercice à l’élastique qui isole les deltoïdes latéraux pour élargir et stabiliser les épaules ; la tension constante développe la force et la masse du haut du corps, quel que soit le niveau.",
+		"breathing": "Expire en montant les bras ; inspire en les descendant, en restant gainé.",
+		"safety": [
+			"Choisis une résistance qui te permet des répétitions complètes et contrôlées",
+			"Ne monte pas au-dessus des épaules pour éviter les tensions",
+			"Reste gainé pour protéger le bas du dos",
+			"Commence avec un élastique plus léger si tu débutes"
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi bien droit, dos droit.",
+			"Garde les coudes légèrement fléchis et monte les bras sur les côtés.",
+			"Monte jusqu’à ce que les bras soient parallèles au sol, en T.",
+			"Marque une courte pause en haut en serrant les deltoïdes.",
+			"Redescends lentement les bras en résistant à l’élastique."
+		],
+		"cues": [
+			"Mène avec les coudes",
+			"Épaules basses, loin des oreilles",
+			"Serre les deltoïdes en haut",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Balancer les bras",
+			"Hausser les épaules",
+			"Coudes verrouillés",
+			"Laisser l’élastique revenir trop vite"
+		]
+	},
+	"resistance-band-lateral-walk": {
+		"description": "Pas chassés avec une mini-bande, qui ciblent les abducteurs de la hanche et les fessiers pour gagner en stabilité et prévenir les blessures du bas du corps ; idéal en échauffement, en rééducation et pour la performance sportive.",
+		"breathing": "Expire en faisant le pas contre la résistance ; inspire en ramenant le pied qui suit.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche ou au genou",
+			"Vérifie que l’élastique est en bon état",
+			"Arrête en cas de douleur vive",
+			"Demande l’avis d’un professionnel en cas de blessure"
+		],
+		"steps": [
+			"Transfère ton poids d’un côté.",
+			"Fais un pas sur le côté avec l’autre pied, en gardant l’élastique tendu et les genoux dans l’axe des orteils.",
+			"Ramène le pied qui suit sans rapprocher les pieds à moins de la largeur des hanches.",
+			"Reste à la même hauteur de squat tout du long.",
+			"Fais le nombre de pas voulu, puis change de sens."
+		],
+		"cues": [
+			"Reste bas en squat",
+			"Pousse dans les talons",
+			"Genoux dans l’axe des orteils",
+			"Hanches à niveau"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Trop se redresser",
+			"Élastique détendu",
+			"Pas saccadés ou qui rebondissent"
+		]
+	},
+	"resistance-band-low-chest-fly": {
+		"description": "Exercice d’isolation à l’élastique qui cible le haut des pectoraux par adduction horizontale pour gagner en force et en définition ; la tension constante favorise l’hypertrophie et le modelage du haut du corps.",
+		"breathing": "Inspire pendant le retour ; expire en tirant et en serrant.",
+		"safety": [
+			"Choisis une résistance adaptée",
+			"Évite les à-coups",
+			"Arrête en cas de douleur à l’épaule",
+			"Échauffe d’abord tes épaules",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Tire les bras vers le haut et vers le centre en arc de cercle, jusqu’au milieu de la poitrine.",
+			"Serre les pectoraux en fin de contraction.",
+			"Ramène lentement les bras en résistant à l’élastique.",
+			"Garde les coudes légèrement fléchis tout du long.",
+			"Reste gainé et stable."
+		],
+		"cues": [
+			"Serre fort les pectoraux",
+			"Coudes souples, pas verrouillés",
+			"En arc, comme pour enlacer un arbre",
+			"Retour contrôlé",
+			"Appuis stables"
+		],
+		"mistakes": [
+			"Balancer pour prendre de l’élan",
+			"Coudes verrouillés",
+			"Trop étirer les épaules",
+			"Se pencher en arrière pour s’aider",
+			"Amplitude incomplète"
+		]
+	},
+	"resistance-band-low-to-high-wood-chop": {
+		"description": "Exercice de rotation à l’élastique, comme un coup de hache vers le haut, qui cible les obliques et le tronc pour la puissance et la stabilité en rotation ; il développe la force fonctionnelle et la coordination de tout le corps.",
+		"breathing": "Inspire en revenant ; expire fort pendant la rotation, en restant gainé.",
+		"safety": [
+			"Fixe bien l’ancrage",
+			"Choisis une tension adaptée",
+			"À éviter en cas de douleur aiguë au dos",
+			"Garde la colonne neutre",
+			"Commence léger pour la technique",
+			"Arrête en cas de douleur vive"
+		],
+		"steps": [
+			"Gaine-toi et garde la colonne neutre.",
+			"Tourne les hanches et le buste pour tirer l’élastique en diagonale vers le haut, de l’autre côté du corps.",
+			"Garde les bras tendus comme des leviers et suis les mains du regard.",
+			"Pivote sur l’avant du pied arrière pour accompagner la rotation.",
+			"Monte les mains à hauteur de l’épaule opposée.",
+			"Contrôle le retour en résistant à l’élastique jusqu’à la position de départ.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Lance depuis les hanches",
+			"Reste gainé",
+			"Bras en leviers",
+			"Pivote sur le pied arrière",
+			"Regard sur les mains",
+			"Résiste au retour"
+		],
+		"mistakes": [
+			"Tirer seulement avec les bras",
+			"Dos rond",
+			"Laisser l’élastique revenir d’un coup",
+			"Bras trop pliés",
+			"Appuis mal placés",
+			"Oublier l’autre côté"
+		]
+	},
+	"resistance-band-lunge": {
+		"description": "Exercice unilatéral du bas du corps, avec un élastique sous le pied avant, qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force, la masse et la stabilité ; idéal en entraînement fonctionnel et pour travailler l’équilibre.",
+		"breathing": "Inspire en descendant dans la fente ; expire fort en remontant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"Arrête en cas de douleur vive au genou ou à la hanche",
+			"Tiens-toi à un appui si besoin pour l’équilibre",
+			"À éviter en cas d’instabilité aiguë du genou"
+		],
+		"steps": [
+			"Recule le pied gauche, pieds écartés de la largeur des hanches pour la stabilité.",
+			"Plie les deux genoux pour descendre jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Pousse dans le talon avant pour tendre les genoux et revenir en position de départ.",
+			"Change de jambe une fois tes répétitions faites d’un côté.",
+			"Garde le buste droit et le poids bien réparti tout du long.",
+			"Garde le genou avant dans l’axe des orteils, sans qu’il rentre."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Genoux dans l’axe des orteils",
+			"Gainage serré, poitrine sortie",
+			"Pas en arrière assez large pour la stabilité",
+			"Ne te penche pas en avant"
+		],
+		"mistakes": [
+			"Genou avant au-delà des orteils",
+			"Buste penché en avant",
+			"Genou arrière qui rebondit au sol",
+			"Pieds mal placés",
+			"Genou qui rentre"
+		]
+	},
+	"resistance-band-negative-pull-up": {
+		"description": "Phase excentrique de la traction, assistée par un élastique, qui cible les dorsaux, les trapèzes et les biceps pour développer la force et l’endurance de tirage et progresser vers les tractions complètes.",
+		"breathing": "Gaine-toi et inspire en haut ; expire lentement pendant la descente contrôlée.",
+		"safety": [
+			"Vérifie que la barre de traction est bien fixée.",
+			"Choisis un élastique qui reste exigeant sans t’amener à l’échec.",
+			"À éviter en cas de douleur aiguë à l’épaule ou au coude.",
+			"Échauffe d’abord tes épaules et ton dos.",
+			"Ne descends jamais plus vite que tu ne peux contrôler."
+		],
+		"steps": [
+			"Saisis la barre en pronation, pouces refermés.",
+			"Gaine-toi et serre les omoplates.",
+			"Descends lentement en tendant les bras, en 3 à 7 secondes.",
+			"Garde le corps aligné sans te balancer.",
+			"Tends complètement les bras jusqu’à la suspension.",
+			"Sors de l’élastique et remets-toi en place avec la box pour la répétition suivante."
+		],
+		"cues": [
+			"Omoplates basses et serrées.",
+			"Coudes près du corps.",
+			"Résiste à fond à la gravité.",
+			"Gainage serré, pas de kipping.",
+			"Descente contrôlée uniquement."
+		],
+		"mistakes": [
+			"Descendre trop vite.",
+			"Se balancer ou faire du kipping.",
+			"Prise qui glisse.",
+			"Épaules en hyperextension en bas.",
+			"S’aider des jambes pendant la descente."
+		]
+	},
+	"resistance-band-overhead-pull-apart": {
+		"description": "Exercice à l’élastique où l’on écarte les bras depuis au-dessus de la tête pour cibler les deltoïdes postérieurs, les rhomboïdes et les trapèzes, pour une meilleure posture et des épaules plus stables ; idéal en échauffement ou en exercice complémentaire.",
+		"breathing": "Inspire en revenant ; expire en écartant l’élastique, en restant gainé.",
+		"safety": [
+			"Choisis une résistance adaptée",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Arrête en cas de gêne vive",
+			"Reste gainé pour protéger le bas du dos"
+		],
+		"steps": [
+			"Inspire et prépare-toi à tirer.",
+			"Expire et écarte l’élastique en serrant les omoplates.",
+			"Descends l’élastique en arc de cercle derrière la tête jusqu’à hauteur d’épaules.",
+			"Marque une courte pause pour sentir la contraction dans le haut du dos.",
+			"Inspire et ramène lentement l’élastique au-dessus de la tête, sous contrôle.",
+			"Reste bien droit tout du long."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Épaules basses",
+			"Coudes légèrement fléchis",
+			"Contrôle le retour",
+			"Reste droit"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Prendre de l’élan",
+			"Haut du dos arrondi",
+			"Coudes trop pliés",
+			"Laisser l’élastique revenir d’un coup"
+		]
+	},
+	"resistance-band-overhead-squat": {
+		"description": "Variante du squat qui sollicite tout le corps, élastique tenu au-dessus de la tête, qui cible les quadriceps et les fessiers tout en engageant les épaules et le tronc pour gagner en stabilité, en équilibre et en mobilité.",
+		"breathing": "Inspire en descendant dans le squat ; expire en remontant, en restant gainé tout du long.",
+		"safety": [
+			"À éviter en cas de problème à l’épaule ou au poignet",
+			"Commence avec un élastique léger",
+			"Garde des appuis stables",
+			"Ne dépasse pas tes limites de mobilité",
+			"Demande l’avis d’un professionnel en cas de douleur",
+			"Garde trois points d’appui sous chaque pied"
+		],
+		"steps": [
+			"Gaine-toi, poitrine sortie et colonne neutre.",
+			"Plie les genoux et recule les hanches pour descendre en squat.",
+			"Garde les bras tendus au-dessus de la tête, élastique tendu.",
+			"Descends jusqu’à ce que les cuisses soient parallèles au sol.",
+			"Pousse dans les talons pour tendre les hanches et les genoux.",
+			"Garde le buste droit et les genoux alignés tout du long.",
+			"Reviens en position de départ, complètement redressé."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genoux dans l’axe des orteils",
+			"Pousse dans l’élastique",
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Bras verrouillés"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Genoux qui rentrent",
+			"Buste penché en avant",
+			"Bras qui partent vers l’avant",
+			"Pas assez profond",
+			"Élastique pas assez tendu"
+		]
+	},
+	"resistance-band-overhead-tricep-extension": {
+		"description": "Exercice d’isolation, élastique tenu au-dessus de la tête, qui cible les triceps, surtout le chef long, pour développer la force et la masse des bras ; adapté à la maison grâce à la tension variable.",
+		"breathing": "Inspire pendant la descente et expire en tendant les bras au-dessus de la tête. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Cale l’élastique sous les deux pieds pour qu’il ne glisse pas.",
+			"Choisis une tension qui te permet une technique stricte.",
+			"Ne verrouille pas les coudes en haut.",
+			"Arrête si tu ressens une douleur vive au coude ou à l’épaule.",
+			"Garde la colonne neutre pour protéger le bas du dos."
+		],
+		"steps": [
+			"Gaine-toi et garde le haut des bras immobile.",
+			"Expire et tends les coudes pour pousser l’élastique au-dessus de la tête, jusqu’à avoir les bras presque tendus.",
+			"Serre les triceps en haut.",
+			"Inspire et plie lentement les coudes pour descendre les mains derrière la tête.",
+			"Garde l’élastique en tension tout du long.",
+			"Enchaîne tes répétitions en contrôlant le mouvement."
+		],
+		"cues": [
+			"Coudes près des oreilles.",
+			"Haut des bras fixe.",
+			"Bras complètement tendus.",
+			"Contrôle la descente.",
+			"Gainage serré."
+		],
+		"mistakes": [
+			"Coudes qui s’écartent.",
+			"Cambrer le bas du dos.",
+			"S’aider des épaules.",
+			"Amplitude incomplète.",
+			"Laisser l’élastique revenir trop vite."
+		]
+	},
+	"resistance-band-pallof-hold": {
+		"description": "Exercice de gainage isométrique en anti-rotation, à l’élastique, qui cible les obliques et les abdominaux profonds pour stabiliser la colonne et prévenir les blessures ; il améliore la performance sur les exercices polyarticulaires.",
+		"breathing": "Inspire profondément pour te gainer avant de pousser ; expire lentement pendant le maintien, en gardant la pression intra-abdominale.",
+		"safety": [
+			"Utilise un ancrage solide pour qu’il ne glisse pas.",
+			"Choisis une résistance qui te permet de garder la bonne position.",
+			"À éviter en cas de douleur aiguë au bas du dos.",
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir.",
+			"Arrête en cas de douleur vive au tronc ou aux épaules."
+		],
+		"steps": [
+			"Éloigne-toi pour mettre l’élastique en tension.",
+			"Gaine-toi et serre les fessiers.",
+			"Pousse les mains droit devant toi jusqu’à avoir les bras tendus.",
+			"Tiens la position sans laisser le buste tourner.",
+			"Respire calmement en résistant à la traction.",
+			"Ramène lentement les mains à la poitrine.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Gaine-toi comme pour encaisser un coup.",
+			"Hanches et épaules de face.",
+			"Regard devant, sans tourner.",
+			"Serre les fessiers pour la stabilité.",
+			"Épaules basses et en arrière."
+		],
+		"mistakes": [
+			"Laisser le buste tourner vers l’ancrage.",
+			"Cambrer ou arrondir le bas du dos.",
+			"Hausser les épaules.",
+			"Se pencher à l’opposé de l’élastique.",
+			"Bloquer sa respiration trop longtemps."
+		]
+	},
+	"resistance-band-pallof-press": {
+		"description": "Exercice d’anti-rotation à l’élastique qui cible les obliques et le transverse de l’abdomen pour stabiliser le tronc et résister aux forces de rotation ; utilisé en prévention des blessures et pour la force fonctionnelle.",
+		"breathing": "Inspire pour te gainer avant de pousser ; expire en tendant les bras et en tenant la position.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir.",
+			"Utilise un ancrage stable qui ne bouge pas.",
+			"Commence avec une résistance légère pour maîtriser la technique.",
+			"Arrête en cas de douleur au bas du dos."
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers.",
+			"Pousse l’élastique droit devant toi jusqu’à avoir les bras tendus.",
+			"Résiste à la rotation pour garder le buste de face.",
+			"Tiens la position bras tendus 2 secondes.",
+			"Ramène lentement les mains à la poitrine en continuant de résister.",
+			"Change de côté une fois tes répétitions faites."
+		],
+		"cues": [
+			"Gaine-toi comme pour encaisser un coup.",
+			"Hanches et épaules de face.",
+			"Pousse droit, sans dévier.",
+			"Colonne neutre."
+		],
+		"mistakes": [
+			"Buste qui tourne vers l’ancrage.",
+			"Cambrer le bas du dos.",
+			"Prendre de l’élan au lieu de contrôler.",
+			"Épaules qui remontent."
+		]
+	},
+	"resistance-band-pallof-press-walk-out": {
+		"description": "Exercice dynamique d’anti-rotation à l’élastique, qui met la stabilité à l’épreuve en s’éloignant d’un point d’ancrage. Il cible les abdominaux et les obliques pour développer la force et le contrôle en rotation.",
+		"breathing": "Inspire avant de commencer à t’éloigner ; expire lentement en restant bien gainé pendant tout le mouvement.",
+		"safety": [
+			"Vérifie que le point d’ancrage est solide et stable.",
+			"Arrête immédiatement en cas de douleur vive au bas du dos.",
+			"Ne laisse pas l’élastique revenir brutalement vers toi."
+		],
+		"steps": [
+			"Gaine-toi fort, bras tendus devant la poitrine.",
+			"Éloigne-toi du point d’ancrage à petits pas contrôlés, ce qui augmente la tension.",
+			"Résiste à la traction de l’élastique pour que le buste ne tourne pas vers l’ancrage.",
+			"Une fois à la distance maximale, reviens lentement vers le point d’ancrage.",
+			"Reste gainé, bras tendus, pendant tout le mouvement."
+		],
+		"cues": [
+			"Gainage solide",
+			"Bras tendus devant",
+			"Résiste à la rotation",
+			"Petits pas contrôlés",
+			"Épaules de face"
+		],
+		"mistakes": [
+			"Laisser le buste tourner",
+			"Plier les coudes",
+			"Pas trop grands ou trop rapides",
+			"Se pencher à l’opposé de l’ancrage"
+		]
+	},
+	"resistance-band-pull-through": {
+		"description": "Charnière de hanche avec un élastique ancré derrière toi, qui cible les fessiers et les ischio-jambiers pour renforcer la chaîne postérieure ; sous tension constante, il sert pour la masse, la puissance et l’échauffement.",
+		"breathing": "Inspire en reculant les hanches, gaine-toi, et expire fort en poussant les hanches vers l’avant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Fixe bien l’ancrage pour qu’il ne glisse pas",
+			"N’étire pas l’élastique à plus de 2,5 fois sa longueur",
+			"Garde la colonne neutre pour protéger le bas du dos",
+			"Garde un tempo contrôlé, sans à-coups",
+			"Retire les bijoux pointus pour ne pas déchirer l’élastique"
+		],
+		"steps": [
+			"Plie aux hanches et pousse les fessiers vers l’arrière, vers l’ancrage.",
+			"Garde la colonne neutre et les genoux légèrement fléchis en descendant le buste.",
+			"Sens l’étirement des ischio-jambiers sans arrondir le dos.",
+			"Pousse les hanches vers l’avant en serrant les fessiers.",
+			"Tends complètement les hanches en haut en restant gainé.",
+			"Ramène l’élastique sous contrôle jusqu’à la position penchée.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Hanches en arrière",
+			"Serre fort les fessiers",
+			"Bras tendus",
+			"Colonne toujours neutre",
+			"Pousse avec les hanches",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Tirer avec les bras",
+			"Hyperextension en haut",
+			"Squatter au lieu de plier aux hanches",
+			"Laisser l’élastique revenir d’un coup",
+			"Trop se pencher en avant"
+		]
+	},
+	"resistance-band-pull-up": {
+		"description": "Tirage vertical assisté par un élastique passé autour de la barre de traction, qui cible les dorsaux et les biceps pour développer la force de tirage ; on fait progresser la charge en changeant l’épaisseur de l’élastique.",
+		"breathing": "Inspire pendant la descente ; expire en montant et reste gainé tout du long.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas déchiré",
+			"Attache bien l’élastique",
+			"Évite le kipping",
+			"Place bien le genou dans l’élastique pour limiter le risque qu’il claque"
+		],
+		"steps": [
+			"Gaine-toi et serre les omoplates.",
+			"Tire les coudes vers le bas et l’arrière pour monter jusqu’à ce que le menton passe la barre.",
+			"Serre les dorsaux en haut.",
+			"Redescends lentement, sous contrôle.",
+			"Tends complètement les bras en bas avant la répétition suivante."
+		],
+		"cues": [
+			"Coudes vers le bas",
+			"Serre les omoplates",
+			"Corps droit",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Se balancer",
+			"Amplitude partielle",
+			"Hausser les épaules",
+			"Prise trop large"
+		]
+	},
+	"resistance-band-push-up": {
+		"description": "Variante de la pompe avec un élastique en boucle passé dans le haut du dos, dont la résistance augmente au fil du mouvement, qui cible la poitrine, les épaules et les triceps pour renforcer le haut du corps et la stabilité du tronc.",
+		"breathing": "Inspire en descendant ; expire en poussant. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir.",
+			"Choisis une résistance adaptée.",
+			"Arrête en cas de douleur à l’épaule ou au poignet.",
+			"À éviter en cas de blessure aiguë au haut du corps.",
+			"N’étire pas trop l’élastique."
+		],
+		"steps": [
+			"Inspire et plie les coudes pour descendre la poitrine vers le sol, coudes à 45 degrés.",
+			"Marque une courte pause en bas, le haut des bras parallèle au sol.",
+			"Expire et pousse dans les paumes pour tendre les bras et revenir en position de départ.",
+			"Serre les pectoraux en haut sans verrouiller les coudes.",
+			"Reste gainé et garde le corps droit tout du long.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Corps bien aligné.",
+			"Coudes à 45 degrés.",
+			"Serre les pectoraux en haut.",
+			"Gainage serré.",
+			"Pousse avec la base des paumes."
+		],
+		"mistakes": [
+			"Cambrer le bas du dos.",
+			"Coudes trop écartés.",
+			"Hanches qui s’affaissent.",
+			"Amplitude incomplète en bas.",
+			"Élastique qui glisse."
+		]
+	},
+	"resistance-band-rear-delt-fly": {
+		"description": "Exercice d’isolation à l’élastique qui cible les deltoïdes postérieurs pour stabiliser les épaules et améliorer la posture ; la tension constante en fait une alternative à la poulie qui ménage les articulations.",
+		"breathing": "Inspire en revenant ; expire en écartant les élastiques, en restant gainé.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Commence avec une résistance légère pour maîtriser la technique",
+			"Garde la colonne neutre pour ménager le bas du dos"
+		],
+		"steps": [
+			"Garde les coudes légèrement fléchis et écarte les élastiques vers l’extérieur et l’arrière.",
+			"Serre les omoplates quand les mains arrivent sur les côtés.",
+			"Marque une courte pause en fin de contraction.",
+			"Reviens lentement en résistant à la traction de l’élastique.",
+			"Reste grand et gainé tout du long."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Épaules basses",
+			"Coudes légèrement fléchis",
+			"Poitrine sortie",
+			"Tirage contrôlé"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Prendre de l’élan",
+			"Dos rond",
+			"Coudes verrouillés",
+			"Élastique détendu"
+		]
+	},
+	"resistance-band-reverse-curl": {
+		"description": "Exercice à l’élastique en prise pronation qui cible les avant-bras et le brachial pour renforcer la prise et développer la masse des bras ; la tension variable le rend idéal pour s’entraîner à la maison.",
+		"breathing": "Inspire pendant la descente ; expire en montant. Reste gainé tout du long.",
+		"safety": [
+			"Commence avec un élastique léger pour maîtriser la technique.",
+			"À éviter en cas de douleur aiguë au poignet ou au coude.",
+			"Tiens-toi droit pour ménager le bas du dos."
+		],
+		"steps": [
+			"Expire et monte les mains vers les épaules en pliant les coudes.",
+			"Garde les coudes collés au corps et les poignets droits.",
+			"Serre les avant-bras en haut.",
+			"Inspire et redescends lentement les mains.",
+			"Garde le contrôle face à la tension de l’élastique."
+		],
+		"cues": [
+			"Coudes collés au corps.",
+			"Poignets neutres et droits.",
+			"Serre en haut.",
+			"Contrôle la descente.",
+			"Pas de balancement."
+		],
+		"mistakes": [
+			"Prendre de l’élan pour monter.",
+			"Poignets cassés en arrière.",
+			"Coudes qui s’écartent.",
+			"Se pencher en arrière pour s’aider."
+		]
+	},
+	"resistance-band-reverse-lunge": {
+		"description": "Exercice unilatéral du bas du corps à l’élastique qui cible les fessiers, les quadriceps et les ischio-jambiers pour développer la force, l’équilibre et la coordination ; plus doux pour les genoux que la fente avant.",
+		"breathing": "Inspire en descendant dans la fente ; gaine-toi et expire en remontant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Vérifie que l’ancrage est stable",
+			"À éviter en cas de blessure aiguë au genou ou à la hanche",
+			"Contrôle le mouvement pour que l’élastique ne claque pas",
+			"Garde la colonne neutre",
+			"Arrête en cas de douleur au-delà de la fatigue normale"
+		],
+		"steps": [
+			"Fais un grand pas en arrière et pose l’avant du pied.",
+			"Plie les deux genoux pour descendre jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le tibia avant vertical et le genou arrière juste au-dessus du sol.",
+			"Pousse dans le talon avant pour tendre les genoux et revenir en position de départ.",
+			"Résiste à la traction de l’élastique vers l’avant pour rester droit.",
+			"Change de jambe après tes répétitions, ou alterne à chaque pas."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genou avant au-dessus des orteils",
+			"Pousse dans le talon avant",
+			"Gainage serré",
+			"Buste droit",
+			"Recule sous contrôle"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Trop se pencher en avant",
+			"Genou avant bien au-delà des orteils",
+			"Descendre trop vite",
+			"Ne pas se gainer",
+			"Pas de longueur irrégulière"
+		]
+	},
+	"resistance-band-seated-row": {
+		"description": "Tirage horizontal assis à l’élastique qui cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le haut du dos et améliorer la posture ; une alternative transportable au rowing à la poulie.",
+		"breathing": "Inspire en tendant les bras ; expire en tirant l’élastique vers le buste, en restant gainé.",
+		"safety": [
+			"Passe bien l’élastique autour des pieds pour qu’il ne glisse pas",
+			"À éviter en cas de douleur aiguë à l’épaule ou au dos",
+			"Choisis une résistance qui te permet de garder une bonne technique"
+		],
+		"steps": [
+			"Gaine-toi et assieds-toi bien droit, poitrine sortie.",
+			"Tire l’élastique vers la taille en pliant les coudes et en serrant les omoplates.",
+			"Garde les coudes près du corps pendant tout le tirage.",
+			"Marque une courte pause en fin de contraction.",
+			"Tends lentement les bras pour revenir en gardant la tension."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Coudes près du corps",
+			"Poitrine sortie, bien droit",
+			"Contrôle le retour"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Hausser les épaules",
+			"Tirer avec l’élan",
+			"Laisser l’élastique repartir d’un coup"
+		]
+	},
+	"resistance-band-seated-single-arm-row": {
+		"description": "Tirage horizontal unilatéral assis à l’élastique qui cible les dorsaux, les rhomboïdes et les biceps pour renforcer le dos et corriger les déséquilibres ; il améliore la posture et la stabilité des épaules avec une tension progressive.",
+		"breathing": "Inspire pendant le retour et expire en tirant l’élastique, en restant gainé tout du long.",
+		"safety": [
+			"Fixe bien l’élastique pour qu’il ne revienne pas brutalement",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"À éviter en cas de blessure aiguë au dos ou à l’épaule",
+			"Garde le poignet droit pour éviter les tensions",
+			"Arrête en cas de douleur vive"
+		],
+		"steps": [
+			"Expire et tire l’élastique vers ton flanc en ramenant le coude en arrière.",
+			"En fin de mouvement, serre l’omoplate vers la colonne.",
+			"Marque une courte pause en gardant la tension.",
+			"Inspire et tends lentement le bras pour revenir.",
+			"Contrôle le retour de l’élastique sans le laisser claquer.",
+			"Change de côté une fois tes répétitions faites d’un bras."
+		],
+		"cues": [
+			"Coude près du corps",
+			"Serre les omoplates",
+			"Reste grand, poitrine sortie",
+			"Contrôle le relâchement",
+			"Gaine-toi pour ne pas tourner"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Prendre de l’élan au lieu de contrôler",
+			"Hausser les épaules",
+			"Laisser le buste tourner",
+			"Bras pas complètement tendu"
+		]
+	},
+	"resistance-band-seated-wood-chop": {
+		"description": "Exercice de rotation du tronc, assis, à l’élastique, qui cible les obliques et les abdominaux pour développer la force et la stabilité en rotation ; idéal en entraînement fonctionnel et pour renforcer le tronc.",
+		"breathing": "Expire pendant la rotation ; inspire en revenant en position de départ, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Choisis une résistance adaptée",
+			"Fixe bien l’ancrage",
+			"Arrête en cas de gêne au niveau de la colonne"
+		],
+		"steps": [
+			"Tourne le buste à l’opposé de l’ancrage en tirant l’élastique en diagonale devant toi.",
+			"Tends les bras vers la hanche opposée, coudes légèrement fléchis.",
+			"Contracte les obliques en fin de mouvement.",
+			"Inspire et fais le chemin inverse en résistant à l’élastique jusqu’à la position de départ.",
+			"Garde la colonne neutre tout du long."
+		],
+		"cues": [
+			"Lance depuis le tronc",
+			"Suis les mains du regard",
+			"Bras tendus",
+			"Gainage serré",
+			"Colonne toujours neutre"
+		],
+		"mistakes": [
+			"Tirer avec les bras au lieu du buste",
+			"Dos rond",
+			"Laisser l’élastique revenir d’un coup",
+			"Trop d’élan"
+		]
+	},
+	"resistance-band-shoulder-external-rotation": {
+		"description": "Exercice d’isolation à l’élastique qui cible les rotateurs externes de l’épaule pour la stabiliser et prévenir les blessures ; courant en échauffement, en rééducation et en exercice complémentaire.",
+		"breathing": "Inspire en revenant ; expire en tournant vers l’extérieur. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Arrête en cas de douleur à l’épaule",
+			"Commence avec une résistance légère",
+			"À éviter en cas de blessure aiguë à l’épaule",
+			"Demande l’avis d’un professionnel pour la rééducation",
+			"Garde le poignet neutre pour éviter les tensions",
+			"Vérifie que l’ancrage est solide pour qu’il ne glisse pas"
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi bien droit.",
+			"Tourne lentement l’avant-bras vers l’extérieur, en l’éloignant du corps.",
+			"Garde le coude collé au flanc tout du long.",
+			"Marque une courte pause en rotation externe complète.",
+			"Reviens sous contrôle en position de départ en résistant à l’élastique.",
+			"Change de côté une fois tes répétitions faites.",
+			"Fais le nombre de séries voulu."
+		],
+		"cues": [
+			"Coude collé au flanc",
+			"Tourne seulement depuis l’épaule",
+			"Poignet neutre",
+			"Gainage serré, buste fixe",
+			"Lent et contrôlé",
+			"Épaules basses et en arrière"
+		],
+		"mistakes": [
+			"Coude qui s’écarte du corps",
+			"Prendre de l’élan ou tirer par à-coups",
+			"Hausser les épaules",
+			"Tourner le buste pour s’aider",
+			"Laisser l’élastique revenir trop vite",
+			"Mauvaise posture, dos voûté"
+		]
+	},
+	"resistance-band-shoulder-internal-rotation": {
+		"description": "Exercice à l’élastique qui isole le sous-scapulaire et la coiffe des rotateurs pour stabiliser l’épaule et prévenir les blessures ; courant en rééducation pour renforcer la coiffe.",
+		"breathing": "Inspire en revenant ; expire en tournant vers l’intérieur, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë ou de conflit à l’épaule",
+			"Échauffe d’abord tes épaules",
+			"Commence avec une résistance légère pour maîtriser la technique",
+			"Arrête en cas de gêne dans l’articulation",
+			"Demande l’avis d’un professionnel après une blessure"
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi bien droit.",
+			"Garde le coude collé au flanc et le haut du bras immobile.",
+			"Tourne l’avant-bras vers l’intérieur, vers le nombril, contre la résistance de l’élastique.",
+			"Marque une courte pause en fin d’amplitude en contractant l’épaule.",
+			"Ramène lentement l’avant-bras en position de départ, sous contrôle.",
+			"Change de côté une fois tes répétitions faites."
+		],
+		"cues": [
+			"Coude collé au flanc",
+			"Haut du bras immobile",
+			"Serre en fin de mouvement",
+			"Contrôle le retour",
+			"Reste grand"
+		],
+		"mistakes": [
+			"Prendre de l’élan",
+			"Coude qui s’écarte",
+			"Tourner le buste",
+			"Hausser les épaules",
+			"Amplitude incomplète"
+		]
+	},
+	"resistance-band-shoulder-press": {
+		"description": "Développé vertical à l’élastique qui cible les deltoïdes et les triceps pour développer la force, le volume et la stabilité des épaules ; la résistance augmente vers le haut, ce qui rend le travail plus exigeant.",
+		"breathing": "Inspire pendant la descente ; expire en poussant au-dessus de la tête, en restant gainé.",
+		"safety": [
+			"Cale bien l’élastique sous les pieds pour qu’il ne glisse pas",
+			"Choisis une résistance adaptée",
+			"Arrête en cas de douleur à l’épaule",
+			"Garde la colonne neutre tout du long"
+		],
+		"steps": [
+			"Expire et pousse les mains vers le haut jusqu’à ce que les bras soient presque tendus au-dessus de la tête.",
+			"Garde les poignets droits et les coudes légèrement vers l’avant.",
+			"Reste gainé pour ne pas cambrer le dos.",
+			"Inspire et redescends lentement les mains à hauteur d’épaules.",
+			"Contrôle la descente pour garder l’élastique en tension."
+		],
+		"cues": [
+			"Pousse avec les épaules",
+			"Reste gainé",
+			"Pousse bien droit",
+			"Ne cambre pas"
+		],
+		"mistakes": [
+			"Verrouiller les coudes en haut",
+			"Laisser le dos se cambrer",
+			"Prendre de l’élan au lieu de contrôler",
+			"Laisser l’élastique revenir d’un coup"
+		]
+	},
+	"resistance-band-shrug": {
+		"name": "Haussement d’épaules à l’élastique",
+		"description": "Élévation des épaules à l’élastique qui cible le haut des trapèzes pour renforcer le haut du dos et améliorer la posture ; adaptée à la maison et à la rééducation.",
+		"breathing": "Inspire en descendant les épaules ; expire en les montant et en serrant.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"N’étire pas l’élastique à plus de 2,5 fois sa longueur",
+			"Garde la colonne neutre pour éviter les tensions",
+			"Arrête en cas de douleur vive à la nuque ou à l’épaule"
+		],
+		"steps": [
+			"Monte les épaules bien droit vers les oreilles.",
+			"Serre les omoplates l’une contre l’autre en haut.",
+			"Tiens brièvement la contraction.",
+			"Redescends lentement les épaules.",
+			"Garde les bras tendus tout du long."
+		],
+		"cues": [
+			"Bras tendus",
+			"Serre les omoplates",
+			"Seules les épaules montent",
+			"Regard devant",
+			"Reste gainé"
+		],
+		"mistakes": [
+			"Plier les coudes en montant",
+			"Faire rouler les épaules vers l’avant ou l’arrière",
+			"Laisser l’élastique se détendre",
+			"Mouvement par à-coups"
+		]
+	},
+	"resistance-band-side-lying-clamshell": {
+		"description": "Exercice à l’élastique qui cible le moyen fessier et les abducteurs de la hanche pour la stabiliser et la renforcer ; courant en rééducation, pour activer les fessiers et à l’échauffement.",
+		"breathing": "Expire en montant le genou et inspire en le redescendant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche ou au genou",
+			"Garde la colonne neutre",
+			"Prends un élastique plus léger si besoin"
+		],
+		"steps": [
+			"Gaine-toi et garde les hanches l’une au-dessus de l’autre.",
+			"Serre les fessiers et monte le genou du dessus en gardant les pieds collés.",
+			"Marque une courte pause en haut.",
+			"Redescends lentement le genou, sous contrôle.",
+			"Enchaîne tes répétitions, puis change de côté."
+		],
+		"cues": [
+			"Hanches alignées",
+			"Pieds collés",
+			"Serre l’extérieur de la hanche",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Hanches qui basculent en arrière",
+			"Pieds qui se décollent",
+			"Cambrer le bas du dos"
+		]
+	},
+	"resistance-band-side-lying-hip-abduction": {
+		"description": "Abduction de hanche allongé sur le côté, à l’élastique, qui cible le moyen et le petit fessier pour améliorer la stabilité de la hanche et l’équilibre ; utilisée en rééducation et en préparation physique pour prévenir les blessures au genou et à la hanche.",
+		"breathing": "Inspire en descendant la jambe ; expire en la montant et en serrant le fessier.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche",
+			"Commence avec un élastique léger",
+			"Garde la colonne neutre",
+			"Arrête en cas de gêne dans le bas du dos"
+		],
+		"steps": [
+			"Gaine-toi pour stabiliser le bassin.",
+			"Monte la jambe du dessus bien droit contre la résistance de l’élastique, en menant avec le talon.",
+			"Garde les orteils vers l’avant et les hanches l’une au-dessus de l’autre.",
+			"Marque une courte pause en haut en serrant le fessier.",
+			"Redescends lentement la jambe du dessus.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Hanches alignées",
+			"Mène avec le talon",
+			"Gainage serré",
+			"Hanches sans rotation"
+		],
+		"mistakes": [
+			"Hanches qui basculent vers l’avant ou l’arrière",
+			"Prendre de l’élan",
+			"Plier le genou du dessus",
+			"Décoller la jambe du dessous"
+		]
+	},
+	"resistance-band-single-arm-bicep-curl": {
+		"description": "Exercice d’isolation à un bras, à l’élastique, qui cible les biceps pour la masse et la force et aide à corriger les déséquilibres ; idéal à la maison ou en déplacement.",
+		"breathing": "Inspire en descendant l’élastique, expire en montant, en restant gainé.",
+		"safety": [
+			"Vérifie que l’élastique n’est pas abîmé avant de t’en servir",
+			"Choisis une résistance qui te permet de garder une bonne technique",
+			"À éviter en cas de douleur aiguë au coude",
+			"Reste gainé pour protéger le bas du dos"
+		],
+		"steps": [
+			"Garde le coude près du flanc et le haut du bras immobile.",
+			"Monte la main vers l’épaule en pliant le coude.",
+			"Serre le biceps en haut.",
+			"Redescends lentement la main.",
+			"Change de bras une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Coude collé au flanc",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Poignet droit",
+			"Pas de balancement"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec le corps",
+			"Coude qui avance",
+			"Poignets cassés",
+			"Amplitude partielle"
+		]
+	},
+	"resistance-band-single-arm-chest-fly": {
+		"description": "Exercice unilatéral à l’élastique qui cible le grand pectoral pour la masse et la force de la poitrine ; la tension constante améliore l’équilibre musculaire et la stabilité du tronc.",
+		"breathing": "Inspire en revenant ; expire en ramenant le bras devant toi. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Fixe bien l’ancrage",
+			"Prends un élastique léger pour maîtriser la technique",
+			"Ne laisse pas le bras partir derrière le corps",
+			"Arrête en cas de douleur à l’épaule"
+		],
+		"steps": [
+			"Gaine-toi et garde les épaules basses.",
+			"Expire et ramène le bras en arc de cercle jusqu’au centre du corps, en serrant les pectoraux.",
+			"Tiens brièvement la contraction.",
+			"Inspire et ramène lentement le bras en résistant à l’élastique.",
+			"Change de côté après tes répétitions.",
+			"Garde le coude légèrement fléchi tout du long."
+		],
+		"cues": [
+			"Serre fort les pectoraux",
+			"Coude souple et fixe",
+			"Gainage serré, sans tourner",
+			"Épaules basses",
+			"En arc, sans balancer"
+		],
+		"mistakes": [
+			"Buste qui tourne vers le bras qui travaille",
+			"Coudes verrouillés",
+			"Hausser les épaules",
+			"Laisser l’élastique revenir sans contrôle",
+			"Trop étirer l’épaule au départ"
+		]
+	},
+	"resistance-band-single-arm-incline-chest-press": {
+		"description": "Développé incliné unilatéral à l’élastique qui cible le haut des pectoraux et l’avant des épaules pour renforcer le haut du corps et corriger les déséquilibres, tout en sollicitant le tronc pour la stabilité.",
+		"breathing": "Inspire en revenant ; expire en poussant vers l’avant.",
+		"safety": [
+			"Vérifie le point d’ancrage avant de commencer.",
+			"À éviter en cas de blessure aiguë à l’épaule.",
+			"Choisis une résistance qui te permet de garder le contrôle.",
+			"Garde la nuque neutre pour éviter les tensions."
+		],
+		"steps": [
+			"Gaine-toi et serre les omoplates.",
+			"Expire et pousse l’élastique vers l’avant et vers le haut jusqu’à avoir le bras presque tendu, la main allant légèrement vers le centre.",
+			"Serre les pectoraux en haut.",
+			"Inspire et reviens lentement en position de départ en contrôlant l’élastique.",
+			"Change de côté une fois tes répétitions faites d’un bras."
+		],
+		"cues": [
+			"Gainage serré pour ne pas tourner.",
+			"Coudes en arrière et vers l’extérieur.",
+			"Omoplates basses et serrées.",
+			"Pousse vers le centre pour mieux sentir les pectoraux.",
+			"Nuque neutre."
+		],
+		"mistakes": [
+			"Laisser le buste tourner.",
+			"Hausser les épaules.",
+			"Coudes trop écartés.",
+			"Prendre de l’élan.",
+			"Amplitude incomplète."
+		]
+	},
+	"resistance-band-single-arm-lat-pull-down": {
+		"description": "Tirage vertical unilatéral avec un élastique ancré en hauteur, qui cible les dorsaux et les biceps pour renforcer le dos et corriger les déséquilibres ; souvent utilisé comme alternative transportable au tirage vertical à la machine.",
+		"breathing": "Inspire en tendant le bras vers le haut ; expire en tirant l’élastique vers le bas.",
+		"safety": [
+			"Vérifie que l’élastique est solidement ancré à un support stable.",
+			"Vérifie que l’élastique n’est pas déchiré ni usé avant de t’en servir."
+		],
+		"steps": [
+			"Lance le mouvement en abaissant l’omoplate.",
+			"Tire le coude vers la hanche, près du buste.",
+			"Serre fort le dorsal en bas du mouvement.",
+			"Tends lentement le bras pour revenir, en résistant à la traction de l’élastique.",
+			"Garde le buste stable sans tourner la colonne."
+		],
+		"cues": [
+			"Coude vers la hanche",
+			"Épaule basse",
+			"Contrôle le retour",
+			"Poitrine sortie"
+		],
+		"mistakes": [
+			"Hausser les épaules",
+			"Prendre de l’élan",
+			"Tourner le buste",
+			"Coude qui s’écarte"
+		]
+	},
+	"resistance-band-single-arm-overhead-press": {
+		"description": "Développé vertical unilatéral à l’élastique qui cible les deltoïdes et les triceps pour renforcer et stabiliser les épaules tout en corrigeant les déséquilibres.",
+		"breathing": "Inspire en descendant l’élastique, expire en poussant vers le haut, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Commence avec un élastique léger pour maîtriser la technique",
+			"Reste gainé pour protéger ta colonne",
+			"Pas d’à-coups sur l’élastique",
+			"Demande l’avis d’un professionnel pour la rééducation"
+		],
+		"steps": [
+			"Gaine-toi et tiens-toi bien droit.",
+			"Pousse la main vers le plafond jusqu’à tendre complètement le bras, sans verrouiller le coude.",
+			"Garde le poignet droit et reste gainé tout du long.",
+			"Redescends lentement la main à hauteur d’épaule, sous contrôle.",
+			"Change de bras une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Gainage serré",
+			"Coude près du corps",
+			"Pousse bien droit",
+			"Colonne neutre",
+			"Poignet aligné"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Balancer l’élastique",
+			"Coudes verrouillés",
+			"Se pencher sur le côté",
+			"Prendre de l’élan"
+		]
+	},
+	"resistance-band-single-arm-overhead-tricep-extension": {
+		"description": "Exercice d’isolation à un bras, à l’élastique, qui cible les triceps pour gagner en force et en définition ; fait au-dessus de la tête pour insister sur le chef long.",
+		"breathing": "Expire pendant l’extension et inspire pendant la descente, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au coude ou à l’épaule",
+			"Choisis un élastique qui te laisse le contrôle total",
+			"Ne verrouille pas les coudes",
+			"Garde le dos droit"
+		],
+		"steps": [
+			"Expire et tends le coude pour tendre le bras au-dessus de la tête, sans bouger le haut du bras.",
+			"Serre les triceps bras tendu.",
+			"Inspire et plie lentement le coude pour descendre l’élastique derrière la tête.",
+			"Reste gainé, colonne neutre, tout du long.",
+			"Change de bras une fois tes répétitions faites d’un côté."
+		],
+		"cues": [
+			"Coude près de la tête",
+			"Haut du bras immobile",
+			"Gainage serré",
+			"Descente contrôlée",
+			"Serre en haut"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Prendre de l’élan ou tirer par à-coups",
+			"Cambrer le bas du dos",
+			"Verrouiller les coudes en haut",
+			"Amplitude incomplète"
+		]
+	},
+	"resistance-band-single-arm-tricep-pushdown": {
+		"description": "Extension triceps à un bras vers le bas, à l’élastique, qui isole les triceps pour la force et la masse ; la tension constante corrige les déséquilibres et remplace la poulie.",
+		"breathing": "Inspire en revenant ; expire en tendant le bras.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au coude",
+			"Choisis une tension adaptée",
+			"Arrête en cas de gêne à l’épaule",
+			"Vérifie que l’ancrage est stable"
+		],
+		"steps": [
+			"Recule pour mettre l’élastique en tension, haut du bras collé au buste.",
+			"Expire et tends le coude pour pousser l’élastique vers le bas jusqu’à avoir le bras tendu.",
+			"Serre les triceps bras tendu.",
+			"Inspire et plie lentement le coude pour revenir à 90 degrés.",
+			"Garde la colonne neutre et reste gainé.",
+			"Change de bras après tes répétitions."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Serre en bas",
+			"Contrôle le retour",
+			"Gainage serré",
+			"Bras complètement tendu"
+		],
+		"mistakes": [
+			"Coudes qui bougent",
+			"Prendre de l’élan",
+			"Amplitude partielle",
+			"Trop se pencher en avant",
+			"Serrer trop fort la poignée"
+		]
+	},
+	"resistance-band-single-leg-glute-bridge": {
+		"description": "Pont fessier à une jambe avec un élastique autour des cuisses, qui cible les fessiers et les ischio-jambiers pour renforcer et stabiliser le bas du corps et corriger les déséquilibres ; on l’adapte avec la tension de l’élastique ou en surélevant le pied.",
+		"breathing": "Inspire en descendant les hanches ; expire en montant et en serrant les fessiers.",
+		"safety": [
+			"Ne cambre pas excessivement le bas du dos",
+			"Choisis une tension adaptée",
+			"Demande l’avis d’un professionnel en cas de problème au bas du dos ou à la hanche"
+		],
+		"steps": [
+			"Gaine-toi et plaque le bas du dos au sol.",
+			"Pousse dans le talon du pied au sol pour monter les hanches.",
+			"Serre les fessiers en haut pour former une ligne droite des épaules au genou.",
+			"Pousse les genoux vers l’extérieur contre l’élastique pour garder la tension.",
+			"Tiens brièvement en haut.",
+			"Redescends lentement les hanches, sous contrôle, en position de départ."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Serre fort les fessiers",
+			"Hanches à niveau",
+			"Genoux vers l’extérieur",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Hanche qui tombe d’un côté",
+			"Genoux qui rentrent",
+			"Prendre de l’élan pour monter"
+		]
+	},
+	"resistance-band-split-squat": {
+		"name": "Fente statique à l’élastique",
+		"description": "Exercice unilatéral du bas du corps à l’élastique, pieds décalés, qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force, la stabilité et l’équilibre ; on l’adapte avec la tension de l’élastique ou en surélevant un pied.",
+		"breathing": "Inspire en descendant, expire en remontant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Prends un élastique plus léger si ton équilibre est fragile",
+			"Ne force pas la profondeur si c’est inconfortable",
+			"Vérifie que l’élastique est bien en place",
+			"Arrête en cas de tension dans le bas du dos"
+		],
+		"steps": [
+			"Plie les deux genoux pour descendre bien droit.",
+			"Descends jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Garde le genou avant au-dessus de la cheville et la cuisse arrière verticale.",
+			"Marque une courte pause en bas.",
+			"Pousse dans le talon avant pour tendre les genoux et les hanches et remonter.",
+			"Garde le buste droit et reste gainé tout du long.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Gainage serré",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon",
+			"Reste équilibré"
+		],
+		"mistakes": [
+			"Genou avant au-delà des orteils",
+			"Buste penché en avant",
+			"Pas assez profond",
+			"Élastique qui glisse",
+			"Appuis mal répartis"
+		]
+	}
+}

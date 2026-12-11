@@ -1,5 +1,13 @@
 {
 	"muscles": {
+		"Abductors": {
+			"en": "Abductors",
+			"uk": "Відвідні м’язи",
+			"de": "Abduktoren",
+			"es": "Abductores",
+			"fr": "Abducteurs",
+			"pt": "Abdutores"
+		},
 		"Abs": {
 			"en": "Abs",
 			"uk": "Прес",
@@ -64,6 +72,14 @@
 			"fr": "Ischio-jambiers",
 			"pt": "Isquiotibiais"
 		},
+		"Hip Flexors": {
+			"en": "Hip Flexors",
+			"uk": "Згиначі стегна",
+			"de": "Hüftbeuger",
+			"es": "Flexores de Cadera",
+			"fr": "Fléchisseurs de la hanche",
+			"pt": "Flexores da Anca"
+		},
 		"Lats": {
 			"en": "Lats",
 			"uk": "Широкий м’яз спини",
@@ -80,6 +96,14 @@
 			"fr": "Bas du dos",
 			"pt": "Lombar"
 		},
+		"Obliques": {
+			"en": "Obliques",
+			"uk": "Косі м’язи живота",
+			"de": "Schräge Bauchmuskeln",
+			"es": "Oblicuos",
+			"fr": "Obliques",
+			"pt": "Oblíquos"
+		},
 		"Quads": {
 			"en": "Quads",
 			"uk": "Квадрицепс",
@@ -95,6 +119,14 @@
 			"es": "Hombros",
 			"fr": "Épaules",
 			"pt": "Ombros"
+		},
+		"Tibialis Anterior": {
+			"en": "Tibialis Anterior",
+			"uk": "Передній великогомілковий м’яз",
+			"de": "Schienbeinmuskel",
+			"es": "Tibial Anterior",
+			"fr": "Tibial antérieur",
+			"pt": "Tibialis Anterior"
 		},
 		"Traps": {
 			"en": "Traps",
@@ -114,6 +146,86 @@
 		}
 	},
 	"equipment": {
+		"Ab Coaster Machine": {
+			"en": "Ab Coaster Machine",
+			"uk": "Тренажер Ab Coaster",
+			"de": "Ab-Coaster-Maschine",
+			"es": "Máquina Coaster Abdominal",
+			"fr": "Machine Ab Coaster",
+			"pt": "Ab Coaster Machine"
+		},
+		"Ab Crunch Machine": {
+			"en": "Ab Crunch Machine",
+			"uk": "Тренажер для скручувань",
+			"de": "Bauchcrunch-Maschine",
+			"es": "Máquina Crunch Abdominal",
+			"fr": "Machine Crunch",
+			"pt": "Ab Crunch Machine"
+		},
+		"Ab Wheel": {
+			"en": "Ab Wheel",
+			"uk": "Ролик для преса",
+			"de": "Bauchroller",
+			"es": "Rueda Abdominal",
+			"fr": "Roulette Abdominale",
+			"pt": "Ab Wheel"
+		},
+		"Assault Bike": {
+			"en": "Assault Bike",
+			"uk": "Велоергометр Assault",
+			"de": "Assault Bike",
+			"es": "Bicicleta de asalto",
+			"fr": "Vélo Assault",
+			"pt": "Assault Bike"
+		},
+		"Assisted Dip Machine": {
+			"en": "Assisted Dip Machine",
+			"uk": "Тренажер для віджимань з допомогою",
+			"de": "Dip-Maschine mit Gegengewicht",
+			"es": "Máquina de fondos asistida",
+			"fr": "Machine à Dips Assistée",
+			"pt": "Máquina de Dips Assistida"
+		},
+		"Assisted Pullup Machine": {
+			"en": "Assisted Pullup Machine",
+			"uk": "Тренажер для підтягувань з допомогою",
+			"de": "Klimmzug-Maschine mit Gegengewicht",
+			"es": "Máquina de dominadas asistida",
+			"fr": "Machine à Tractions Assistée",
+			"pt": "Máquina de Pull-Ups Assistida"
+		},
+		"Back Extension Machine": {
+			"en": "Back Extension Machine",
+			"uk": "Тренажер для розгинання спини",
+			"de": "Rückenstrecker-Maschine",
+			"es": "Máquina de extensión de espalda",
+			"fr": "Machine d’Extension du Dos",
+			"pt": "Máquina de Extensão de Costas"
+		},
+		"Balance Trainer": {
+			"en": "Balance Trainer",
+			"uk": "Балансувальний тренажер",
+			"de": "Balance-Trainer",
+			"es": "Entrenador de equilibrio",
+			"fr": "Plateau d’Équilibre",
+			"pt": "Treino de Equilíbrio"
+		},
+		"Bands": {
+			"en": "Bands",
+			"uk": "Гумові стрічки",
+			"de": "Fitnessbänder",
+			"es": "Bandas",
+			"fr": "Bandes",
+			"pt": "Bandas"
+		},
+		"Bar Cable Attachment": {
+			"en": "Bar Cable Attachment",
+			"uk": "Пряма рукоятка для кабелю",
+			"de": "Gerade Stange (Kabelzug)",
+			"es": "Accesorio de cable en barra",
+			"fr": "Accessoire de câble à barre",
+			"pt": "Acessório de Barra para Cabo"
+		},
 		"Barbell": {
 			"en": "Barbell",
 			"uk": "Штанга",
@@ -121,6 +233,70 @@
 			"es": "Barra",
 			"fr": "Barre",
 			"pt": "Barra"
+		},
+		"Battle Ropes": {
+			"en": "Battle Ropes",
+			"uk": "Бойові канати",
+			"de": "Battle Ropes",
+			"es": "Cuerdas de batalla",
+			"fr": "Cordes de combat",
+			"pt": "Battle Ropes"
+		},
+		"Belted Squat Machine": {
+			"en": "Belted Squat Machine",
+			"uk": "Тренажер для присідань з поясом",
+			"de": "Belt-Squat-Maschine",
+			"es": "Máquina de sentadilla con cinturón",
+			"fr": "Machine à squat avec ceinture",
+			"pt": "Máquina de Agachamento com Cinto"
+		},
+		"Captains Chair": {
+			"en": "Captains Chair",
+			"uk": "Крісло капітана",
+			"de": "Beinheber-Stuhl",
+			"es": "Silla del capitán",
+			"fr": "Chaise du capitaine",
+			"pt": "Cadeira do Capitão"
+		},
+		"Chest Press Machine": {
+			"en": "Chest Press Machine",
+			"uk": "Тренажер для жиму грудних",
+			"de": "Brustpresse-Maschine",
+			"es": "Máquina de press de pecho",
+			"fr": "Machine à développé poitrine",
+			"pt": "Máquina de Press de Peito"
+		},
+		"Crossover Cable Machine": {
+			"en": "Crossover Cable Machine",
+			"uk": "Кросовер",
+			"de": "Crossover-Kabelzug",
+			"es": "Máquina de crossover con cable",
+			"fr": "Machine à câble croisé",
+			"pt": "Máquina de Cabo Crossover"
+		},
+		"Decline Bench": {
+			"en": "Decline Bench",
+			"uk": "Похила лава (нахил вниз)",
+			"de": "Schrägbank (negativ)",
+			"es": "Banco declinado",
+			"fr": "Banc décliné",
+			"pt": "Banco Declinado"
+		},
+		"Decline Bench Press Machine": {
+			"en": "Decline Bench Press Machine",
+			"uk": "Тренажер для жиму на похилій лаві вниз",
+			"de": "Negativ-Bankdrück-Maschine",
+			"es": "Máquina de press declinado",
+			"fr": "Machine à développé décliné",
+			"pt": "Máquina de Press em Banco Declinado"
+		},
+		"Dip Bars": {
+			"en": "Dip Bars",
+			"uk": "Бруси",
+			"de": "Dip-Barren",
+			"es": "Barras de paralelas",
+			"fr": "Barres de dips",
+			"pt": "Barras de Dip"
 		},
 		"Dumbbells": {
 			"en": "Dumbbells",
@@ -130,6 +306,22 @@
 			"fr": "Haltères",
 			"pt": "Halteres"
 		},
+		"Elliptical": {
+			"en": "Elliptical",
+			"uk": "Еліпсоїд",
+			"de": "Crosstrainer",
+			"es": "Elíptica",
+			"fr": "Elliptique",
+			"pt": "Elítica"
+		},
+		"Ez Bar": {
+			"en": "Ez Bar",
+			"uk": "EZ-штанга",
+			"de": "EZ-Stange",
+			"es": "Barra Ez",
+			"fr": "Barre EZ",
+			"pt": "Ez Bar"
+		},
 		"Flat Bench": {
 			"en": "Flat Bench",
 			"uk": "Горизонтальна лава",
@@ -137,6 +329,198 @@
 			"es": "Banco plano",
 			"fr": "Banc plat",
 			"pt": "Banco Plano"
+		},
+		"Glute Kickback Machine": {
+			"en": "Glute Kickback Machine",
+			"uk": "Тренажер для відведення ноги",
+			"de": "Glute-Kickback-Maschine",
+			"es": "Máquina de extensión de glúteos",
+			"fr": "Machine à extension des fessiers",
+			"pt": "Máquina de Kickback de Glúteos"
+		},
+		"Hack Squat Machine": {
+			"en": "Hack Squat Machine",
+			"uk": "Тренажер для гак-присідань",
+			"de": "Hackenschmidt-Maschine",
+			"es": "Máquina Hack Squat",
+			"fr": "Machine Hack squat",
+			"pt": "Máquina de Hack Squat"
+		},
+		"Hammer Grip Cable Attachment": {
+			"en": "Hammer Grip Cable Attachment",
+			"uk": "Паралельна рукоятка для кабелю",
+			"de": "Hammergriff (Kabelzug)",
+			"es": "Accesorio de cable con agarre de martillo",
+			"fr": "Accessoire de câble prise marteau",
+			"pt": "Acessório de Cabo com Pega Martelo"
+		},
+		"Handle Cable Attachment": {
+			"en": "Handle Cable Attachment",
+			"uk": "Одинарна рукоятка для кабелю",
+			"de": "Einzelgriff (Kabelzug)",
+			"es": "Accesorio de cable con mango",
+			"fr": "Fixer l’attache du câble",
+			"pt": "Acessório de Pega para Cabo"
+		},
+		"High Row Machine": {
+			"en": "High Row Machine",
+			"uk": "Тренажер верхньої тяги",
+			"de": "Oberzug-Maschine",
+			"es": "Máquina de remo alto",
+			"fr": "Machine à tirage haut",
+			"pt": "Máquina de Remada Alta"
+		},
+		"Hip Abductor Machine": {
+			"en": "Hip Abductor Machine",
+			"uk": "Тренажер для відведення стегна",
+			"de": "Abduktoren-Maschine",
+			"es": "Máquina abductora de cadera",
+			"fr": "Machine d’abduction des hanches",
+			"pt": "Máquina de Abdutores da Anca"
+		},
+		"Hip Adductor Machine": {
+			"en": "Hip Adductor Machine",
+			"uk": "Тренажер для приведення стегна",
+			"de": "Adduktoren-Maschine",
+			"es": "Máquina aductora de cadera",
+			"fr": "Machine d’adduction des hanches",
+			"pt": "Máquina de Adutores da Anca"
+		},
+		"Hip Thrust Machine": {
+			"en": "Hip Thrust Machine",
+			"uk": "Тренажер для гіп-тресту",
+			"de": "Hip-Thrust-Maschine",
+			"es": "Máquina de empuje de cadera",
+			"fr": "Machine de poussée de hanches",
+			"pt": "Máquina de Hip Thrust"
+		},
+		"Incline Bench": {
+			"en": "Incline Bench",
+			"uk": "Похила лава (нахил вгору)",
+			"de": "Schrägbank (positiv)",
+			"es": "Banco inclinado",
+			"fr": "Banc incliné",
+			"pt": "Banco Inclinado"
+		},
+		"Incline Bench Press Machine": {
+			"en": "Incline Bench Press Machine",
+			"uk": "Тренажер для жиму на похилій лаві вгору",
+			"de": "Schrägbankdrück-Maschine",
+			"es": "Máquina de press inclinado",
+			"fr": "Machine de développé incliné",
+			"pt": "Máquina de Supino Inclinado"
+		},
+		"Jump Rope": {
+			"en": "Jump Rope",
+			"uk": "Скакалка",
+			"de": "Springseil",
+			"es": "Cuerda para saltar",
+			"fr": "Corde à sauter",
+			"pt": "Jump Rope"
+		},
+		"Kettlebell": {
+			"en": "Kettlebell",
+			"uk": "Гиря",
+			"de": "Kettlebell",
+			"es": "Kettlebell",
+			"fr": "Kettlebell",
+			"pt": "Kettlebell"
+		},
+		"Lat Pull Down Machine": {
+			"en": "Lat Pull Down Machine",
+			"uk": "Тренажер для тяги зверху",
+			"de": "Latzug-Maschine",
+			"es": "Máquina de jalón al pecho",
+			"fr": "Machine de tirage vertical",
+			"pt": "Lat Pull Down Machine"
+		},
+		"Lateral Raise Machine": {
+			"en": "Lateral Raise Machine",
+			"uk": "Тренажер для розведення рук",
+			"de": "Seitheber-Maschine",
+			"es": "Máquina de elevaciones laterales",
+			"fr": "Machine d’élévation latérale",
+			"pt": "Lateral Raise Machine"
+		},
+		"Leg Curl Machine": {
+			"en": "Leg Curl Machine",
+			"uk": "Тренажер для згинання ніг",
+			"de": "Beinbeuger-Maschine",
+			"es": "Máquina de curl de piernas",
+			"fr": "Machine de flexion des jambes",
+			"pt": "Leg Curl Machine"
+		},
+		"Leg Extension Machine": {
+			"en": "Leg Extension Machine",
+			"uk": "Тренажер для розгинання ніг",
+			"de": "Beinstrecker-Maschine",
+			"es": "Máquina de extensión de piernas",
+			"fr": "Machine d’extension des jambes",
+			"pt": "Máquina de Extensão de Pernas"
+		},
+		"Leg Press Machine": {
+			"en": "Leg Press Machine",
+			"uk": "Тренажер для жиму ногами",
+			"de": "Beinpresse",
+			"es": "Máquina de press de piernas",
+			"fr": "Machine de presse à jambes",
+			"pt": "Máquina de Leg Press"
+		},
+		"Loop Bands": {
+			"en": "Loop Bands",
+			"uk": "Петльові гумки",
+			"de": "Loop-Bänder",
+			"es": "Bandas elásticas",
+			"fr": "Bandes élastiques",
+			"pt": "Bandas Elásticas"
+		},
+		"Machine Alternate Arm Curl": {
+			"en": "Machine Alternate Arm Curl",
+			"uk": "Тренажер для почергового згинання рук",
+			"de": "Maschine für alternierenden Armcurl",
+			"es": "Máquina de curl alterno de brazos",
+			"fr": "Machine de flexion alternée des bras",
+			"pt": "Rosca Alternada com Máquina"
+		},
+		"Medicine Ball": {
+			"en": "Medicine Ball",
+			"uk": "Медбол",
+			"de": "Medizinball",
+			"es": "Balón medicinal",
+			"fr": "Ballon médicinal",
+			"pt": "Bola Medicinal"
+		},
+		"Other": {
+			"en": "Other",
+			"uk": "Інше",
+			"de": "Sonstige",
+			"es": "Otro",
+			"fr": "Autre",
+			"pt": "Outro"
+		},
+		"Overhead Tricep Machine": {
+			"en": "Overhead Tricep Machine",
+			"uk": "Тренажер для трицепса над головою",
+			"de": "Trizeps-Maschine (über Kopf)",
+			"es": "Máquina de tríceps vertical",
+			"fr": "Machine de triceps au-dessus de la tête",
+			"pt": "Máquina de Tríceps em Elevação"
+		},
+		"Pec Dec Machine": {
+			"en": "Pec Dec Machine",
+			"uk": "Тренажер «Метелик»",
+			"de": "Butterfly-Maschine",
+			"es": "Máquina pectoral",
+			"fr": "Machine d’écartement poitrine",
+			"pt": "Máquina Pec Dec"
+		},
+		"Pendulum Squat Machine": {
+			"en": "Pendulum Squat Machine",
+			"uk": "Тренажер маятникових присідань",
+			"de": "Pendel-Squat-Maschine",
+			"es": "Máquina péndulo de sentadillas",
+			"fr": "Machine de squat pendule",
+			"pt": "Máquina de Agachamento Pendular"
 		},
 		"Plates": {
 			"en": "Plates",
@@ -146,6 +530,30 @@
 			"fr": "Disques",
 			"pt": "Discos"
 		},
+		"Plyometric Box": {
+			"en": "Plyometric Box",
+			"uk": "Пліометрична тумба",
+			"de": "Plyo-Box",
+			"es": "Caja pliométrica",
+			"fr": "Box pliométrique",
+			"pt": "Caixa Pliométrica"
+		},
+		"Preacher Curl Machine": {
+			"en": "Preacher Curl Machine",
+			"uk": "Тренажер для згинань на лаві Скотта",
+			"de": "Scott-Curl-Maschine",
+			"es": "Máquina de curl predicador",
+			"fr": "Machine à curl pupitre",
+			"pt": "Máquina de Curl no Banco Scott"
+		},
+		"Preacher Curl Stand": {
+			"en": "Preacher Curl Stand",
+			"uk": "Лава Скотта",
+			"de": "Scott-Bank",
+			"es": "Banco predicador",
+			"fr": "Support à curl pupitre",
+			"pt": "Banco Scott"
+		},
 		"Pull-Up Bar": {
 			"en": "Pull-Up Bar",
 			"uk": "Турнік",
@@ -154,6 +562,110 @@
 			"fr": "Barre de traction",
 			"pt": "Barra de Elevações"
 		},
+		"Rear Delt Fly Machine": {
+			"en": "Rear Delt Fly Machine",
+			"uk": "Тренажер для задніх дельт",
+			"de": "Hintere-Schulter-Maschine",
+			"es": "Máquina de deltoides posterior",
+			"fr": "Machine aux écartés arrière",
+			"pt": "Máquina de Voador para Deltóide Posterior"
+		},
+		"Reverse Hyperextension Machine": {
+			"en": "Reverse Hyperextension Machine",
+			"uk": "Тренажер для зворотньої гіперекстензії",
+			"de": "Reverse-Hyperextension-Maschine",
+			"es": "Máquina de hiperextensión inversa",
+			"fr": "Machine à hyperextension inverse",
+			"pt": "Máquina de Hiperextensão Inversa"
+		},
+		"Rings": {
+			"en": "Rings",
+			"uk": "Кільця",
+			"de": "Ringe",
+			"es": "Anillas",
+			"fr": "Anneaux",
+			"pt": "Argolas"
+		},
+		"Roman Chair": {
+			"en": "Roman Chair",
+			"uk": "Римський стілець",
+			"de": "Römischer Stuhl",
+			"es": "Banco romano",
+			"fr": "Chaise romaine",
+			"pt": "Cadeira Romana"
+		},
+		"Rope Cable Attachment": {
+			"en": "Rope Cable Attachment",
+			"uk": "Канатна рукоятка для кабелю",
+			"de": "Seilgriff (Kabelzug)",
+			"es": "Cable con cuerda",
+			"fr": "Corde pour câble",
+			"pt": "Acessório de Cabo em Corda"
+		},
+		"Row Machine": {
+			"en": "Row Machine",
+			"uk": "Гребний тренажер",
+			"de": "Rudermaschine",
+			"es": "Máquina de remo",
+			"fr": "Machine à ramer",
+			"pt": "Máquina de Remo"
+		},
+		"Sandbag": {
+			"en": "Sandbag",
+			"uk": "Мішок з піском",
+			"de": "Sandsack",
+			"es": "Bolsa de arena",
+			"fr": "Sac de sable",
+			"pt": "Saco de Areia"
+		},
+		"Seated Calf Raise Machine": {
+			"en": "Seated Calf Raise Machine",
+			"uk": "Тренажер для підйомів на носки сидячи",
+			"de": "Wadenheber-Maschine (sitzend)",
+			"es": "Máquina de elevación de pantorrillas sentado",
+			"fr": "Machine à mollets assis",
+			"pt": "Máquina de Elevação de Gémeos Sentado"
+		},
+		"Shoulder Press Machine": {
+			"en": "Shoulder Press Machine",
+			"uk": "Тренажер для жиму плечей",
+			"de": "Schulterpresse-Maschine",
+			"es": "Máquina de press de hombro",
+			"fr": "Machine à développé d’épaules",
+			"pt": "Máquina de Press de Ombros"
+		},
+		"Shrug Machine": {
+			"en": "Shrug Machine",
+			"uk": "Тренажер для шрагів",
+			"de": "Shrug-Maschine",
+			"es": "Máquina de encogimiento de hombros",
+			"fr": "Machine à haussements d’épaules",
+			"pt": "Máquina de Encolhimentos"
+		},
+		"Single Cable Machine": {
+			"en": "Single Cable Machine",
+			"uk": "Одинарний кабельний тренажер",
+			"de": "Einzelner Kabelzug",
+			"es": "Máquina de cable simple",
+			"fr": "Machine monolatérale",
+			"pt": "Máquina de Cabo Simples"
+		},
+		"Sled": {
+			"en": "Sled",
+			"uk": "Сані",
+			"de": "Schlitten",
+			"es": "Trineo",
+			"fr": "Traîneau",
+			"pt": "Trenó"
+		},
+		"Smith Machine": {
+			"en": "Smith Machine",
+			"uk": "Машина Сміта",
+			"de": "Smith-Maschine",
+			"es": "Máquina Smith",
+			"fr": "Machine Smith",
+			"pt": "Smith Machine"
+		},
 		"Squat Rack": {
 			"en": "Squat Rack",
 			"uk": "Стійки для присідань",
@@ -161,6 +673,110 @@
 			"es": "Jaula de sentadillas",
 			"fr": "Rack de squat",
 			"pt": "Squat Rack"
+		},
+		"Stability Ball": {
+			"en": "Stability Ball",
+			"uk": "Фітбол",
+			"de": "Gymnastikball",
+			"es": "Balón de estabilidad",
+			"fr": "Ballon de stabilité",
+			"pt": "Bola de Estabilidade"
+		},
+		"Stair Climber Machine": {
+			"en": "Stair Climber Machine",
+			"uk": "Степпер",
+			"de": "Stepper",
+			"es": "Máquina escaladora",
+			"fr": "Stepper",
+			"pt": "Máquina de Escadas"
+		},
+		"Standing Calf Raise Machine": {
+			"en": "Standing Calf Raise Machine",
+			"uk": "Тренажер для підйомів на носки стоячи",
+			"de": "Wadenheber-Maschine (stehend)",
+			"es": "Máquina de Elevación de Pantorrillas de Pie",
+			"fr": "Machine à mollets debout",
+			"pt": "Máquina de Elevação de Gémeos em Pé"
+		},
+		"Suspension Trainer": {
+			"en": "Suspension Trainer",
+			"uk": "Підвісний тренажер (TRX)",
+			"de": "Schlingentrainer",
+			"es": "Trainer de Suspensión",
+			"fr": "Sangle de suspension",
+			"pt": "Suspension Trainer"
+		},
+		"T Bar Row Machine": {
+			"en": "T Bar Row Machine",
+			"uk": "Тренажер для тяги на T-грифі",
+			"de": "T-Bar-Rudermaschine",
+			"es": "Máquina T Bar",
+			"fr": "Machine à tirage T-bar",
+			"pt": "T Bar Row Machine"
+		},
+		"Tire": {
+			"en": "Tire",
+			"uk": "Шина",
+			"de": "Reifen",
+			"es": "Llanta",
+			"fr": "Pneu",
+			"pt": "Pneu"
+		},
+		"Torso Rotation Machine": {
+			"en": "Torso Rotation Machine",
+			"uk": "Тренажер для ротації тулуба",
+			"de": "Torso-Rotations-Maschine",
+			"es": "Máquina de Rotación de Torso",
+			"fr": "Machine à rotation du torse",
+			"pt": "Máquina de Rotação do Tronco"
+		},
+		"Trap Bar": {
+			"en": "Trap Bar",
+			"uk": "Трапецієвидний гриф",
+			"de": "Trap Bar",
+			"es": "Barra Trap",
+			"fr": "Barre piégée",
+			"pt": "Trap Bar"
+		},
+		"Tricep Extension Machine": {
+			"en": "Tricep Extension Machine",
+			"uk": "Тренажер для розгинання трицепса",
+			"de": "Trizeps-Strecker-Maschine",
+			"es": "Máquina de Extensión de Tríceps",
+			"fr": "Machine d’extension des triceps",
+			"pt": "Tricep Extension Machine"
+		},
+		"V Bar Cable Attachment": {
+			"en": "V Bar Cable Attachment",
+			"uk": "V-рукоятка для кабелю",
+			"de": "V-Griff (Kabelzug)",
+			"es": "Accesorio de Barra V",
+			"fr": "Accessoire barre V pour câble",
+			"pt": "Acessório de Cabo em V"
+		},
+		"V Squat Machine": {
+			"en": "V Squat Machine",
+			"uk": "Тренажер для V-присідань",
+			"de": "V-Squat-Maschine",
+			"es": "Máquina de Sentadilla en V",
+			"fr": "Machine V Squat",
+			"pt": "Máquina de Agachamento em V"
+		},
+		"Wide Bar Cable Attachment": {
+			"en": "Wide Bar Cable Attachment",
+			"uk": "Широка рукоятка для кабелю",
+			"de": "Breite Stange (Kabelzug)",
+			"es": "Barra Ancha para Cable",
+			"fr": "Accessoire barre large pour câble",
+			"pt": "Barra Larga para Cabo"
+		},
+		"Wide Hammer Grip Cable Attachment": {
+			"en": "Wide Hammer Grip Cable Attachment",
+			"uk": "Широка паралельна рукоятка для кабелю",
+			"de": "Breiter Hammergriff (Kabelzug)",
+			"es": "Agarre Martillo Ancho para Cable",
+			"fr": "Accessoire prise marteau large pour câble",
+			"pt": "Pega Martelo Larga para Cabo"
 		}
 	}
 }

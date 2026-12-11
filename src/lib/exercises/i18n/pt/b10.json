@@ -1,0 +1,2218 @@
+{
+	"quadruped-t-spine-rotation": {
+		"description": "Exercício de mobilidade com o peso do corpo, feito em quatro apoios, para ganhar rotação e extensão na coluna torácica. Melhora a postura da parte superior das costas e a saúde da coluna.",
+		"breathing": "Inspira ao rodar para baixo; expira com força ao rodar para cima, até à extensão e rotação máximas. Mantém os abdominais contraídos.",
+		"safety": [
+			"Para logo se sentires dor aguda no pescoço ou na lombar.",
+			"Mantém uma amplitude suave e controlada."
+		],
+		"steps": [
+			"Inspira e roda o cotovelo para baixo, em direção ao pulso de apoio.",
+			"Expira e roda o tronco devagar para cima, com o cotovelo e o olhar à frente do movimento.",
+			"Leva o cotovelo em direção ao teto para rodar ao máximo a coluna torácica.",
+			"Mantém a anca e a lombar estáveis durante todo o movimento.",
+			"Volta à posição inicial e repete as vezes que quiseres."
+		],
+		"cues": [
+			"O cotovelo comanda.",
+			"Anca nivelada.",
+			"Roda o peito.",
+			"Olha para onde rodas."
+		],
+		"mistakes": [
+			"Deixar a anca deslocar-se ou rodar demasiado.",
+			"Fazer o movimento à pressa ou com balanço.",
+			"Dobrar o cotovelo de apoio."
+		]
+	},
+	"quick-feet": {
+		"description": "Exercício de agilidade com o peso do corpo, com toques rápidos dos pés no mesmo sítio, que trabalha quadríceps e gémeos para ganhar velocidade de pés e coordenação; é comum em aquecimentos e no treino de condição física para desporto.",
+		"breathing": "Inspira de forma regular pelo nariz; expira durante os toques dos pés; mantém um ritmo constante.",
+		"safety": [
+			"Aquece primeiro as articulações",
+			"Usa sapatilhas com bom apoio",
+			"Faz numa superfície macia",
+			"Começa devagar para ganhar controlo",
+			"Evita se tiveres dor aguda no tornozelo",
+			"Atenção a dores nas canelas"
+		],
+		"steps": [
+			"Flete ligeiramente os joelhos e inclina-te para a frente a partir da anca.",
+			"Levanta os pés à vez, muito depressa, 3–8 cm do chão.",
+			"Empurra com a parte da frente dos pés para toques rápidos.",
+			"Mexe os braços ao contrário das pernas.",
+			"Mantém a parte de cima do corpo estável e os abdominais contraídos."
+		],
+		"cues": [
+			"Leve, na ponta dos pés",
+			"Braços a trabalhar com força",
+			"Abdominais contraídos",
+			"Pés rápidos",
+			"Olhar em frente",
+			"Centro de gravidade baixo"
+		],
+		"mistakes": [
+			"Calcanhares a descer demasiado",
+			"Tronco aos saltos",
+			"Braços fora de ritmo",
+			"Joelhos bloqueados",
+			"Subir demasiado os joelhos",
+			"Perder o equilíbrio"
+		]
+	},
+	"reclined-bound-angle-pose": {
+		"description": "Postura de ioga restaurativa, deitada de costas com as plantas dos pés juntas, que alonga os adutores e os flexores da anca. Serve para relaxar a fundo, melhorar a mobilidade da anca e abrir o peito.",
+		"breathing": "Inspira fundo para expandir o peito e a barriga; expira devagar para relaxar mais e soltar a tensão na anca.",
+		"safety": [
+			"Se sentires dor nos joelhos",
+			"põe blocos ou almofadas por baixo da parte de fora das coxas para apoiar.",
+			"Evita se tiveres uma lesão recente no joelho ou na virilha.",
+			"Usa apoios se o alongamento for demasiado intenso."
+		],
+		"steps": [
+			"Puxa os calcanhares com suavidade em direção à bacia até sentires um alongamento confortável.",
+			"Deixa a gravidade levar os joelhos em direção ao chão.",
+			"Relaxa por completo a parte de dentro das coxas e a anca.",
+			"Mantém a postura o tempo que quiseres",
+			"com respirações profundas",
+			"e lentas.",
+			"Para sair",
+			"usa as mãos para juntar e levantar os joelhos com suavidade."
+		],
+		"cues": [
+			"Relaxa a parte de dentro das coxas.",
+			"Plantas dos pés juntas.",
+			"Respira fundo para a barriga.",
+			"Ombros pesados no chão."
+		],
+		"mistakes": [
+			"Forçar os joelhos para baixo.",
+			"Ficar com tensão no pescoço ou nos ombros.",
+			"Suster a respiração durante o alongamento."
+		]
+	},
+	"reclining-pigeon-pose": {
+		"description": "Alongamento de ioga deitado de costas que abre a anca e trabalha glúteos, piriforme e isquiotibiais para melhorar a mobilidade e aliviar a tensão; ideal para iniciantes como postura restaurativa.",
+		"breathing": "Inspira para preparar e expira para aprofundar o alongamento, sem desligar os abdominais.",
+		"safety": [
+			"Evita se tiveres uma lesão no joelho ou na anca",
+			"Para se a dor ciática piorar",
+			"Apoia a cabeça se o pescoço levantar",
+			"Adapta se estiveres grávida",
+			"Flete o pé para proteger o joelho"
+		],
+		"steps": [
+			"Dobra o joelho direito e cruza o tornozelo direito sobre a coxa esquerda, acima do joelho, com o pé direito fletido.",
+			"Passa o braço direito entre as pernas e o esquerdo por fora da coxa esquerda, e junta as mãos atrás da coxa esquerda.",
+			"Levanta o pé esquerdo do chão e puxa o joelho esquerdo em direção ao peito.",
+			"Mantém durante 5–10 respirações, relaxando mais a cada expiração.",
+			"Solta com cuidado, pousa o pé esquerdo, descruza as pernas e troca de lado."
+		],
+		"cues": [
+			"Pé cruzado fletido",
+			"Lombar colada ao chão",
+			"Respira para a anca",
+			"Ombros relaxados",
+			"Coluna neutra",
+			"Puxa só com suavidade"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Forçar o joelho em direção ao peito",
+			"Pescoço a esticar para cima",
+			"Anca desalinhada",
+			"Despachar a posição"
+		]
+	},
+	"resistance-band-alternating-chest-fly": {
+		"description": "As aberturas de peito alternadas com banda elástica são um exercício de isolamento para os peitorais, com tensão constante, que imita as aberturas na polia através da adução horizontal. Ganha-se massa muscular e força no peito; ideal para treinar em casa ou para fechar um treino no ginásio.",
+		"breathing": "Inspira ao voltar ao início; expira na contração, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda para não escorregar",
+			"Usa uma banda com a resistência certa para manter a técnica",
+			"Evita se tiveres dor aguda no ombro",
+			"Contrai os abdominais para te manteres estável",
+			"Não deixes a banda voltar de repente",
+			"controla todas as fases"
+		],
+		"steps": [
+			"Leva um braço à frente do corpo, num arco, até à linha do meio.",
+			"Contrai o peito no pico da contração.",
+			"Faz uma pausa curta com os peitorais contraídos.",
+			"Volta devagar com o braço ao início, a travar a tensão da banda.",
+			"Troca para o outro braço.",
+			"Mantém os abdominais firmes e o tronco direito."
+		],
+		"cues": [
+			"Aperta bem o peito",
+			"Cotovelos ligeiramente fletidos",
+			"Em arco, não a direito",
+			"Controla a volta",
+			"Estável, sem rodar"
+		],
+		"mistakes": [
+			"Bloquear os cotovelos",
+			"Balançar para ganhar impulso",
+			"Levar os braços demasiado atrás",
+			"Balançar o corpo para ajudar",
+			"Banda mal presa"
+		]
+	},
+	"resistance-band-alternating-lateral-raise": {
+		"description": "Exercício de isolamento com banda elástica para os deltoides laterais, que dá largura e força aos ombros; ao alternar os braços, exige mais estabilidade do tronco e controlo da tensão.",
+		"breathing": "Inspira ao baixar o braço; expira ao subi-lo. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda ou conflito subacromial no ombro",
+			"Escolhe uma banda que te deixe manter a técnica",
+			"Para se sentires desconforto nas articulações",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Sobe um braço para o lado, com o cotovelo à frente do movimento, até à altura do ombro.",
+			"Faz uma pausa curta em cima.",
+			"Desce o braço devagar até ao início.",
+			"Troca para o outro braço.",
+			"Repete as repetições, sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos comandam",
+			"Ombros em baixo",
+			"Cotovelos ligeiramente fletidos",
+			"Controla a descida",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Balançar os braços para ganhar impulso",
+			"Encolher os ombros",
+			"Subir demasiado",
+			"Arquear as costas",
+			"Agarrar com demasiada força"
+		]
+	},
+	"resistance-band-assisted-chin-up": {
+		"description": "Puxada vertical assistida com banda elástica e pega supinada, que trabalha dorsais e bíceps para ganhar força e resistência na parte superior do corpo e chegar às elevações supinadas sem ajuda.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira com força na subida.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Prende bem a banda à barra",
+			"Não bloqueies os cotovelos por completo",
+			"Para se sentires dor no ombro ou no cotovelo",
+			"Usa uma caixa para te colocares, sem esforço"
+		],
+		"steps": [
+			"Baixa as omoplatas e junta-as para trás.",
+			"Leva os cotovelos para baixo e para trás para iniciar a puxada.",
+			"Puxa o corpo até o queixo passar a barra.",
+			"Contrai as costas em cima e faz uma pausa curta.",
+			"Desce devagar, com controlo, até os braços ficarem totalmente estendidos.",
+			"Mantém o corpo em linha reta o tempo todo."
+		],
+		"cues": [
+			"Cotovelos comandam",
+			"Ombros em baixo",
+			"Abdominais bem contraídos",
+			"Controla a descida",
+			"Peito à barra"
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso",
+			"Encolher os ombros",
+			"Não descer por completo",
+			"Fazer kipping em vez de uma puxada estrita",
+			"Pega demasiado larga ao início"
+		]
+	},
+	"resistance-band-assisted-dip": {
+		"description": "Fundo nas paralelas assistido com banda elástica, que trabalha peito, ombros e tríceps para ganhar força e estabilidade na parte superior do corpo; adequado para iniciantes que querem chegar aos fundos sem ajuda.",
+		"breathing": "Inspira na descida e contrai os abdominais; expira na subida.",
+		"safety": [
+			"Prende bem a banda às barras.",
+			"Para se sentires dor no ombro ou no cotovelo.",
+			"Usa uma banda mais grossa se precisares de mais ajuda.",
+			"Não hiperestendas os cotovelos.",
+			"Dá prioridade à técnica, não à profundidade."
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o peito para cima.",
+			"Inspira e dobra os cotovelos para descer o corpo devagar.",
+			"Desce até os braços ficarem paralelos ao chão.",
+			"Expira e empurra com as palmas para estender os braços.",
+			"Sobe o corpo até à posição inicial.",
+			"Não bloqueies os cotovelos em cima.",
+			"Repete as repetições, sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos junto ao corpo.",
+			"Abdominais sempre contraídos.",
+			"Olhar em frente.",
+			"Costelas em baixo.",
+			"Empurra com as palmas."
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos.",
+			"Ressaltar em baixo.",
+			"Inclinar demasiado para a frente.",
+			"Bloquear os cotovelos em cima.",
+			"Ombros a descair."
+		]
+	},
+	"resistance-band-assisted-hammer-grip-pull-up": {
+		"description": "Puxada vertical assistida com banda elástica e pega neutra (martelo), que trabalha dorsais, bíceps e parte superior das costas para ganhar força e chegar às elevações na barra sem ajuda.",
+		"breathing": "Inspira na descida e expira com força ao puxar, sempre com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda para não escorregar.",
+			"Evita se tiveres dor aguda no ombro.",
+			"Aquece primeiro os ombros e a pega.",
+			"Não bloqueies os cotovelos em baixo."
+		],
+		"steps": [
+			"Contrai os abdominais e baixa os ombros.",
+			"Leva os cotovelos para baixo e para trás para subir o corpo.",
+			"Passa o queixo acima da barra enquanto contrais as costas.",
+			"Aguenta um instante em cima.",
+			"Desce devagar até os braços ficarem totalmente estendidos.",
+			"Repete sem balançar."
+		],
+		"cues": [
+			"Cotovelos comandam.",
+			"Corpo rígido.",
+			"Aperta as omoplatas."
+		],
+		"mistakes": [
+			"Usar impulso ou kipping.",
+			"Amplitude incompleta.",
+			"Abrir os cotovelos para fora."
+		]
+	},
+	"resistance-band-assisted-wide-grip-pull-up": {
+		"description": "Puxada vertical assistida com uma banda elástica presa à barra, que trabalha dorsais e parte superior das costas para ganhar força de puxada e largura nas costas; a resistência da banda permite progredir aos poucos.",
+		"breathing": "Inspira na descida e expira com força ao puxar; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Prende bem a banda para não escorregar.",
+			"Escolhe uma banda que te permita 5–8 repetições controladas.",
+			"Evita movimentos bruscos para proteger os ombros.",
+			"Contrai os abdominais para não forçar as costas.",
+			"Consulta um médico se tiveres problemas no ombro ou no cotovelo."
+		],
+		"steps": [
+			"Junta as omoplatas e ativa os dorsais.",
+			"Leva os cotovelos para baixo e para trás para subir o corpo.",
+			"Passa o queixo acima da barra com o corpo direito.",
+			"Faz uma pausa curta em cima e contrai as costas.",
+			"Desce devagar, com controlo, até estender os braços.",
+			"Repete as repetições sem perder a técnica."
+		],
+		"cues": [
+			"Puxa com as costas, não com os braços.",
+			"Corpo rígido, sem balanço.",
+			"Cotovelos aos lados.",
+			"Ombros para baixo e para trás."
+		],
+		"mistakes": [
+			"Usar impulso ou kipping.",
+			"Amplitude incompleta em cima ou em baixo.",
+			"Encolher os ombros.",
+			"Arquear a lombar."
+		]
+	},
+	"resistance-band-barbell-deadlift": {
+		"description": "Variante do peso morto com barra e bandas elásticas, com resistência que aumenta na subida, que trabalha glúteos, isquiotibiais e lombar para ganhar força e potência na cadeia posterior, com ênfase num bloqueio explosivo.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de levantar, expira com força no bloqueio e mantém os abdominais contraídos na descida.",
+		"safety": [
+			"Verifica se as bandas têm rasgões antes de usar",
+			"Começa com cargas leves para te habituares à tensão",
+			"Evita se tiveres dor lombar aguda",
+			"Usa uma plataforma para prender bem as bandas",
+			"Controla a descida para as bandas não te puxarem de repente"
+		],
+		"steps": [
+			"Empurra o chão com os calcanhares para estender os joelhos e a anca ao mesmo tempo, com a barra junto às canelas.",
+			"Acelera a subida à medida que a tensão da banda aumenta, com a barra na vertical.",
+			"Estende a anca e os joelhos por completo em cima e contrai os glúteos sem arquear as costas.",
+			"Leva a anca atrás e desce a barra com controlo, junto às coxas e às canelas.",
+			"Dobra os joelhos depois de a barra os passar e pousa-a no chão com as costas direitas."
+		],
+		"cues": [
+			"Barra junto ao corpo",
+			"Anca abaixo dos ombros",
+			"Empurra com os calcanhares",
+			"Contrai os glúteos em cima",
+			"Costas neutras"
+		],
+		"mistakes": [
+			"Arredondar as costas na puxada",
+			"Deixar a barra fugir para a frente",
+			"Tensão desigual nas bandas",
+			"Hiperestender no bloqueio",
+			"Não estender a anca por completo"
+		]
+	},
+	"resistance-band-bench-press": {
+		"description": "O supino com banda elástica é um exercício de empurrar para a parte superior do corpo que trabalha peito, tríceps e a parte da frente dos ombros para ganhar força no bloqueio e explosividade, com resistência variável e menos carga nas articulações.",
+		"breathing": "Inspira na descida e expira com força ao empurrar.",
+		"safety": [
+			"Verifica se as bandas têm danos antes de usar",
+			"Prende bem as bandas para não escorregarem",
+			"Começa com pouca resistência",
+			"Evita se tiveres dor aguda no ombro",
+			"Pede ajuda a alguém nas variantes pesadas com barra"
+		],
+		"steps": [
+			"Agarra as pontas da banda com as palmas viradas para a frente e as mãos um pouco mais afastadas que os ombros.",
+			"Inspira e desce as mãos até ao meio do peito, com os cotovelos a 45 graus.",
+			"Expira e empurra as mãos para cima, de forma explosiva, até os braços estarem quase estendidos.",
+			"Contrai o peito em cima sem perder a tensão nos abdominais.",
+			"Controla a descida sem deixar a banda puxar de repente.",
+			"Repete as repetições com os pés bem assentes no chão."
+		],
+		"cues": [
+			"Cotovelos a 45 graus",
+			"Omoplatas encaixadas",
+			"Empurra com os calcanhares",
+			"Aperta bem o peito",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Abrir muito os cotovelos",
+			"Arquear demasiado as costas",
+			"Deixar a banda puxar na descida",
+			"Tensão desigual na banda",
+			"Encolher os ombros"
+		]
+	},
+	"resistance-band-bent-over-row": {
+		"description": "Puxada horizontal com banda elástica que trabalha dorsais, trapézios e romboides para fortalecer a parte superior das costas e melhorar a postura; ajusta-se com a tensão da banda para treinar em casa.",
+		"breathing": "Inspira ao estender os braços; expira ao puxar a banda em direção ao tronco, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa uma banda com a resistência certa",
+			"Prende bem a banda debaixo dos pés",
+			"Para se sentires desconforto no ombro",
+			"Aquece primeiro a anca e as costas"
+		],
+		"steps": [
+			"Contrai os abdominais e junta as omoplatas.",
+			"Puxa a banda em direção às últimas costelas, levando os cotovelos para trás.",
+			"Aperta as omoplatas uma contra a outra em cima.",
+			"Faz uma pausa curta para sentir a contração.",
+			"Estende os braços devagar até à posição inicial.",
+			"Mantém a coluna neutra o tempo todo.",
+			"Repete as repetições."
+		],
+		"cues": [
+			"Aperta as omoplatas",
+			"Cotovelos junto ao corpo",
+			"Costas direitas, abdominais contraídos",
+			"Puxa com as costas, não com os braços",
+			"Olha para baixo, pescoço neutro"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Puxar com balanço",
+			"Abrir os cotovelos",
+			"Deixar a banda voltar de repente",
+			"Encolher os ombros"
+		]
+	},
+	"resistance-band-bent-over-rear-delt-fly": {
+		"description": "Exercício de isolamento com o tronco inclinado e banda elástica que trabalha os deltoides posteriores e a parte superior das costas para fortalecer os ombros e melhorar a postura; ajuda no equilíbrio muscular e na saúde dos ombros.",
+		"breathing": "Inspira ao baixar os braços, expira ao subi-los e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Prende bem a banda debaixo dos pés",
+			"Sem esticões nem balanço",
+			"Mantém a coluna neutra para proteger as costas",
+			"Começa com pouca resistência para acertar a técnica",
+			"Mantém o pescoço alinhado com a coluna"
+		],
+		"steps": [
+			"Expira e abre os braços para os lados, com os cotovelos ligeiramente fletidos.",
+			"Aperta as omoplatas uma contra a outra em cima.",
+			"Faz uma pausa curta para contrair os deltoides posteriores.",
+			"Inspira e desce os braços devagar até à posição inicial.",
+			"Mantém as costas direitas o tempo todo.",
+			"Repete as repetições, a travar a tensão da banda na descida."
+		],
+		"cues": [
+			"Aperta as omoplatas",
+			"Costas direitas",
+			"Cotovelos comandam",
+			"Abdominais contraídos",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Balançar os braços para ganhar impulso",
+			"Arquear as costas",
+			"Bloquear os cotovelos",
+			"Projetar a cabeça para a frente",
+			"Esticar demasiado a banda"
+		]
+	},
+	"resistance-band-bulgarian-split-squat": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com banda elástica e o pé de trás elevado, que trabalha quadríceps e glúteos para ganhar força, estabilidade e massa muscular; dá ênfase ao equilíbrio e ao trabalho de uma perna de cada vez.",
+		"breathing": "Inspira ao descer e expira com força ao subir, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda para não escorregar",
+			"Começa com pouca resistência para dominar a técnica",
+			"Evita se tiveres dor aguda no joelho ou na anca",
+			"Usa uma superfície elevada estável",
+			"Progride aos poucos para evitar sobrecarga"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o peito para cima.",
+			"Inspira e dobra o joelho da frente para descer até a coxa da frente ficar paralela ao chão.",
+			"Mantém o joelho da frente alinhado com os pés, sem cair para dentro.",
+			"Expira e empurra com o calcanhar da frente para estender o joelho e a anca e voltar ao início.",
+			"Contrai os glúteos em cima.",
+			"Troca de perna depois de acabares as repetições de um lado."
+		],
+		"cues": [
+			"Empurra com o calcanhar da frente",
+			"Joelho segue o pé",
+			"Abdominais contraídos, peito para cima",
+			"Ligeira inclinação à frente para os glúteos",
+			"Joelho sem passar a ponta do pé"
+		],
+		"mistakes": [
+			"Joelho da frente a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Pé de trás a escorregar do banco",
+			"Não descer o suficiente",
+			"Não contrair os abdominais para ter equilíbrio"
+		]
+	},
+	"resistance-band-chest-press": {
+		"description": "Exercício de empurrar na horizontal com bandas elásticas que trabalha peito, ombros e tríceps para ganhar força e resistência na parte superior do corpo; ideal para treinar em casa ou em viagem, com resistência variável.",
+		"breathing": "Inspira na volta; expira com força ao empurrar para a frente, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda para não escorregar",
+			"Usa uma banda com a tensão certa para manter a técnica",
+			"Evita se tiveres dor aguda no ombro",
+			"Mantém os cotovelos junto ao corpo para proteger os ombros"
+		],
+		"steps": [
+			"Contrai os abdominais e aperta as omoplatas uma contra a outra.",
+			"Expira e empurra as pegas para a frente até os braços estarem quase estendidos, a contrair o peito.",
+			"Inspira e volta devagar com as pegas à posição inicial, com os cotovelos a 90 graus.",
+			"Controla a resistência da banda o tempo todo.",
+			"Repete as repetições que quiseres, com o tronco direito."
+		],
+		"cues": [
+			"Aperta o peito na extensão",
+			"Cotovelos a 45 graus",
+			"Abdominais contraídos, costelas em baixo",
+			"Empurra à altura do meio do peito"
+		],
+		"mistakes": [
+			"Abrir muito os cotovelos",
+			"Arquear a lombar",
+			"Deixar a banda voltar depressa",
+			"Banda mal presa"
+		]
+	},
+	"resistance-band-crossover": {
+		"description": "Cruzamento com banda elástica que trabalha o grande peitoral para ganhar força e massa no peito; imita as aberturas na polia para dar ênfase à adução horizontal.",
+		"breathing": "Inspira na volta (fase excêntrica); expira e contrai os abdominais ao cruzar (fase concêntrica).",
+		"safety": [
+			"Verifica se as bandas têm danos antes de usar",
+			"Prende bem as bandas para não escorregarem",
+			"Não estiques as bandas mais de 2,5 vezes o seu comprimento",
+			"Começa com pouca resistência para dominar a técnica",
+			"Para se sentires dor no ombro"
+		],
+		"steps": [
+			"Expira e puxa as pegas num arco largo à frente do corpo, em direção ao centro.",
+			"Contrai o peito no pico da contração, com as mãos a encontrarem-se à frente.",
+			"Inspira e volta devagar com os braços à posição inicial, com controlo.",
+			"Mantém os cotovelos ligeiramente fletidos e o tronco um pouco inclinado para a frente.",
+			"Alterna a mão que fica por cima em cada repetição para fazer o movimento completo."
+		],
+		"cues": [
+			"Aperta bem o peito",
+			"Cotovelos ligeiramente fletidos",
+			"Os cotovelos comandam, não as mãos",
+			"Alto, com a coluna neutra",
+			"Controla a volta"
+		],
+		"mistakes": [
+			"Puxar as bandas aos esticões",
+			"Encolher os ombros",
+			"Arquear as costas em vez de contrair os abdominais",
+			"Deixar as bandas voltar depressa",
+			"Não fechar os braços por completo"
+		]
+	},
+	"resistance-band-curtsy-lunge": {
+		"description": "Afundo cruzado com banda elástica que trabalha quadríceps, glúteos e adutores para ganhar força na parte inferior do corpo e estabilidade na anca; costuma ajustar-se com a tensão da banda ou com pesos.",
+		"breathing": "Inspira ao descer e expira ao subir, sempre com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Prende bem a banda para não saltar",
+			"Apoia-te em algo se precisares de equilíbrio",
+			"Para se sentires esforço na lombar"
+		],
+		"steps": [
+			"Leva a perna de trás na diagonal, por trás e para lá da perna da frente, com a ponta do pé para fora.",
+			"Desce a anca fletindo os dois joelhos até o joelho de trás ficar perto do chão.",
+			"Mantém o joelho da frente alinhado com o tornozelo e o tronco direito.",
+			"Faz uma pausa curta em baixo.",
+			"Empurra com o calcanhar da frente para voltar ao início e junta as pernas.",
+			"Troca de lado no fim das repetições ou alterna."
+		],
+		"cues": [
+			"Anca virada para a frente",
+			"Joelhos seguem os pés",
+			"Contrai os glúteos em cima",
+			"Abdominais contraídos",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Cruzar demasiado a perna de trás",
+			"Inclinar o tronco para a frente",
+			"Banda a subir pelas pernas"
+		]
+	},
+	"resistance-band-donkey-kick": {
+		"description": "Extensão da anca em quatro apoios, com uma mini banda acima dos joelhos, que trabalha glúteos e isquiotibiais para ganhar força e tonificar a parte inferior do corpo; opção de baixo impacto para ativar os músculos com pouca carga nas articulações.",
+		"breathing": "Expira ao subir a perna e contrair o glúteo; inspira ao baixá-la.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Mantém o movimento controlado para evitar distensões",
+			"Confirma que a banda está bem colocada para não saltar",
+			"Não subas a perna acima da altura da anca"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém as costas neutras.",
+			"Dobra um joelho a 90 graus e levanta a perna do chão, a empurrar o calcanhar em direção ao teto.",
+			"Contrai o glúteo em cima, com a anca nivelada.",
+			"Flete o pé e mantém a banda em tensão.",
+			"Desce a perna devagar até à posição inicial sem pousar o joelho.",
+			"Faz as repetições de um lado antes de trocar."
+		],
+		"cues": [
+			"Aperta bem os glúteos",
+			"Anca direita",
+			"Coluna sempre neutra",
+			"Calcanhar ao teto",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Balançar a perna",
+			"Rodar a anca",
+			"Pousar o joelho no chão",
+			"Usar balanço"
+		]
+	},
+	"resistance-band-face-pull": {
+		"description": "Puxada horizontal com banda elástica que trabalha deltoides posteriores, romboides e trapézio médio para dar estabilidade aos ombros e melhorar a postura; ideal para compensar o excesso de exercícios de empurrar.",
+		"breathing": "Inspira ao estender os braços à frente; expira ao puxar e contrair.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Prende bem a banda",
+			"Evita se sentires dor no ombro na rotação externa",
+			"Mantém a coluna neutra",
+			"Para se sentires dormência",
+			"Usa uma banda mais leve para dar prioridade à técnica"
+		],
+		"steps": [
+			"Junta as omoplatas e puxa a banda em direção à cara, com os cotovelos altos e abertos.",
+			"Roda os ombros para fora até os polegares apontarem para as orelhas, formando um «W».",
+			"Aperta as omoplatas uma contra a outra no pico da contração.",
+			"Aguenta um instante e depois estende os braços devagar até ao início.",
+			"Trava a tensão da banda durante toda a volta."
+		],
+		"cues": [
+			"Cotovelos comandam",
+			"Aperta as omoplatas",
+			"Ombros em baixo",
+			"Polegares às orelhas",
+			"Controla a volta"
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Puxar aos esticões",
+			"Puxar a banda direto à cara",
+			"Inclinar demasiado para trás",
+			"Pega fraca, a banda escorrega"
+		]
+	},
+	"resistance-band-front-raise": {
+		"description": "Exercício de isolamento com banda elástica para os deltoides anteriores, que dá força e controlo aos ombros; a tensão constante torna a flexão do ombro mais suave para as articulações, em aquecimentos ou como exercício acessório.",
+		"breathing": "Inspira antes de subir e expira ao descer a banda.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Para se sentires dor aguda no ombro",
+			"Não arqueies a lombar",
+			"Mantém os pulsos neutros e direitos"
+		],
+		"steps": [
+			"Inspira e contrai os abdominais.",
+			"Sobe os braços devagar, a direito para a frente, até à altura dos ombros, com os cotovelos ligeiramente fletidos.",
+			"Faz uma pausa curta em cima para contrair a parte da frente dos ombros.",
+			"Expira e desce a banda com controlo até ao início.",
+			"Repete as repetições, sempre com tensão."
+		],
+		"cues": [
+			"Cotovelos ligeiramente fletidos.",
+			"Os pulsos comandam, não os ombros.",
+			"Costas direitas.",
+			"Ombros longe das orelhas."
+		],
+		"mistakes": [
+			"Balançar o tronco para ganhar impulso",
+			"Encolher os ombros",
+			"Bloquear os cotovelos",
+			"Deixar a banda voltar de repente"
+		]
+	},
+	"resistance-band-front-squat": {
+		"description": "Variante do agachamento frontal com banda elástica que trabalha quadríceps, glúteos e abdominais para ganhar força e estabilidade na parte inferior do corpo; dá ênfase ao tronco direito e a uma tensão que aumenta ao longo do movimento.",
+		"breathing": "Inspira na descida para contrair os abdominais; expira com força na subida para te manteres estável.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Põe a banda bem a meio dos pés",
+			"Mantém a tensão para a banda não escorregar",
+			"Mantém a coluna neutra para proteger as costas",
+			"Começa com pouca resistência para acertar a técnica"
+		],
+		"steps": [
+			"Inspira e leva a anca atrás enquanto dobras os joelhos, até as coxas ficarem paralelas ao chão.",
+			"Mantém os cotovelos altos e os joelhos alinhados com os pés.",
+			"Expira e empurra com os calcanhares para estender a anca e os joelhos até ficares de pé.",
+			"Contrai os glúteos em cima sem inclinar para trás.",
+			"Repete as repetições, a controlar a descida."
+		],
+		"cues": [
+			"Cotovelos altos",
+			"Peito para cima",
+			"Joelhos para fora",
+			"Empurra com os calcanhares",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Cotovelos a cair para a frente",
+			"Joelhos a cair para dentro",
+			"Arredondar as costas",
+			"Banda sem tensão"
+		]
+	},
+	"resistance-band-glute-bridge": {
+		"description": "Ponte de glúteos com banda elástica que trabalha glúteos, isquiotibiais e abdominais para ganhar força e estabilidade; a tensão constante reforça a extensão e a abdução da anca.",
+		"breathing": "Inspira ao descer a anca; expira ao subir e contrair em cima, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda na lombar ou no joelho",
+			"Não hiperestendas a lombar",
+			"Usa uma banda com a resistência certa para manter a técnica",
+			"Contrai os abdominais para proteger a coluna",
+			"Verifica se a banda tem danos antes de usar",
+			"Consulta um profissional se tiveres dúvidas"
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos.",
+			"Empurra com os calcanhares para subir a anca em direção ao teto, a abrir os joelhos contra a banda.",
+			"Em cima, forma uma linha reta dos ombros aos joelhos.",
+			"Aguenta a contração durante um segundo.",
+			"Desce a anca devagar em direção ao chão, sem perder a tensão da banda.",
+			"Mantém os glúteos ativos, sem relaxar por completo."
+		],
+		"cues": [
+			"Aperta bem os glúteos",
+			"Joelhos para fora",
+			"Empurra com os calcanhares",
+			"Abdominais contraídos",
+			"Sem arquear as costas"
+		],
+		"mistakes": [
+			"Deixar os joelhos cair para dentro",
+			"Arquear a lombar",
+			"Usar balanço em vez de controlo",
+			"Subir demasiado e hiperestender",
+			"Não contrair os abdominais",
+			"Empurrar com as pontas dos pés em vez dos calcanhares"
+		]
+	},
+	"resistance-band-good-morning": {
+		"description": "Exercício de dobradiça da anca com banda elástica que trabalha isquiotibiais e glúteos para fortalecer a cadeia posterior e melhorar a mecânica da anca; bom para ganhar força com tensão variável.",
+		"breathing": "Inspira ao inclinar, contrai os abdominais e expira ao levar a anca à frente.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Evita se tiveres dor lombar aguda",
+			"Mantém os joelhos ligeiramente fletidos",
+			"Contrai os abdominais para proteger a coluna",
+			"Põe uma toalha no pescoço para mais conforto",
+			"Começa com uma banda leve para aprender a técnica"
+		],
+		"steps": [
+			"Leva a anca atrás para inclinar o tronco, com as costas direitas e o peito para cima.",
+			"Desce o tronco até ficar paralelo ao chão ou até sentires os isquiotibiais a esticar.",
+			"Se quiseres, faz uma pausa curta em baixo.",
+			"Contrai os glúteos para levar a anca à frente.",
+			"Volta à posição de pé com a coluna neutra.",
+			"Repete as repetições, sempre com controlo."
+		],
+		"cues": [
+			"Primeiro a anca atrás",
+			"Costas sempre direitas",
+			"Contrai os glúteos para subir",
+			"Joelhos soltos",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Bloquear os joelhos",
+			"Subir com a lombar",
+			"Deixar a banda escorregar",
+			"Movimentos bruscos"
+		]
+	},
+	"resistance-band-hammer-curl": {
+		"description": "Curl martelo com banda elástica e pega neutra que trabalha bíceps e antebraços para dar força e definição aos braços; a tensão constante ajuda a ganhar massa muscular e a banda leva-se para qualquer lado para treinar em casa.",
+		"breathing": "Inspira na descida; expira ao subir, com os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Escolhe uma banda que te deixe fazer repetições completas com boa técnica.",
+			"Evita se tiveres dor aguda no cotovelo.",
+			"Mantém os pulsos neutros para não os forçar."
+		],
+		"steps": [
+			"Contrai os abdominais e fica direito, com os ombros para trás.",
+			"Inspira e sobe as mãos em direção aos ombros dobrando os cotovelos, sem mexer a parte de cima dos braços.",
+			"Contrai os bíceps em cima, com as mãos perto dos ombros.",
+			"Expira e desce as mãos devagar até estender os braços, a travar a banda.",
+			"Repete as repetições, sempre com a pega neutra."
+		],
+		"cues": [
+			"Cotovelos junto ao corpo.",
+			"Palmas viradas para dentro.",
+			"Controla a descida.",
+			"Contrai em cima."
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso.",
+			"Deixar os cotovelos abrir.",
+			"Não estender por completo em baixo.",
+			"Dobrar os pulsos durante o curl."
+		]
+	},
+	"resistance-band-hammer-grip-pull-up": {
+		"description": "Puxada vertical assistida com banda elástica e pega neutra, que trabalha dorsais e bíceps para ganhar força nas costas e nos braços; ajuda os iniciantes a chegar às elevações na barra sem ajuda, com menos carga nas articulações.",
+		"breathing": "Inspira ao descer e expira com força ao puxar, com os abdominais contraídos.",
+		"safety": [
+			"Escolhe uma banda que te permita 8–12 repetições controladas",
+			"Verifica se a banda está gasta antes de usar",
+			"Evita se tiveres dor aguda no ombro ou no cotovelo",
+			"Usa uma caixa para subir e descer em segurança",
+			"Não deixes os pés tocar na barra",
+			"Para se a pega falhar a meio da série"
+		],
+		"steps": [
+			"Fica pendurado com os braços totalmente estendidos, os abdominais contraídos e o corpo direito.",
+			"Leva as omoplatas para baixo e para trás para iniciar a puxada.",
+			"Leva os cotovelos em direção à anca para subir até o queixo passar a barra.",
+			"Contrai as costas em cima e faz uma pausa curta.",
+			"Desce devagar até estender os braços, a travar a banda.",
+			"Mantém o controlo, sem balançar, o tempo todo."
+		],
+		"cues": [
+			"Ombros encaixados em baixo",
+			"Cotovelos à anca",
+			"Abdominais contraídos, sem balanço",
+			"Braços estendidos em baixo",
+			"Contrai em cima",
+			"Pulsos neutros"
+		],
+		"mistakes": [
+			"Fazer kipping ou balançar para ganhar impulso",
+			"Encolher os ombros",
+			"Amplitude incompleta",
+			"Abrir os cotovelos",
+			"Pega demasiado fechada ou aberta",
+			"Desligar os abdominais"
+		]
+	},
+	"resistance-band-hamstring-curl": {
+		"description": "A flexão de joelhos com banda elástica isola os isquiotibiais com uma flexão controlada do joelho, para ganhar força, resistência e estabilidade e prevenir lesões, em casa ou no ginásio.",
+		"breathing": "Expira ao fletir e inspira na volta; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Prende bem a banda para não escorregar",
+			"Escolhe uma banda com a resistência certa para a técnica",
+			"Evita se tiveres dor aguda no joelho",
+			"Controla a descida para evitar distensões",
+			"Usa uma proteção se a banda irritar a pele"
+		],
+		"steps": [
+			"Expira e dobra o joelho para levar o calcanhar em direção aos glúteos, a contrair os isquiotibiais.",
+			"Faz uma pausa curta no pico da contração.",
+			"Inspira e estende a perna devagar até ao início, a controlar a banda.",
+			"Mantém a anca estável, sem arquear as costas.",
+			"Troca de perna no fim das repetições."
+		],
+		"cues": [
+			"Contrai os isquiotibiais em cima",
+			"Controla a volta",
+			"Anca em baixo e estável",
+			"Joelho alinhado",
+			"Abdominais contraídos",
+			"Calcanhar ao glúteo"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Deixar a perna voltar de repente",
+			"Usar balanço",
+			"Levantar a anca",
+			"Amplitude incompleta"
+		]
+	},
+	"resistance-band-high-chest-fly": {
+		"description": "Exercício de isolamento com banda elástica para a parte inferior do peito, com uma adução de cima para baixo, que dá força e massa aos peitorais com tensão constante.",
+		"breathing": "Inspira na volta; expira ao puxar e contrair.",
+		"safety": [
+			"Prende bem a banda para não saltar.",
+			"Evita se tiveres conflito subacromial agudo no ombro.",
+			"Usa uma banda mais leve se perderes a técnica.",
+			"Não leves os ombros além de um alongamento confortável do peito.",
+			"Contrai os abdominais para não arquear a lombar."
+		],
+		"steps": [
+			"Contrai o peito para puxar as pegas para baixo e à frente do corpo, num arco.",
+			"Junta as mãos à altura da parte de baixo do peito e contrai os peitorais.",
+			"Volta devagar à posição inicial, sem perder a tensão.",
+			"Mantém os abdominais contraídos e o corpo estável o tempo todo.",
+			"Repete as repetições sem balanço."
+		],
+		"cues": [
+			"Aperta o peito em baixo.",
+			"Cotovelos fixos e soltos.",
+			"Em arco, não a direito.",
+			"Ombros para baixo e para trás.",
+			"Sente o peito a alongar."
+		],
+		"mistakes": [
+			"Bloquear os cotovelos e forçar as articulações.",
+			"Usar o balanço do corpo.",
+			"Levar os ombros demasiado atrás.",
+			"Ombros a rolar para a frente na volta.",
+			"Agarrar com demasiada força."
+		]
+	},
+	"resistance-band-high-to-low-wood-chop": {
+		"description": "Rotação de cima para baixo com banda elástica que trabalha oblíquos, abdominais e ombros para ganhar força de rotação e estabilidade no tronco; usa-se no treino funcional e na prevenção de lesões.",
+		"breathing": "Expira na rotação; inspira na volta controlada.",
+		"safety": [
+			"Verifica a banda e o ponto de fixação antes de usar",
+			"Não largues a banda em tensão",
+			"Dá prioridade à técnica, não à resistência",
+			"Mantém os pés bem assentes"
+		],
+		"steps": [
+			"Roda o tronco e a anca para puxar a banda na diagonal, para baixo e à frente do corpo.",
+			"Mantém os braços quase estendidos e faz o movimento a partir do tronco.",
+			"Termina com as mãos junto ao joelho oposto, com o corpo rodado para o lado contrário ao da fixação.",
+			"Volta devagar ao início, a travar a banda.",
+			"Troca de lado no fim das repetições."
+		],
+		"cues": [
+			"O movimento vem do tronco",
+			"Braços estendidos",
+			"Anca roda com o tronco",
+			"Abdominais sempre contraídos"
+		],
+		"mistakes": [
+			"Puxar a banda aos esticões",
+			"Braços a comandar o movimento",
+			"Abdominais pouco ativos",
+			"Rotação irregular"
+		]
+	},
+	"resistance-band-horizontal-shrug": {
+		"description": "Exercício com banda elástica que junta as omoplatas para trabalhar romboides e trapézio médio, para melhorar a postura e a estabilidade das omoplatas; foca-se na puxada horizontal sem subir os braços.",
+		"breathing": "Inspira ao voltar ao início; expira ao afastar as mãos e esticar a banda.",
+		"safety": [
+			"Evita se tiveres dor aguda no pescoço ou no ombro.",
+			"Usa uma banda leve para dominar a técnica.",
+			"Mantém a coluna neutra para não forçar."
+		],
+		"steps": [
+			"Aperta as omoplatas uma contra a outra para iniciar a puxada.",
+			"Abre a banda na horizontal à frente do peito, com os braços estendidos.",
+			"Junta as omoplatas por completo até os braços formarem um T.",
+			"Faz uma pausa curta para sentir a contração na parte superior das costas.",
+			"Volta devagar com a banda ao início, deixando as omoplatas afastar.",
+			"Mantém a tensão e repete."
+		],
+		"cues": [
+			"Aperta as omoplatas como se segurasses um lápis entre elas.",
+			"Braços estendidos, o movimento vem das costas.",
+			"Sem encolher os ombros.",
+			"Olhar em frente, peito para cima."
+		],
+		"mistakes": [
+			"Dobrar demasiado os cotovelos e transformar o exercício numa remada.",
+			"Encolher os ombros em direção às orelhas.",
+			"Usar balanço em vez de controlo.",
+			"Arquear a lombar."
+		]
+	},
+	"resistance-band-incline-chest-press": {
+		"description": "Exercício com banda elástica que imita o supino inclinado e trabalha a parte superior do peito, a parte da frente dos ombros e os tríceps para ganhar força e massa na parte superior do corpo; ajusta-se para treinar em casa.",
+		"breathing": "Inspira na volta; expira com força ao empurrar, com os abdominais contraídos.",
+		"safety": [
+			"Verifica se as bandas têm danos antes de usar",
+			"Prende bem a banda para não escorregar",
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Começa com uma banda mais leve para dominar a técnica",
+			"Aquece primeiro os ombros e o peito"
+		],
+		"steps": [
+			"Expira e empurra as mãos para a frente e para cima, a 45 graus, até os braços estarem quase estendidos.",
+			"Contrai a parte superior do peito em cima.",
+			"Inspira e volta devagar com as mãos à altura do peito, a travar a banda.",
+			"Mantém os abdominais contraídos e os pés firmes o tempo todo.",
+			"Repete as repetições sem bloquear os cotovelos."
+		],
+		"cues": [
+			"Ombros para baixo e para trás",
+			"Empurra com a parte de cima do peito",
+			"Cotovelos a 45 graus",
+			"Pulsos direitos",
+			"Contrai em cima"
+		],
+		"mistakes": [
+			"Abrir muito os cotovelos",
+			"Arquear a lombar",
+			"Empurrar com balanço",
+			"Encolher os ombros",
+			"Não voltar por completo"
+		]
+	},
+	"resistance-band-kneeling-lat-pull-down": {
+		"description": "Puxada vertical com banda elástica que trabalha dorsais e parte superior das costas para ganhar força; usa-se muitas vezes em casa como alternativa à puxada na polia.",
+		"breathing": "Inspira ao estender os braços para cima e expira ao puxar a banda para baixo.",
+		"safety": [
+			"Confirma que o ponto de fixação está firme antes de puxar",
+			"Verifica se a banda tem rasgões ou desgaste",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos para ficares direito, de joelhos.",
+			"Inicia a puxada levando os cotovelos para baixo e para trás.",
+			"Puxa a banda até as mãos chegarem à altura dos ombros.",
+			"Aperta as omoplatas uma contra a outra em baixo.",
+			"Estende os braços devagar até à posição inicial.",
+			"Mantém a banda em tensão durante todo o movimento."
+		],
+		"cues": [
+			"Cotovelos aos bolsos",
+			"Peito para cima",
+			"Costelas em baixo",
+			"Contrai os dorsais"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Encolher os ombros",
+			"Usar balanço",
+			"Sentar-se nos calcanhares"
+		]
+	},
+	"resistance-band-kneeling-pallof-press": {
+		"description": "Exercício antirrotação de joelhos, com banda elástica, que trabalha oblíquos e músculos profundos do abdómen para ganhar estabilidade e resistir a forças de rotação; melhora a postura e o rendimento desportivo.",
+		"breathing": "Inspira para preparar, expira ao empurrar e mantém os abdominais sempre contraídos para não rodar.",
+		"safety": [
+			"Prende bem a banda para não se soltar.",
+			"Usa uma banda com a tensão certa para não perder a técnica.",
+			"Para se sentires dor aguda nas costas ou nos ombros.",
+			"Ajoelha-te numa superfície macia para proteger os joelhos.",
+			"Mantém a coluna neutra para não forçar."
+		],
+		"steps": [
+			"Contrai os abdominais e estende os braços a direito à frente do peito.",
+			"Trava a força da banda para o tronco não rodar, com a anca e os ombros virados para a frente.",
+			"Aguenta os braços estendidos durante 1–2 segundos.",
+			"Volta devagar com as mãos ao peito, sem perder a estabilidade.",
+			"Repete as repetições e depois troca de lado."
+		],
+		"cues": [
+			"Contrai como se fosses levar um murro.",
+			"Ombros para trás e para baixo.",
+			"Anca e ombros virados para a frente.",
+			"Costelas em baixo, sem arquear.",
+			"Olhar em frente."
+		],
+		"mistakes": [
+			"Deixar o tronco rodar para o lado da banda.",
+			"Arquear ou arredondar as costas.",
+			"Encolher os ombros.",
+			"Usar balanço em vez de controlo.",
+			"Abdominais pouco contraídos."
+		]
+	},
+	"resistance-band-lat-pull-down": {
+		"description": "Puxada vertical com bandas elásticas presas acima da cabeça, que trabalha dorsais e parte superior das costas para ganhar força; ideal para treinar em casa com pouco material.",
+		"breathing": "Inspira ao estender os braços para cima; expira ao puxar a banda para baixo.",
+		"safety": [
+			"Confirma que o ponto de fixação está firme",
+			"Verifica se a banda tem rasgões antes de usar",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Leva as omoplatas para baixo e para trás.",
+			"Puxa a banda até à parte de cima do peito, levando os cotovelos aos lados.",
+			"Contrai bem os dorsais em baixo.",
+			"Estende os braços devagar até à posição inicial, a travar a banda.",
+			"Mantém o peito para cima e os abdominais contraídos o tempo todo."
+		],
+		"cues": [
+			"Cotovelos para baixo",
+			"Peito para cima",
+			"Ombros longe das orelhas",
+			"Aperta as axilas"
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Usar balanço",
+			"Inclinar demasiado para trás",
+			"Abrir demasiado os cotovelos"
+		]
+	},
+	"resistance-band-lateral-raise": {
+		"description": "Exercício com banda elástica que isola os deltoides laterais para dar largura e estabilidade aos ombros; a tensão constante ajuda a ganhar força e massa na parte superior do corpo, em qualquer nível.",
+		"breathing": "Expira ao subir os braços; inspira ao baixá-los, com os abdominais contraídos.",
+		"safety": [
+			"Escolhe uma banda que te deixe fazer repetições completas e controladas",
+			"Não subas acima da altura dos ombros para não forçar",
+			"Contrai os abdominais para proteger a lombar",
+			"Começa com uma banda mais leve se for a primeira vez"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito, com as costas direitas.",
+			"Mantém os cotovelos ligeiramente fletidos e sobe os braços para os lados.",
+			"Sobe até os braços ficarem paralelos ao chão, em forma de T.",
+			"Faz uma pausa curta em cima, a contrair os deltoides laterais.",
+			"Desce os braços devagar até ao início, a travar a tensão da banda."
+		],
+		"cues": [
+			"Cotovelos comandam",
+			"Ombros longe das orelhas",
+			"Contrai os deltoides em cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar os braços para ganhar impulso",
+			"Encolher os ombros",
+			"Bloquear os cotovelos",
+			"Deixar a banda voltar depressa"
+		]
+	},
+	"resistance-band-lateral-walk": {
+		"description": "Passos laterais com uma mini banda que trabalham os abdutores da anca e os glúteos para ganhar estabilidade e prevenir lesões na parte inferior do corpo; ideal para aquecimentos, reabilitação e rendimento desportivo.",
+		"breathing": "Expira ao dar o passo contra a resistência; inspira ao trazer o outro pé.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca ou no joelho",
+			"Confirma que a banda está intacta",
+			"Para se sentires dor aguda",
+			"Consulta um profissional se tiveres lesões"
+		],
+		"steps": [
+			"Passa o peso para um lado.",
+			"Dá um passo para o lado com o outro pé, com a banda em tensão e os joelhos alinhados com os pés.",
+			"Traz o outro pé sem deixar os pés ficarem mais juntos do que a largura da anca.",
+			"Mantém a mesma altura de agachamento o tempo todo.",
+			"Repete os passos que quiseres e depois muda de direção."
+		],
+		"cues": [
+			"Fica baixo, em agachamento",
+			"Empurra com os calcanhares",
+			"Joelhos seguem os pés",
+			"Anca nivelada, sem inclinar"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Ficar demasiado direito",
+			"Deixar a banda perder tensão",
+			"Passos aos saltos ou bruscos"
+		]
+	},
+	"resistance-band-low-chest-fly": {
+		"description": "Exercício de isolamento com banda elástica para a parte superior do peito, com adução horizontal, que dá força e definição; a tensão constante ajuda a ganhar massa e a moldar a parte superior do corpo.",
+		"breathing": "Inspira na volta; expira ao puxar e contrair.",
+		"safety": [
+			"Escolhe uma banda com a resistência certa",
+			"Evita movimentos bruscos",
+			"Para se sentires dor no ombro",
+			"Aquece primeiro os ombros",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Puxa os braços para cima e à frente do corpo, num arco, em direção ao centro do peito.",
+			"Contrai o peito no pico da contração.",
+			"Volta devagar com os braços ao início, a travar a tensão da banda.",
+			"Mantém os cotovelos ligeiramente fletidos o tempo todo.",
+			"Mantém os abdominais contraídos e o corpo estável."
+		],
+		"cues": [
+			"Aperta bem o peito",
+			"Cotovelos soltos, sem bloquear",
+			"Em arco, como quem abraça uma árvore",
+			"Volta controlada",
+			"Pés firmes"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Bloquear os cotovelos",
+			"Esticar demasiado os ombros",
+			"Inclinar para trás para ganhar alavanca",
+			"Amplitude incompleta"
+		]
+	},
+	"resistance-band-low-to-high-wood-chop": {
+		"description": "Exercício de rotação com banda elástica que imita um golpe de machado de baixo para cima e trabalha oblíquos e abdominais para ganhar potência de rotação e estabilidade; desenvolve força funcional e coordenação em todo o corpo.",
+		"breathing": "Inspira ao voltar ao início; expira com força na rotação, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda",
+			"Usa uma banda com a tensão certa",
+			"Evita se tiveres dor aguda nas costas",
+			"Mantém a coluna neutra",
+			"Começa leve para acertar a técnica",
+			"Para se sentires dor aguda"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém a coluna neutra.",
+			"Roda a anca e o tronco para puxar a banda na diagonal, para cima e à frente do corpo.",
+			"Mantém os braços estendidos, como alavancas, e segue as mãos com o olhar.",
+			"Roda o pé de trás sobre a parte da frente do pé para ajudar a rotação.",
+			"Em cima, leva as mãos à altura do ombro oposto.",
+			"Controla a volta, a travar a banda até à posição inicial.",
+			"Troca de lado no fim das repetições."
+		],
+		"cues": [
+			"Começa na anca",
+			"Abdominais contraídos",
+			"Braços como alavancas",
+			"Roda o pé de trás",
+			"Olhos nas mãos",
+			"Trava na volta"
+		],
+		"mistakes": [
+			"Puxar só com os braços",
+			"Arredondar as costas",
+			"Deixar a banda voltar de repente",
+			"Dobrar demasiado os braços",
+			"Pés mal posicionados",
+			"Esquecer o outro lado"
+		]
+	},
+	"resistance-band-lunge": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com a banda elástica debaixo do pé da frente, que trabalha quadríceps, glúteos e isquiotibiais para ganhar força, massa muscular e estabilidade; ideal para o treino funcional e para melhorar o equilíbrio.",
+		"breathing": "Inspira ao descer no afundo; expira com força ao subir.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Escolhe a resistência certa para manter a técnica",
+			"Para se sentires dor aguda no joelho ou na anca",
+			"Apoia-te em algo se precisares de equilíbrio",
+			"Evita se tiveres instabilidade aguda no joelho"
+		],
+		"steps": [
+			"Dá um passo atrás com o pé esquerdo, com os pés à largura da anca para teres estabilidade.",
+			"Dobra os dois joelhos para descer até a coxa da frente ficar paralela ao chão e o joelho de trás ficar perto do chão.",
+			"Empurra com o calcanhar da frente para estender os joelhos e voltar à posição inicial.",
+			"Troca de perna depois de acabares as repetições de um lado.",
+			"Mantém o tronco direito e o peso bem distribuído o tempo todo.",
+			"Mantém o joelho da frente alinhado com os pés, sem cair para dentro."
+		],
+		"cues": [
+			"Empurra com o calcanhar da frente",
+			"Joelhos seguem os pés",
+			"Abdominais contraídos, peito para cima",
+			"Passo atrás largo para teres estabilidade",
+			"Sem inclinar para a frente"
+		],
+		"mistakes": [
+			"Joelho da frente a passar a ponta do pé",
+			"Inclinar o tronco para a frente",
+			"Joelho de trás a bater no chão",
+			"Pés mal posicionados",
+			"Joelho a cair para dentro"
+		]
+	},
+	"resistance-band-negative-pull-up": {
+		"description": "Fase excêntrica, de descida, da elevação na barra, assistida com banda elástica, que trabalha dorsais, trapézios e bíceps para ganhar força e resistência de puxada e chegar às elevações completas.",
+		"breathing": "Contrai os abdominais e inspira em cima; expira devagar durante a descida controlada.",
+		"safety": [
+			"Confirma que a barra está bem fixa.",
+			"Escolhe uma banda que te desafie sem chegares à falha.",
+			"Evita se tiveres dor aguda no ombro ou no cotovelo.",
+			"Aquece primeiro os ombros e as costas.",
+			"Não desças mais depressa do que consegues controlar."
+		],
+		"steps": [
+			"Agarra a barra em pronação, com os polegares à volta da barra.",
+			"Contrai os abdominais e junta as omoplatas.",
+			"Desce o corpo devagar, estendendo os braços durante 3–7 segundos.",
+			"Mantém o corpo em linha reta, sem balançar.",
+			"Estende os braços por completo até ficares em suspensão.",
+			"Sai da banda e usa a caixa para voltar a subir para a repetição seguinte."
+		],
+		"cues": [
+			"Omoplatas para baixo.",
+			"Cotovelos junto ao corpo.",
+			"Trava a descida.",
+			"Abdominais contraídos, sem kipping.",
+			"Só descida controlada."
+		],
+		"mistakes": [
+			"Cair depressa da barra.",
+			"Balançar o corpo ou fazer kipping.",
+			"Pega fraca, as mãos escorregam.",
+			"Hiperestender os ombros em baixo.",
+			"Usar as pernas para ajudar na descida."
+		]
+	},
+	"resistance-band-overhead-pull-apart": {
+		"description": "Exercício com banda elástica em que afastas os braços a partir de cima da cabeça, para trabalhar deltoides posteriores, romboides e trapézios, melhorar a postura e dar estabilidade aos ombros; ideal como aquecimento ou exercício acessório.",
+		"breathing": "Inspira ao voltar ao início; expira ao esticar a banda, com os abdominais contraídos.",
+		"safety": [
+			"Escolhe uma banda com a resistência certa",
+			"Evita se tiveres dor aguda no ombro",
+			"Para se sentires um desconforto agudo",
+			"Contrai os abdominais para proteger a lombar"
+		],
+		"steps": [
+			"Inspira e prepara-te para puxar.",
+			"Expira e estica a banda, a apertar as omoplatas uma contra a outra.",
+			"Desce a banda num arco por trás da cabeça até à altura dos ombros.",
+			"Faz uma pausa curta para sentir a contração na parte superior das costas.",
+			"Inspira e volta devagar, com controlo, com a banda acima da cabeça.",
+			"Mantém o tronco direito o tempo todo."
+		],
+		"cues": [
+			"Aperta as omoplatas",
+			"Ombros em baixo",
+			"Cotovelos ligeiramente fletidos",
+			"Controla a volta",
+			"Tronco direito"
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Usar balanço",
+			"Arredondar a parte superior das costas",
+			"Dobrar demasiado os cotovelos",
+			"Deixar a banda voltar de repente"
+		]
+	},
+	"resistance-band-overhead-squat": {
+		"description": "Variante do agachamento para o corpo todo, com uma banda elástica segura acima da cabeça, que trabalha quadríceps e glúteos e põe ombros e abdominais a trabalhar para ganhar estabilidade, equilíbrio e mobilidade.",
+		"breathing": "Inspira ao descer no agachamento; expira ao subir, com os abdominais sempre contraídos.",
+		"safety": [
+			"Evita se tiveres problemas nos ombros ou nos pulsos",
+			"Começa com uma banda leve",
+			"Mantém os pés bem assentes",
+			"Não ultrapasses os limites da tua mobilidade",
+			"Consulta um profissional se tiveres dor",
+			"Mantém o pé apoiado em três pontos"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o peito para cima, com a coluna neutra.",
+			"Dobra os joelhos e leva a anca atrás para descer no agachamento.",
+			"Mantém os braços estendidos acima da cabeça, com a banda esticada.",
+			"Desce até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares para estender a anca e os joelhos.",
+			"Mantém o tronco direito e os joelhos alinhados o tempo todo.",
+			"Volta à posição inicial, totalmente estendido."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelhos seguem os pés",
+			"Empurra a banda para fora",
+			"Empurra com os calcanhares",
+			"Abdominais contraídos",
+			"Braços bloqueados"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Joelhos a cair para dentro",
+			"Inclinar para a frente",
+			"Braços a fugir para a frente",
+			"Não descer o suficiente",
+			"Banda sem tensão"
+		]
+	},
+	"resistance-band-overhead-tricep-extension": {
+		"description": "Exercício de isolamento com uma banda elástica acima da cabeça que trabalha os tríceps, com ênfase na cabeça longa, para ganhar força e massa nos braços; bom para treinar em casa, com tensão variável.",
+		"breathing": "Inspira na descida e expira ao estender os braços acima da cabeça. Contrai os abdominais antes de cada repetição.",
+		"safety": [
+			"Prende bem a banda debaixo dos dois pés para não escorregar.",
+			"Escolhe uma banda que te deixe fazer o exercício com técnica estrita.",
+			"Não bloqueies os cotovelos em cima.",
+			"Para se sentires dor aguda no cotovelo ou no ombro.",
+			"Mantém a coluna neutra para proteger a lombar."
+		],
+		"steps": [
+			"Contrai os abdominais e não mexas a parte de cima dos braços.",
+			"Expira e estende os cotovelos para empurrar a banda acima da cabeça, até os braços estarem quase estendidos.",
+			"Contrai os tríceps em cima.",
+			"Inspira e dobra os cotovelos devagar para descer as mãos atrás da cabeça.",
+			"Mantém a banda em tensão o tempo todo.",
+			"Repete as repetições, sempre a controlar o movimento."
+		],
+		"cues": [
+			"Cotovelos junto às orelhas.",
+			"Parte de cima dos braços fixa.",
+			"Braços totalmente estendidos.",
+			"Controla a descida.",
+			"Abdominais contraídos."
+		],
+		"mistakes": [
+			"Abrir os cotovelos para fora.",
+			"Arquear a lombar.",
+			"Usar o balanço dos ombros.",
+			"Amplitude incompleta.",
+			"Deixar a banda voltar depressa."
+		]
+	},
+	"resistance-band-pallof-hold": {
+		"description": "Exercício isométrico antirrotação com banda elástica que trabalha oblíquos e abdominais profundos para dar estabilidade à coluna e prevenir lesões; melhora o rendimento nos exercícios compostos.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de empurrar; expira devagar enquanto aguentas, sem perder a pressão abdominal.",
+		"safety": [
+			"Prende bem a banda para não escorregar.",
+			"Escolhe uma banda que te deixe manter a técnica.",
+			"Evita se tiveres dor lombar aguda.",
+			"Verifica se a banda tem danos antes de usar.",
+			"Para se sentires dor aguda nos abdominais ou nos ombros."
+		],
+		"steps": [
+			"Afasta-te para pôr a banda em tensão.",
+			"Contrai os abdominais e os glúteos.",
+			"Empurra as mãos a direito para a frente até estender os braços.",
+			"Aguenta a posição sem rodar o tronco.",
+			"Respira de forma regular enquanto travas a banda.",
+			"Volta devagar com as mãos ao peito.",
+			"Troca de lado no fim das repetições."
+		],
+		"cues": [
+			"Contrai como se fosses levar um murro.",
+			"Anca e ombros virados para a frente.",
+			"Olhar em frente, sem rodar.",
+			"Aperta os glúteos para estabilizar.",
+			"Ombros para baixo e para trás."
+		],
+		"mistakes": [
+			"Deixar o tronco rodar para o lado da banda.",
+			"Arquear ou arredondar a lombar.",
+			"Encolher os ombros.",
+			"Inclinar para longe da banda.",
+			"Suster a respiração demasiado tempo."
+		]
+	},
+	"resistance-band-pallof-press": {
+		"description": "Exercício antirrotação com banda elástica que trabalha oblíquos e transverso do abdómen para dar estabilidade ao tronco e resistir a forças de rotação; usa-se para prevenir lesões e ganhar força funcional.",
+		"breathing": "Inspira para contrair os abdominais antes de empurrar; expira ao estender os braços e aguentar.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar.",
+			"Prende a banda a um ponto firme.",
+			"Começa com pouca resistência para dominar a técnica.",
+			"Para se sentires dor lombar."
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos.",
+			"Empurra a banda a direito para a frente até estender os braços por completo.",
+			"Trava a rotação para manter o tronco virado para a frente.",
+			"Aguenta os braços estendidos durante 2 segundos.",
+			"Volta devagar com as mãos ao peito, sem deixar de travar a banda.",
+			"Troca de lado depois de acabares as repetições."
+		],
+		"cues": [
+			"Contrai como se fosses levar um murro.",
+			"Anca e ombros virados para a frente.",
+			"Empurra a direito, sem desviar.",
+			"Coluna neutra."
+		],
+		"mistakes": [
+			"Rodar o tronco para o lado da banda.",
+			"Arquear a lombar.",
+			"Usar balanço em vez de controlo.",
+			"Encolher os ombros."
+		]
+	},
+	"resistance-band-pallof-press-walk-out": {
+		"description": "Exercício antirrotação dinâmico com banda elástica, que põe a estabilidade à prova enquanto te afastas do ponto de fixação. Trabalha abdominais e oblíquos para ganhar força e controlo na rotação.",
+		"breathing": "Inspira antes de começar a afastar-te; expira devagar, com os abdominais bem contraídos durante todo o movimento.",
+		"safety": [
+			"Confirma que o ponto de fixação está firme e estável.",
+			"Para logo se sentires dor aguda na lombar.",
+			"Não deixes a banda voltar de repente contra o corpo."
+		],
+		"steps": [
+			"Contrai bem os abdominais, com os braços estendidos à frente do peito.",
+			"Dá passos pequenos e controlados para longe do ponto de fixação, a aumentar a tensão da banda.",
+			"Trava a força da banda para o tronco não rodar para o lado da fixação.",
+			"Quando chegares à distância máxima, volta devagar até ao ponto de fixação.",
+			"Mantém os abdominais contraídos e os braços estendidos durante todo o movimento."
+		],
+		"cues": [
+			"Abdominais bem contraídos",
+			"Braços estendidos à frente",
+			"Trava a rotação",
+			"Passos pequenos e controlados",
+			"Ombros virados para a frente"
+		],
+		"mistakes": [
+			"Deixar o tronco rodar",
+			"Dobrar os cotovelos",
+			"Passos demasiado grandes ou rápidos",
+			"Inclinar para longe da banda"
+		]
+	},
+	"resistance-band-pull-through": {
+		"description": "Exercício de dobradiça da anca com uma banda elástica presa atrás de ti, que trabalha glúteos e isquiotibiais para fortalecer a cadeia posterior; usa-se para ganhar massa, potência e para aquecer, com tensão constante.",
+		"breathing": "Inspira ao levar a anca atrás, contrai os abdominais e expira com força ao levar a anca à frente.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Prende bem a banda para não escorregar",
+			"Não estiques a banda mais de 2,5 vezes o seu comprimento",
+			"Mantém a coluna neutra para proteger a lombar",
+			"Mantém um ritmo controlado, sem esticões",
+			"Tira anéis ou joias que possam rasgar a banda"
+		],
+		"steps": [
+			"Dobra a anca e leva os glúteos atrás, em direção ao ponto de fixação.",
+			"Mantém a coluna neutra e os joelhos ligeiramente fletidos ao descer o tronco.",
+			"Sente os isquiotibiais a esticar sem arredondar as costas.",
+			"Leva a anca à frente contraindo os glúteos.",
+			"Estende a anca por completo em cima, com os abdominais contraídos.",
+			"Volta com controlo à posição inclinada, a travar a banda.",
+			"Repete as repetições."
+		],
+		"cues": [
+			"Anca atrás",
+			"Aperta bem os glúteos",
+			"Braços estendidos",
+			"Coluna sempre neutra",
+			"O movimento vem da anca",
+			"Abdominais bem contraídos"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Puxar com os braços",
+			"Hiperestender em cima",
+			"Agachar em vez de dobrar a anca",
+			"Deixar a banda voltar de repente",
+			"Inclinar demasiado para a frente"
+		]
+	},
+	"resistance-band-pull-up": {
+		"description": "Puxada vertical assistida com uma banda elástica presa à barra, que trabalha dorsais e bíceps para ganhar força de puxada na parte superior do corpo; a espessura da banda permite progredir aos poucos.",
+		"breathing": "Inspira na descida; expira ao puxar e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Verifica se a banda tem rasgões",
+			"Prende bem a banda",
+			"Não faças kipping",
+			"Apoia o joelho na banda para reduzir o risco de ela saltar"
+		],
+		"steps": [
+			"Contrai os abdominais e junta as omoplatas.",
+			"Leva os cotovelos para baixo e para trás para subir até o queixo passar a barra.",
+			"Contrai os dorsais em cima.",
+			"Desce o corpo devagar, com controlo.",
+			"Estende os braços por completo em baixo antes da repetição seguinte."
+		],
+		"cues": [
+			"Cotovelos para baixo",
+			"Aperta as omoplatas",
+			"Corpo direito",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar o corpo",
+			"Amplitude incompleta",
+			"Encolher os ombros",
+			"Pega demasiado larga"
+		]
+	},
+	"resistance-band-push-up": {
+		"description": "Variante da flexão com uma banda elástica à volta da parte superior das costas, que aumenta a resistência à medida que sobes, e trabalha peito, ombros e tríceps para ganhar força na parte superior do corpo e estabilidade no tronco.",
+		"breathing": "Inspira ao descer; expira ao empurrar. Contrai os abdominais antes de cada repetição.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar.",
+			"Escolhe uma banda com a resistência certa.",
+			"Para se sentires dor no ombro ou no pulso.",
+			"Evita se tiveres uma lesão aguda na parte superior do corpo.",
+			"Não estiques demasiado a banda."
+		],
+		"steps": [
+			"Inspira e dobra os cotovelos para levar o peito em direção ao chão, com os cotovelos a 45 graus.",
+			"Faz uma pausa curta em baixo, com os braços paralelos ao chão.",
+			"Expira e empurra com as palmas para estender os braços e voltar ao início.",
+			"Contrai o peito em cima sem bloquear os cotovelos.",
+			"Mantém os abdominais contraídos e o corpo direito o tempo todo.",
+			"Repete as repetições, sempre com controlo."
+		],
+		"cues": [
+			"Corpo em linha reta.",
+			"Cotovelos a 45 graus.",
+			"Contrai o peito em cima.",
+			"Abdominais bem contraídos.",
+			"Empurra com a base das mãos."
+		],
+		"mistakes": [
+			"Arquear a lombar.",
+			"Abrir muito os cotovelos.",
+			"Anca a descair.",
+			"Não descer o suficiente.",
+			"Deixar a banda escorregar."
+		]
+	},
+	"resistance-band-rear-delt-fly": {
+		"description": "Exercício de isolamento com banda elástica que trabalha os deltoides posteriores para dar estabilidade aos ombros e melhorar a postura; dá tensão constante e é uma alternativa à polia mais suave para as articulações.",
+		"breathing": "Inspira ao voltar ao início; expira ao afastar as bandas, com os abdominais contraídos.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Evita se tiveres dor aguda no ombro",
+			"Começa com pouca resistência para dominar a técnica",
+			"Mantém a coluna neutra para não forçar a lombar"
+		],
+		"steps": [
+			"Mantém os cotovelos ligeiramente fletidos e puxa as bandas para fora e para trás.",
+			"Aperta as omoplatas uma contra a outra quando as mãos chegam aos lados.",
+			"Faz uma pausa curta no pico da contração.",
+			"Volta devagar ao início, a travar a banda.",
+			"Mantém o tronco direito e os abdominais contraídos o tempo todo."
+		],
+		"cues": [
+			"Aperta as omoplatas",
+			"Ombros em baixo",
+			"Cotovelos ligeiramente fletidos",
+			"Peito para cima",
+			"Puxada controlada"
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Usar balanço",
+			"Arredondar as costas",
+			"Bloquear os cotovelos",
+			"Deixar a banda perder tensão"
+		]
+	},
+	"resistance-band-reverse-curl": {
+		"description": "Exercício com banda elástica e pega em pronação que trabalha antebraços e braquial para ganhar força de pega e massa nos braços; a tensão variável torna-o ideal para treinar em casa.",
+		"breathing": "Inspira na descida; expira ao subir. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com uma banda leve para dominar a técnica.",
+			"Evita se tiveres dor aguda no pulso ou no cotovelo.",
+			"Mantém o tronco direito para não forçar a lombar."
+		],
+		"steps": [
+			"Expira e sobe as mãos em direção aos ombros, dobrando os cotovelos.",
+			"Mantém os cotovelos junto ao corpo e os pulsos direitos.",
+			"Contrai os antebraços em cima.",
+			"Inspira e desce as mãos devagar até ao início.",
+			"Controla sempre a tensão da banda."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo.",
+			"Pulsos neutros e direitos.",
+			"Contrai em cima.",
+			"Controla a descida.",
+			"Sem balanço."
+		],
+		"mistakes": [
+			"Subir com balanço.",
+			"Deixar os pulsos dobrar para trás.",
+			"Abrir os cotovelos.",
+			"Inclinar para trás para ajudar."
+		]
+	},
+	"resistance-band-reverse-lunge": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com banda elástica, que trabalha glúteos, quadríceps e isquiotibiais para ganhar força, equilíbrio e coordenação; é mais suave para os joelhos do que o afundo à frente.",
+		"breathing": "Inspira ao descer no afundo; contrai os abdominais e expira ao subir.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Confirma que o ponto de fixação está estável",
+			"Evita se tiveres uma lesão aguda no joelho ou na anca",
+			"Controla o movimento para a banda não puxar de repente",
+			"Mantém a coluna neutra",
+			"Para se a dor for além da fadiga normal"
+		],
+		"steps": [
+			"Dá um passo grande atrás com um pé e apoia a parte da frente do pé.",
+			"Dobra os dois joelhos para descer até a coxa da frente ficar paralela ao chão.",
+			"Mantém a canela da frente na vertical e o joelho de trás perto do chão.",
+			"Empurra com o calcanhar da frente para estender os joelhos e voltar ao início.",
+			"Trava a força da banda para a frente para manteres o tronco direito.",
+			"Troca de perna no fim das repetições ou alterna a cada passo."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelho da frente sobre o pé",
+			"Empurra com o calcanhar da frente",
+			"Abdominais contraídos",
+			"Tronco direito",
+			"Passo atrás controlado"
+		],
+		"mistakes": [
+			"Joelho a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Joelho da frente muito à frente da ponta do pé",
+			"Descer à pressa",
+			"Não contrair os abdominais",
+			"Passos de tamanho diferente"
+		]
+	},
+	"resistance-band-seated-row": {
+		"description": "Puxada horizontal sentada com banda elástica que trabalha dorsais, romboides e trapézios para fortalecer a parte superior das costas e melhorar a postura; alternativa portátil à remada na polia.",
+		"breathing": "Inspira ao estender os braços; expira ao puxar a banda em direção ao tronco, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda à volta dos pés para não escorregar",
+			"Evita se tiveres dor aguda no ombro ou nas costas",
+			"Usa uma banda com a resistência certa para manter a técnica"
+		],
+		"steps": [
+			"Contrai os abdominais e senta-te direito, com o peito para fora.",
+			"Puxa a banda em direção à cintura, dobrando os cotovelos e apertando as omoplatas.",
+			"Mantém os cotovelos junto ao corpo durante toda a puxada.",
+			"Faz uma pausa curta na contração máxima.",
+			"Estende os braços devagar até ao início, sem perder a tensão."
+		],
+		"cues": [
+			"Aperta as omoplatas",
+			"Cotovelos junto ao corpo",
+			"Peito para cima, tronco alto",
+			"Controla a volta"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Encolher os ombros",
+			"Puxar com balanço",
+			"Deixar a banda voltar de repente"
+		]
+	},
+	"resistance-band-seated-single-arm-row": {
+		"description": "Puxada horizontal sentada com um braço e banda elástica, que trabalha dorsais, romboides e bíceps para fortalecer as costas e corrigir desequilíbrios; melhora a postura e a estabilidade dos ombros com uma tensão progressiva.",
+		"breathing": "Inspira na volta e expira ao puxar a banda para trás, com os abdominais sempre contraídos.",
+		"safety": [
+			"Prende bem a banda para não voltar de repente",
+			"Escolhe uma banda com a resistência certa para manter a técnica",
+			"Evita se tiveres uma lesão aguda nas costas ou no ombro",
+			"Mantém os pulsos direitos para não os forçar",
+			"Para se sentires dor aguda"
+		],
+		"steps": [
+			"Expira e puxa a banda em direção ao lado do corpo, levando o cotovelo para trás.",
+			"No pico, aperta a omoplata em direção à coluna.",
+			"Faz uma pausa curta sem perder a tensão.",
+			"Inspira e estende o braço devagar até à posição inicial.",
+			"Controla a volta da banda, sem a deixar puxar de repente.",
+			"Troca de lado depois de acabares as repetições com um braço."
+		],
+		"cues": [
+			"Cotovelo junto ao corpo",
+			"Aperta as omoplatas",
+			"Tronco alto, peito para cima",
+			"Controla a volta",
+			"Abdominais contraídos para não rodar"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Usar balanço em vez de controlo",
+			"Encolher os ombros",
+			"Deixar o tronco rodar",
+			"Não estender o braço por completo"
+		]
+	},
+	"resistance-band-seated-wood-chop": {
+		"description": "Exercício de rotação sentado, com banda elástica, que trabalha oblíquos e abdominais para ganhar força de rotação e estabilidade; ideal para o treino funcional e para o condicionamento do tronco.",
+		"breathing": "Expira na rotação; inspira ao voltar à posição inicial, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa uma banda com a resistência certa",
+			"Prende bem a banda",
+			"Para se sentires desconforto na coluna"
+		],
+		"steps": [
+			"Roda o tronco para longe do ponto de fixação enquanto puxas a banda na diagonal, à frente do corpo.",
+			"Estende os braços em direção à anca oposta, com os cotovelos ligeiramente fletidos.",
+			"Contrai os oblíquos na posição final.",
+			"Inspira e faz o movimento ao contrário, a travar a banda até ao início.",
+			"Mantém a coluna neutra o tempo todo."
+		],
+		"cues": [
+			"Começa no tronco",
+			"Olhos seguem as mãos",
+			"Braços estendidos",
+			"Abdominais bem contraídos",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Usar só os braços em vez do tronco",
+			"Arredondar as costas",
+			"Deixar a banda voltar de repente",
+			"Balanço a mais"
+		]
+	},
+	"resistance-band-shoulder-external-rotation": {
+		"description": "Exercício de isolamento com banda elástica para os rotadores externos do ombro, que melhora a estabilidade e previne lesões; é comum em aquecimentos, na reabilitação e como exercício acessório.",
+		"breathing": "Inspira ao voltar ao início; expira ao rodar para fora. Contrai os abdominais antes de cada repetição.",
+		"safety": [
+			"Para se sentires dor no ombro",
+			"Começa com pouca resistência",
+			"Evita se tiveres uma lesão aguda no ombro",
+			"Consulta um profissional se estiveres em reabilitação",
+			"Mantém o pulso neutro para não o forçar",
+			"Prende bem a banda para não escorregar"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Roda o antebraço devagar para fora, afastando-o do corpo.",
+			"Mantém o cotovelo encostado ao lado do corpo o tempo todo.",
+			"Faz uma pausa curta na rotação externa máxima.",
+			"Volta com controlo à posição inicial, a travar a banda.",
+			"Troca de lado depois de acabares as repetições.",
+			"Repete as séries que quiseres."
+		],
+		"cues": [
+			"Cotovelo colado ao corpo",
+			"Roda só a partir do ombro",
+			"Pulso neutro",
+			"Abdominais contraídos, sem rodar o tronco",
+			"Devagar e controlado",
+			"Ombros para baixo e para trás"
+		],
+		"mistakes": [
+			"Afastar o cotovelo do corpo",
+			"Usar balanço ou esticões",
+			"Encolher os ombros",
+			"Rodar o tronco para ajudar",
+			"Deixar a banda voltar depressa",
+			"Má postura, costas curvadas"
+		]
+	},
+	"resistance-band-shoulder-internal-rotation": {
+		"description": "Exercício com banda elástica que isola o subescapular e a coifa dos rotadores para dar estabilidade ao ombro e prevenir lesões; muito usado na reabilitação para fortalecer a coifa dos rotadores.",
+		"breathing": "Inspira ao voltar ao início; expira ao rodar para dentro, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda ou conflito subacromial no ombro",
+			"Aquece primeiro os ombros",
+			"Usa pouca resistência para dominar a técnica",
+			"Para se sentires desconforto na articulação",
+			"Consulta um profissional se estiveres a recuperar de uma lesão"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Mantém o cotovelo encostado ao lado do corpo e a parte de cima do braço parada.",
+			"Roda o antebraço para dentro, em direção ao umbigo, contra a resistência da banda.",
+			"Faz uma pausa curta no fim do movimento para contrair o ombro.",
+			"Volta devagar com o antebraço à posição inicial, com controlo.",
+			"Troca de lado depois de acabares as repetições."
+		],
+		"cues": [
+			"Cotovelo colado ao corpo",
+			"Braço parado",
+			"Contrai no fim",
+			"Controla a volta",
+			"Tronco alto"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Deixar o cotovelo afastar-se",
+			"Rodar o tronco",
+			"Encolher os ombros",
+			"Amplitude incompleta"
+		]
+	},
+	"resistance-band-shoulder-press": {
+		"description": "Press vertical com banda elástica que trabalha deltoides e tríceps para ganhar força, massa e estabilidade nos ombros; a resistência aumenta em cima, o que desafia mais os músculos.",
+		"breathing": "Inspira na descida; expira ao empurrar acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Prende bem a banda debaixo dos pés para não escorregar",
+			"Escolhe uma banda com a resistência certa",
+			"Para se sentires dor no ombro",
+			"Mantém a coluna neutra o tempo todo"
+		],
+		"steps": [
+			"Expira e empurra as mãos para cima, a estender os braços acima da cabeça até estarem quase direitos.",
+			"Mantém os pulsos direitos e os cotovelos ligeiramente virados para a frente.",
+			"Mantém os abdominais contraídos para não arquear as costas.",
+			"Inspira e desce as mãos devagar até à altura dos ombros.",
+			"Controla a descida para manter a banda em tensão."
+		],
+		"cues": [
+			"Empurra com os ombros",
+			"Abdominais contraídos",
+			"Empurra a direito para cima",
+			"Sem arquear as costas"
+		],
+		"mistakes": [
+			"Bloquear os cotovelos em cima",
+			"Deixar as costas arquear",
+			"Usar balanço em vez de controlo",
+			"Deixar a banda voltar de repente"
+		]
+	},
+	"resistance-band-shrug": {
+		"description": "Elevação dos ombros com banda elástica que trabalha o trapézio superior para fortalecer a parte superior das costas e melhorar a postura; adequada para treinar em casa e para a reabilitação.",
+		"breathing": "Inspira ao baixar os ombros; expira ao subi-los e contrair.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Não estiques a banda mais de 2,5 vezes o seu comprimento",
+			"Mantém a coluna neutra para não forçar",
+			"Para se sentires dor aguda no pescoço ou no ombro"
+		],
+		"steps": [
+			"Sobe os ombros a direito em direção às orelhas.",
+			"Aperta as omoplatas uma contra a outra em cima.",
+			"Aguenta a contração um instante.",
+			"Desce os ombros devagar até à posição inicial.",
+			"Mantém os braços estendidos o tempo todo."
+		],
+		"cues": [
+			"Braços estendidos",
+			"Aperta as omoplatas",
+			"Só os ombros sobem",
+			"Olhar em frente",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Dobrar os cotovelos ao subir",
+			"Rodar os ombros para a frente ou para trás",
+			"Deixar a banda perder tensão",
+			"Fazer o movimento aos esticões"
+		]
+	},
+	"resistance-band-side-lying-clamshell": {
+		"description": "Exercício com banda elástica que trabalha o glúteo médio e os abdutores da anca para ganhar estabilidade e força na anca; é comum na reabilitação, para ativar os glúteos e no aquecimento.",
+		"breathing": "Expira ao subir o joelho e inspira ao baixá-lo.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca ou no joelho",
+			"Mantém a coluna neutra",
+			"Usa uma banda mais leve se for preciso"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém a anca alinhada, uma sobre a outra.",
+			"Contrai os glúteos e sobe o joelho de cima, com os pés sempre juntos.",
+			"Faz uma pausa curta em cima.",
+			"Desce o joelho de cima devagar, com controlo.",
+			"Repete as repetições e depois troca de lado."
+		],
+		"cues": [
+			"Anca alinhada",
+			"Pés juntos",
+			"Contrai a parte de fora da anca",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Rodar a anca para trás",
+			"Deixar os pés afastar",
+			"Arquear a lombar"
+		]
+	},
+	"resistance-band-side-lying-hip-abduction": {
+		"description": "Abdução da anca deitado de lado com banda elástica, que trabalha o glúteo médio e o glúteo mínimo para melhorar a estabilidade da anca e o equilíbrio; usa-se na reabilitação e no condicionamento para prevenir lesões no joelho e na anca.",
+		"breathing": "Inspira ao baixar a perna; expira ao subi-la e contrair o glúteo.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca",
+			"Começa com uma banda leve",
+			"Mantém a coluna neutra",
+			"Para se sentires desconforto na lombar"
+		],
+		"steps": [
+			"Contrai os abdominais para estabilizar a bacia.",
+			"Sobe a perna de cima a direito contra a banda, com o calcanhar à frente do movimento.",
+			"Mantém as pontas dos pés viradas para a frente e a anca alinhada.",
+			"Faz uma pausa curta em cima, a contrair o glúteo.",
+			"Desce a perna de cima devagar até à posição inicial.",
+			"Troca de lado no fim das repetições."
+		],
+		"cues": [
+			"Anca alinhada",
+			"O calcanhar comanda",
+			"Abdominais contraídos",
+			"Sem rodar a anca"
+		],
+		"mistakes": [
+			"Rodar a anca para a frente ou para trás",
+			"Usar balanço",
+			"Dobrar o joelho de cima",
+			"Levantar a perna de baixo"
+		]
+	},
+	"resistance-band-single-arm-bicep-curl": {
+		"description": "Exercício de isolamento com um braço e banda elástica que trabalha o bíceps para ganhar massa e força e ajudar a corrigir desequilíbrios; bom para treinar em casa ou em viagem.",
+		"breathing": "Inspira ao descer a banda e expira ao subir, com os abdominais contraídos.",
+		"safety": [
+			"Verifica se a banda tem danos antes de usar",
+			"Escolhe a resistência certa para manter a técnica",
+			"Evita se tiveres dor aguda no cotovelo",
+			"Contrai os abdominais para proteger a lombar"
+		],
+		"steps": [
+			"Mantém o cotovelo junto ao corpo e a parte de cima do braço parada.",
+			"Sobe a mão em direção ao ombro, dobrando o cotovelo.",
+			"Contrai o bíceps em cima.",
+			"Desce a mão devagar até à posição inicial.",
+			"Troca de braço depois de acabares as repetições de um lado."
+		],
+		"cues": [
+			"Cotovelo colado ao corpo",
+			"Contrai em cima",
+			"Controla a descida",
+			"Pulso direito",
+			"Sem balanço"
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso",
+			"Deixar o cotovelo ir para a frente",
+			"Dobrar os pulsos",
+			"Amplitude incompleta"
+		]
+	},
+	"resistance-band-single-arm-chest-fly": {
+		"description": "Exercício unilateral com banda elástica que trabalha o grande peitoral para ganhar massa e força no peito; a tensão constante melhora o equilíbrio muscular e a estabilidade do tronco.",
+		"breathing": "Inspira ao voltar ao início; expira ao puxar à frente do corpo. Contrai os abdominais antes de cada repetição.",
+		"safety": [
+			"Prende bem a banda",
+			"Usa uma banda leve para dominar a técnica",
+			"Não leves o braço para trás do corpo",
+			"Para se sentires dor no ombro"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém os ombros em baixo.",
+			"Expira e leva o braço num arco à frente do corpo até à linha do meio, a contrair o peito.",
+			"Aguenta a contração um instante no pico.",
+			"Inspira e volta devagar com o braço ao início, a travar a banda.",
+			"Troca de lado no fim das repetições.",
+			"Mantém o cotovelo ligeiramente fletido o tempo todo."
+		],
+		"cues": [
+			"Aperta bem o peito",
+			"Cotovelo solto e fixo",
+			"Abdominais contraídos, sem rodar",
+			"Ombros em baixo",
+			"Em arco, sem balanço"
+		],
+		"mistakes": [
+			"Rodar o tronco para o lado do braço que trabalha",
+			"Bloquear os cotovelos",
+			"Encolher os ombros",
+			"Deixar a banda voltar sem controlo",
+			"Esticar demasiado o ombro no início"
+		]
+	},
+	"resistance-band-single-arm-incline-chest-press": {
+		"description": "Press de peito inclinado com um braço e banda elástica, que trabalha a parte superior do peito e a parte da frente dos ombros para ganhar força na parte superior do corpo e corrigir desequilíbrios, com os abdominais a trabalhar para dar estabilidade.",
+		"breathing": "Inspira ao voltar ao início; expira ao empurrar para a frente.",
+		"safety": [
+			"Prende bem a banda antes de começar.",
+			"Evita se tiveres uma lesão aguda no ombro.",
+			"Usa uma banda com a resistência certa para teres controlo.",
+			"Mantém o pescoço neutro para não o forçar."
+		],
+		"steps": [
+			"Contrai os abdominais e aperta as omoplatas uma contra a outra.",
+			"Expira e empurra a banda para a frente e para cima até o braço estar quase estendido, com a mão a cruzar ligeiramente à frente do corpo.",
+			"Contrai o peito em cima.",
+			"Inspira e volta devagar à posição inicial, a controlar a banda.",
+			"Troca de lado depois de acabares as repetições com um braço."
+		],
+		"cues": [
+			"Abdominais contraídos para não rodar.",
+			"Cotovelos para trás e para fora.",
+			"Omoplatas para baixo.",
+			"Empurra à frente do corpo para ativar o peito.",
+			"Pescoço neutro."
+		],
+		"mistakes": [
+			"Deixar o tronco rodar.",
+			"Encolher os ombros.",
+			"Abrir demasiado os cotovelos.",
+			"Empurrar com balanço.",
+			"Amplitude incompleta."
+		]
+	},
+	"resistance-band-single-arm-lat-pull-down": {
+		"description": "Puxada vertical com um braço e uma banda elástica presa acima da cabeça, que trabalha dorsais e bíceps para fortalecer as costas e corrigir desequilíbrios; é comum como alternativa portátil à puxada na máquina.",
+		"breathing": "Inspira ao estender o braço para cima; expira ao puxar a banda para baixo.",
+		"safety": [
+			"Prende bem a banda a um objeto estável.",
+			"Verifica se a banda tem rasgões ou desgaste antes de usar."
+		],
+		"steps": [
+			"Inicia o movimento baixando a omoplata.",
+			"Puxa o cotovelo para baixo em direção à anca, junto ao tronco.",
+			"Contrai bem o dorsal no fim do movimento.",
+			"Estende o braço devagar até à posição inicial, a travar a banda.",
+			"Mantém o tronco estável, sem rodar a coluna."
+		],
+		"cues": [
+			"Cotovelo à anca",
+			"Ombro em baixo",
+			"Controla a volta",
+			"Peito para cima"
+		],
+		"mistakes": [
+			"Encolher os ombros",
+			"Usar balanço",
+			"Rodar o tronco",
+			"Abrir o cotovelo"
+		]
+	},
+	"resistance-band-single-arm-overhead-press": {
+		"description": "Press vertical com um braço e banda elástica que trabalha deltoides e tríceps para ganhar força e estabilidade nos ombros e corrigir desequilíbrios.",
+		"breathing": "Inspira ao descer a banda e expira ao empurrar para cima, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Começa com uma banda leve para dominar a técnica",
+			"Contrai os abdominais para proteger a coluna",
+			"Não puxes a banda aos esticões",
+			"Consulta um profissional se for para reabilitação"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém o tronco direito.",
+			"Empurra a mão para cima, em direção ao teto, a estender o braço por completo sem bloquear o cotovelo.",
+			"Mantém o pulso direito e os abdominais contraídos o tempo todo.",
+			"Desce a mão devagar, com controlo, até à altura do ombro.",
+			"Troca de braço depois de acabares as repetições de um lado."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Cotovelo junto ao corpo",
+			"Empurra a direito para cima",
+			"Coluna neutra",
+			"Pulso alinhado"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Balançar a banda",
+			"Bloquear os cotovelos",
+			"Inclinar para um lado",
+			"Usar balanço"
+		]
+	},
+	"resistance-band-single-arm-overhead-tricep-extension": {
+		"description": "Exercício de isolamento com um braço e banda elástica que trabalha os tríceps para dar força e definição aos braços; feito acima da cabeça, dá ênfase à cabeça longa.",
+		"breathing": "Expira na extensão e inspira na descida, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no cotovelo ou no ombro",
+			"Escolhe uma banda que consigas controlar por completo",
+			"Não bloqueies os cotovelos",
+			"Mantém as costas direitas"
+		],
+		"steps": [
+			"Expira e estende o cotovelo para esticar o braço acima da cabeça, sem mexer a parte de cima do braço.",
+			"Contrai o tríceps com o braço totalmente estendido.",
+			"Inspira e dobra o cotovelo devagar para descer a banda atrás da cabeça.",
+			"Mantém os abdominais contraídos e a coluna neutra o tempo todo.",
+			"Troca de braço depois de acabares as repetições de um lado."
+		],
+		"cues": [
+			"Cotovelo junto à cabeça",
+			"Braço parado",
+			"Abdominais contraídos",
+			"Descida controlada",
+			"Contrai em cima"
+		],
+		"mistakes": [
+			"Abrir os cotovelos para fora",
+			"Usar balanço ou esticões",
+			"Arquear a lombar",
+			"Bloquear os cotovelos em cima",
+			"Amplitude incompleta"
+		]
+	},
+	"resistance-band-single-arm-tricep-pushdown": {
+		"description": "Extensão de tríceps para baixo com um braço e banda elástica, que isola os tríceps para ganhar força e massa; corrige desequilíbrios com tensão constante, como alternativa à polia.",
+		"breathing": "Inspira ao voltar ao início; expira ao estender o braço.",
+		"safety": [
+			"Evita se tiveres dor aguda no cotovelo",
+			"Usa uma banda com a tensão certa",
+			"Para se sentires desconforto no ombro",
+			"Prende bem a banda"
+		],
+		"steps": [
+			"Dá um passo atrás para pôr a banda em tensão e mantém a parte de cima do braço encostada ao tronco.",
+			"Expira e estende o cotovelo para empurrar a banda para baixo até o braço ficar direito.",
+			"Contrai o tríceps com o braço totalmente estendido.",
+			"Inspira e dobra o cotovelo devagar até voltar aos 90 graus.",
+			"Mantém a coluna neutra e os abdominais contraídos.",
+			"Troca de braço no fim das repetições."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Contrai em baixo",
+			"Controla a volta",
+			"Abdominais contraídos",
+			"Extensão completa"
+		],
+		"mistakes": [
+			"Mexer os cotovelos",
+			"Usar balanço",
+			"Amplitude incompleta",
+			"Inclinar demasiado para a frente",
+			"Agarrar com demasiada força"
+		]
+	},
+	"resistance-band-single-leg-glute-bridge": {
+		"description": "Ponte de glúteos unilateral com uma banda elástica à volta das coxas, que trabalha glúteos e isquiotibiais para ganhar força e estabilidade na parte inferior do corpo e corrigir desequilíbrios; ajusta-se com a tensão da banda ou elevando o pé.",
+		"breathing": "Inspira ao descer a anca; expira ao subir e contrair os glúteos.",
+		"safety": [
+			"Não hiperestendas a lombar",
+			"Escolhe uma banda com a tensão certa",
+			"Consulta um profissional se tiveres problemas na lombar ou na anca"
+		],
+		"steps": [
+			"Contrai os abdominais e encosta a lombar ao chão.",
+			"Empurra com o calcanhar do pé apoiado para subir a anca.",
+			"Contrai os glúteos em cima até formares uma linha reta dos ombros ao joelho.",
+			"Abre os joelhos contra a banda para manter a tensão.",
+			"Aguenta um instante em cima.",
+			"Desce a anca devagar, com controlo, até à posição inicial."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Aperta bem os glúteos",
+			"Anca nivelada",
+			"Joelhos para fora",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Anca a descair para um lado",
+			"Joelhos a cair para dentro",
+			"Subir com balanço"
+		]
+	},
+	"resistance-band-split-squat": {
+		"description": "Exercício unilateral para a parte inferior do corpo, com banda elástica e os pés desfasados, que trabalha quadríceps, glúteos e isquiotibiais para ganhar força, estabilidade e equilíbrio; ajusta-se com a tensão da banda ou elevando o pé.",
+		"breathing": "Inspira ao descer e expira ao subir, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho",
+			"Usa uma banda mais leve se tiveres pouco equilíbrio",
+			"Não forces a profundidade se sentires desconforto",
+			"Confirma que a banda está bem presa",
+			"Para se sentires esforço na lombar"
+		],
+		"steps": [
+			"Dobra os dois joelhos para descer o corpo a direito.",
+			"Desce até a coxa da frente ficar paralela ao chão e o joelho de trás ficar perto do chão.",
+			"Mantém o joelho da frente sobre o tornozelo e a coxa de trás na vertical.",
+			"Faz uma pausa curta em baixo.",
+			"Empurra com o calcanhar da frente para estender os joelhos e a anca e voltar ao início.",
+			"Mantém o tronco direito e os abdominais contraídos o tempo todo.",
+			"Troca de perna no fim das repetições."
+		],
+		"cues": [
+			"Peito para cima",
+			"Abdominais contraídos",
+			"Joelho segue o pé",
+			"Empurra com o calcanhar",
+			"Mantém o equilíbrio"
+		],
+		"mistakes": [
+			"Joelho da frente a passar a ponta do pé",
+			"Inclinar para a frente",
+			"Não descer o suficiente",
+			"Banda a escorregar",
+			"Pés mal posicionados"
+		]
+	}
+}

@@ -13,7 +13,7 @@ import { LANGS, PREFIXED, type Lang } from './languages';
  * prefix (`/de/rechner/hantelscheiben-rechner` → `/de/tools/plate-calculator`):
  * `reroute` in src/hooks.ts does the mapping.
  */
-const SLUGS: Record<string, Record<Exclude<Lang, 'en'>, string>> = {
+const SLUGS: Record<string, Partial<Record<Exclude<Lang, 'en'>, string>>> = {
 	'/': { uk: '', de: '', es: '', fr: '', pt: '' },
 	'/apple-watch': {
 		uk: '/dodatok-dlia-trenuvan-apple-watch',
@@ -216,15 +216,24 @@ const EXERCISES: Record<Exclude<Lang, 'en'>, string> = {
 	fr: '/exercices',
 	pt: '/exercicios'
 };
+// Exercises that aren't indexed are in English only, with `noindex`.
 SLUGS['/exercises'] = EXERCISES;
-for (const [en, slug] of Object.entries(EXERCISE_SLUGS)) {
+const NOINDEX = new Set<string>();
+for (const [en, slugs] of Object.entries(EXERCISE_SLUGS.indexed)) {
 	SLUGS[`/exercises/${en}`] = Object.fromEntries(
-		Object.entries(EXERCISES).map(([lang, prefix]) => [
+		EXERCISE_SLUGS.languages.map((lang, i) => [
 			lang,
-			`${prefix}/${slug[lang as Exclude<Lang, 'en'>]}`
+			`${EXERCISES[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
 		])
-	) as Record<Exclude<Lang, 'en'>, string>;
+	);
 }
+for (const en of EXERCISE_SLUGS.english) {
+	SLUGS[`/exercises/${en}`] = {};
+	NOINDEX.add(`/exercises/${en}`);
+}
+
+/** Whether a page is indexed and listed in `sitemap.xml`. */
+export const indexed = (key: string) => !NOINDEX.has(key);
 
 /** Every page, by its English path. */
 export const PAGE_KEYS = Object.keys(SLUGS);
@@ -237,15 +246,18 @@ export function localise(key: string, lang: Lang): string {
 	return `/${lang}${slug}`;
 }
 
-/** Each language's path for one page. */
+/** Whether a page has a Language version in a language. */
+export const has = (key: string, lang: Lang) => lang === 'en' || SLUGS[key]?.[lang] !== undefined;
+
+/** Each language's path for one page, for the languages it's in. */
 export const alternates = (key: string) =>
-	LANGS.map((lang) => ({ lang, path: localise(key, lang) }));
+	LANGS.filter((lang) => has(key, lang)).map((lang) => ({ lang, path: localise(key, lang) }));
 
 // Translated path → the page's English path and language.
 const BY_PATH = new Map<string, { key: string; lang: Lang }>();
 for (const key of PAGE_KEYS) {
 	BY_PATH.set(key, { key, lang: 'en' });
-	for (const lang of PREFIXED) BY_PATH.set(localise(key, lang), { key, lang });
+	for (const lang of PREFIXED) if (has(key, lang)) BY_PATH.set(localise(key, lang), { key, lang });
 }
 
 /** Which page and language a path is, or undefined if it is none of them. */

@@ -1,0 +1,2170 @@
+{
+	"barbell-lunge": {
+		"name": "Langhantel-Ausfallschritt nach vorn",
+		"description": "Einbeinige Übung für den Unterkörper mit der Langhantel auf dem oberen Rücken. Sie trainiert Quadrizeps und Gesäßmuskeln für Kraft, Power und Gleichgewicht; durch den Beinwechsel gleichst du Dysbalancen aus.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme beim Hochkommen aus.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Nimm weniger Gewicht, wenn du Probleme mit dem Gleichgewicht hast",
+			"Stell bei schweren Gewichten die Sicherheitsablagen im Rack ein",
+			"Lass dich bei Gelenkproblemen ärztlich beraten"
+		],
+		"steps": [
+			"Mach mit einem Fuß einen Schritt nach vorn und halte den Oberkörper aufrecht.",
+			"Beug beide Knie und senk dich ab, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Halte das vordere Knie über den Zehen und das hintere Knie knapp über dem Boden.",
+			"Drück dich über die vordere Ferse zurück in die Ausgangsposition.",
+			"Stell die Füße wieder zusammen oder mach direkt mit dem anderen Bein den nächsten Schritt.",
+			"Wechsle bei jeder Wiederholung das Bein."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Über die Ferse drücken",
+			"Core fest"
+		],
+		"mistakes": [
+			"Vorderes Knie schiebt über die Zehen",
+			"Oberkörper kippt nach vorn",
+			"Knie fällt nach innen",
+			"Zu kurzer Schritt"
+		]
+	},
+	"barbell-power-clean": {
+		"description": "Explosiver olympischer Zug, bei dem du die Langhantel vom Boden in einer halben Kniebeuge in die Front-Rack-Position bringst. Er fordert den ganzen Körper, entwickelt Power und baut bei Athleten Schnelligkeit, Kraft und Koordination auf.",
+		"breathing": "Atme vor dem Zug tief ein und spann den Core an; atme beim Umsetzen und Aufrichten aus, ohne die Spannung zu verlieren.",
+		"safety": [
+			"Nicht bei akuten Verletzungen an Rücken oder Schulter",
+			"Nimm Bumper Plates, wenn du die Stange fallen lässt",
+			"Üb zuerst mit der leeren Stange",
+			"Halte die Wirbelsäule neutral",
+			"Achte auf genug Beweglichkeit in Handgelenken und Sprunggelenken",
+			"Lass die Stange nur auf der Plattform fallen, wenn das erlaubt ist"
+		],
+		"steps": [
+			"Drück Hüfte und Knie durch, um die Stange vom Boden zu lösen, und halt sie nah an den Schienbeinen.",
+			"Schieb die Hüfte auf Kniehöhe nach vorn, sodass die Stange auf der Oberschenkelmitte liegt.",
+			"Streck explosiv Hüfte, Knie und Sprunggelenke ganz durch.",
+			"Zieh die Schultern hoch, um die Stange nach oben zu treiben.",
+			"Zieh dich unter die Stange, dreh die Ellbogen schnell nach vorn oben und fang sie in einer halben Kniebeuge auf den Schultern.",
+			"Richte dich ganz auf und senk die Stange dann kontrolliert ab oder lass sie sicher fallen."
+		],
+		"cues": [
+			"Den Boden wegdrücken",
+			"Stange nah am Körper",
+			"Explosiv dreifach strecken",
+			"Ellbogen schnell und hoch",
+			"Core immer fest",
+			"Schultern kräftig hochziehen"
+		],
+		"mistakes": [
+			"Runder Rücken beim Zug",
+			"Arme beugen sich zu früh",
+			"Stange wandert nach vorn",
+			"Nicht ganz gestreckt",
+			"Ellbogen beim Umsetzen zu tief",
+			"Steife Handgelenke, die Position bricht ein"
+		]
+	},
+	"barbell-preacher-curl": {
+		"description": "Isolationsübung mit der Langhantel an der Scottbank, die den Bizeps für Muskelaufbau und Kraft in den Armen trainiert. Du kannst kaum Schwung holen, die Spannung bleibt im Muskel.",
+		"breathing": "Atme beim Absenken ein und beim Curlen aus.",
+		"safety": [
+			"Nicht bei akuten Ellbogenschmerzen oder -verletzungen",
+			"Nimm wenig Gewicht, bis die Technik sitzt, und steigere dich erst dann",
+			"Streck die Ellbogen nicht ganz durch, um die Gelenke zu schonen",
+			"Wärm zuerst Ellbogen und Handgelenke auf"
+		],
+		"steps": [
+			"Atme aus und curl die Stange mit dem Bizeps nach oben; die Oberarme bleiben ruhig.",
+			"Spann oben den Bizeps an, wenn die Stange auf Schulterhöhe ist.",
+			"Atme ein und senk die Stange langsam und kontrolliert in die Ausgangsposition ab.",
+			"Lass die Ellbogen unten leicht gebeugt, damit die Spannung im Bizeps bleibt.",
+			"Mach alle geplanten Wiederholungen ohne Schwung."
+		],
+		"cues": [
+			"Ellbogen kleben am Polster",
+			"Bizeps fest anspannen",
+			"Kontrolliert absenken",
+			"Handgelenke gerade",
+			"Kein Schwung"
+		],
+		"mistakes": [
+			"Zu viel Gewicht und Schwung holen",
+			"Ellbogen unten überstreckt",
+			"Ellbogen heben vom Polster ab",
+			"Zu fest greifen, die Handgelenke leiden"
+		]
+	},
+	"barbell-push-press": {
+		"description": "Beim Push Press mit der Langhantel hilft der Beinantrieb beim Drücken über Kopf. Er trainiert Schultern, Trizeps, Quadrizeps und Gesäßmuskeln und baut explosive Power und Kraft im ganzen Körper auf.",
+		"breathing": "Atme beim Eintauchen ein, spann den Core an und atme beim Antrieb und Drücken kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Problemen an Schulter oder Handgelenk",
+			"Nutze bei schweren Sätzen die Sicherheitsablagen im Rack",
+			"Wärm Schultern und Core auf",
+			"Fang mit leichten Gewichten an",
+			"Lass dich bei Rückenschmerzen fachlich beraten"
+		],
+		"steps": [
+			"Beug Knie und Hüfte und tauch kurz in eine flache Viertelkniebeuge ein; der Oberkörper bleibt aufrecht.",
+			"Drück dich explosiv über die Fersen hoch und streck Sprunggelenke, Knie und Hüfte ganz durch.",
+			"Drück die Stange über Kopf, während die Beine strecken, und streck oben die Ellbogen durch, die Stange über der Fußmitte.",
+			"Bring die Stange kontrolliert zurück auf die Schultern und fang sie mit leicht gebeugten Knien ab.",
+			"Wiederhole das und halte den Oberkörper dabei senkrecht."
+		],
+		"cues": [
+			"Über die Fersen drücken",
+			"Core fest",
+			"Stange gerade nach oben",
+			"Ellbogen anfangs nach vorn",
+			"Kopf oben neutral"
+		],
+		"mistakes": [
+			"Zu tief eintauchen",
+			"Zu weit nach hinten lehnen",
+			"Oben nicht ganz durchgestreckt",
+			"Ellbogen beim Absenken ausgestellt",
+			"Core nicht richtig angespannt"
+		]
+	},
+	"barbell-reverse-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper mit der Langhantel auf dem oberen Rücken. Sie trainiert Quadrizeps, Gesäßmuskeln und Beinbeuger, baut Kraft und Gleichgewicht auf und gleicht Seitenunterschiede aus; die Knie werden weniger belastet als beim Ausfallschritt nach vorn.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme aus, wenn du dich über das vordere Bein hochdrückst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nutze bei schweren Gewichten die Sicherheitsablagen im Rack",
+			"Nicht bei akuten Knieschmerzen",
+			"Wärm Hüfte und Sprunggelenke auf",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Mach mit einem Fuß einen Schritt nach hinten und halte den Oberkörper aufrecht.",
+			"Beug beide Knie und senk dich ab, bis das hintere Knie knapp über dem Boden ist.",
+			"Der vordere Oberschenkel ist parallel zum Boden, das vordere Knie über dem Sprunggelenk.",
+			"Drück dich über die vordere Ferse hoch und streck Knie und Hüfte.",
+			"Setz den hinteren Fuß wieder nach vorn in die Ausgangsposition.",
+			"Wechsle die Beine ab oder mach alle Wiederholungen erst auf einer Seite."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Über die Ferse drücken",
+			"Core fest",
+			"Schrittlänge für 90 Grad in den Knien"
+		],
+		"mistakes": [
+			"Zu weit nach vorn lehnen",
+			"Vorderes Knie fällt nach innen",
+			"Schritt zu kurz oder zu lang",
+			"Zu schnell absenken",
+			"Stange liegt falsch im Nacken"
+		]
+	},
+	"barbell-seated-shoulder-press": {
+		"description": "Vertikales Drücken mit der Langhantel im Sitzen für vordere und seitliche Schultern und Trizeps, das Kraft und Masse in den Schultern aufbaut. Die Rückenlehne stützt dich, sodass du ohne Beinantrieb gezielt mit dem Oberkörper drückst.",
+		"breathing": "Atme beim Absenken ein und beim Drücken kräftig aus; halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei Schulter-Impingement oder instabiler Schulter",
+			"Sichere die Scheiben mit Verschlüssen",
+			"Stell die Sicherheitsstifte knapp unter der Startposition ein",
+			"Wärm die Schultern gründlich auf",
+			"Brich ab, wenn Schmerzen in den Gelenken auftreten"
+		],
+		"steps": [
+			"Setz dich mit dem Rücken ans Polster, die Füße flach auf dem Boden.",
+			"Heb die Stange mit gestreckten Armen aus der Ablage und halt sie auf Höhe der oberen Brust.",
+			"Atme ein und spann den Core an.",
+			"Drück die Stange gerade über Kopf, bis die Arme fast gestreckt sind.",
+			"Zieh oben die Schultern leicht hoch, für mehr Stabilität.",
+			"Atme aus und senk die Stange kontrolliert in die Ausgangsposition ab.",
+			"Leg die Stange nach deinen Wiederholungen zurück in die Ablage."
+		],
+		"cues": [
+			"Ellbogen leicht nach vorn",
+			"Fersen in den Boden drücken",
+			"Stange in gerader Linie",
+			"Kinn zurück, wenn die Stange vorbeigeht",
+			"Rücken bleibt am Polster",
+			"Oben leicht hochziehen"
+		],
+		"mistakes": [
+			"Ellbogen zu weit ausgestellt",
+			"Hohlkreuz, der untere Rücken löst sich von der Bank",
+			"Mit Schwung abfedern",
+			"Hinter den Kopf drücken",
+			"Keine volle Bewegungsamplitude",
+			"Zu enger Griff"
+		]
+	},
+	"barbell-shrug": {
+		"description": "Isolationsübung für den oberen Trapezius, die Kraft und Masse im oberen Rücken aufbaut und Haltung und Griffkraft verbessert. Sie gehört oft zum Schulter- oder Rückentraining für den Muskelaufbau.",
+		"breathing": "Atme beim Absenken der Stange ein und beim Hochziehen aus; spann bei jeder Wiederholung den Core an.",
+		"safety": [
+			"Lass das Ego weg und nimm kein zu schweres Gewicht, um Zerrungen zu vermeiden.",
+			"Nimm Zughilfen, wenn der Griff nachlässt.",
+			"Halte den Nacken neutral, um ihn nicht zu überlasten.",
+			"Stell bei schweren Gewichten die Sicherheitsablagen im Rack ein."
+		],
+		"steps": [
+			"Zieh die Schultern gerade nach oben zu den Ohren; die Arme bleiben gestreckt.",
+			"Spann oben den Trapezius an und halt kurz.",
+			"Senk die Stange langsam in die Ausgangsposition ab, bis du die Dehnung im Trapezius spürst.",
+			"Wiederhole das, ohne die Schultern zu kreisen.",
+			"Halte die Wirbelsäule die ganze Zeit neutral."
+		],
+		"cues": [
+			"Schultern hoch, nicht nach vorn.",
+			"Arme immer gestreckt.",
+			"Oben anspannen.",
+			"Core fest.",
+			"Kein Schwung."
+		],
+		"mistakes": [
+			"Schultern kreisen, das reizt das Schultergelenk.",
+			"Ellbogen beugen, der Bizeps zieht mit.",
+			"Zu viel Gewicht und ruckartig ziehen.",
+			"Kopf schiebt nach vorn.",
+			"Schlechte Haltung mit rundem Rücken."
+		]
+	},
+	"barbell-skull-crusher": {
+		"description": "Isolationsübung mit der Langhantel im Liegen auf der Bank für den Trizeps. Sie baut Masse auf und stärkt das Durchstrecken bei Druckübungen.",
+		"breathing": "Atme beim Absenken ein und beim Strecken der Arme aus.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nimm eine SZ-Stange, wenn die Handgelenke schmerzen",
+			"Nicht bei akuten Ellbogenschmerzen",
+			"Spann den Core an, um die Wirbelsäule zu stabilisieren",
+			"Lass die Stange nicht auf den Kopf fallen"
+		],
+		"steps": [
+			"Halte die Oberarme ruhig und die Ellbogen eng.",
+			"Atme ein und beug langsam die Ellbogen, um die Stange Richtung Stirn abzusenken.",
+			"Halt unten kurz inne und spür die Dehnung im Trizeps.",
+			"Atme aus, streck die Arme und drück die Stange wieder hoch; spann dabei den Trizeps an.",
+			"Streck oben die Ellbogen nicht ganz durch, damit die Spannung bleibt."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Oberarme senkrecht zum Boden",
+			"Oben Trizeps anspannen",
+			"Kontrolliert absenken",
+			"Schulterblätter zurück"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Zu schnell absenken",
+			"Starkes Hohlkreuz",
+			"Ellbogen oben durchgestreckt",
+			"Mit Schwung hochdrücken"
+		]
+	},
+	"barbell-stiff-leg-deadlift": {
+		"description": "Hip Hinge mit der Langhantel und gestreckten Beinen für Beinbeuger, Gesäßmuskeln und unteren Rücken. Er baut Kraft in der hinteren Kette auf, verbessert die Beweglichkeit der Hüfte und dient dem Muskelaufbau und dem Techniktraining.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme aus, wenn du die Hüfte zum Aufrichten nach vorn schiebst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Nimm wenig Gewicht, bis die Technik sitzt",
+			"Geh nicht tiefer, als deine Beweglichkeit zulässt",
+			"Spann den Core an, um die Wirbelsäule zu schützen",
+			"Lass dich bei früheren Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte und schieb das Gesäß nach hinten; die Stange bleibt nah an den Beinen.",
+			"Senk die Stange aus der Hüfte ab, bis du eine deutliche Dehnung in den Beinbeugern spürst, der Rücken bleibt neutral.",
+			"Halt unten kurz inne.",
+			"Schieb die Hüfte nach vorn, richte dich ganz auf und spann die Gesäßmuskeln an.",
+			"Halte die Schienbeine senkrecht und die Knie die ganze Zeit leicht gebeugt.",
+			"Bring die Stange nah am Körper zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Zuerst die Hüfte nach hinten",
+			"Stange über den Füßen",
+			"Wirbelsäule immer neutral",
+			"Zum Aufrichten Gesäß anspannen",
+			"Knie leicht gebeugt und fixiert",
+			"Brust die ganze Zeit raus"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Knie zu stark gebeugt",
+			"Stange wandert nach vorn",
+			"Knie überstreckt",
+			"Zu schnell absenken",
+			"Core nicht angespannt"
+		]
+	},
+	"barbell-sumo-deadlift": {
+		"description": "Kreuzheben mit der Langhantel im breiten Stand für Gesäßmuskeln, Quadrizeps und Beinbeuger, das Kraft und Power im Unterkörper aufbaut. Der Zug kommt vor allem aus der Hüfte, der Oberkörper bleibt aufrechter, und der untere Rücken wird weniger belastet.",
+		"breathing": "Atme vor dem Zug tief ein und spann den Core an; atme bis zum Durchstrecken gleichmäßig aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder Hüft-Impingement",
+			"Trag bei schweren Sätzen einen Gürtel",
+			"Achte auf genug Beweglichkeit in der Hüfte",
+			"Fang leicht an, bis die Technik sitzt",
+			"Trag flache Schuhe für einen stabilen Stand",
+			"Lass dich bei schweren Versuchen von einem Trainer begleiten"
+		],
+		"steps": [
+			"Spann den Core an und bring Spannung in die Stange.",
+			"Drück über die Fersen, schieb die Knie nach außen und streck Hüfte und Knie gleichzeitig.",
+			"Die Stange streift die Schienbeine, der Oberkörper bleibt aufrecht.",
+			"Zieh, bis Hüfte und Knie oben ganz gestreckt sind.",
+			"Spann die Gesäßmuskeln an, ohne ins Hohlkreuz zu gehen.",
+			"Schieb zum Absenken die Hüfte nach hinten und beug die Knie zuletzt.",
+			"Setz die Stange vor der nächsten Wiederholung ganz ab."
+		],
+		"cues": [
+			"Knie nach außen über die Zehen",
+			"Stange nah an den Schienbeinen",
+			"Brust die ganze Zeit raus",
+			"Hüfte nach vorn schieben",
+			"Core fest anspannen",
+			"Kein runder Rücken"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Knie fallen nach innen",
+			"Stange wandert nach vorn",
+			"Überstrecken oben",
+			"Am Boden nicht neu angesetzt",
+			"Lockerer Griff, die Stange rutscht"
+		]
+	},
+	"barbell-wide-grip-bench-press": {
+		"description": "Horizontales Drücken mit der Langhantel im breiten Griff, das vor allem die äußere und mittlere Brust trainiert, unterstützt von vorderen Schultern und Trizeps. Es baut Kraft und Masse im Oberkörper auf und ist im Bodybuilding für die Brust beliebt.",
+		"breathing": "Atme beim Absenken ein und beim Drücken kräftig aus; halte dabei den Core angespannt.",
+		"safety": [
+			"Trainier schwere Sätze mit Hilfestellung",
+			"Stell die Sicherheitsstifte auf Brusthöhe ein",
+			"Greif nicht breiter, als es sich für die Schultern gut anfühlt",
+			"Wärm die Schultern gründlich auf",
+			"Brich ab bei Schmerzen in der Schulter"
+		],
+		"steps": [
+			"Greif die Stange im Obergriff breiter als schulterbreit, die Handgelenke gerade.",
+			"Heb die Stange mit Hilfestellung aus der Ablage und bring sie mit gestreckten Armen über die Brustmitte.",
+			"Atme ein und senk die Stange kontrolliert zur Brustmitte ab, die Ellbogen leicht ausgestellt bei 75–80 Grad.",
+			"Atme aus, drück die Füße in den Boden und die Stange gerade nach oben in die Ausgangsposition.",
+			"Mach alle Wiederholungen, ohne oben die Ellbogen durchzustrecken.",
+			"Leg die Stange sicher zurück in die Ablage."
+		],
+		"cues": [
+			"Schulterblätter zusammenziehen",
+			"Handgelenke gerade",
+			"Ellbogen nur leicht ausstellen",
+			"Über die Fersen drücken",
+			"Stange berührt die Brust nur leicht"
+		],
+		"mistakes": [
+			"Stange von der Brust abprallen lassen",
+			"Ellbogen zu weit ausgestellt",
+			"Spannung im oberen Rücken verloren",
+			"Handgelenke knicken nach hinten ab",
+			"Nacken überstreckt"
+		]
+	},
+	"barbell-wide-grip-decline-bench-press": {
+		"description": "Bankdrücken auf der Negativbank mit der Langhantel im breiten Griff, für Kraft und Muskelaufbau in der unteren Brust. Durch die Negativneigung arbeitet die Brust stärker, während die Schultern weniger belastet werden.",
+		"breathing": "Atme beim Absenken ein; spann den Core an und atme beim Drücken kräftig aus.",
+		"safety": [
+			"Trainier schwere Sätze mit Hilfestellung",
+			"Fixier die Füße, damit du nicht rutschst",
+			"Nicht bei akuten Schulterschmerzen",
+			"Halte die Handgelenke neutral",
+			"Keine Maximalversuche ohne Sicherung"
+		],
+		"steps": [
+			"Heb die Stange aus der Ablage und bring sie mit gestreckten Armen über die untere Brust.",
+			"Atme ein und senk die Stange kontrolliert zur unteren Brust ab.",
+			"Halt unten kurz inne, ohne die Stange abprallen zu lassen.",
+			"Atme aus und drück die Stange kraftvoll nach oben.",
+			"Spann oben die Brust an, ohne die Ellbogen durchzustrecken.",
+			"Mach alle Wiederholungen und leg die Stange dann mit Hilfestellung zurück in die Ablage."
+		],
+		"cues": [
+			"Schulterblätter zusammenziehen",
+			"Ellbogen bei 45–75 Grad",
+			"Aus der Brust drücken",
+			"Handgelenke gerade",
+			"Füße fest verankert"
+		],
+		"mistakes": [
+			"Stange von der Brust abprallen lassen",
+			"Ellbogen zu weit ausgestellt",
+			"Hohlkreuz",
+			"Griff ohne Daumen",
+			"Von der Bank rutschen"
+		]
+	},
+	"bench-dips": {
+		"description": "Bei Bank-Dips senkst du dich an der Bankkante mit dem eigenen Körpergewicht ab und drückst dich mit den Armen wieder hoch. Sie trainieren vor allem den Trizeps, dazu Schultern und Brust, für Kraft und Ausdauer im Oberkörper.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus; halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei Schulter-Impingement oder Schulterschmerzen",
+			"Streck oben die Ellbogen nicht ganz durch",
+			"Brich ab, wenn sich die Schultern überlastet anfühlen",
+			"Mit gebeugten Knien wird es leichter"
+		],
+		"steps": [
+			"Beug die Ellbogen und senk dich ab, bis die Oberarme parallel zum Boden sind.",
+			"Die Ellbogen zeigen nach hinten und bleiben nah am Körper.",
+			"Halt unten kurz inne.",
+			"Drück dich über die Handflächen hoch, bis die Ellbogen gestreckt sind.",
+			"Spann oben den Trizeps an, ohne die Ellbogen durchzustrecken.",
+			"Halte den Core angespannt und die Wirbelsäule die ganze Zeit neutral.",
+			"Mach alle geplanten Wiederholungen kontrolliert."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Schultern nach hinten unten",
+			"Core fest",
+			"Brust raus",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Schultern hochziehen",
+			"Tiefer als 90 Grad absenken",
+			"Mit Schwung arbeiten",
+			"Hohlkreuz"
+		]
+	},
+	"bicycle-crunch": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht, die Einrollen und Rotation des Oberkörpers mit einer Radfahrbewegung der Beine verbindet. Sie trainiert gerade und schräge Bauchmuskeln für Kraft, Stabilität und Kondition.",
+		"breathing": "Atme beim Einrollen und Drehen aus; atme ein, wenn du zur Mitte zurückkommst.",
+		"safety": [
+			"Nicht bei akuten Rücken- oder Nackenschmerzen.",
+			"Lass dich bei Problemen mit der Wirbelsäule ärztlich beraten.",
+			"Brich ab, wenn der Nacken überlastet wird.",
+			"Pass die Übung in der Schwangerschaft nach dem ersten Trimester an.",
+			"Bleib kontrolliert, um Verletzungen vorzubeugen.",
+			"Der untere Rücken bleibt am Boden."
+		],
+		"steps": [
+			"Spann den Core an und heb die Schulterblätter vom Boden.",
+			"Atme aus und dreh den Oberkörper, sodass der linke Ellbogen zum rechten Knie geht, während du das linke Bein ausstreckst.",
+			"Atme ein und wechsle: Der rechte Ellbogen geht zum linken Knie, das rechte Bein streckt sich.",
+			"Wechsle weiter kontrolliert ab, wie beim Radfahren.",
+			"Drück den unteren Rücken die ganze Zeit in den Boden.",
+			"Bleib langsam und bewusst, ohne Schwung."
+		],
+		"cues": [
+			"Unteren Rücken flach drücken.",
+			"Aus dem Brustkorb drehen, nicht aus dem Nacken.",
+			"Ellbogen bleiben weit.",
+			"Beine über Hüfthöhe halten.",
+			"Schräge Bauchmuskeln anspannen.",
+			"Gleichmäßig atmen."
+		],
+		"mistakes": [
+			"Am Nacken ziehen.",
+			"Hohlkreuz.",
+			"Mit Schwung arbeiten.",
+			"Ellbogen klappen nach innen.",
+			"Kopf zu weit anheben.",
+			"Gestrecktes Bein auf dem Boden ablegen."
+		]
+	},
+	"bird-dog": {
+		"description": "Stabilisationsübung für den Core im Vierfüßlerstand, bei der du den gegenüberliegenden Arm und das Bein ausstreckst. Sie trainiert Rückenstrecker, Bauchmuskeln und Gesäßmuskeln für Gleichgewicht, Koordination und eine stabile Wirbelsäule; ideal für eine bessere Haltung und gegen Rückenschmerzen.",
+		"breathing": "Atme zur Vorbereitung ein, atme beim Ausstrecken von Arm und Bein aus und atme beim Halten ruhig weiter.",
+		"safety": [
+			"Nicht bei akuten Rücken- oder Schulterschmerzen",
+			"Brich ab, sobald Schmerzen auftreten",
+			"Lass dich bei früheren Verletzungen fachlich beraten",
+			"Leg eine Matte unter, um die Knie zu schonen",
+			"Bleib kontrolliert, um Überlastungen zu vermeiden"
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel Richtung Wirbelsäule ziehst.",
+			"Streck den rechten Arm parallel zum Boden nach vorn, der Oberarm bleibt nah am Ohr.",
+			"Streck gleichzeitig das linke Bein parallel zum Boden nach hinten.",
+			"Halte die Position 3–5 Sekunden, Hüfte und Schultern bleiben waagerecht.",
+			"Bring Arm und Bein langsam zurück in die Ausgangsposition.",
+			"Wechsle auf linken Arm und rechtes Bein.",
+			"Mach die geplanten Wiederholungen pro Seite."
+		],
+		"cues": [
+			"Wirbelsäule neutral",
+			"Hüfte parallel zum Boden",
+			"Lang machen, nicht hochheben",
+			"Core immer fest",
+			"Blick zum Boden",
+			"Schultern auf einer Höhe"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Hüfte oder Schultern drehen sich weg",
+			"Arm und Bein zu hoch",
+			"Zu schnell",
+			"Beim Halten durchhängen",
+			"Luft anhalten"
+		]
+	},
+	"bodyweight-calf-raise": {
+		"description": "Isolationsübung mit dem eigenen Körpergewicht für Zwillingswadenmuskel und Schollenmuskel. Sie baut Kraft und Ausdauer in den Waden und Stabilität im Sprunggelenk auf, ist ideal für Anfänger und wird im Stehen auf ebenem Boden gemacht.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus; halte dabei den Core angespannt.",
+		"safety": [
+			"Überstreck die Knie nicht",
+			"Brich ab bei Schmerzen an der Achillessehne",
+			"Halt dich für das Gleichgewicht irgendwo fest",
+			"Wärm zuerst die Waden auf"
+		],
+		"steps": [
+			"Drück dich über die Fußballen hoch und heb die Fersen so weit wie möglich.",
+			"Spann oben die Waden an und halt kurz.",
+			"Senk die Fersen langsam und kontrolliert ab.",
+			"Mach alle Wiederholungen; die Knie bleiben gestreckt, aber nicht durchgedrückt."
+		],
+		"cues": [
+			"Über die Zehen hochdrücken",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Knie locker",
+			"Core fest"
+		],
+		"mistakes": [
+			"Unten abfedern",
+			"Nur halbe Bewegung",
+			"Knie durchgedrückt",
+			"Nach vorn lehnen"
+		]
+	},
+	"bodyweight-deep-squat": {
+		"description": "Kniebeuge mit dem eigenen Körpergewicht in voller Tiefe, unter die Parallele. Sie trainiert Quadrizeps, Gesäßmuskeln und Beinbeuger, baut Kraft im Unterkörper auf, macht Hüfte, Knie und Sprunggelenke beweglicher und verbessert die Stabilität im Alltag.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme beim Hochkommen kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Knie- oder Rückenschmerzen",
+			"Bleib im schmerzfreien Bewegungsbereich",
+			"Wärm die Gelenke vorher auf"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und beug die Knie, um abzusenken.",
+			"Drück die Knie beim Absenken nach außen, in Linie mit den Zehen.",
+			"Geh runter, bis die Hüfte unter den Knien ist; die Fersen bleiben flach am Boden.",
+			"Drück dich über die Fersen hoch und streck Hüfte und Knie.",
+			"Richte dich mit neutraler Wirbelsäule ganz auf."
+		],
+		"cues": [
+			"Brust raus",
+			"Knie in Richtung Zehen",
+			"Fersen unten",
+			"Core fest",
+			"Über die Fußmitte drücken"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Fersen heben ab",
+			"Runder unterer Rücken",
+			"Nicht tief genug"
+		]
+	},
+	"box-calf-stretch": {
+		"description": "Wadendehnung im Stehen auf einer erhöhten Fläche für Zwillingswadenmuskel und Schollenmuskel, die die Beweglichkeit im Sprunggelenk verbessert. Halte sie 30–60 Sekunden pro Bein, mit gestrecktem oder gebeugtem Knie.",
+		"breathing": "Atme zur Vorbereitung ein, atme aus, um tiefer in die Dehnung zu gehen und die Wade zu lockern.",
+		"safety": [
+			"Wärm dich vorher auf",
+			"Nicht bei akuter Verletzung der Achillessehne",
+			"Halt dich für das Gleichgewicht irgendwo fest",
+			"Lass dich bei Vorerkrankungen fachlich beraten"
+		],
+		"steps": [
+			"Halte das Knie gestreckt, um den Zwillingswadenmuskel zu dehnen, oder leicht gebeugt für den Schollenmuskel.",
+			"Senk die Ferse langsam unter die Kante der Box, bis du eine leichte Dehnung spürst.",
+			"Halte die Position, atme tief und lass dich in die Dehnung sinken.",
+			"Heb nach 30–60 Sekunden die Ferse und wechsle das Bein.",
+			"Mach das 2–4 Mal pro Seite."
+		],
+		"cues": [
+			"Ferse ganz absenken",
+			"Knie bleibt gerade ausgerichtet",
+			"In die Dehnung entspannen",
+			"Gleichmäßig atmen"
+		],
+		"mistakes": [
+			"Wippen oder ruckartig ziehen",
+			"Bis in den Schmerz dehnen",
+			"Fuß falsch aufgesetzt",
+			"Unsicheres Gleichgewicht"
+		]
+	},
+	"box-jump": {
+		"description": "Explosiver plyometrischer Sprung auf eine Box für Quadrizeps, Gesäßmuskeln, Beinbeuger und Waden, der Power im Unterkörper und Sprunghöhe aufbaut. Er dient der sportlichen Leistung, der Kondition und dem Training der schnellen Muskelfasern.",
+		"breathing": "Atme beim Ausholen in die Hocke ein, spann den Core an und atme beim explosiven Absprung und bei der Landung kräftig aus.",
+		"safety": [
+			"Nimm eine stabile, rutschfeste Box, die nicht kippt",
+			"Fang mit einer niedrigen Box an, bis die Technik sitzt",
+			"Steig herunter, statt zu springen, um die Achillessehne zu schonen",
+			"Nicht bei Gelenkschmerzen oder Erschöpfung",
+			"Wärm dich vorher mit dynamischen Bewegungen auf",
+			"Lass dich bei Verletzungen am Unterkörper oder in der Schwangerschaft ärztlich beraten"
+		],
+		"steps": [
+			"Geh in eine Viertelkniebeuge und schwing die Arme zum Ausholen nach hinten.",
+			"Streck Hüfte, Knie und Sprunggelenke explosiv und spring ab, die Arme schwingen nach vorn.",
+			"Zieh die Knie im Flug leicht an, damit du über die Kante kommst.",
+			"Lande weich mit beiden Füßen gleichzeitig auf der Box und fang den Sprung in einer Viertelkniebeuge ab.",
+			"Richte dich auf der Box auf und streck Hüfte und Knie ganz durch.",
+			"Steig Fuß für Fuß zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Über die Fußballen abdrücken",
+			"Mit den Armen Schwung holen",
+			"Leise und kontrolliert landen",
+			"Knie in Richtung Zehen",
+			"Hüfte ganz strecken",
+			"Blick nach vorn"
+		],
+		"mistakes": [
+			"Mit gestreckten Beinen landen",
+			"Rückwärts von der Box springen",
+			"Fersen hängen über die Kante",
+			"Knie fallen nach innen",
+			"Zu wenig Armschwung",
+			"Zu tief in die Hocke landen"
+		]
+	},
+	"butterfly-stretch": {
+		"description": "Dehnung im Sitzen mit aneinandergelegten Fußsohlen und seitlich geöffneten Knien, für Innenseite der Oberschenkel und Hüfte. Sie verbessert Beweglichkeit und Flexibilität und gehört oft zum Auf- und Abwärmen im Yoga.",
+		"breathing": "Atme ein, um die Wirbelsäule lang zu machen, und atme aus, um tiefer in die Dehnung zu sinken; halte den Core leicht angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Leiste oder Knie",
+			"Lass nach, wenn stechende Beschwerden auftreten",
+			"Nicht wippen und nicht mit Gewalt tiefer gehen",
+			"Wärm dich vor dem statischen Dehnen auf",
+			"Nimm bei Bedarf Hilfsmittel zur Unterstützung"
+		],
+		"steps": [
+			"Beug die Knie und leg die Fußsohlen aneinander.",
+			"Zieh die Fersen so weit Richtung Becken, wie es angenehm ist.",
+			"Halt die Füße mit den Händen, mit verschränkten Fingern oder an den Knöcheln.",
+			"Mach die Wirbelsäule lang, die Schultern bleiben locker.",
+			"Drück wahlweise die Ellbogen Richtung Knie oder neig dich aus der Hüfte nach vorn.",
+			"Atme tief und halte die Position.",
+			"Löse die Dehnung, indem du die Beine nach vorn ausstreckst."
+		],
+		"cues": [
+			"Aufrecht sitzen",
+			"Knie weit auseinander",
+			"Aus der Hüfte nach vorn",
+			"Gleichmäßig atmen",
+			"Schultern locker"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Knie mit Gewalt nach unten drücken",
+			"In der Dehnung wippen",
+			"Hüfte schief"
+		]
+	},
+	"cable-bar-bicep-curl": {
+		"description": "Isolationsübung am Kabelzug mit Stange, die den Bizeps für Kraft und Muskelaufbau trainiert. Der Kabelzug hält die Spannung über die gesamte Bewegung.",
+		"breathing": "Atme aus, wenn du die Stange hochcurlst, und ein, wenn du sie absenkst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Arbeite ohne Schwung, um den Rücken zu schonen",
+			"Brich ab bei Schmerzen in Ellbogen oder Handgelenk",
+			"Wärm vor den Sätzen Ellbogen und Handgelenke auf",
+			"Bleib aufrecht, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Streck die Arme ganz, die Stange vor den Oberschenkeln.",
+			"Halte die Ellbogen fest an den Seiten.",
+			"Curl die Stange mit dem Bizeps nach oben und beug dabei nur die Ellbogen.",
+			"Spann oben auf Schulterhöhe den Bizeps an.",
+			"Halt im Moment der stärksten Spannung kurz inne.",
+			"Senk die Stange langsam in die Ausgangsposition ab; die Ellbogen bleiben leicht gebeugt."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Oberarme ruhig",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Handgelenke gerade"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Schwung mit dem Körper holen",
+			"Keine volle Bewegungsamplitude",
+			"Zu schnell absenken",
+			"Zu fest greifen, die Handgelenke leiden"
+		]
+	},
+	"cable-bar-straight-arm-pull-down": {
+		"description": "Überzug am Kabelzug mit gestreckten Armen für Latissimus und hintere Schultern, für Muskelaufbau im Rücken. Er isoliert die Streckung im Schultergelenk auf einer kontrollierten Armbahn.",
+		"breathing": "Atme aus, wenn du die Stange nach unten ziehst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Halte die Wirbelsäule die ganze Zeit neutral",
+			"Kein Schwung mit schweren Gewichten",
+			"Brich ab bei Schmerzen in der Schulter"
+		],
+		"steps": [
+			"Greif die Stange im Obergriff etwas breiter als schulterbreit.",
+			"Spann den Core an und zieh die Schulterblätter nach unten.",
+			"Zieh die Stange in einem Bogen Richtung Oberschenkel.",
+			"Halte die Arme gestreckt, die Ellbogen nur leicht gebeugt.",
+			"Spann unten den Latissimus fest an.",
+			"Führ die Stange langsam zurück in die Ausgangsposition über Kopf."
+		],
+		"cues": [
+			"Arme gestreckt",
+			"Schultern nach unten",
+			"Aus der Hüfte leicht vorbeugen",
+			"Ellbogen führen",
+			"Core fest"
+		],
+		"mistakes": [
+			"Ellbogen zu stark gebeugt",
+			"Mit Schwung ziehen",
+			"Schultern hochziehen",
+			"Runder unterer Rücken"
+		]
+	},
+	"cable-chest-press": {
+		"description": "Horizontales Drücken am Kabelzug für Brust, vordere Schultern und Trizeps, für Kraft und Muskelaufbau im Oberkörper. Die Spannung bleibt konstant, und die Übung schont als Ergänzung zum Bankdrücken die Gelenke.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Drücken nach vorn aus und halte dabei den Core angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schonen",
+			"Halte die Schulterblätter zurückgezogen, um ein Impingement zu vermeiden",
+			"Stell dich im Stehen in Schrittstellung, damit du stabil stehst"
+		],
+		"steps": [
+			"Spann den Core an und halte die Brust oben.",
+			"Atme aus und drück die Griffe nach vorn, bis die Arme gestreckt sind, ohne die Ellbogen durchzudrücken.",
+			"Spann im Moment der stärksten Spannung die Brust an.",
+			"Atme ein und führ die Griffe langsam gegen den Zug der Kabel zurück in die Ausgangsposition.",
+			"Bleib die ganze Zeit kontrolliert, damit die Spannung konstant bleibt."
+		],
+		"cues": [
+			"Brust anspannen",
+			"Schultern unten und hinten",
+			"Ellbogen leicht am Körper",
+			"Aus der Brustmitte drücken",
+			"Schultern nicht hochziehen"
+		],
+		"mistakes": [
+			"Mit Schwung aus dem Körper drücken",
+			"Ellbogen vorn durchgedrückt",
+			"Schultern rollen nach vorn",
+			"Kabel ziehen ungleichmäßig"
+		]
+	},
+	"cable-face-pull": {
+		"description": "Übung am Kabelzug, bei der du ein Seil zum Gesicht ziehst. Sie trainiert hintere Schultern, Rautenmuskeln und mittleren Trapezius, baut Kraft im oberen Rücken auf und stabilisiert die Schultern; ideal für eine bessere Haltung und gesunde Schultern.",
+		"breathing": "Atme ein, wenn du die Arme streckst; atme aus, wenn du ziehst und anspannst.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Halte die Ellbogen hoch, damit nichts in der Schulter einklemmt",
+			"Halte die Wirbelsäule neutral, kein Hohlkreuz",
+			"Brich ab, sobald Schmerzen in der Schulter auftreten"
+		],
+		"steps": [
+			"Spann den Core an, Brust raus, Schultern zurück.",
+			"Zieh das Seil auf Augenhöhe zum Gesicht, die Ellbogen hoch und weit nach außen.",
+			"Zieh die Seilenden auseinander und die Schulterblätter zusammen.",
+			"Halte die Spannung kurz.",
+			"Streck die Arme langsam wieder nach vorn, ohne die Spannung zu verlieren."
+		],
+		"cues": [
+			"Ellbogen hoch und weit",
+			"Schulterblätter zusammen, als hieltest du einen Stift",
+			"Mit den hinteren Schultern ziehen",
+			"Core fest"
+		],
+		"mistakes": [
+			"Zu tief Richtung Kinn ziehen",
+			"Ellbogen sinken ab",
+			"Mit Schwung aus dem Oberkörper",
+			"Runde Schultern"
+		]
+	},
+	"cable-fly-high": {
+		"description": "Isolationsübung am Kabelzug für die untere Brust, für Muskelaufbau. Du ziehst die Griffe in einem Bogen von oben nach unten, sodass die Spannung auf dem Brustbeinteil konstant bleibt.",
+		"breathing": "Atme aus, wenn du die Griffe zusammenführst; atme ein, wenn du zurück in die Ausgangsposition gehst.",
+		"safety": [
+			"Halte die Ellbogen leicht gebeugt, um das Gelenk zu schützen",
+			"Überdehn die Schulter oben nicht"
+		],
+		"steps": [
+			"Halte die Ellbogen leicht gebeugt und in dieser Position fixiert.",
+			"Zieh die Griffe nach unten und innen, Richtung Vorderseite der Hüfte.",
+			"Spann die untere Brust fest an, wenn sich die Hände treffen.",
+			"Führ die Griffe kontrolliert zurück in die Ausgangsposition.",
+			"Halte den Winkel in den Ellbogen über die gesamte Bewegung gleich."
+		],
+		"cues": [
+			"Rippen unten",
+			"Ellbogen nach innen führen",
+			"Achseln zusammendrücken",
+			"Bogen kontrollieren"
+		],
+		"mistakes": [
+			"Drücken statt Fly",
+			"Schultern hochziehen",
+			"Zu viel Schwung",
+			"Ellbogen zu stark gebeugt"
+		]
+	},
+	"cable-fly-low": {
+		"description": "Isolationsübung am Kabelzug für obere Brust und vordere Schultern, die die Brust definierter macht. Du ziehst die Griffe von unten in einem Bogen nach oben.",
+		"breathing": "Atme aus, wenn du die Griffe nach oben zusammenführst; atme ein, wenn du sie wieder absenkst.",
+		"safety": [
+			"Geh unten nicht zu weit in die Dehnung",
+			"Senk das Gewicht kontrolliert ab",
+			"Halte den Core angespannt, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Halte die Ellbogen leicht gebeugt und die Brust oben.",
+			"Zieh die Griffe in einem weiten Bogen nach oben und innen, bis sich die Hände auf Brusthöhe treffen.",
+			"Spann oben die obere Brust fest an.",
+			"Senk die Griffe langsam auf demselben Weg zurück in die Ausgangsposition.",
+			"Halte die Kabel bei jeder Wiederholung auf Spannung."
+		],
+		"cues": [
+			"Brust führt",
+			"Nach oben und innen schöpfen",
+			"Ellbogen fixiert",
+			"Oben anspannen"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Ellbogen zu stark gebeugt",
+			"Schultern hochziehen",
+			"Hohlkreuz"
+		]
+	},
+	"cable-fly-mid": {
+		"description": "Isolationsübung am Kabelzug für den großen Brustmuskel, für eine definierte Brust und Muskelaufbau. Die Schwierigkeit passt du meist über die Höhe der Rolle oder die Fußstellung an.",
+		"breathing": "Atme aus, wenn du die Griffe zusammenführst; atme ein, wenn du zurück in die Ausgangsposition gehst.",
+		"safety": [
+			"Überdehn die Schulterkapsel am hinteren Ende der Bewegung nicht.",
+			"Halte den Core stabil, um den unteren Rücken zu schützen."
+		],
+		"steps": [
+			"Atme aus und führ die Griffe in einem weiten Bogen vor der Brust zusammen.",
+			"Spann in der Mitte die Brust fest an.",
+			"Atme ein und kehr die Bewegung langsam um, zurück in die Ausgangsposition.",
+			"Halte die Ellbogen die ganze Zeit leicht gebeugt."
+		],
+		"cues": [
+			"Einen Baum umarmen",
+			"Ellbogen fixiert",
+			"Brust raus",
+			"Negativ kontrollieren"
+		],
+		"mistakes": [
+			"Drücken statt Fly",
+			"Zu viel Schwung",
+			"Schultern hochziehen",
+			"Ellbogen durchgestreckt"
+		]
+	},
+	"cable-hammer-grip-wide-seated-row": {
+		"description": "Rudern im Sitzen am Kabelzug mit breitem Hammergriff für Latissimus, mittleren Trapezius und hintere Schultern. Es baut Dicke im oberen Rücken auf und verbessert die Haltung.",
+		"breathing": "Atme ein, wenn du die Arme nach vorn streckst; atme aus, wenn du das Gewicht zum Körper ziehst.",
+		"safety": [
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen.",
+			"Reiß das Gewicht zu Beginn des Zugs nicht an."
+		],
+		"steps": [
+			"Zieh die Schulterblätter zurück und die Griffe Richtung unterer Bauch.",
+			"Führ die Ellbogen nach hinten, etwas weiter vom Oberkörper weg.",
+			"Spann am Ende der Bewegung die Rückenmuskeln fest an.",
+			"Führ das Gewicht kontrolliert zurück in die Ausgangsposition und lass den Latissimus dehnen.",
+			"Halte die Wirbelsäule neutral und lehn dich nicht zu weit zurück."
+		],
+		"cues": [
+			"Ellbogen nach hinten",
+			"Brust raus",
+			"Schulterblätter zusammen",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Zu weit zurücklehnen",
+			"Mit Schwung arbeiten",
+			"Schultern hochziehen"
+		]
+	},
+	"cable-lat-pull-down-v-grip-narrow-hammer": {
+		"description": "Vertikales Ziehen mit V-Griff für Latissimus und Bizeps, das Kraft im Oberkörper aufbaut. Oft eine Vorstufe zu Klimmzügen.",
+		"breathing": "Atme aus, wenn du den Griff nach unten ziehst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Stell die Beinpolster fest ein, damit du nicht vom Sitz abhebst.",
+			"Reiß das Gewicht unten nicht ruckartig."
+		],
+		"steps": [
+			"Lehn dich leicht zurück und spann den Core an.",
+			"Zieh die Ellbogen nach unten und hinten Richtung Hüfte.",
+			"Zieh den Griff, bis er die obere Brust berührt.",
+			"Spann unten Latissimus und Schulterblätter fest zusammen.",
+			"Lass das Gewicht langsam und kontrolliert hoch, bis die Arme ganz gestreckt sind."
+		],
+		"cues": [
+			"Mit den Ellbogen ziehen",
+			"Brust raus",
+			"Unten anspannen",
+			"Dehnung kontrollieren"
+		],
+		"mistakes": [
+			"Mit Schwung ziehen",
+			"Runde Schultern",
+			"Zu tief Richtung Bauch ziehen",
+			"Zu weit zurücklehnen"
+		]
+	},
+	"cable-lat-pull-down-wide-hammer": {
+		"description": "Vertikales Ziehen mit breitem Neutralgriff für Latissimus und oberen Rücken. Es baut Breite und Kraft im Rücken auf und belastet die Schultern weniger als eine gerade Stange.",
+		"breathing": "Atme aus, wenn du die Stange nach unten ziehst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Halte die Wirbelsäule die ganze Zeit neutral.",
+			"Reiß das Gewicht unten nicht ruckartig."
+		],
+		"steps": [
+			"Lehn dich leicht zurück und zieh die Schulterblätter nach unten.",
+			"Zieh die Ellbogen nach unten Richtung Hüfte.",
+			"Zieh die Stange, bis sie fast die obere Brust berührt.",
+			"Spann unten den Latissimus fest an.",
+			"Lass das Gewicht kontrolliert hoch, bis du ganz gedehnt bist."
+		],
+		"cues": [
+			"Mit den Ellbogen ziehen",
+			"Brust raus",
+			"Schultern nach hinten unten",
+			"Negativ kontrollieren"
+		],
+		"mistakes": [
+			"Mit Schwung ziehen",
+			"Schultern hochziehen",
+			"Zu tief am Oberkörper ziehen",
+			"Runder Rücken"
+		]
+	},
+	"cable-pallof-press": {
+		"description": "Anti-Rotationsübung am Kabelzug für schräge und gerade Bauchmuskeln. Sie baut Stabilität im Core auf, hält die Wirbelsäule gegen Rotation und verbessert Haltung, Gleichgewicht und den Halt im unteren Rücken.",
+		"breathing": "Atme aus, wenn du den Griff nach vorn drückst; atme ein, wenn du ihn zurückholst, und halte den Core angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Halte die Knie leicht gebeugt",
+			"Nimm weniger Gewicht, wenn du dich mitdrehst"
+		],
+		"steps": [
+			"Spann den Core und die Gesäßmuskeln an.",
+			"Drück den Griff gerade nach vorn, bis die Arme gestreckt sind.",
+			"Halte 1–2 Sekunden und lass dich nicht mitdrehen.",
+			"Hol den Griff langsam zur Brust zurück.",
+			"Halte den Oberkörper die ganze Zeit stabil.",
+			"Mach alle Wiederholungen und wechsle dann die Seite."
+		],
+		"cues": [
+			"Anspannen, als käme ein Schlag",
+			"Hüfte und Schultern gerade",
+			"Blick nach vorn, nicht mitdrehen",
+			"Füße in den Boden drücken",
+			"Schulterblätter zusammen"
+		],
+		"mistakes": [
+			"Oberkörper dreht sich mit",
+			"Zu schnell drücken",
+			"Starkes Hohlkreuz",
+			"Knie durchgedrückt",
+			"Zum Kabel hin lehnen"
+		]
+	},
+	"cable-reverse-grip-bar-tricep-pushdown": {
+		"description": "Isolationsübung am Kabelzug für den Trizeps im Untergriff, der den mittleren Kopf stärker fordert, für Muskelaufbau und stabile Ellbogen.",
+		"breathing": "Atme aus, wenn du die Stange nach unten drückst, und ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Nimm nicht so viel Gewicht, dass die Schultern nach vorn gezogen werden.",
+			"Greif fest zu, damit die Stange nicht wegrutscht."
+		],
+		"steps": [
+			"Leg die Ellbogen eng an den Brustkorb.",
+			"Halte die Knie leicht gebeugt und die Wirbelsäule neutral.",
+			"Drück die Stange nach unten, bis die Arme gestreckt sind.",
+			"Spann unten den Trizeps fest an.",
+			"Lass die Stange langsam zurück, bis die Ellbogen bei 90 Grad sind.",
+			"Halte die Schultern bei jeder Wiederholung ruhig."
+		],
+		"cues": [
+			"Ellbogen fest am Körper",
+			"Trizeps anspannen",
+			"Schultern zurück",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Mit Schwung oder Wippen des Oberkörpers",
+			"Unten nicht ganz gestreckt",
+			"Stange kommt zu hoch, die Spannung geht verloren"
+		]
+	},
+	"cable-reverse-grip-pull-down": {
+		"description": "Vertikales Ziehen am Kabelzug im Untergriff für Latissimus und Bizeps, das Breite im Rücken und Masse in den Armen aufbaut. Die Schwierigkeit passt du meist über das Gewicht am Steckgewicht an.",
+		"breathing": "Atme aus, wenn du die Stange nach unten ziehst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Reiß das Steckgewicht nicht ruckartig",
+			"Halte die Handgelenke die ganze Zeit neutral",
+			"Brich ab bei stechenden Schmerzen in der Schulter"
+		],
+		"steps": [
+			"Lehn dich leicht zurück und spann den Core an.",
+			"Zieh die Ellbogen nach unten und hinten und die Stange zur oberen Brust.",
+			"Spann unten Latissimus und Bizeps an.",
+			"Lass die Stange langsam und kontrolliert hoch, bis die Arme ganz gestreckt sind.",
+			"Wiederhole das ohne Schwung."
+		],
+		"cues": [
+			"Ellbogen nach unten",
+			"Brust raus",
+			"Achseln zusammendrücken",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Mit dem Oberkörper schwingen",
+			"Zu tief am Oberkörper ziehen",
+			"Schultern hochziehen",
+			"Ellbogen gehen nach außen"
+		]
+	},
+	"cable-rope-bicep-curl": {
+		"description": "Isolationsübung am unteren Kabelzug mit Seil für Bizeps und Oberarmmuskel, für Muskelaufbau und Kraft bei konstanter Spannung.",
+		"breathing": "Atme beim exzentrischen Absenken ein; atme beim konzentrischen Curlen und Anspannen aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Ellbogen oder Handgelenk",
+			"Wärm Schultern und Ellbogen auf",
+			"Nimm wenig Gewicht für eine saubere Technik",
+			"Halte den Rücken gerade, kein Hohlkreuz"
+		],
+		"steps": [
+			"Spann den Core an und halte die Ellbogen an den Seiten.",
+			"Atme aus und curl das Seil zu den Schultern, indem du die Ellbogen beugst.",
+			"Spann oben den Bizeps an und zieh die Seilenden leicht auseinander.",
+			"Atme ein und senk das Seil langsam in die Ausgangsposition ab.",
+			"Lass die Ellbogen unten leicht gebeugt."
+		],
+		"cues": [
+			"Ellbogen fest an den Seiten",
+			"Bizeps fest anspannen",
+			"Kontrolliert absenken",
+			"Immer im Neutralgriff",
+			"Kein Schwung mit dem Körper"
+		],
+		"mistakes": [
+			"Schwung aus der Hüfte holen",
+			"Ellbogen gehen nach außen",
+			"Unten nicht ganz gestreckt",
+			"Ellbogen ganz durchgestreckt"
+		]
+	},
+	"cable-rope-overhead-tricep-extension-high": {
+		"description": "Isolationsübung am oberen Kabelzug mit Seil für den Trizeps, vor allem den langen Kopf, für Masse und Kraft in den Armen.",
+		"breathing": "Atme aus, wenn du die Arme streckst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Halte die Wirbelsäule neutral",
+			"Nicht bei akuten Schulterschmerzen"
+		],
+		"steps": [
+			"Spann den Core an und neig den Oberkörper leicht nach vorn.",
+			"Streck die Ellbogen und führ die Hände nach vorn und außen, bis die Arme gestreckt sind.",
+			"Spann in voller Streckung den Trizeps fest an.",
+			"Führ das Seil kontrolliert zurück, bis die Unterarme den Bizeps berühren.",
+			"Halte die Oberarme die ganze Zeit ruhig."
+		],
+		"cues": [
+			"Ellbogen eng",
+			"Rippen unten",
+			"Ganz dehnen",
+			"Am Ende anspannen"
+		],
+		"mistakes": [
+			"Ellbogen gehen weit nach außen",
+			"Schwung mit dem Körper",
+			"Hohlkreuz",
+			"Oberarme bewegen sich mit"
+		]
+	},
+	"cable-single-arm-bicep-curl": {
+		"description": "Isolationsübung am Kabelzug für den Bizeps bei konstanter Spannung, für Kraft und Muskelaufbau in den Armen; ideal zum Abschluss eines Oberkörpertrainings.",
+		"breathing": "Atme beim Curlen aus und beim Absenken ein; halte dabei den Core angespannt.",
+		"safety": [
+			"Nimm kein so schweres Gewicht, dass die Technik leidet",
+			"Brich ab bei Schmerzen in Ellbogen oder Handgelenk",
+			"Wärm zuerst Ellbogen und Handgelenke auf"
+		],
+		"steps": [
+			"Atme aus und curl den Griff zur Schulter, indem du den Ellbogen beugst.",
+			"Spann oben den Bizeps an.",
+			"Atme ein und senk den Griff langsam in die Ausgangsposition ab.",
+			"Halte den Oberarm die ganze Zeit ruhig.",
+			"Lass den Ellbogen unten leicht gebeugt, damit die Spannung bleibt."
+		],
+		"cues": [
+			"Ellbogen am Körper",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Kein Schwung mit dem Körper"
+		],
+		"mistakes": [
+			"Schwung mit dem Körper holen",
+			"Ellbogen geht nach außen",
+			"Gewicht schnell fallen lassen",
+			"Runder Rücken"
+		]
+	},
+	"cable-single-arm-row": {
+		"description": "Einarmiges Rudern am Kabelzug mit Einzelgriff für Latissimus, Rautenmuskeln und Trapezius. Es baut Kraft im Rücken auf, gleicht Dysbalancen aus und fordert den Core, weil du dich nicht mitdrehen darfst.",
+		"breathing": "Atme ein, wenn du den Arm streckst; atme aus, wenn du den Griff zum Oberkörper ziehst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schulter- oder Rückenschmerzen",
+			"Nimm wenig Gewicht, bis die Technik sitzt",
+			"Halte die Wirbelsäule neutral, um Überlastungen zu vermeiden"
+		],
+		"steps": [
+			"Zieh das Schulterblatt zurück, um den Zug einzuleiten.",
+			"Zieh den Griff zum Oberkörper, der Ellbogen bleibt nah an der Seite.",
+			"Spann im Moment der stärksten Spannung den Rücken an.",
+			"Streck den Arm kontrolliert ganz aus und führ das Gewicht zurück.",
+			"Wechsle nach deinen Wiederholungen die Seite.",
+			"Halte den Oberkörper stabil, ohne dich mitzudrehen."
+		],
+		"cues": [
+			"Ellbogen führt",
+			"Schulterblatt zurückziehen",
+			"Core fest",
+			"Oberkörper nicht verdrehen",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Körper dreht zum Kabel",
+			"Schultern hochziehen",
+			"Mit Schwung aus dem Arm",
+			"Runder oberer Rücken",
+			"Beim Zurückführen nicht ganz gedehnt"
+		]
+	},
+	"cable-v-bar-tricep-pushdown-extension": {
+		"description": "Isolationsübung am Kabelzug mit V-Griff für den Trizeps, die bei konstanter Spannung Masse in den Armen und Kraft beim Drücken aufbaut.",
+		"breathing": "Atme aus, wenn du das Gewicht nach unten drückst; atme ein, wenn du in die Ausgangsposition zurückkehrst.",
+		"safety": [
+			"Streck die Ellbogen nicht ruckartig durch",
+			"Halte die Handgelenke neutral"
+		],
+		"steps": [
+			"Spann den Core an, der Oberkörper bleibt aufrecht oder leicht nach vorn geneigt.",
+			"Drück den V-Griff nach unten, bis die Arme ganz gestreckt sind.",
+			"Spann unten den Trizeps fest an.",
+			"Lass das Gewicht langsam zurück in die Ausgangsposition; die Ellbogen bleiben an ihrem Platz."
+		],
+		"cues": [
+			"Ellbogen kleben an den Seiten",
+			"Unten anspannen",
+			"Exzentrisch kontrollieren",
+			"Kein Schwung"
+		],
+		"mistakes": [
+			"Ellbogen gehen nach außen",
+			"Mit Schwung drücken",
+			"Schultern rollen nach vorn",
+			"Keine volle Bewegungsamplitude"
+		]
+	},
+	"cable-wide-grip-seated-row": {
+		"description": "Rudern im Sitzen am Kabelzug im breiten Griff für Latissimus, Rautenmuskeln und mittleren Trapezius, das Breite und Kraft im oberen Rücken aufbaut. Es dient dem Muskelaufbau und einer besseren Haltung.",
+		"breathing": "Atme ein, wenn du die Arme streckst, und aus, wenn du die Stange heranziehst. Spann vor jedem Zug den Core an.",
+		"safety": [
+			"Kein runder Rücken und kein Hohlkreuz",
+			"Reiß das Gewicht nicht ruckartig",
+			"Bleib kontrolliert",
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Lass dich bei Schulter- oder Rückenproblemen fachlich beraten"
+		],
+		"steps": [
+			"Atme aus und zieh die Stange zur unteren Brust, indem du die Ellbogen nach hinten führst und die Schulterblätter zusammenziehst.",
+			"Halte die Spannung eine Sekunde, die Brust bleibt oben.",
+			"Atme ein und streck die Arme langsam bis zur vollen Dehnung; die Schulterblätter gehen dabei auseinander.",
+			"Mach alle Wiederholungen mit neutraler Wirbelsäule."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Brust raus, Rücken gerade",
+			"Mit dem Rücken ziehen, nicht mit den Armen",
+			"Ellbogen nach hinten unten"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Mit Schwung ziehen",
+			"Schultern hochziehen",
+			"Keine volle Bewegungsamplitude"
+		]
+	},
+	"chair-pose": {
+		"description": "Kniebeuge aus dem Yoga mit dem eigenen Körpergewicht für Quadrizeps, Gesäßmuskeln und Core, die Kraft, Stabilität und Ausdauer im Unterkörper aufbaut. In Flows wird sie oft gehalten, um warm zu werden und sich zu konzentrieren.",
+		"breathing": "Atme ein, um die Arme zu heben, und atme aus, um die Knie zu beugen und abzusinken; atme beim Halten tief und gleichmäßig.",
+		"safety": [
+			"Nicht bei Schmerzen in Knie oder unterem Rücken",
+			"Lehn dich bei Problemen mit dem Gleichgewicht an eine Wand",
+			"Überlaste den Nacken nicht",
+			"In der Schwangerschaft die Übung anpassen"
+		],
+		"steps": [
+			"Atme aus, beug die Knie und schieb die Hüfte nach hinten, als würdest du dich auf einen Stuhl setzen.",
+			"Verlager das Gewicht auf die Fersen, die Knie bleiben über den Sprunggelenken.",
+			"Spann den Core an, damit die Wirbelsäule neutral bleibt.",
+			"Heb die Brust und zieh die Schulterblätter nach unten.",
+			"Richte den Blick nach vorn und halte die Position.",
+			"Atme zum Lösen ein, streck die Beine und senk die Arme."
+		],
+		"cues": [
+			"Gewicht auf den Fersen",
+			"Knie in Richtung Zehen",
+			"Core angespannt",
+			"Brust gehoben",
+			"Wirbelsäule neutral"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Knie schieben über die Zehen",
+			"Schultern bis zu den Ohren",
+			"Flache Atmung",
+			"Zu weit nach vorn lehnen"
+		]
+	},
+	"childs-pose-to-downward-facing-dog-pose-flow": {
+		"description": "Yoga-Abfolge von der Kindshaltung in den herabschauenden Hund, die Beinbeuger, Waden und Rücken dehnt und dabei Kraft und Beweglichkeit im ganzen Körper aufbaut. Sie dient dem Aufwärmen, der Mobilität und dem Atmen im Takt der Bewegung.",
+		"breathing": "Atme ein, wenn du in den herabschauenden Hund hochkommst, und aus, wenn du in die Kindshaltung zurückgehst; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei Bluthochdruck oder Problemen mit den Handgelenken",
+			"Mach die Übung mit gebeugten Knien leichter.",
+			"Leg in der Kindshaltung bei Bedarf eine Decke unter die Knie.",
+			"Verteil das Gewicht gleichmäßig auf die Hände, um die Handgelenke zu schonen.",
+			"Drück die Fersen nicht mit Gewalt nach unten, wenn die Beinbeuger verkürzt sind.",
+			"Lass dich bei Verletzungen an Augen oder Schultern ärztlich beraten."
+		],
+		"steps": [
+			"Atme aus und neig den Oberkörper in die Kindshaltung, die Stirn auf der Matte.",
+			"Atme ein und komm in den Vierfüßlerstand auf Händen und Knien.",
+			"Atme aus, stell die Zehen auf und schieb die Hüfte in den herabschauenden Hund, sodass dein Körper ein umgedrehtes V bildet.",
+			"Drück die Fersen Richtung Boden, bei Bedarf mit leicht gebeugten Knien.",
+			"Spann den Core an und mach die Wirbelsäule vom Steißbein bis zum Kopf lang.",
+			"Atme aus, beug die Knie und geh zurück in die Kindshaltung.",
+			"Wiederhole die Abfolge im Takt deines Atems."
+		],
+		"cues": [
+			"Finger weit spreizen.",
+			"Wirbelsäule lang machen.",
+			"Fersen Richtung Boden.",
+			"Core angespannt.",
+			"Kopf locker.",
+			"Knie leicht gebeugt."
+		],
+		"mistakes": [
+			"Runder Rücken im herabschauenden Hund.",
+			"Ellbogen durchgedrückt.",
+			"Nacken angespannt.",
+			"Über die Beweglichkeit der Beinbeuger hinaus dehnen.",
+			"Gewicht ungleich auf den Händen."
+		]
+	},
+	"childs-pose-with-arms-on-side": {
+		"description": "Entspannende Yoga-Haltung, bei der du kniest und dich mit den Armen neben dem Körper über die Oberschenkel nach vorn legst. Sie dehnt sanft Hüfte, Oberschenkel, unteren Rücken und Schultern, entspannt und baut Stress ab.",
+		"breathing": "Atme tief ein, um den Rücken zu weiten, und atme aus, um Spannung loszulassen und tiefer zu sinken.",
+		"safety": [
+			"Leg bei Verletzungen an Knie oder Sprunggelenk etwas Weiches unter.",
+			"Stütz die Stirn ab, wenn der Nacken belastet wird.",
+			"Nicht nach einer kürzlichen Bauchoperation.",
+			"Öffne die Knie in der Schwangerschaft weiter.",
+			"Brich ab bei Schmerzen in Rücken oder Hüfte."
+		],
+		"steps": [
+			"Setz die Hüfte nach hinten Richtung Fersen.",
+			"Atme aus und leg den Oberkörper nach vorn auf die Oberschenkel.",
+			"Leg die Stirn auf den Boden oder eine Unterlage.",
+			"Leg die Arme locker neben den Körper, die Handflächen zeigen nach oben.",
+			"Atme tief und sink in die Haltung.",
+			"Halte sie 30 Sekunden bis mehrere Minuten.",
+			"Drück zum Lösen die Hände in den Boden und richte den Oberkörper langsam auf."
+		],
+		"cues": [
+			"Schultern weg von den Ohren.",
+			"Nacken lang und neutral.",
+			"In den unteren Rücken atmen.",
+			"Die Schwerkraft dehnen lassen.",
+			"Handflächen nach oben, offen bleiben."
+		],
+		"mistakes": [
+			"Kinn zur Brust ziehen, der Nacken wird belastet.",
+			"Stirn ohne Unterlage mit Gewalt zum Boden bringen.",
+			"Luft anhalten.",
+			"Oberen Rücken zu stark runden.",
+			"Trotz Beschwerden im Knie weitermachen."
+		]
+	},
+	"cross-body-mountain-climber": {
+		"description": "Dynamische Übung im Stütz mit dem eigenen Körpergewicht, bei der du die Knie zum gegenüberliegenden Ellbogen ziehst. Sie trainiert schräge und gerade Bauchmuskeln und Hüftbeuger für Kraft, Stabilität und Kondition im Core; schwerer oder leichter wird sie über das Tempo oder erhöhte Hände.",
+		"breathing": "Atme ein, wenn du das Bein nach hinten streckst; atme aus, wenn du das Knie nach vorn ziehst, und halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Schulter, Handgelenk oder unterem Rücken",
+			"Leg eine Matte unter, um Handgelenke und Knie zu schonen",
+			"Brich ab, wenn du ins Hohlkreuz fällst",
+			"Lass dich bei bestehenden Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an, indem du den Bauchnabel Richtung Wirbelsäule ziehst.",
+			"Zieh das rechte Knie zum linken Ellbogen und dreh den Oberkörper dabei leicht.",
+			"Setz den rechten Fuß zurück in den Stütz.",
+			"Zieh sofort das linke Knie zum rechten Ellbogen.",
+			"Wechsle die Seiten in einem kontrollierten Rhythmus.",
+			"Halte die Hüfte waagerecht und den Rücken die ganze Zeit gerade."
+		],
+		"cues": [
+			"Aus dem Core drehen, nicht aus den Schultern",
+			"Knie zum Ellbogen",
+			"Hüfte bleibt gerade",
+			"Rücken bleibt flach",
+			"Gleichmäßig atmen"
+		],
+		"mistakes": [
+			"Hüfte geht hoch oder hängt durch",
+			"Ruckartige, unkontrollierte Bewegungen",
+			"Schultern drehen statt Oberkörper",
+			"Core vergessen",
+			"Tempo vor Technik"
+		]
+	},
+	"dead-bug": {
+		"description": "Core-Übung mit dem eigenen Körpergewicht für queren und geraden Bauchmuskel, die Stabilität gegen das Hohlkreuz und Koordination aufbaut. Geeignet für Anfänger, die ihre Wirbelsäule besser kontrollieren wollen.",
+		"breathing": "Atme ein, wenn du Arm und Bein streckst, und aus, wenn du in die Ausgangsposition zurückkehrst; halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen oder Verletzungen im unteren Rücken",
+			"Brich ab bei stechenden Schmerzen",
+			"Lass dich bei Problemen mit der Wirbelsäule ärztlich beraten",
+			"In der Schwangerschaft die Übung anpassen",
+			"Kein Hohlkreuz"
+		],
+		"steps": [
+			"Atme ein und streck langsam den rechten Arm über den Kopf Richtung Boden und gleichzeitig das linke Bein Richtung Boden.",
+			"Halte den unteren Rücken flach am Boden und den Oberkörper stabil.",
+			"Atme aus und bring rechten Arm und linkes Bein zurück in die Ausgangsposition.",
+			"Wiederhole das mit linkem Arm und rechtem Bein.",
+			"Wechsle die Seiten kontrolliert ab.",
+			"Mach alle geplanten Wiederholungen."
+		],
+		"cues": [
+			"Unteren Rücken in den Boden drücken",
+			"Core fest",
+			"Langsam und kontrolliert",
+			"Oberkörper nicht verdrehen",
+			"Gleichmäßig atmen"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Mit Schwung arbeiten",
+			"Oberkörper wackelt",
+			"Luft anhalten",
+			"Zu früh zu weit strecken"
+		]
+	},
+	"dead-hang": {
+		"description": "Statisches Hängen an der Klimmzugstange mit dem eigenen Körpergewicht, das die Griffkraft in den Unterarmen aufbaut und Latissimus und Schultern dehnt. Es verbessert die Beweglichkeit und die Ausdauer im Oberkörper.",
+		"breathing": "Atme gleichmäßig tief durch die Nase ein und durch den Mund aus, damit du locker bleibst und der Core stabil.",
+		"safety": [
+			"Stell sicher, dass die Stange dein ganzes Körpergewicht trägt",
+			"Nicht bei akuten Schulterschmerzen",
+			"Fang mit kurzem Halten an",
+			"Nutze zum Hoch- und Runterkommen eine Erhöhung",
+			"Lass dich bei überbeweglichen Gelenken fachlich beraten"
+		],
+		"steps": [
+			"Greif die Stange fest im Obergriff.",
+			"Heb die Füße vom Boden, sodass du frei hängst.",
+			"Lass die Schultern locker für eine passive Dehnung oder zieh die Schulterblätter nach unten für aktives Hängen.",
+			"Halte die Wirbelsäule neutral und den Core leicht angespannt.",
+			"Halte die Position ruhig, ohne zu schwingen.",
+			"Stell dich wieder auf die Erhöhung, bevor du loslässt."
+		],
+		"cues": [
+			"Stange fest greifen",
+			"Schultern locker",
+			"Core angespannt",
+			"Körper ruhig",
+			"Gleichmäßig atmen"
+		],
+		"mistakes": [
+			"Beine schwingen",
+			"Ellbogen steif durchgedrückt",
+			"Schultern mit Kraft hochziehen",
+			"Starkes Hohlkreuz",
+			"Plötzlich loslassen"
+		]
+	},
+	"decline-sit-up": {
+		"description": "Sit-up auf der Negativbank für geraden Bauchmuskel und Hüftbeuger, der Kraft und Stabilität im Core aufbaut. Durch die Neigung ist der Widerstand höher als beim Sit-up auf dem Boden, das bringt mehr für die Bauchmuskeln.",
+		"breathing": "Atme beim Hochkommen aus und beim Absenken ein; spann den Core an, um die Wirbelsäule zu stabilisieren.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder bei Hernien",
+			"Lass dich bei Vorerkrankungen fachlich beraten",
+			"Technik geht vor Wiederholungen"
+		],
+		"steps": [
+			"Spann den Core an und roll den Oberkörper beim Ausatmen nach oben ein.",
+			"Komm hoch, bis die Schultern über der Hüfte sind.",
+			"Halt oben kurz inne und spann die Bauchmuskeln an.",
+			"Atme ein und senk den Oberkörper kontrolliert ab.",
+			"Geh dabei nicht ins starke Hohlkreuz."
+		],
+		"cues": [
+			"Mit dem Bauch einrollen",
+			"Kinn leicht zur Brust",
+			"Nicht am Nacken ziehen",
+			"Kontrolliert absenken",
+			"Core voll anspannen"
+		],
+		"mistakes": [
+			"Mit Schwung hochkommen",
+			"Am Nacken ziehen",
+			"Hüftbeuger machen die Arbeit",
+			"Starkes Hohlkreuz"
+		]
+	},
+	"donkey-kicks": {
+		"description": "Hüftstreckung im Vierfüßlerstand mit dem eigenen Körpergewicht für die Gesäßmuskeln, die Kraft und Stabilität aufbaut. Ideal, um den Unterkörper zu aktivieren und die Hüftstreckung zu verbessern.",
+		"breathing": "Atme ein, wenn du das Bein absenkst; atme aus, wenn du es hebst und das Gesäß anspannst.",
+		"safety": [
+			"Nicht bei Schmerzen in Knie oder unterem Rücken",
+			"Leg etwas Weiches unter Knie und Handgelenke",
+			"Brich ab, wenn du eine Überlastung in Hüfte oder Wirbelsäule spürst",
+			"Lass dich in der Schwangerschaft oder bei Gelenkproblemen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und halte den Rücken gerade.",
+			"Beug ein Knie auf 90 Grad und zieh die Fußspitze an.",
+			"Spann das Gesäß an und heb das Bein nach hinten oben Richtung Decke.",
+			"Halte die Hüfte waagerecht und parallel zum Boden.",
+			"Halt oben kurz inne, das Gesäß angespannt.",
+			"Senk das Bein langsam ab, ohne dass das Knie den Boden berührt.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Mit dem Gesäß starten",
+			"Hüfte gerade",
+			"Wirbelsäule neutral",
+			"Fußspitze anziehen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Hüfte dreht sich auf",
+			"Mit Schwung arbeiten",
+			"Knie setzt am Boden auf",
+			"Schultern sacken ab"
+		]
+	},
+	"doorway-chest-stretch": {
+		"description": "Statische Dehnung im Türrahmen für Brust und vordere Schultern. Sie verbessert Beweglichkeit und Haltung und wirkt runden Schultern vom Sitzen am Schreibtisch entgegen.",
+		"breathing": "Atme tief durch die Nase ein und langsam durch den Mund aus, um dich tiefer in die Dehnung zu entspannen; halte den Core leicht angespannt.",
+		"safety": [
+			"Brich ab bei stechenden Schmerzen oder Kribbeln",
+			"Halte den Rücken gerade",
+			"Spann den Core an",
+			"Lehn dich kontrolliert und nach und nach vor",
+			"Nicht bei akuter Schulterverletzung",
+			"Halte den Nacken neutral"
+		],
+		"steps": [
+			"Heb die Arme seitlich an und leg die Unterarme flach an den Türrahmen.",
+			"Zieh die Schulterblätter nach hinten unten.",
+			"Mach mit einem Fuß einen kleinen Schritt nach vorn.",
+			"Lehn die Brust nach vorn, bis du eine leichte Dehnung in Brust und Schultern spürst.",
+			"Halte die Position und atme tief.",
+			"Geh zum Lösen langsam zurück.",
+			"Mach nach einer Pause noch 2–3 Durchgänge."
+		],
+		"cues": [
+			"Schultern nach hinten unten",
+			"Core leicht angespannt",
+			"Mit der Brust nach vorn",
+			"In die Dehnung atmen",
+			"Nacken neutral"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Ruckartig in die Dehnung gehen",
+			"Kinn schiebt nach vorn",
+			"Bis in den Schmerz dehnen",
+			"Ellbogen zu hoch oder zu tief"
+		]
+	},
+	"doorway-front-deltoid-stretch": {
+		"description": "Statische Dehnung im Türrahmen für vordere Schultern, Brust und Bizeps. Sie macht die Schultern beweglicher, öffnet die Brust und wirkt nach dem Drücktraining einer runden Haltung entgegen.",
+		"breathing": "Atme tief durch die Nase ein und durch den Mund aus; atme gleichmäßig weiter, um dich in die Dehnung zu entspannen.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen oder -verletzungen.",
+			"Dehn nicht bis in stechende Schmerzen.",
+			"Wärm dich vor dem Dehnen auf.",
+			"Lass dich bei Vorerkrankungen fachlich beraten."
+		],
+		"steps": [
+			"Heb die Arme auf Schulterhöhe, die Ellbogen im 90-Grad-Winkel gebeugt.",
+			"Leg die Unterarme auf beiden Seiten an den Türrahmen.",
+			"Mach mit einem Fuß einen kleinen Schritt nach vorn.",
+			"Lehn dich sanft nach vorn, bis du die Dehnung in Brust und vorderen Schultern spürst.",
+			"Halte die Position und atme tief.",
+			"Geh nach 20–30 Sekunden zurück, um die Dehnung zu lösen."
+		],
+		"cues": [
+			"Schultern locker und unten.",
+			"Rücken gerade.",
+			"In die Dehnung atmen.",
+			"Nur so weit lehnen, wie es kontrolliert geht."
+		],
+		"mistakes": [
+			"In der Dehnung wippen.",
+			"Starkes Hohlkreuz.",
+			"Zu weit lehnen, bis es schmerzt.",
+			"Schultern angespannt."
+		]
+	},
+	"dumbbell-alternate-lateral-raise": {
+		"description": "Beim alternierenden Seitheben mit Kurzhanteln arbeitet gezielt der seitliche Schultermuskel. Das kontrollierte Abspreizen baut Breite und Definition in den Schultern auf und verbessert Optik und Haltung des Oberkörpers.",
+		"breathing": "Atme ein, wenn du die Kurzhantel absenkst; atme aus, wenn du sie hebst.",
+		"safety": [
+			"Nimm leichte Gewichte, damit du die Kontrolle behältst",
+			"Brich ab bei Schmerzen in der Schulter",
+			"Wärm zuerst die Schultern auf",
+			"Lass dich bei bestehenden Schulterproblemen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an, der Oberkörper bleibt aufrecht.",
+			"Heb eine Kurzhantel seitlich an, den Ellbogen leicht gebeugt; der Ellbogen führt.",
+			"Heb sie, bis der Arm parallel zum Boden ist, der Daumen zeigt nach oben.",
+			"Halt oben kurz inne und spann die Schulter an.",
+			"Senk die Kurzhantel langsam und gegen die Schwerkraft in die Ausgangsposition ab.",
+			"Wechsle auf den anderen Arm und wiederhole das."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Wie aus einer Kanne gießen",
+			"Core fest",
+			"Schultern nicht hochziehen"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Oberkörper kippt zur Seite",
+			"Ellbogen durchgestreckt",
+			"Über die Waagerechte hinaus heben"
+		]
+	},
+	"dumbbell-alternate-shoulder-press": {
+		"description": "Einarmiges Schulterdrücken mit Kurzhanteln im Wechsel für Schultern und Trizeps, das Kraft im Oberkörper aufbaut und den Core stabilisieren lässt. Im Stehen trainierst du dabei Gleichgewicht und gleichst Dysbalancen aus.",
+		"breathing": "Atme beim Drücken über Kopf aus; atme ein, wenn du die Kurzhantel absenkst.",
+		"safety": [
+			"Keine schweren Gewichte bei eingeschränkter Beweglichkeit der Schulter",
+			"Nicht hinter den Nacken drücken",
+			"Brich ab, wenn du ein Einklemmen in der Schulter spürst",
+			"Nimm im Stehen leichtere Gewichte, wenn dein Gleichgewicht unsicher ist",
+			"Lass dich bei akuten Rücken- oder Schulterproblemen ärztlich beraten"
+		],
+		"steps": [
+			"Drück eine Kurzhantel über Kopf, bis der Arm ganz gestreckt ist; der Oberkörper bleibt aufrecht.",
+			"Oben stehen Kurzhantel, Handgelenk, Ellbogen und Schulter senkrecht übereinander.",
+			"Senk die Kurzhantel kontrolliert zurück auf Schulterhöhe.",
+			"Drück direkt danach die andere Kurzhantel genauso über Kopf.",
+			"Wechsle die Arme ohne Pause ab.",
+			"Halte den Core die ganze Zeit angespannt und lehn dich nicht zur Seite."
+		],
+		"cues": [
+			"Core fest anspannen",
+			"Gerade nach oben drücken",
+			"Schultern unten",
+			"Kein Hohlkreuz",
+			"Ellbogen leicht nach vorn"
+		],
+		"mistakes": [
+			"Oberkörper kippt zu einer Seite",
+			"Schultern hochziehen",
+			"Mit Schwung drücken",
+			"Ellbogen weit ausgestellt",
+			"Core nicht angespannt"
+		]
+	},
+	"dumbbell-alternating-bench-press": {
+		"description": "Einarmiges Bankdrücken mit Kurzhanteln auf der Flachbank für Brust, vordere Schultern und Trizeps, bei dem der Core stabilisieren muss. Es baut einseitige Kraft auf, gleicht Dysbalancen aus und fördert den Muskelaufbau.",
+		"breathing": "Atme ein, wenn du die Kurzhantel absenkst, und atme beim Hochdrücken kräftig aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an",
+			"Nicht bei akuten Schulterschmerzen",
+			"Sichere die Scheiben bei Bedarf mit Verschlüssen",
+			"Halte die Füße fest am Boden",
+			"Kein starkes Hohlkreuz",
+			"Brich ab, wenn du instabil wirst"
+		],
+		"steps": [
+			"Drück beide Kurzhanteln über der Brust hoch, bis die Arme ganz gestreckt sind.",
+			"Halte einen Arm gestreckt und stabil und senk die andere Kurzhantel in einem kontrollierten Bogen auf Brusthöhe ab.",
+			"Drück die abgesenkte Kurzhantel wieder hoch, bis der Arm gestreckt ist.",
+			"Wechsle die Seite und senk jetzt die Kurzhantel ab, die gerade oben war.",
+			"Mach alle geplanten Wiederholungen, der Oberkörper bleibt stabil.",
+			"Senk zum Schluss beide Kurzhanteln zur Brust und setz dich mit Schwung aus den Knien auf."
+		],
+		"cues": [
+			"Schulterblätter zurückziehen",
+			"Ellbogen bei 45 Grad",
+			"Core angespannt",
+			"Freier Arm bleibt gestreckt",
+			"Kontrolliert absenken",
+			"Handgelenke neutral"
+		],
+		"mistakes": [
+			"Oberkörper dreht sich mit",
+			"Ellbogen weit ausgestellt",
+			"Freier Arm sackt ab",
+			"Zu schnell absenken",
+			"Kein Druck aus den Füßen",
+			"Kurzhanteln stoßen oben zusammen"
+		]
+	},
+	"dumbbell-alternating-hammer-curl": {
+		"description": "Alternierender Hammer-Curl mit Kurzhanteln für Bizeps, Oberarmmuskel und Unterarme, der Masse in den Armen und Griffkraft aufbaut. Der Neutralgriff sorgt für eine ausgewogene Entwicklung und gleicht Dysbalancen aus.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochcurlen aus. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Ellbogen oder Handgelenk",
+			"Nimm als Anfänger leichtere Gewichte",
+			"Brich ab, wenn die Gelenke überlastet werden",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schonen"
+		],
+		"steps": [
+			"Atme aus und curl eine Kurzhantel zur Schulter, indem du den Ellbogen beugst; der Oberarm bleibt ruhig.",
+			"Spann oben den Bizeps an und halt kurz.",
+			"Atme ein und senk die Kurzhantel langsam ab, bis der Arm ganz gestreckt ist.",
+			"Wechsle auf den anderen Arm und wiederhole das.",
+			"Wechsle die Arme ab, bis alle Wiederholungen geschafft sind.",
+			"Bleib die ganze Zeit aufrecht."
+		],
+		"cues": [
+			"Ellbogen an den Seiten",
+			"Handgelenke neutral und gerade",
+			"Kontrolliert absenken",
+			"Kein Schwung mit dem Körper",
+			"Oben anspannen"
+		],
+		"mistakes": [
+			"Hanteln mit Schwung hochreißen",
+			"Ellbogen gehen nach außen",
+			"Zu schweres Gewicht",
+			"Schlechte Haltung, nach hinten lehnen",
+			"Keine volle Bewegungsamplitude"
+		]
+	},
+	"dumbbell-arnold-press": {
+		"description": "Variante des Schulterdrückens mit Kurzhanteln, bei der du die Handgelenke drehst. Sie trainiert alle drei Anteile des Schultermuskels und baut Kraft und Stabilität in der ganzen Schulter auf; meist im Sitzen, für mehr Kontrolle.",
+		"breathing": "Atme ein, wenn du die Kurzhanteln absenkst; atme aus, wenn du sie drehend nach oben drückst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Wärm die Schultern mit leichtem Drücken auf.",
+			"Nimm leichte Gewichte, bis die Drehung sitzt.",
+			"Nicht bei akuten Schulterschmerzen.",
+			"Stell sicher, dass deine Schultern voll beweglich sind, bevor du die Übung machst.",
+			"Dreh nicht weiter als 180 Grad."
+		],
+		"steps": [
+			"Drück die Kurzhanteln nach oben und dreh dabei die Handgelenke nach außen, sodass die Handflächen oben nach vorn zeigen.",
+			"Streck die Arme über dem Kopf fast ganz durch, die Ellbogen leicht gebeugt.",
+			"Senk die Kurzhanteln in einem kontrollierten Bogen ab und dreh die Handgelenke dabei nach innen, bis die Handflächen wieder zu dir zeigen.",
+			"Bring die Ellbogen zurück in die Ausgangsposition unter den Schultern.",
+			"Mach alle Wiederholungen und halte dabei den Core angespannt."
+		],
+		"cues": [
+			"Handgelenke beim Drücken mitdrehen.",
+			"Ellbogen leicht nach vorn.",
+			"Oben leicht gebeugt bleiben.",
+			"Core fest anspannen.",
+			"Kontrolliert absenken."
+		],
+		"mistakes": [
+			"Hanteln beim Drehen ruckartig bewegen.",
+			"Ellbogen zu weit ausgestellt.",
+			"Ellbogen oben durchgestreckt.",
+			"Hohlkreuz statt angespanntem Core.",
+			"Drehung nicht vollständig."
+		]
+	},
+	"dumbbell-bulgarian-split-squat": {
+		"description": "Einbeinige Übung für den Unterkörper mit Kurzhanteln, bei der der hintere Fuß auf einer Bank liegt. Sie trainiert Quadrizeps und Gesäßmuskeln für Kraft, Stabilität und Gleichgewicht und gleicht Unterschiede zwischen den Beinen aus.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochkommen aus und halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Achte auf eine stabile Bank",
+			"Fang ohne Gewicht an, wenn dein Gleichgewicht unsicher ist",
+			"Lass das Knie nicht weit über die Zehen schieben"
+		],
+		"steps": [
+			"Spann den Core an und halte die Brust oben.",
+			"Beug vorderes Knie und Hüfte, um dich abzusenken.",
+			"Senk das hintere Knie Richtung Boden, bis der vordere Oberschenkel parallel ist.",
+			"Drück dich über die vordere Ferse hoch und streck Knie und Hüfte.",
+			"Komm zurück in die Ausgangsposition.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Knie in Richtung Zehen",
+			"Über die vordere Ferse drücken",
+			"Oberkörper aufrecht",
+			"Vorderes Schienbein senkrecht"
+		],
+		"mistakes": [
+			"Vorderes Knie fällt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Mit dem hinteren Bein abdrücken",
+			"Auf die vorderen Zehen kommen"
+		]
+	},
+	"dumbbell-chest-supported-row": {
+		"description": "Brustgestütztes Rudern mit Kurzhanteln für Latissimus und oberen Rücken, das Dicke im Rücken aufbaut. Der Oberkörper liegt auf einer Schrägbank, das entlastet den unteren Rücken.",
+		"breathing": "Atme aus, wenn du die Gewichte hochziehst; atme ein, wenn du sie absenkst.",
+		"safety": [
+			"Prüf vor dem Start, ob die Bank stabil steht",
+			"Halte den Nacken neutral, um ihn nicht zu überlasten"
+		],
+		"steps": [
+			"Zieh die Schulterblätter zurück und die Ellbogen nach hinten Richtung Hüfte.",
+			"Zieh die Kurzhanteln, bis die Ellbogen am Oberkörper vorbei sind.",
+			"Spann oben die Muskeln im oberen Rücken an.",
+			"Senk die Gewichte kontrolliert ab, bis die Arme ganz gestreckt sind."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Brust auf dem Polster",
+			"Oben anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Brust hebt von der Bank ab",
+			"Mit Schwung arbeiten",
+			"Schultern hochziehen",
+			"Keine volle Bewegungsamplitude"
+		]
+	},
+	"dumbbell-concentration-curl": {
+		"description": "Isolationsübung im Sitzen für den Bizeps, bei der du den Ellbogen an der Innenseite des Oberschenkels abstützt. So bleibt kaum Schwung, und du baust gezielt Kraft und Masse im Bizeps auf.",
+		"breathing": "Atme beim Absenken ein und beim Hochcurlen aus; halte dabei den Core angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nicht bei akuten Ellbogenschmerzen",
+			"Überstreck die Ellbogen nicht"
+		],
+		"steps": [
+			"Greif die Kurzhantel im Untergriff und streck den Arm ganz Richtung Boden.",
+			"Halte den Oberarm fest am Oberschenkel, atme aus und curl die Kurzhantel zur Schulter.",
+			"Spann oben den Bizeps an und halt kurz.",
+			"Atme ein und senk die Kurzhantel langsam ab, bis der Arm gestreckt ist, ohne den Ellbogen durchzudrücken.",
+			"Wechsle nach deinen Wiederholungen den Arm."
+		],
+		"cues": [
+			"Ellbogen am Oberschenkel fixiert",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Kein Schwung mit dem Körper"
+		],
+		"mistakes": [
+			"Mit Schwung hochcurlen",
+			"Oberkörper schwingt nach vorn",
+			"Ellbogen unten durchgedrückt",
+			"Zu schnell absenken"
+		]
+	},
+	"dumbbell-crunch": {
+		"description": "Crunch mit Zusatzgewicht für geraden und schrägen Bauchmuskel, der Kraft und Definition am Bauch aufbaut. Du hältst eine Kurzhantel vor der Brust und rollst den Oberkörper vom Boden ein.",
+		"breathing": "Atme beim Einrollen aus und beim Absenken des Oberkörpers ein; halte den Core dabei angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder nach einer kürzlichen Bauchoperation.",
+			"Fang mit leichten Gewichten an, bis die Technik sitzt.",
+			"Bleib kontrolliert, um Überlastungen zu vermeiden."
+		],
+		"steps": [
+			"Spann den Core an und drück den unteren Rücken in die Matte.",
+			"Atme aus und roll Kopf, Schultern und oberen Rücken vom Boden ein.",
+			"Spann oben die Bauchmuskeln an und halt kurz.",
+			"Atme ein und senk den Oberkörper langsam wieder ab.",
+			"Der untere Rücken bleibt die ganze Zeit am Boden."
+		],
+		"cues": [
+			"Kinn leicht eingezogen, als hieltest du ein Ei.",
+			"Rippen zum Becken.",
+			"Unterer Rücken bleibt unten.",
+			"Langsam und kontrolliert absenken."
+		],
+		"mistakes": [
+			"Mit den Händen am Nacken ziehen.",
+			"Mit Schwung hochkommen.",
+			"Unterer Rücken hebt vom Boden ab.",
+			"Kopf nach hinten fallen lassen."
+		]
+	},
+	"dumbbell-decline-bench-press": {
+		"description": "Drücken mit Kurzhanteln auf der Negativbank für untere Brust, vordere Schultern und Trizeps, das Kraft und Muskelmasse im Oberkörper aufbaut. Die größere Bewegungsamplitude sorgt für eine ausgewogene Entwicklung.",
+		"breathing": "Atme beim Absenken ein und beim Drücken kräftig aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Trainier schwere Sätze mit Hilfestellung",
+			"Fang mit leichten Gewichten an",
+			"Fixier die Füße, damit du nicht rutschst",
+			"Nicht bei Schulterschmerzen",
+			"Wärm zuerst die Schultern auf",
+			"Lass dich bei Bluthochdruck oder grünem Star ärztlich beraten"
+		],
+		"steps": [
+			"Atme ein und senk die Kurzhanteln langsam seitlich der unteren Brust ab, die Ellbogen bei 45 Grad.",
+			"Halt unten kurz inne und spür die Dehnung in der Brust.",
+			"Atme aus, drück die Kurzhanteln kraftvoll hoch und spann oben die Brust an.",
+			"Streck die Arme ganz, ohne die Ellbogen durchzudrücken.",
+			"Mach alle Wiederholungen kontrolliert."
+		],
+		"cues": [
+			"Ellbogen bei 45 Grad",
+			"Schulterblätter nach unten ziehen",
+			"Aus der Brust drücken",
+			"Füße fest am Boden",
+			"Ellbogen nicht ausstellen"
+		],
+		"mistakes": [
+			"Ellbogen zu weit ausgestellt",
+			"Hanteln von der Brust abprallen lassen",
+			"Zu starkes Hohlkreuz",
+			"Ellbogen oben durchgestreckt",
+			"Hüfte hebt von der Bank ab"
+		]
+	},
+	"dumbbell-fly-low-to-high-incline-bench": {
+		"description": "Isolationsübung auf der Schrägbank für obere Brust und vordere Schultern, bei der du die Arme vor dem Körper zusammenführst. Sie macht die Brust definierter und fördert den Muskelaufbau.",
+		"breathing": "Atme tief ein, wenn du die Gewichte absenkst; atme aus, wenn du sie wieder nach oben zusammenführst.",
+		"safety": [
+			"Senk die Gewichte nicht zu tief ab, um die Schultern zu schützen",
+			"Trainier schwere Sätze mit Hilfestellung",
+			"Halte die Handgelenke neutral"
+		],
+		"steps": [
+			"Senk die Gewichte in einem weiten Bogen ab, bis du eine Dehnung in der Brust spürst.",
+			"Halte die Ellbogen die ganze Zeit leicht gebeugt und fixiert.",
+			"Spann die obere Brust an und führ die Kurzhanteln oben wieder zusammen.",
+			"Stopp kurz bevor sich die Gewichte berühren, damit die Spannung bleibt."
+		],
+		"cues": [
+			"Einen Baum umarmen",
+			"Ellbogen leicht gebeugt",
+			"Obere Brust anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Ellbogen beugen, es wird ein Drücken",
+			"Gewichte berühren sich oben",
+			"Zu viel Schwung",
+			"Starkes Hohlkreuz"
+		]
+	},
+	"dumbbell-front-raise": {
+		"description": "Isolationsübung mit Kurzhanteln, bei der du die Arme nach vorn hebst, für die vorderen Schultern. Sie baut Kraft und Stabilität für Druckübungen auf und eignet sich gut für Muskelaufbau und Definition.",
+		"breathing": "Atme aus, wenn du die Kurzhanteln hebst; atme ein, wenn du sie absenkst. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nicht bei Schulterschmerzen oder Impingement",
+			"Halte die Handgelenke neutral",
+			"Nimm nicht so viel Gewicht, dass du die Kontrolle verlierst",
+			"Lass dich bei bestehenden Schulterproblemen fachlich beraten"
+		],
+		"steps": [
+			"Heb beide Kurzhanteln nach vorn und oben, die Bewegung kommt aus den Schultern.",
+			"Halte die Arme fast gestreckt, die Ellbogen die ganze Zeit leicht gebeugt.",
+			"Heb sie, bis die Arme auf Schulterhöhe parallel zum Boden sind.",
+			"Halt oben kurz inne und spann die vorderen Schultern an.",
+			"Senk die Kurzhanteln langsam und kontrolliert in die Ausgangsposition ab."
+		],
+		"cues": [
+			"Aus den Schultern heben, nicht mit Schwung.",
+			"Ellbogen leicht gebeugt.",
+			"Wirbelsäule neutral.",
+			"Oben anspannen.",
+			"Kontrolliert absenken."
+		],
+		"mistakes": [
+			"Schwung holen oder mit dem Körper arbeiten",
+			"Hohlkreuz",
+			"Ellbogen ganz durchgestreckt",
+			"Über Schulterhöhe heben",
+			"Absenken nicht kontrolliert"
+		]
+	},
+	"dumbbell-glute-bridge": {
+		"description": "Glute Bridge mit Zusatzgewicht, bei der eine Kurzhantel auf der Hüfte liegt und für mehr Widerstand sorgt. Sie trainiert Gesäßmuskeln und Beinbeuger für Muskelaufbau und Kraft.",
+		"breathing": "Atme unten ein; atme kräftig aus, wenn du die Hüfte hochdrückst.",
+		"safety": [
+			"Achte darauf, dass die Kurzhantel sicher liegt, bevor du hochdrückst",
+			"Leg ein Polster oder Handtuch unter die Kurzhantel, wenn sie auf den Beckenknochen drückt"
+		],
+		"steps": [
+			"Spann den Core an und halt die Kurzhantel fest auf der Hüfte.",
+			"Drück dich über die Fersen hoch und heb die Hüfte Richtung Decke.",
+			"Spann oben die Gesäßmuskeln fest an, sodass Schultern und Knie eine gerade Linie bilden.",
+			"Halt oben kurz inne.",
+			"Senk die Hüfte kontrolliert zurück in die Ausgangsposition."
+		],
+		"cues": [
+			"Über die Fersen drücken",
+			"Oben Gesäß anspannen",
+			"Rippen unten",
+			"Gewicht ruhig halten"
+		],
+		"mistakes": [
+			"Unterer Rücken überstreckt",
+			"Gewicht auf dem Bauch statt auf der Hüfte",
+			"Fersen heben vom Boden ab"
+		]
+	},
+	"dumbbell-goblet-reverse-lunge": {
+		"description": "Einbeinige Übung für den Unterkörper, bei der du eine Kurzhantel vor der Brust hältst und nach hinten in den Ausfallschritt gehst. Sie trainiert Quadrizeps und Gesäßmuskeln für Kraft, Gleichgewicht und Stabilität.",
+		"breathing": "Atme ein, wenn du nach hinten gehst und dich absenkst; atme aus, wenn du dich zurück in die Ausgangsposition drückst.",
+		"safety": [
+			"Achte darauf, dass der Boden nicht rutschig ist",
+			"Fang mit leichterem Gewicht an, bis das Gleichgewicht sitzt",
+			"Brich ab bei stechenden Knieschmerzen"
+		],
+		"steps": [
+			"Mach mit einem Fuß einen Schritt nach hinten und setz auf dem Fußballen auf.",
+			"Senk die Hüfte, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp darüber schwebt.",
+			"Halte den Oberkörper aufrecht und den Core die ganze Zeit angespannt.",
+			"Drück dich über die vordere Ferse hoch, streck Hüfte und Knie und komm zurück in die Ausgangsposition.",
+			"Bleib auf derselben Seite oder wechsle die Beine ab, bis alle Wiederholungen geschafft sind."
+		],
+		"cues": [
+			"Brust raus",
+			"Ellbogen eng",
+			"Über die vordere Ferse drücken",
+			"Kontrolliert absenken",
+			"Core fest"
+		],
+		"mistakes": [
+			"Oberkörper kippt nach vorn",
+			"Vorderes Knie fällt nach innen",
+			"Hinteres Knie knallt auf den Boden",
+			"Zu kurzer Schritt"
+		]
+	},
+	"dumbbell-goblet-split-squat": {
+		"description": "Einbeinige Übung für den Unterkörper, bei der du eine Kurzhantel senkrecht vor der Brust hältst. Sie trainiert Quadrizeps, Gesäßmuskeln und Core und baut Kraft auf einem Bein, Gleichgewicht und Stabilität auf; ideal für Sportler.",
+		"breathing": "Atme beim Absenken ein und spann den Core an; atme beim Hochkommen kräftig aus.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen oder Problemen im unteren Rücken",
+			"Nimm weniger Gewicht, wenn dein Gleichgewicht unsicher ist",
+			"Bleib kontrolliert, um die Gelenke zu schonen",
+			"Brich ab bei stechenden Schmerzen in Knie oder Rücken",
+			"Achte auf einen stabilen Untergrund, damit du nicht ausrutschst"
+		],
+		"steps": [
+			"Atme ein, beug beide Knie und senk dich gerade nach unten ab.",
+			"Halte den Oberkörper aufrecht und das vordere Knie über den Zehen.",
+			"Senk dich ab, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie fast den Boden berührt.",
+			"Atme aus und drück dich über die vordere Ferse hoch, bis beide Knie gestreckt sind.",
+			"Komm zurück in die Ausgangsposition, ohne die Hüfte zu verschieben.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Oberkörper aufrecht",
+			"Knie in Richtung Zehen",
+			"Über die Ferse drücken",
+			"Core angespannt",
+			"Vorderer Fuß flach"
+		],
+		"mistakes": [
+			"Nach vorn lehnen",
+			"Knie fällt nach innen",
+			"Nicht tief genug",
+			"Unten abfedern",
+			"Hüfte verschiebt sich zur Seite"
+		]
+	},
+	"dumbbell-hammer-forearm-curl": {
+		"description": "Isolationsübung mit Kurzhanteln im Neutralgriff für Oberarmmuskel und Unterarme, die Masse in den Armen aufbaut. Sie dient meist dem Muskelaufbau und der Griffkraft.",
+		"breathing": "Atme aus, wenn du die Gewichte hochcurlst, und ein, wenn du sie absenkst.",
+		"safety": [
+			"Halte die Handgelenke neutral, um sie nicht zu überlasten",
+			"Lehn dich zum Heben nicht nach hinten"
+		],
+		"steps": [
+			"Halte die Ellbogen die ganze Zeit fest an den Seiten.",
+			"Curl die Gewichte im Neutralgriff zu den Schultern.",
+			"Spann oben Bizeps und Unterarme an.",
+			"Senk die Gewichte kontrolliert ab, bis die Arme ganz gestreckt sind."
+		],
+		"cues": [
+			"Daumen nach oben",
+			"Ellbogen fest am Körper",
+			"Kontrolliert absenken",
+			"Neutralgriff"
+		],
+		"mistakes": [
+			"Mit dem Körper schwingen",
+			"Ellbogen gehen nach außen",
+			"Handgelenke einrollen",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"dumbbell-hammer-grip-shoulder-press": {
+		"description": "Schulterdrücken mit Kurzhanteln im Neutralgriff für vordere und seitliche Schultern und Trizeps, für Kraft und Muskelaufbau in den Schultern. Die Gelenke werden weniger belastet als im Obergriff.",
+		"breathing": "Atme beim Absenken ein; atme beim Drücken aus und halte dabei den Core angespannt.",
+		"safety": [
+			"Wärm zuerst die Schultern auf",
+			"Nicht bei akuten Schulterschmerzen",
+			"Wähl das Gewicht so, dass die Technik stimmt",
+			"Kein Hohlkreuz"
+		],
+		"steps": [
+			"Atme aus und drück die Kurzhanteln über Kopf, bis die Arme fast gestreckt sind.",
+			"Halt oben kurz inne und spann die Schultern an.",
+			"Atme ein und senk die Kurzhanteln langsam auf Schulterhöhe ab.",
+			"Halte den Core angespannt und den Rücken die ganze Zeit neutral.",
+			"Bleib im Neutralgriff, die Handflächen zeigen zueinander."
+		],
+		"cues": [
+			"Ellbogen nach vorn",
+			"Gerade nach oben drücken",
+			"Core fest",
+			"Handgelenke neutral",
+			"Oben anspannen"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Ellbogen weit ausgestellt",
+			"Mit Schwung drücken",
+			"Ellbogen durchgestreckt",
+			"Kopf fällt nach vorn"
+		]
+	},
+	"dumbbell-hip-thrust": {
+		"description": "Hip Thrust mit Kurzhantel für Gesäßmuskeln und Beinbeuger, der Kraft und Muskelmasse im Unterkörper aufbaut. Der obere Rücken liegt dabei auf einer Bank, und du steigerst dich über mehr Gewicht.",
+		"breathing": "Atme ein, wenn du die Hüfte absenkst, und kräftig aus, wenn du sie hochdrückst und das Gesäß anspannst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder in der Hüfte",
+			"Leg ein Polster unter die Kurzhantel, damit es angenehmer ist",
+			"Achte auf eine stabile Bank",
+			"Fang leicht an, bis die Technik sitzt",
+			"Lass dich bei Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und drück die Hüfte über die Fersen nach oben.",
+			"Spann die Gesäßmuskeln an und heb die Hüfte, bis Oberkörper und Oberschenkel eine Linie bilden.",
+			"Halt oben mit ganz gestreckter Hüfte kurz inne.",
+			"Senk die Hüfte langsam und kontrolliert Richtung Boden.",
+			"Halte das Kinn leicht eingezogen und die Wirbelsäule die ganze Zeit neutral."
+		],
+		"cues": [
+			"Über die Fersen drücken",
+			"Gesäß fest anspannen",
+			"Core fest",
+			"Wirbelsäule immer neutral",
+			"Oben Knie bei 90 Grad"
+		],
+		"mistakes": [
+			"Hohlkreuz",
+			"Mit Schwung arbeiten",
+			"Füße zu weit vorn",
+			"Kurzhantel verrutscht",
+			"Hüfte nicht ganz gestreckt"
+		]
+	},
+	"dumbbell-incline-bicep-curl": {
+		"description": "Curl auf der Schrägbank, der den langen Bizepskopf dehnt und gezielt für Muskelaufbau und Kraft trainiert. Mit Kurzhanteln beugst du die Ellbogen kontrolliert.",
+		"breathing": "Atme beim exzentrischen Absenken ein; atme beim konzentrischen Curlen aus und halte dabei den Core angespannt.",
+		"safety": [
+			"Nimm ein Gewicht, das du voll kontrollierst.",
+			"Nicht bei Schmerzen in Ellbogen oder Schulter.",
+			"Halte die Handgelenke neutral.",
+			"Lass dich bei Vorerkrankungen ärztlich beraten."
+		],
+		"steps": [
+			"Halte die Oberarme ruhig an der Bank.",
+			"Atme aus und curl die Kurzhanteln zu den Schultern; dreh dabei die Handflächen nach oben.",
+			"Spann oben den Bizeps an.",
+			"Atme ein und senk die Kurzhanteln langsam ab, bis die Arme ganz gestreckt sind.",
+			"Bleib die ganze Zeit kontrolliert.",
+			"Mach alle Wiederholungen."
+		],
+		"cues": [
+			"Ellbogen an den Seiten fixiert.",
+			"Oben anspannen.",
+			"Kontrolliert absenken.",
+			"Handflächen nach oben."
+		],
+		"mistakes": [
+			"Hanteln mit Schwung hochreißen.",
+			"Ellbogen gehen nach außen.",
+			"Unten nicht ganz gedehnt.",
+			"Rücken löst sich im Hohlkreuz von der Bank."
+		]
+	},
+	"dumbbell-incline-fly": {
+		"description": "Isolationsübung mit Kurzhanteln auf der Schrägbank für die obere Brust, bei der du die Arme vor dem Körper zusammenführst. Sie baut Muskeln auf und verbessert die Haltung.",
+		"breathing": "Atme beim Absenken ein; atme aus, wenn du die Gewichte mit Spannung in der Brust hochführst, und halte dabei den Core angespannt.",
+		"safety": [
+			"Fang mit leichten Gewichten an, bis die Technik sitzt",
+			"Nicht bei akuten Schulterschmerzen",
+			"Geh nicht tiefer, als die Dehnung angenehm ist",
+			"Stell die Füße flach auf, für einen stabilen Stand",
+			"Wärm vor den Sätzen die Schultern auf"
+		],
+		"steps": [
+			"Atme ein und senk die Kurzhanteln in einem weiten Bogen seitlich ab, bis du eine leichte Dehnung in der Brust spürst.",
+			"Halte die Ellbogen die ganze Zeit leicht gebeugt.",
+			"Atme aus, spann die Brust an und führ die Kurzhanteln zurück über die Brust.",
+			"Halte die Schulterblätter zurückgezogen.",
+			"Lass die Kurzhanteln oben nicht zusammenstoßen, damit die Spannung bleibt.",
+			"Mach alle Wiederholungen und setz dich dann vorsichtig auf."
+		],
+		"cues": [
+			"Einen Baum umarmen",
+			"Brust fest anspannen",
+			"Ellbogen leicht gebeugt",
+			"Schulterblätter fest zurück",
+			"Bogen kontrollieren"
+		],
+		"mistakes": [
+			"Schultern überdehnen",
+			"Ellbogen durchgestreckt",
+			"Mit Schwung arbeiten",
+			"Starkes Hohlkreuz",
+			"Arme bewegen sich ungleich"
+		]
+	},
+	"dumbbell-incline-hammer-curl": {
+		"description": "Hammer-Curl mit Kurzhanteln im Sitzen auf der Schrägbank für Oberarmmuskel, langen Bizepskopf und Unterarme, der Masse und Kraft in den Armen aufbaut. Die stärkere Dehnung fördert den Muskelaufbau.",
+		"breathing": "Atme beim Absenken ein und beim Hochcurlen aus. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nimm ein Gewicht, das du voll kontrollierst",
+			"Hilf nicht mit dem Rücken nach",
+			"Stell die Bank auf 45–60 Grad, um die Sehnen nicht zu überlasten",
+			"Brich ab bei stechenden Schmerzen in Ellbogen oder Schulter"
+		],
+		"steps": [
+			"Halte die Oberarme ruhig und die Ellbogen eng.",
+			"Atme aus und curl die Kurzhanteln zu den Schultern, indem du die Ellbogen beugst.",
+			"Spann oben Bizeps und Unterarme an.",
+			"Atme ein und senk die Kurzhanteln langsam ab, bis die Arme ganz gestreckt sind.",
+			"Halt unten kurz inne, bevor du die nächste Wiederholung machst."
+		],
+		"cues": [
+			"Ellbogen fest an den Seiten",
+			"Im Neutralgriff bleiben",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Unten ganz dehnen"
+		],
+		"mistakes": [
+			"Schwung mit dem Körper holen",
+			"Ellbogen gehen nach außen",
+			"Unten nicht ganz gedehnt",
+			"Zu fest greifen, die Handgelenke leiden"
+		]
+	}
+}

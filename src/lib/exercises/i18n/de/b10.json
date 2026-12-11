@@ -1,0 +1,2219 @@
+{
+	"quadruped-t-spine-rotation": {
+		"description": "Eine Mobility-Übung mit dem eigenen Körpergewicht im Vierfüßlerstand, die Rotation und Streckung der Brustwirbelsäule verbessert. Sie hilft der Haltung im oberen Rücken und der Gesundheit der Wirbelsäule.",
+		"breathing": "Atme beim Eindrehen nach unten ein; atme kräftig aus, während du nach oben in maximale Streckung und Rotation drehst. Halte den Core angespannt.",
+		"safety": [
+			"Brich sofort ab, wenn stechende Schmerzen in Nacken oder unterem Rücken auftreten.",
+			"Bleib in einem sanften, kontrollierten Bewegungsumfang."
+		],
+		"steps": [
+			"Atme ein und dreh den Ellbogen nach unten zum Handgelenk des Stützarms.",
+			"Atme aus und dreh den Oberkörper langsam nach oben, Ellbogen und Blick führen.",
+			"Streck den Ellbogen zur Decke und hol so viel Rotation aus der Brustwirbelsäule wie möglich.",
+			"Halte Hüfte und unteren Rücken die ganze Zeit stabil.",
+			"Kehr in die Ausgangsposition zurück und mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Der Ellbogen führt.",
+			"Hüfte bleibt gerade.",
+			"Brust aufdrehen.",
+			"Schau mit der Drehung mit."
+		],
+		"mistakes": [
+			"Hüfte verschiebt oder dreht sich zu stark.",
+			"Zu schnell oder mit Schwung.",
+			"Stützarm im Ellbogen gebeugt."
+		]
+	},
+	"quick-feet": {
+		"description": "Eine Agility-Übung mit dem eigenen Körpergewicht, bei der du auf der Stelle schnell mit den Füßen tippst. Sie trainiert Quadrizeps und Waden, macht die Füße schnell und verbessert die Koordination; beliebt im Aufwärmen und Konditionstraining im Sport.",
+		"breathing": "Atme gleichmäßig durch die Nase ein und beim Tippen aus; halte einen gleichmäßigen Rhythmus.",
+		"safety": [
+			"Wärm zuerst die Gelenke auf",
+			"Trag Schuhe mit gutem Halt",
+			"Trainier auf weichem Untergrund",
+			"Fang langsam an, bis du die Bewegung kontrollierst",
+			"Nicht bei akuten Schmerzen im Sprunggelenk",
+			"Achte auf Anzeichen eines Schienbeinkantensyndroms"
+		],
+		"steps": [
+			"Beug die Knie leicht und neig dich aus der Hüfte nach vorn.",
+			"Heb die Füße abwechselnd und schnell 2–8 cm vom Boden ab.",
+			"Drück dich für schnelle Kontakte über die Fußballen ab.",
+			"Schwing die Arme gegengleich zu den Beinen.",
+			"Halte den Oberkörper ruhig und den Core angespannt."
+		],
+		"cues": [
+			"Leicht auf den Zehen",
+			"Arme kräftig mitschwingen",
+			"Core fest",
+			"Füße schnell bewegen",
+			"Blick nach vorn",
+			"Tiefer Schwerpunkt"
+		],
+		"mistakes": [
+			"Fersen sinken zu tief",
+			"Oberkörper hüpft mit",
+			"Arme nicht im Takt",
+			"Knie durchgestreckt",
+			"Knie zu hoch gezogen",
+			"Gleichgewicht verlieren"
+		]
+	},
+	"reclined-bound-angle-pose": {
+		"description": "Eine entspannende Yoga-Haltung in Rückenlage mit aneinanderliegenden Fußsohlen, die Adduktoren und Hüftbeuger dehnt. Sie dient der tiefen Entspannung, macht die Hüfte beweglicher und öffnet die Brust.",
+		"breathing": "Atme tief ein, sodass sich Brust und Bauch weiten; atme langsam aus, um die Entspannung zu vertiefen und die Spannung in der Hüfte zu lösen.",
+		"safety": [
+			"Wenn die Knie schmerzen",
+			"leg Blöcke oder Kissen als Stütze unter die Außenseiten der Oberschenkel.",
+			"Nicht bei einer frischen Verletzung an Knie oder Leiste.",
+			"Nimm eine Stütze, wenn die Dehnung zu stark ist."
+		],
+		"steps": [
+			"Zieh die Fersen sanft Richtung Becken, bis du eine angenehme Dehnung spürst.",
+			"Lass die Knie von der Schwerkraft Richtung Boden ziehen.",
+			"Entspann Innenseiten der Oberschenkel und Hüfte vollständig.",
+			"Halte die Position so lange wie geplant",
+			"und konzentrier dich auf tiefe",
+			"langsame Atemzüge.",
+			"Zum Auflösen",
+			"heb die Knie mit den Händen sanft zusammen."
+		],
+		"cues": [
+			"Oberschenkelinnenseiten entspannen.",
+			"Fußsohlen aneinander.",
+			"Tief in den Bauch atmen.",
+			"Schultern schwer am Boden."
+		],
+		"mistakes": [
+			"Knie mit Kraft nach unten drücken.",
+			"Nacken oder Schultern anspannen.",
+			"Beim Dehnen die Luft anhalten."
+		]
+	},
+	"reclining-pigeon-pose": {
+		"description": "Eine Yoga-Dehnung in Rückenlage, die die Hüfte öffnet und Gesäßmuskeln, Piriformis und Beinbeuger dehnt, für mehr Beweglichkeit und weniger Verspannung. Als entspannende Haltung gut für Anfänger geeignet.",
+		"breathing": "Atme zur Vorbereitung ein und atme aus, um die Dehnung zu vertiefen; halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei Verletzungen an Knie oder Hüfte",
+			"Brich ab, wenn Ischiasschmerzen stärker werden",
+			"Stütz den Kopf, wenn der Nacken abhebt",
+			"Pass die Übung in der Schwangerschaft an",
+			"Zieh den Fuß an, um das Knie zu schützen"
+		],
+		"steps": [
+			"Beug das rechte Knie, leg den rechten Knöchel oberhalb des Knies auf den linken Oberschenkel und zieh den rechten Fuß an.",
+			"Fädel den rechten Arm zwischen den Beinen durch, führ den linken Arm außen um den linken Oberschenkel und verschränk die Hände hinter dem linken Oberschenkel.",
+			"Heb den linken Fuß vom Boden ab und zieh das linke Knie Richtung Brust.",
+			"Halte 5–10 Atemzüge und lass beim Ausatmen tiefer los.",
+			"Lös die Position sanft, stell den linken Fuß ab, entkreuz die Beine und wechsle die Seite."
+		],
+		"cues": [
+			"Gekreuzten Fuß anziehen",
+			"Unterer Rücken bleibt flach",
+			"In die Hüfte atmen",
+			"Schultern locker",
+			"Wirbelsäule neutral",
+			"Nur sanft ziehen"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Knie mit Kraft zur Brust ziehen",
+			"Nacken nach oben angespannt",
+			"Hüfte schief",
+			"Halten zu kurz"
+		]
+	},
+	"resistance-band-alternating-chest-fly": {
+		"description": "Eine Isolationsübung für die Brust mit dem Widerstandsband, bei der die Spannung durchgehend bleibt; sie ahmt Flys am Kabelzug nach, über die horizontale Adduktion. Baut Muskelmasse und Kraft in der Brust auf und eignet sich fürs Training zu Hause oder als Abschluss im Gym.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Zusammenführen aus und spann dabei den Core an.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Nicht bei akuten Schulterschmerzen",
+			"Spann den Core an, um stabil zu bleiben",
+			"Lass das Band nicht zurückschnellen",
+			"kontrollier jede Phase"
+		],
+		"steps": [
+			"Führ einen Arm in einem Bogen vor dem Körper zur Mitte.",
+			"Spann am Endpunkt die Brust an.",
+			"Halt kurz inne und halte die Brust angespannt.",
+			"Führ den Arm langsam zurück und halt dabei gegen den Zug des Bands.",
+			"Wechsle zum anderen Arm.",
+			"Halte den Core stabil und den Oberkörper aufrecht."
+		],
+		"cues": [
+			"Brust fest anspannen",
+			"Ellbogen leicht gebeugt",
+			"Im Bogen, nicht gerade",
+			"Kontrolliert zurück",
+			"Stabil bleiben, nicht verdrehen"
+		],
+		"mistakes": [
+			"Ellbogen durchgestreckt",
+			"Mit Schwung arbeiten",
+			"Arme zu weit nach hinten führen",
+			"Mit dem Körper nachhelfen",
+			"Unsicherer Ankerpunkt"
+		]
+	},
+	"resistance-band-alternating-lateral-raise": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die seitlichen Schultern, die Breite und Kraft in den Schultern aufbaut. Du hebst abwechselnd, was den Core stärker fordert und die Spannung kontrolliert hält.",
+		"breathing": "Atme beim Absenken des Arms ein und beim Heben aus. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen oder Impingement",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Brich ab, wenn die Gelenke wehtun",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht.",
+			"Heb einen Arm seitlich bis auf Schulterhöhe, der Ellbogen führt.",
+			"Halt oben kurz inne.",
+			"Senk den Arm langsam in die Ausgangsposition.",
+			"Wechsle zum anderen Arm.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei kontrolliert."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Schultern unten",
+			"Ellbogen leicht gebeugt",
+			"Kontrolliert absenken",
+			"Core fest"
+		],
+		"mistakes": [
+			"Arme mit Schwung hochreißen",
+			"Schultern hochziehen",
+			"Zu hoch heben",
+			"Hohlkreuz",
+			"Zu fest zugreifen"
+		]
+	},
+	"resistance-band-assisted-chin-up": {
+		"description": "Vertikales Ziehen im Untergriff mit Unterstützung durch ein Widerstandsband, für Latissimus und Bizeps. Baut Kraft und Ausdauer im Oberkörper auf, bis du Chin-ups ohne Band schaffst.",
+		"breathing": "Atme beim Absenken ein, spann den Core an und atme beim Hochziehen kräftig aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Befestige das Band fest an der Stange",
+			"Streck die Ellbogen nicht ganz durch",
+			"Brich ab bei Schmerzen in Schulter oder Ellbogen",
+			"Nimm zum Einsteigen eine Box, um dich nicht zu überlasten"
+		],
+		"steps": [
+			"Zieh die Schulterblätter nach unten und hinten.",
+			"Zieh die Ellbogen nach unten und hinten, um den Zug einzuleiten.",
+			"Zieh dich hoch, bis das Kinn über der Stange ist.",
+			"Spann oben den Rücken an und halt kurz inne.",
+			"Lass dich langsam und kontrolliert ab, bis die Arme ganz gestreckt sind.",
+			"Halte den Körper die ganze Zeit in einer geraden Linie."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Schultern unten",
+			"Core fest anspannen",
+			"Kontrolliert ablassen",
+			"Brust zur Stange"
+		],
+		"mistakes": [
+			"Schwung holen mit dem Körper",
+			"Schultern hochziehen",
+			"Unten nicht ganz gestreckt",
+			"Kippen statt sauber ziehen",
+			"Griff am Anfang zu breit"
+		]
+	},
+	"resistance-band-assisted-dip": {
+		"description": "Dips am Barren mit Unterstützung durch ein Widerstandsband, für Brust, Schultern und Trizeps. Bauen Kraft und Stabilität im Oberkörper auf; gut für Anfänger auf dem Weg zu Dips ohne Band.",
+		"breathing": "Atme beim Absenken ein und spann den Core an; atme beim Hochdrücken aus.",
+		"safety": [
+			"Befestige das Band fest am Barren.",
+			"Brich ab bei Schmerzen in Schulter oder Ellbogen.",
+			"Nimm bei Bedarf ein stärkeres Band für mehr Unterstützung.",
+			"Überstreck die Ellbogen nicht.",
+			"Saubere Technik geht vor Tiefe."
+		],
+		"steps": [
+			"Spann den Core an und halte die Brust oben.",
+			"Atme ein und beug die Ellbogen, um dich langsam abzusenken.",
+			"Geh runter, bis die Oberarme parallel zum Boden sind.",
+			"Atme aus und drück dich über die Handflächen hoch, bis die Arme gestreckt sind.",
+			"Drück dich zurück in die Ausgangsposition.",
+			"Streck oben die Ellbogen nicht ganz durch.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei kontrolliert."
+		],
+		"cues": [
+			"Ellbogen eng am Körper.",
+			"Core immer fest.",
+			"Blick nach vorn.",
+			"Rippen unten.",
+			"Über die Handflächen drücken."
+		],
+		"mistakes": [
+			"Ellbogen zu weit ausgestellt.",
+			"Unten federn.",
+			"Zu weit nach vorn lehnen.",
+			"Ellbogen oben durchgestreckt.",
+			"Schultern sacken ab."
+		]
+	},
+	"resistance-band-assisted-hammer-grip-pull-up": {
+		"description": "Vertikales Ziehen im neutralen Hammergriff mit Unterstützung durch ein Widerstandsband, für Latissimus, Bizeps und oberen Rücken. Baut Kraft im Oberkörper auf, bis du Klimmzüge ohne Band schaffst.",
+		"breathing": "Atme beim Absenken ein und beim Hochziehen kräftig aus; halte den Core dabei angespannt.",
+		"safety": [
+			"Befestige das Band so, dass es nicht verrutscht.",
+			"Nicht bei akuten Schulterschmerzen.",
+			"Wärm zuerst Schultern und Griff auf.",
+			"Streck unten die Ellbogen nicht ganz durch."
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schultern nach unten.",
+			"Zieh die Ellbogen nach unten und hinten, um dich hochzuziehen.",
+			"Bring das Kinn über die Stange und spann dabei den Rücken an.",
+			"Halte oben kurz.",
+			"Lass dich langsam ab, bis die Arme ganz gestreckt sind.",
+			"Wiederhole, ohne zu schwingen."
+		],
+		"cues": [
+			"Ellbogen führen.",
+			"Körper fest.",
+			"Schulterblätter zusammenziehen."
+		],
+		"mistakes": [
+			"Mit Schwung oder Kipping.",
+			"Keine volle Bewegungsamplitude.",
+			"Ellbogen nach außen ausgestellt."
+		]
+	},
+	"resistance-band-assisted-wide-grip-pull-up": {
+		"description": "Vertikales Ziehen im breiten Griff mit einem Widerstandsband, das über die Klimmzugstange gelegt ist, für Latissimus und oberen Rücken. Baut Zugkraft und einen breiten Rücken auf; gesteigert wird über die Stärke des Bands.",
+		"breathing": "Atme beim Absenken ein und beim Hochziehen kräftig aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Befestige das Band fest, damit es nicht verrutscht.",
+			"Wähl ein Band, mit dem du 5–8 saubere Wiederholungen schaffst.",
+			"Vermeide ruckartige Bewegungen, um die Schultern zu schonen.",
+			"Spann den Core an, um den Rücken zu entlasten.",
+			"Lass dich bei Problemen mit Schulter oder Ellbogen ärztlich beraten."
+		],
+		"steps": [
+			"Zieh die Schulterblätter zurück und spann den Latissimus an.",
+			"Zieh die Ellbogen nach unten und hinten, um dich hochzuziehen.",
+			"Bring das Kinn über die Stange und halte den Körper gerade.",
+			"Halt oben kurz inne und spann den Rücken an.",
+			"Lass dich langsam und kontrolliert ab, bis die Arme ganz gestreckt sind.",
+			"Mach so viele Wiederholungen wie geplant, ohne dass die Technik leidet."
+		],
+		"cues": [
+			"Mit dem Rücken ziehen, nicht mit den Armen.",
+			"Körper fest, kein Schwingen.",
+			"Ellbogen zu den Seiten.",
+			"Schultern nach hinten unten."
+		],
+		"mistakes": [
+			"Mit Schwung oder Kipping.",
+			"Oben oder unten nicht die volle Bewegung.",
+			"Schultern hochziehen.",
+			"Hohlkreuz im unteren Rücken."
+		]
+	},
+	"resistance-band-barbell-deadlift": {
+		"description": "Kreuzheben mit der Langhantel und Widerstandsbändern, die den Widerstand nach oben hin steigern. Trainiert Gesäßmuskeln, Beinbeuger und unteren Rücken, baut Kraft und Power in der hinteren Kette auf und betont ein explosives Durchstrecken oben.",
+		"breathing": "Atme vor dem Zug tief ein und spann den Core an; atme beim Durchstrecken kräftig aus und halte die Spannung beim Absenken.",
+		"safety": [
+			"Prüf die Bänder vor dem Training auf Risse",
+			"Fang leicht an, um dich an den Zug der Bänder zu gewöhnen",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Verankere die Bänder sicher an einer Plattform",
+			"Senk kontrolliert ab, damit die Bänder nicht zurückschnellen"
+		],
+		"steps": [
+			"Drück die Fersen in den Boden und streck Knie und Hüfte gleichzeitig; die Stange bleibt nah an den Schienbeinen.",
+			"Beschleunige nach oben, während der Zug der Bänder zunimmt, und führ die Stange senkrecht.",
+			"Streck oben Hüfte und Knie ganz durch und spann die Gesäßmuskeln an, ohne den Rücken zu überstrecken.",
+			"Schieb die Hüfte nach hinten und senk die Stange kontrolliert an Oberschenkeln und Schienbeinen entlang ab.",
+			"Beug die Knie, sobald die Stange an ihnen vorbei ist, und setz sie mit geradem Rücken auf dem Boden ab."
+		],
+		"cues": [
+			"Stange nah am Körper",
+			"Hüfte tiefer als die Schultern",
+			"Über die Fersen drücken",
+			"Oben Gesäß anspannen",
+			"Rücken neutral"
+		],
+		"mistakes": [
+			"Runder Rücken beim Zug",
+			"Stange wandert nach vorn",
+			"Bänder ungleich gespannt",
+			"Überstrecken oben",
+			"Hüfte nicht ganz gestreckt"
+		]
+	},
+	"resistance-band-bench-press": {
+		"description": "Drücken für den Oberkörper mit dem Widerstandsband, für Brust, Trizeps und vordere Schultern. Baut Kraft beim Durchstrecken und Explosivität auf; der zunehmende Widerstand schont die Gelenke.",
+		"breathing": "Atme beim Absenken ein und beim Drücken kräftig aus.",
+		"safety": [
+			"Prüf die Bänder vor dem Training auf Schäden",
+			"Verankere das Band so, dass es nicht verrutscht",
+			"Fang mit leichtem Widerstand an",
+			"Nicht bei akuten Schulterschmerzen",
+			"Trainier schwere Varianten mit der Langhantel nur mit Hilfestellung"
+		],
+		"steps": [
+			"Greif die Enden des Bands, Handflächen nach vorn, die Hände etwas weiter als schulterbreit.",
+			"Atme ein und senk die Hände auf Höhe der Brustmitte, die Ellbogen im 45-Grad-Winkel.",
+			"Atme aus und drück die Hände explosiv nach oben, bis die Arme fast gestreckt sind.",
+			"Spann oben die Brust an und halte die Spannung im Core.",
+			"Senk kontrolliert ab, ohne das Band zurückschnellen zu lassen.",
+			"Mach so viele Wiederholungen wie geplant und lass die Füße fest am Boden."
+		],
+		"cues": [
+			"Ellbogen bei 45 Grad",
+			"Schulterblätter fest",
+			"Über die Fersen drücken",
+			"Brust fest anspannen",
+			"Exzentrik kontrollieren"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Zu starkes Hohlkreuz",
+			"Band schnellt beim Absenken zurück",
+			"Band ungleich gespannt",
+			"Schultern ziehen hoch"
+		]
+	},
+	"resistance-band-bent-over-row": {
+		"description": "Horizontales Ziehen mit dem Widerstandsband für Latissimus, Trapez und Rhomboiden. Baut Kraft im oberen Rücken auf und verbessert die Haltung; über die Stärke des Bands gut fürs Training zu Hause anpassbar.",
+		"breathing": "Atme beim Strecken der Arme ein; atme aus, während du das Band zum Oberkörper ziehst, und spann dabei den Core an.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Wähl ein passendes Band",
+			"Fixier das Band sicher unter den Füßen",
+			"Brich ab, wenn die Schulter wehtut",
+			"Wärm zuerst Hüfte und Rücken auf"
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schulterblätter zurück.",
+			"Zieh das Band zu den unteren Rippen, indem du die Ellbogen nach hinten führst.",
+			"Zieh oben die Schulterblätter zusammen.",
+			"Halt kurz inne und spür die Spannung.",
+			"Streck die Arme langsam zurück in die Ausgangsposition.",
+			"Halte die Wirbelsäule die ganze Zeit neutral.",
+			"Mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Ellbogen nah am Körper",
+			"Rücken gerade, Core fest",
+			"Mit dem Rücken ziehen, nicht mit den Armen",
+			"Blick nach unten, Nacken neutral"
+		],
+		"mistakes": [
+			"Runder unterer Rücken",
+			"Mit Schwung ziehen",
+			"Ellbogen ausgestellt",
+			"Band zurückschnellen lassen",
+			"Schultern hochziehen"
+		]
+	},
+	"resistance-band-bent-over-rear-delt-fly": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband in vorgebeugter Haltung für die hinteren Schultern und den oberen Rücken. Baut Kraft in den Schultern auf, verbessert die Haltung und sorgt für Balance in der Muskulatur und gesunde Schultern.",
+		"breathing": "Atme beim Absenken der Arme ein und beim Heben aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Fixier das Band sicher unter den Füßen",
+			"Keine ruckartigen Bewegungen, kein Schwung",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt",
+			"Halte den Nacken in Linie mit der Wirbelsäule"
+		],
+		"steps": [
+			"Atme aus und heb die Arme mit leicht gebeugten Ellbogen seitlich an.",
+			"Zieh oben die Schulterblätter zusammen.",
+			"Halt kurz inne und spann die hinteren Schultern an.",
+			"Atme ein und senk die Arme langsam in die Ausgangsposition.",
+			"Halte den Rücken die ganze Zeit gerade.",
+			"Mach so viele Wiederholungen wie geplant und halt beim Absenken gegen den Zug des Bands."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Rücken gerade",
+			"Ellbogen führen",
+			"Core anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Arme mit Schwung hochreißen",
+			"Hohlkreuz",
+			"Ellbogen durchgestreckt",
+			"Kopf nach vorn geschoben",
+			"Band überdehnt"
+		]
+	},
+	"resistance-band-bulgarian-split-squat": {
+		"description": "Eine einbeinige Übung für den Unterkörper mit Widerstandsband und erhöht abgelegtem hinterem Fuß, für Quadrizeps und Gesäßmuskeln. Baut Kraft, Stabilität und Muskelmasse auf und fordert Gleichgewicht und jede Seite einzeln.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken kräftig aus; halte den Core dabei angespannt.",
+		"safety": [
+			"Befestige das Band so, dass es nicht verrutscht",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt",
+			"Nicht bei akuten Schmerzen in Knie oder Hüfte",
+			"Leg den Fuß auf eine stabile Erhöhung",
+			"Steigere dich langsam, um Überlastung zu vermeiden"
+		],
+		"steps": [
+			"Spann den Core an und halte die Brust oben.",
+			"Atme ein und beug das vordere Knie, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Halte das vordere Knie über den Zehen, ohne dass es nach innen kippt.",
+			"Atme aus und drück dich über die vordere Ferse hoch, bis Knie und Hüfte wieder gestreckt sind.",
+			"Spann oben die Gesäßmuskeln an.",
+			"Wechsle das Bein, wenn du alle Wiederholungen auf einer Seite gemacht hast."
+		],
+		"cues": [
+			"Über die vordere Ferse drücken",
+			"Knie über den Zehen",
+			"Core fest, Brust raus",
+			"Leicht vorlehnen für mehr Gesäß",
+			"Knie nicht über die Zehen schieben"
+		],
+		"mistakes": [
+			"Vorderes Knie kippt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Hinterer Fuß rutscht von der Bank",
+			"Nicht tief genug",
+			"Core nicht angespannt, Gleichgewicht fehlt"
+		]
+	},
+	"resistance-band-chest-press": {
+		"description": "Horizontales Drücken mit Widerstandsbändern für Brust, Schultern und Trizeps. Baut Kraft und Ausdauer im Oberkörper auf; mit dem zunehmenden Widerstand ideal fürs Training zu Hause oder auf Reisen.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Drücken nach vorn kräftig aus und spann dabei den Core an.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Nicht bei akuten Schulterschmerzen",
+			"Halte die Ellbogen nah am Körper, um die Schultern zu schützen"
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schulterblätter zusammen.",
+			"Atme aus und drück die Griffe nach vorn, bis die Arme fast gestreckt sind; spann dabei die Brust an.",
+			"Atme ein und führ die Griffe langsam zurück, bis die Ellbogen im 90-Grad-Winkel gebeugt sind.",
+			"Bleib die ganze Zeit kontrolliert gegen den Zug des Bands.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei aufrecht."
+		],
+		"cues": [
+			"Beim Strecken Brust anspannen",
+			"Ellbogen bei 45 Grad",
+			"Core fest, Rippen unten",
+			"Auf Höhe der Brustmitte drücken"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Hohlkreuz im unteren Rücken",
+			"Band schnell zurückschnellen lassen",
+			"Unsicherer Ankerpunkt"
+		]
+	},
+	"resistance-band-crossover": {
+		"description": "Crossover mit dem Widerstandsband für den großen Brustmuskel, für Kraft und Muskelaufbau in der Brust. Ahmt Flys am Kabelzug nach und betont die horizontale Adduktion.",
+		"breathing": "Atme beim exzentrischen Zurückführen ein; atme aus und spann den Core an, während du die Hände zusammenführst.",
+		"safety": [
+			"Prüf die Bänder vor dem Training auf Schäden",
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Dehn die Bänder nicht über das 2,5-Fache ihrer Länge",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt",
+			"Brich ab bei Schulterschmerzen"
+		],
+		"steps": [
+			"Atme aus und zieh die Griffe in einem weiten Bogen vor dem Körper zur Mitte.",
+			"Spann am Endpunkt die Brust an, die Hände treffen sich vor dem Körper.",
+			"Atme ein und führ die Arme langsam und kontrolliert in die Ausgangsposition zurück.",
+			"Halte die Ellbogen die ganze Zeit leicht gebeugt und den Oberkörper leicht vorgeneigt.",
+			"Kreuz die Hände bei jeder Wiederholung abwechselnd, für die volle Bewegung."
+		],
+		"cues": [
+			"Brust fest anspannen",
+			"Ellbogen leicht gebeugt",
+			"Ellbogen führen, nicht die Hände",
+			"Aufrecht, Wirbelsäule neutral",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Bänder mit Schwung reißen",
+			"Schultern ziehen hoch",
+			"Hohlkreuz statt Core-Spannung",
+			"Bänder schnell zurückschnellen lassen",
+			"Hände nicht ganz zusammengeführt"
+		]
+	},
+	"resistance-band-curtsy-lunge": {
+		"description": "Curtsy-Ausfallschritt mit dem Widerstandsband für Quadrizeps, Gesäßmuskeln und Adduktoren. Baut Kraft im Unterkörper und Stabilität in der Hüfte auf; gesteigert wird meist über die Stärke des Bands oder zusätzliche Gewichte.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Befestige das Band so, dass es nicht zurückschnellt",
+			"Halt dich bei Bedarf irgendwo fest, um das Gleichgewicht zu halten",
+			"Brich ab, wenn der untere Rücken überlastet wird"
+		],
+		"steps": [
+			"Setz das hintere Bein schräg hinter das vordere, über Kreuz, die Zehen zeigen nach außen.",
+			"Beug beide Knie und senk die Hüfte ab, bis das hintere Knie knapp über dem Boden ist.",
+			"Halte das vordere Knie über dem Sprunggelenk und den Oberkörper aufrecht.",
+			"Halt unten kurz inne.",
+			"Drück dich über die vordere Ferse zurück in die Ausgangsposition und stell die Beine zusammen.",
+			"Wechsle nach deinen Wiederholungen die Seite oder geh abwechselnd."
+		],
+		"cues": [
+			"Hüfte zeigt nach vorn",
+			"Knie über den Zehen",
+			"Oben Gesäß anspannen",
+			"Core fest",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Knie kippt nach innen",
+			"Zu weit hinterkreuzen",
+			"Oberkörper kippt nach vorn",
+			"Band rollt die Beine hoch"
+		]
+	},
+	"resistance-band-donkey-kick": {
+		"description": "Hüftstreckung im Vierfüßlerstand mit einem Mini-Band über den Knien, für Gesäßmuskeln und Beinbeuger. Stärkt und strafft den Unterkörper und aktiviert die Muskeln gelenkschonend und ohne Stoßbelastung.",
+		"breathing": "Atme beim Heben aus und spann das Gesäß an; atme beim Absenken des Beins ein.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Bleib kontrolliert, um Überlastung zu vermeiden",
+			"Leg das Band so an, dass es nicht zurückschnellt",
+			"Heb das Bein nicht über Hüfthöhe"
+		],
+		"steps": [
+			"Spann den Core an und halte den Rücken neutral.",
+			"Beug ein Knie auf 90 Grad, heb das Bein vom Boden ab und drück die Ferse Richtung Decke.",
+			"Spann oben das Gesäß an und halte die Hüfte gerade.",
+			"Zieh den Fuß an und halte die Spannung im Band.",
+			"Senk das Bein langsam in die Ausgangsposition, ohne das Knie abzusetzen.",
+			"Mach alle Wiederholungen auf einer Seite, bevor du wechselst."
+		],
+		"cues": [
+			"Gesäß fest anspannen",
+			"Hüfte bleibt gerade",
+			"Wirbelsäule immer neutral",
+			"Ferse zur Decke",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Bein schwingen",
+			"Hüfte aufdrehen",
+			"Knie am Boden absetzen",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"resistance-band-face-pull": {
+		"description": "Horizontales Ziehen mit dem Widerstandsband für hintere Schultern, Rhomboiden und mittleren Trapez. Baut Stabilität in den Schultern auf, verbessert die Haltung und gleicht viel Drücktraining aus.",
+		"breathing": "Atme beim Strecken der Arme nach vorn ein; atme beim Ziehen und Anspannen aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Befestige den Ankerpunkt sicher",
+			"Nicht, wenn die Außenrotation in der Schulter schmerzt",
+			"Halte die Wirbelsäule neutral",
+			"Brich ab, wenn etwas taub wird",
+			"Nimm ein leichteres Band, damit die Technik sauber bleibt"
+		],
+		"steps": [
+			"Zieh die Schulterblätter zurück und das Band Richtung Gesicht, die Ellbogen führen hoch und weit.",
+			"Dreh die Schultern nach außen, sodass die Daumen zu den Ohren zeigen und die Arme ein „W“ bilden.",
+			"Zieh am Endpunkt die Schulterblätter zusammen.",
+			"Halte kurz und streck die Arme dann langsam zurück in die Ausgangsposition.",
+			"Halt auf dem Rückweg die ganze Zeit gegen den Zug des Bands."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Schulterblätter zusammen",
+			"Schultern unten",
+			"Daumen zu den Ohren",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Ruckartig mit Schwung ziehen",
+			"Band direkt ins Gesicht ziehen",
+			"Zu weit nach hinten lehnen",
+			"Griff rutscht ab"
+		]
+	},
+	"resistance-band-front-raise": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die vorderen Schultern, für Kraft und Kontrolle in der Schulter. Die durchgehende Spannung macht das Anheben nach vorn gelenkschonend, gut zum Aufwärmen oder als Ergänzungsübung.",
+		"breathing": "Atme vor dem Heben ein und beim Absenken des Bands aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Brich ab bei stechenden Schmerzen in der Schulter",
+			"Kein Hohlkreuz im unteren Rücken",
+			"Halte die Handgelenke neutral und gerade"
+		],
+		"steps": [
+			"Atme ein und spann den Core an.",
+			"Heb die Arme langsam gerade nach vorn bis auf Schulterhöhe, die Ellbogen leicht gebeugt.",
+			"Halt oben kurz inne und spann die vorderen Schultern an.",
+			"Atme aus und senk das Band kontrolliert in die Ausgangsposition.",
+			"Mach so viele Wiederholungen wie geplant und halte die Spannung durchgehend."
+		],
+		"cues": [
+			"Ellbogen leicht gebeugt.",
+			"Handgelenke führen, nicht die Schultern.",
+			"Rücken gerade.",
+			"Schultern weg von den Ohren."
+		],
+		"mistakes": [
+			"Mit dem Oberkörper Schwung holen",
+			"Schultern hochziehen",
+			"Ellbogen durchgestreckt",
+			"Band zurückschnellen lassen"
+		]
+	},
+	"resistance-band-front-squat": {
+		"description": "Frontkniebeuge mit dem Widerstandsband für Quadrizeps, Gesäßmuskeln und Core. Baut Kraft und Stabilität im Unterkörper auf und betont einen aufrechten Oberkörper; die Spannung nimmt über die Bewegung zu.",
+		"breathing": "Atme beim Absenken ein, um den Core anzuspannen; atme beim Hochdrücken kräftig aus, um stabil zu bleiben.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Stell dich mittig auf das Band",
+			"Halte Spannung im Band, damit es nicht verrutscht",
+			"Halte die Wirbelsäule neutral, um den Rücken zu schützen",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt"
+		],
+		"steps": [
+			"Atme ein, schieb die Hüfte nach hinten und beug die Knie, bis die Oberschenkel parallel zum Boden sind.",
+			"Halte die Ellbogen hoch und die Knie über den Zehen.",
+			"Atme aus und drück dich über die Fersen hoch, bis Hüfte und Knie gestreckt sind und du aufrecht stehst.",
+			"Spann oben die Gesäßmuskeln an, ohne dich nach hinten zu lehnen.",
+			"Mach so viele Wiederholungen wie geplant und senk dich kontrolliert ab."
+		],
+		"cues": [
+			"Ellbogen hoch",
+			"Brust raus",
+			"Knie nach außen",
+			"Über die Fersen drücken",
+			"Core fest"
+		],
+		"mistakes": [
+			"Ellbogen sinken nach vorn",
+			"Knie fallen nach innen",
+			"Runder Rücken",
+			"Band hängt durch"
+		]
+	},
+	"resistance-band-glute-bridge": {
+		"description": "Glute Bridge mit dem Widerstandsband für Gesäßmuskeln, Beinbeuger und Core, für Kraft und Stabilität. Die durchgehende Spannung verstärkt Hüftstreckung und Abduktion.",
+		"breathing": "Atme beim Absenken der Hüfte ein; atme beim Hochheben aus, spann oben an und halte den Core fest.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken oder in den Knien",
+			"Überstreck den unteren Rücken nicht",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Spann den Core an, um die Wirbelsäule zu schützen",
+			"Prüf das Band vor dem Training auf Schäden",
+			"Lass dich im Zweifel fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core und die Gesäßmuskeln an.",
+			"Drück dich über die Fersen hoch, heb die Hüfte Richtung Decke und drück die Knie gegen das Band nach außen.",
+			"Bilde oben eine gerade Linie von den Schultern bis zu den Knien.",
+			"Halte die Spannung eine Sekunde.",
+			"Senk die Hüfte langsam Richtung Boden und halte dabei Spannung im Band.",
+			"Lass die Gesäßmuskeln nie ganz locker."
+		],
+		"cues": [
+			"Gesäß fest anspannen",
+			"Knie nach außen drücken",
+			"Über die Fersen drücken",
+			"Core fest",
+			"Kein Hohlkreuz"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Hohlkreuz im unteren Rücken",
+			"Schwung statt Kontrolle",
+			"Zu hoch, bis ins Hohlkreuz",
+			"Core nicht angespannt",
+			"Über die Zehen statt die Fersen drücken"
+		]
+	},
+	"resistance-band-good-morning": {
+		"description": "Ein Hip Hinge mit dem Widerstandsband für Beinbeuger und Gesäßmuskeln. Stärkt die hintere Kette und verbessert die Bewegung aus der Hüfte; mit dem zunehmenden Widerstand gut zum Kraftaufbau.",
+		"breathing": "Atme beim Vorbeugen ein, spann den Core an und atme aus, während du die Hüfte nach vorn schiebst.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Lass die Knie leicht gebeugt",
+			"Spann den Core an, um die Wirbelsäule zu schützen",
+			"Leg dir ein Handtuch in den Nacken, wenn das Band drückt",
+			"Fang mit einem leichten Band an, um die Technik zu lernen"
+		],
+		"steps": [
+			"Schieb die Hüfte nach hinten und beug dich vor; Rücken gerade, Brust raus.",
+			"Senk den Oberkörper, bis er parallel zum Boden ist oder du die Dehnung in den Beinbeugern spürst.",
+			"Halt unten bei Bedarf kurz inne.",
+			"Spann die Gesäßmuskeln an und schieb die Hüfte nach vorn.",
+			"Richte dich mit neutraler Wirbelsäule wieder auf.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei kontrolliert."
+		],
+		"cues": [
+			"Zuerst Hüfte nach hinten",
+			"Rücken immer gerade",
+			"Zum Aufrichten Gesäß anspannen",
+			"Knie leicht gebeugt",
+			"Core fest"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Knie durchgestreckt",
+			"Aus dem unteren Rücken hochkommen",
+			"Band verrutscht",
+			"Ruckartige Bewegungen"
+		]
+	},
+	"resistance-band-hammer-curl": {
+		"description": "Hammer-Curl mit dem Widerstandsband im neutralen Griff für Bizeps und Unterarme, für Kraft und Definition in den Armen. Die durchgehende Spannung fördert den Muskelaufbau, und das Band passt in jede Tasche fürs Training zu Hause.",
+		"breathing": "Atme beim Absenken ein und beim Hochcurlen aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Wähl ein Band, mit dem du alle Wiederholungen sauber schaffst.",
+			"Nicht bei akuten Ellbogenschmerzen.",
+			"Halte die Handgelenke neutral, um sie nicht zu überlasten."
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht, die Schultern hinten.",
+			"Atme ein und curl die Hände zu den Schultern, indem du die Ellbogen beugst; die Oberarme bleiben ruhig.",
+			"Spann oben den Bizeps an, die Hände nah an den Schultern.",
+			"Atme aus und senk die Hände langsam ab, bis die Arme ganz gestreckt sind; halt dabei gegen das Band.",
+			"Mach so viele Wiederholungen wie geplant und bleib die ganze Zeit im neutralen Griff."
+		],
+		"cues": [
+			"Ellbogen eng am Körper.",
+			"Handflächen zeigen nach innen.",
+			"Kontrolliert absenken.",
+			"Oben anspannen."
+		],
+		"mistakes": [
+			"Schwung mit dem Körper holen.",
+			"Ellbogen wandern nach außen.",
+			"Unten nicht ganz gestreckt.",
+			"Handgelenke knicken beim Curlen ab."
+		]
+	},
+	"resistance-band-hammer-grip-pull-up": {
+		"description": "Vertikales Ziehen im neutralen Griff mit Unterstützung durch ein Widerstandsband, für Latissimus und Bizeps. Baut Kraft in Rücken und Armen auf und bringt Anfänger gelenkschonend zu Klimmzügen ohne Band.",
+		"breathing": "Atme beim Absenken ein und beim Hochziehen kräftig aus; spann dabei den Core an.",
+		"safety": [
+			"Wähl ein Band, mit dem du 8–12 kontrollierte Wiederholungen schaffst",
+			"Prüf das Band vor dem Training auf Verschleiß",
+			"Nicht bei akuten Schmerzen in Schulter oder Ellbogen",
+			"Nimm zum Ein- und Aussteigen eine Box",
+			"Halte die Füße von der Stange fern",
+			"Brich ab, wenn der Griff mitten im Satz nachlässt"
+		],
+		"steps": [
+			"Häng mit ganz gestreckten Armen und angespanntem Core, der Körper gerade.",
+			"Zieh die Schulterblätter nach unten und hinten, um den Zug einzuleiten.",
+			"Zieh die Ellbogen Richtung Hüfte, bis das Kinn über der Stange ist.",
+			"Spann oben den Rücken an und halt kurz inne.",
+			"Lass dich langsam ab, bis die Arme ganz gestreckt sind; halt dabei gegen den Zug des Bands.",
+			"Bleib die ganze Zeit kontrolliert, ohne zu schwingen."
+		],
+		"cues": [
+			"Schultern runter",
+			"Ellbogen zur Hüfte",
+			"Core fest, kein Schwung",
+			"Unten ganz strecken",
+			"Oben anspannen",
+			"Handgelenke neutral"
+		],
+		"mistakes": [
+			"Kipping oder Schwung",
+			"Schultern hochziehen",
+			"Keine volle Bewegungsamplitude",
+			"Ellbogen ausgestellt",
+			"Griff zu eng oder zu weit",
+			"Spannung im Core verlieren"
+		]
+	},
+	"resistance-band-hamstring-curl": {
+		"description": "Beinbeuger-Curl mit dem Widerstandsband, der die Beinbeuger über kontrolliertes Beugen im Knie isoliert. Baut Kraft, Ausdauer und Stabilität auf und beugt Verletzungen vor, zu Hause wie im Gym.",
+		"breathing": "Atme beim Beugen aus und beim Zurückführen ein; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Nicht bei akuten Knieschmerzen",
+			"Senk kontrolliert ab, um Überlastung zu vermeiden",
+			"Leg etwas unter, wenn das Band an der Haut scheuert"
+		],
+		"steps": [
+			"Atme aus, beug das Knie und zieh die Ferse Richtung Gesäß; spann dabei die Beinbeuger an.",
+			"Halt am Endpunkt kurz inne.",
+			"Atme ein und streck das Bein langsam zurück in die Ausgangsposition; halte das Band unter Kontrolle.",
+			"Halte die Hüfte stabil und vermeide ein Hohlkreuz.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Oben Beinbeuger anspannen",
+			"Kontrolliert zurück",
+			"Hüfte unten und stabil",
+			"Knie bleibt in der Spur",
+			"Core fest",
+			"Ferse zum Gesäß"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Bein zurückschnellen lassen",
+			"Mit Schwung arbeiten",
+			"Hüfte hebt ab",
+			"Keine volle Bewegung"
+		]
+	},
+	"resistance-band-high-chest-fly": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die untere Brust: Du führst die Arme von oben nach unten zusammen. Baut mit durchgehender Spannung Kraft und Muskelmasse in der Brust auf.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Ziehen und Anspannen aus.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, damit nichts zurückschnellt.",
+			"Nicht bei akutem Schulter-Impingement.",
+			"Nimm ein leichteres Band, wenn die Technik nachlässt.",
+			"Geh mit den Schultern nicht weiter, als die Brust sich angenehm dehnen lässt.",
+			"Spann den Core an, um ein Hohlkreuz zu vermeiden."
+		],
+		"steps": [
+			"Spann die Brust an und zieh die Griffe im Bogen nach unten vor den Körper.",
+			"Führ die Hände auf Höhe der unteren Brust zusammen und spann die Brust an.",
+			"Führ die Bewegung langsam zurück in die Ausgangsposition und halte die Spannung.",
+			"Halte den Core angespannt und den Körper die ganze Zeit stabil.",
+			"Mach so viele Wiederholungen wie geplant, ohne Schwung."
+		],
+		"cues": [
+			"Unten Brust anspannen.",
+			"Ellbogen fixiert und leicht gebeugt.",
+			"Im Bogen, nicht gerade.",
+			"Schultern nach hinten unten.",
+			"Dehnung in der Brust spüren."
+		],
+		"mistakes": [
+			"Ellbogen durchgestreckt, Gelenke belastet.",
+			"Schwung oder Wippen mit dem Körper.",
+			"Schultern zu weit nach hinten.",
+			"Schultern beim Zurückführen nach vorn gerollt.",
+			"Zu fest zugreifen."
+		]
+	},
+	"resistance-band-high-to-low-wood-chop": {
+		"description": "Wood Chop mit dem Widerstandsband von oben nach unten für schräge Bauchmuskeln, Bauch und Schultern. Baut Rotationskraft und Stabilität im Core auf; beliebt im funktionellen Training und zur Verletzungsprävention.",
+		"breathing": "Atme beim Ziehen aus; atme beim kontrollierten Zurückführen ein.",
+		"safety": [
+			"Prüf Band und Ankerpunkt vor dem Training",
+			"Lass das Band unter Spannung nicht los",
+			"Saubere Technik geht vor Widerstand",
+			"Sorg für einen sicheren Stand"
+		],
+		"steps": [
+			"Dreh Oberkörper und Hüfte und zieh das Band diagonal nach unten vor dem Körper vorbei.",
+			"Halte die Arme weitgehend gestreckt und bring die Bewegung aus dem Core.",
+			"Ende mit den Händen am gegenüberliegenden Knie, den Körper vom Ankerpunkt weggedreht.",
+			"Kehr langsam in die Ausgangsposition zurück und halt dabei gegen den Zug des Bands.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Aus dem Core arbeiten",
+			"Arme gestreckt",
+			"Hüfte dreht mit",
+			"Bauch immer fest"
+		],
+		"mistakes": [
+			"Ruckartig am Band reißen",
+			"Arme führen die Bewegung",
+			"Core zu wenig angespannt",
+			"Ungleichmäßige Drehung"
+		]
+	},
+	"resistance-band-horizontal-shrug": {
+		"description": "Eine Übung mit dem Widerstandsband, bei der du die Schulterblätter zurückziehst, für Rhomboiden und mittleren Trapez. Verbessert die Haltung und die Stabilität der Schulterblätter; du ziehst horizontal, ohne die Arme anzuheben.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Auseinanderziehen des Bands aus.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Nacken oder Schulter.",
+			"Nimm ein leichtes Band, bis die Technik sitzt.",
+			"Halte die Wirbelsäule neutral, um Überlastung zu vermeiden."
+		],
+		"steps": [
+			"Zieh die Schulterblätter zusammen, um den Zug einzuleiten.",
+			"Zieh das Band horizontal vor der Brust auseinander, die Arme bleiben gestreckt.",
+			"Zieh die Schulterblätter ganz zurück, bis die Arme ein T bilden.",
+			"Halt kurz inne und spür die Spannung im oberen Rücken.",
+			"Führ das Band langsam zurück und lass die Schulterblätter wieder nach vorn gleiten.",
+			"Halte die Spannung und wiederhole."
+		],
+		"cues": [
+			"Schulterblätter zusammen, als hältst du einen Stift dazwischen.",
+			"Arme gestreckt, aus dem Rücken arbeiten.",
+			"Schultern nicht hochziehen.",
+			"Blick nach vorn, Brust raus."
+		],
+		"mistakes": [
+			"Ellbogen zu stark gebeugt, wird zum Rudern.",
+			"Schultern zu den Ohren ziehen.",
+			"Schwung statt Kontrolle.",
+			"Hohlkreuz im unteren Rücken."
+		]
+	},
+	"resistance-band-incline-chest-press": {
+		"description": "Eine Übung mit dem Widerstandsband, die Schrägbankdrücken nachahmt, für obere Brust, vordere Schultern und Trizeps. Baut Kraft und Muskelmasse im Oberkörper auf und lässt sich zu Hause gut anpassen.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Drücken kräftig aus und spann dabei den Core an.",
+		"safety": [
+			"Prüf die Bänder vor dem Training auf Schäden",
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Nicht bei akutem Schulter-Impingement",
+			"Fang mit einem leichteren Band an, bis die Technik sitzt",
+			"Wärm zuerst Schultern und Brust auf"
+		],
+		"steps": [
+			"Atme aus und drück die Hände im 45-Grad-Winkel nach vorn oben, bis die Arme fast gestreckt sind.",
+			"Spann oben die obere Brust an.",
+			"Atme ein und führ die Hände langsam zurück auf Brusthöhe; halt dabei gegen den Zug des Bands.",
+			"Halte den Core angespannt und den Stand die ganze Zeit stabil.",
+			"Mach so viele Wiederholungen wie geplant, ohne die Ellbogen durchzustrecken."
+		],
+		"cues": [
+			"Schultern nach hinten unten",
+			"Aus der oberen Brust drücken",
+			"Ellbogen bei 45 Grad",
+			"Handgelenke gerade",
+			"Oben anspannen"
+		],
+		"mistakes": [
+			"Ellbogen weit ausgestellt",
+			"Hohlkreuz im unteren Rücken",
+			"Mit Schwung drücken",
+			"Schultern ziehen hoch",
+			"Nicht ganz zurückgeführt"
+		]
+	},
+	"resistance-band-kneeling-lat-pull-down": {
+		"description": "Vertikales Ziehen mit dem Widerstandsband für Latissimus und oberen Rücken, um Kraft aufzubauen. Eine beliebte Alternative zum Latzug am Kabel, die sich gut zu Hause machen lässt.",
+		"breathing": "Atme ein, während du die Arme nach oben streckst, und atme aus, während du das Band nach unten ziehst.",
+		"safety": [
+			"Prüf vor dem Ziehen, ob der Ankerpunkt sicher ist",
+			"Prüf das Band auf Risse oder Verschleiß",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Spann Core und Gesäß an, um aufrecht zu knien.",
+			"Leite den Zug ein, indem du die Ellbogen nach unten und hinten ziehst.",
+			"Zieh das Band, bis die Hände auf Schulterhöhe sind.",
+			"Zieh unten die Schulterblätter zusammen.",
+			"Streck die Arme langsam zurück in die Ausgangsposition.",
+			"Halte die ganze Zeit Spannung im Band."
+		],
+		"cues": [
+			"Ellbogen zu den Hosentaschen",
+			"Brust raus",
+			"Rippen unten",
+			"Latissimus anspannen"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Schultern hochziehen",
+			"Mit Schwung arbeiten",
+			"Auf die Fersen zurücksetzen"
+		]
+	},
+	"resistance-band-kneeling-pallof-press": {
+		"description": "Eine Anti-Rotationsübung im Knien mit dem Widerstandsband für schräge Bauchmuskeln und tiefe Core-Muskulatur. Baut Stabilität auf, damit du Drehkräften standhältst, und verbessert Haltung und sportliche Leistung.",
+		"breathing": "Atme zur Vorbereitung ein, atme beim Wegdrücken aus und halte den Core durchgehend angespannt, damit du dich nicht verdrehst.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, damit er sich nicht löst.",
+			"Wähl ein Band, mit dem die Technik sauber bleibt.",
+			"Brich ab bei stechenden Schmerzen in Rücken oder Schultern.",
+			"Knie auf weichem Untergrund, um die Knie zu schonen.",
+			"Halte die Wirbelsäule neutral, um Überlastung zu vermeiden."
+		],
+		"steps": [
+			"Spann den Core an und streck die Arme von der Brust aus gerade nach vorn.",
+			"Halt gegen den Zug des Bands, damit sich der Oberkörper nicht dreht; Hüfte und Schultern zeigen nach vorn.",
+			"Halte die gestreckte Position 1–2 Sekunden.",
+			"Führ die Hände langsam zurück zur Brust und bleib dabei stabil.",
+			"Mach so viele Wiederholungen wie geplant und wechsle dann die Seite."
+		],
+		"cues": [
+			"Spann an, als käme ein Schlag.",
+			"Schultern nach hinten unten.",
+			"Hüfte und Schultern nach vorn.",
+			"Rippen unten, kein Hohlkreuz.",
+			"Blick nach vorn."
+		],
+		"mistakes": [
+			"Oberkörper dreht zum Ankerpunkt.",
+			"Hohlkreuz oder runder Rücken.",
+			"Schultern hochziehen.",
+			"Schwung statt Kontrolle.",
+			"Core nicht richtig angespannt."
+		]
+	},
+	"resistance-band-lat-pull-down": {
+		"description": "Vertikales Ziehen mit Widerstandsbändern, die über dir befestigt sind, für Latissimus und oberen Rücken, um Kraft aufzubauen. Ideal fürs Training zu Hause mit wenig Ausrüstung.",
+		"breathing": "Atme ein, während du die Arme nach oben streckst; atme aus, während du das Band nach unten ziehst.",
+		"safety": [
+			"Prüf, ob der Ankerpunkt sicher ist",
+			"Prüf das Band vor dem Training auf Risse",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Zieh die Schulterblätter nach unten und hinten.",
+			"Zieh das Band zur oberen Brust, indem du die Ellbogen an die Seiten führst.",
+			"Spann unten den Latissimus fest an.",
+			"Streck die Arme langsam zurück in die Ausgangsposition und halt dabei gegen den Zug.",
+			"Halte die Brust oben und den Core die ganze Zeit angespannt."
+		],
+		"cues": [
+			"Ellbogen nach unten",
+			"Brust raus",
+			"Schultern weg von den Ohren",
+			"Achseln zusammendrücken"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Mit Schwung arbeiten",
+			"Zu weit nach hinten lehnen",
+			"Ellbogen zu weit ausgestellt"
+		]
+	},
+	"resistance-band-lateral-raise": {
+		"description": "Eine Übung mit dem Widerstandsband, die die seitlichen Schultern isoliert, für breitere und stabilere Schultern. Die durchgehende Spannung baut Kraft und Muskelmasse im Oberkörper auf, auf jedem Trainingsniveau.",
+		"breathing": "Atme beim Heben der Arme aus; atme beim Absenken ein und halte den Core angespannt.",
+		"safety": [
+			"Wähl ein Band, mit dem du alle Wiederholungen kontrolliert schaffst",
+			"Heb nicht über Schulterhöhe, um Überlastung zu vermeiden",
+			"Spann den Core an, um den unteren Rücken zu schützen",
+			"Fang mit einem leichteren Band an, wenn die Übung neu für dich ist"
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht mit geradem Rücken.",
+			"Lass die Ellbogen leicht gebeugt und heb die Arme seitlich an.",
+			"Heb, bis die Arme parallel zum Boden sind und ein T bilden.",
+			"Halt oben kurz inne und spann die seitlichen Schultern an.",
+			"Senk die Arme langsam ab und halt dabei gegen den Zug des Bands."
+		],
+		"cues": [
+			"Ellbogen führen",
+			"Schultern weg von den Ohren",
+			"Oben Schultern anspannen",
+			"Kontrolliert absenken"
+		],
+		"mistakes": [
+			"Arme mit Schwung hochreißen",
+			"Schultern hochziehen",
+			"Ellbogen durchgestreckt",
+			"Band schnell zurückschnellen lassen"
+		]
+	},
+	"resistance-band-lateral-walk": {
+		"description": "Seitschritte mit einem Mini-Band für Hüftabduktoren und Gesäßmuskeln. Bauen Stabilität auf und beugen Verletzungen im Unterkörper vor; ideal zum Aufwärmen, in der Reha und für die sportliche Leistung.",
+		"breathing": "Atme aus, wenn du gegen den Widerstand zur Seite trittst; atme ein, wenn du den hinteren Fuß nachziehst.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Hüfte oder Knie",
+			"Prüf, ob das Band unbeschädigt ist",
+			"Brich ab bei stechenden Schmerzen",
+			"Lass dich bei Verletzungen fachlich beraten"
+		],
+		"steps": [
+			"Verlager das Gewicht auf eine Seite.",
+			"Tritt mit dem anderen Fuß zur Seite; halte Spannung im Band und die Knie über den Zehen.",
+			"Zieh den hinteren Fuß nach, aber nicht enger als hüftbreit.",
+			"Bleib die ganze Zeit gleich tief in der Hocke.",
+			"Mach so viele Schritte wie geplant und wechsle dann die Richtung."
+		],
+		"cues": [
+			"Tief in der Hocke bleiben",
+			"Über die Fersen drücken",
+			"Knie in Richtung Zehen",
+			"Hüfte gerade, nicht kippen"
+		],
+		"mistakes": [
+			"Knie fallen nach innen",
+			"Zu aufrecht stehen",
+			"Band hängt durch",
+			"Hüpfende oder ruckartige Schritte"
+		]
+	},
+	"resistance-band-low-chest-fly": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die obere Brust über die horizontale Adduktion, für Kraft und Definition. Die durchgehende Spannung fördert den Muskelaufbau und formt den Oberkörper.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Ziehen und Anspannen aus.",
+		"safety": [
+			"Wähl ein passendes Band",
+			"Keine ruckartigen Bewegungen",
+			"Brich ab bei Schulterschmerzen",
+			"Wärm zuerst die Schultern auf",
+			"Halte die Wirbelsäule neutral"
+		],
+		"steps": [
+			"Zieh die Arme im Bogen nach oben vor den Körper, Richtung Brustmitte.",
+			"Spann am Endpunkt die Brust an.",
+			"Führ die Arme langsam zurück und halt dabei gegen den Zug des Bands.",
+			"Halte die Ellbogen die ganze Zeit leicht gebeugt.",
+			"Halte den Core angespannt und den Körper stabil."
+		],
+		"cues": [
+			"Brust fest anspannen",
+			"Ellbogen locker, nicht durchgestreckt",
+			"Im Bogen, als umarmst du einen Baum",
+			"Kontrolliert zurück",
+			"Stabiler Stand"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Ellbogen durchgestreckt",
+			"Schultern überdehnt",
+			"Nach hinten lehnen, um Kraft zu holen",
+			"Keine volle Bewegung"
+		]
+	},
+	"resistance-band-low-to-high-wood-chop": {
+		"description": "Eine Rotationsübung mit dem Band, die eine Hackbewegung nach oben nachahmt, für schräge Bauchmuskeln und Core. Baut Rotationskraft und Stabilität auf, dazu funktionelle Kraft und Koordination im ganzen Körper.",
+		"breathing": "Atme beim Zurückführen ein; atme bei der Drehung kräftig aus und spann dabei den Core an.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher",
+			"Wähl ein passendes Band",
+			"Nicht bei akuten Rückenschmerzen",
+			"Halte die Wirbelsäule neutral",
+			"Fang leicht an, bis die Technik sitzt",
+			"Brich ab bei stechenden Schmerzen"
+		],
+		"steps": [
+			"Spann den Core an und halte die Wirbelsäule neutral.",
+			"Dreh Hüfte und Oberkörper und zieh das Band diagonal nach oben vor dem Körper vorbei.",
+			"Halte die Arme gestreckt wie Hebel; der Blick folgt den Händen.",
+			"Dreh den hinteren Fuß auf dem Ballen mit, um die Drehung zu unterstützen.",
+			"Führ die Hände oben bis auf Höhe der gegenüberliegenden Schulter.",
+			"Kehr kontrolliert in die Ausgangsposition zurück und halt dabei gegen den Zug des Bands.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Aus der Hüfte starten",
+			"Core fest",
+			"Arme als Hebel",
+			"Hinteren Fuß mitdrehen",
+			"Blick auf die Hände",
+			"Auf dem Rückweg dagegenhalten"
+		],
+		"mistakes": [
+			"Nur mit den Armen ziehen",
+			"Runder Rücken",
+			"Band zurückschnellen lassen",
+			"Arme zu stark gebeugt",
+			"Schlechter Stand",
+			"Andere Seite vernachlässigen"
+		]
+	},
+	"resistance-band-lunge": {
+		"description": "Eine einbeinige Übung für den Unterkörper mit dem Widerstandsband unter dem vorderen Fuß, für Quadrizeps, Gesäßmuskeln und Beinbeuger. Baut Kraft, Muskelmasse und Stabilität auf; ideal für funktionelles Training und ein besseres Gleichgewicht.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; atme beim Hochdrücken kräftig aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Wähl einen Widerstand, mit dem die Technik sauber bleibt",
+			"Brich ab bei stechenden Schmerzen in Knie oder Hüfte",
+			"Halt dich bei Bedarf irgendwo fest, um das Gleichgewicht zu halten",
+			"Nicht bei akuter Instabilität im Knie"
+		],
+		"steps": [
+			"Tritt mit dem linken Fuß nach hinten; die Füße bleiben für mehr Stabilität hüftbreit.",
+			"Beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Drück dich über die vordere Ferse hoch, streck die Knie und kehr in die Ausgangsposition zurück.",
+			"Wechsle das Bein, wenn du alle Wiederholungen auf einer Seite gemacht hast.",
+			"Halte den Oberkörper die ganze Zeit aufrecht und das Gewicht gleichmäßig verteilt.",
+			"Halte das vordere Knie über den Zehen, ohne dass es nach innen kippt."
+		],
+		"cues": [
+			"Über die vordere Ferse drücken",
+			"Knie über den Zehen",
+			"Core fest, Brust raus",
+			"Für mehr Stabilität breit nach hinten treten",
+			"Nicht nach vorn lehnen"
+		],
+		"mistakes": [
+			"Vorderes Knie weit über die Zehen",
+			"Oberkörper kippt nach vorn",
+			"Hinteres Knie federt vom Boden",
+			"Füße ungleich gesetzt",
+			"Knie kippt nach innen"
+		]
+	},
+	"resistance-band-negative-pull-up": {
+		"description": "Die exzentrische Absenkphase des Klimmzugs mit Unterstützung durch ein Widerstandsband, für Latissimus, Trapez und Bizeps. Baut Zugkraft und Ausdauer im Oberkörper auf, bis du volle Klimmzüge schaffst.",
+		"breathing": "Spann oben den Core an und atme ein; atme beim kontrollierten Absenken langsam aus.",
+		"safety": [
+			"Prüf, ob die Klimmzugstange sicher befestigt ist.",
+			"Wähl ein Band, das dich fordert, ohne dass du versagst.",
+			"Nicht bei akuten Schmerzen in Schulter oder Ellbogen.",
+			"Wärm zuerst Schultern und Rücken auf.",
+			"Lass dich nicht schneller ab, als du kontrollieren kannst."
+		],
+		"steps": [
+			"Greif die Stange im Obergriff, die Daumen umschließen sie.",
+			"Spann den Core an und zieh die Schulterblätter zurück.",
+			"Lass dich langsam ab, indem du die Arme über 3–7 Sekunden streckst.",
+			"Halte den Körper gerade, ohne zu schwingen.",
+			"Streck die Arme ganz durch, bis du locker hängst.",
+			"Steig aus dem Band und geh für die nächste Wiederholung über eine Box wieder nach oben."
+		],
+		"cues": [
+			"Schulterblätter nach unten ziehen.",
+			"Ellbogen nah am Körper.",
+			"Voll gegen die Schwerkraft halten.",
+			"Core fest, kein Kipping.",
+			"Nur kontrolliert absenken."
+		],
+		"mistakes": [
+			"Zu schnell von der Stange fallen.",
+			"Schwingen oder Kipping.",
+			"Griff rutscht ab.",
+			"Schultern unten überstreckt.",
+			"Mit den Beinen beim Absenken helfen."
+		]
+	},
+	"resistance-band-overhead-pull-apart": {
+		"description": "Eine Übung mit dem Widerstandsband, bei der du das Band über dem Kopf auseinanderziehst, für hintere Schultern, Rhomboiden und Trapez. Verbessert Haltung und Stabilität der Schultern; ideal zum Aufwärmen oder als Ergänzungsübung.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Auseinanderziehen des Bands aus und spann dabei den Core an.",
+		"safety": [
+			"Wähl ein passendes Band",
+			"Nicht bei akuten Schulterschmerzen",
+			"Brich ab bei stechenden Beschwerden",
+			"Spann den Core an, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Atme ein und mach dich bereit zum Ziehen.",
+			"Atme aus und zieh das Band auseinander, indem du die Schulterblätter zusammenziehst.",
+			"Senk das Band im Bogen hinter dem Kopf bis auf Schulterhöhe.",
+			"Halt kurz inne und spür die Spannung im oberen Rücken.",
+			"Atme ein und führ das Band langsam und kontrolliert zurück über den Kopf.",
+			"Bleib die ganze Zeit aufrecht."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Schultern unten",
+			"Ellbogen leicht gebeugt",
+			"Kontrolliert zurück",
+			"Aufrecht bleiben"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Mit Schwung arbeiten",
+			"Runder oberer Rücken",
+			"Ellbogen zu stark gebeugt",
+			"Band zurückschnellen lassen"
+		]
+	},
+	"resistance-band-overhead-squat": {
+		"description": "Eine Kniebeuge für den ganzen Körper, bei der du ein Widerstandsband über dem Kopf hältst. Sie trainiert Quadrizeps und Gesäßmuskeln, fordert Schultern und Core und verbessert Stabilität, Gleichgewicht und Beweglichkeit.",
+		"breathing": "Atme beim Absenken in die Kniebeuge ein; atme beim Hochdrücken aus und halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Nicht bei Problemen mit Schulter oder Handgelenk",
+			"Fang mit einem leichten Band an",
+			"Sorg für einen sicheren Stand",
+			"Geh nicht über deine Beweglichkeit hinaus",
+			"Lass dich bei Schmerzen fachlich beraten",
+			"Halte Ferse, Großzehen- und Kleinzehenballen am Boden"
+		],
+		"steps": [
+			"Spann den Core an, Brust raus, Wirbelsäule neutral.",
+			"Beug die Knie und schieb die Hüfte nach hinten, um in die Kniebeuge zu gehen.",
+			"Halte die Arme über dem Kopf gestreckt und das Band gespannt.",
+			"Geh runter, bis die Oberschenkel parallel zum Boden sind.",
+			"Drück dich über die Fersen hoch und streck Hüfte und Knie.",
+			"Halte den Oberkörper die ganze Zeit aufrecht und die Knie in Linie.",
+			"Kehr in die ganz gestreckte Ausgangsposition zurück."
+		],
+		"cues": [
+			"Brust raus",
+			"Knie über den Zehen",
+			"Ins Band drücken",
+			"Über die Fersen drücken",
+			"Core fest",
+			"Arme durchgestreckt"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Knie fallen nach innen",
+			"Nach vorn lehnen",
+			"Arme wandern nach vorn",
+			"Nicht tief genug",
+			"Zu wenig Spannung im Band"
+		]
+	},
+	"resistance-band-overhead-tricep-extension": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband über dem Kopf für den Trizeps, mit Betonung auf dem langen Kopf. Baut Kraft und Muskelmasse in den Armen auf; mit dem zunehmenden Widerstand gut fürs Training zu Hause.",
+		"breathing": "Atme beim Absenken ein und beim Strecken der Arme über dem Kopf aus. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Fixier das Band unter beiden Füßen, damit es nicht verrutscht.",
+			"Wähl ein Band, mit dem die Technik streng sauber bleibt.",
+			"Streck oben die Ellbogen nicht ganz durch.",
+			"Brich ab bei stechenden Schmerzen in Ellbogen oder Schulter.",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen."
+		],
+		"steps": [
+			"Spann den Core an und halte die Oberarme ruhig.",
+			"Atme aus und streck die Ellbogen, bis du das Band über den Kopf gedrückt hast und die Arme fast gestreckt sind.",
+			"Spann oben den Trizeps an.",
+			"Atme ein und beug die Ellbogen langsam, bis die Hände hinter dem Kopf sind.",
+			"Halte die ganze Zeit Spannung im Band.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei kontrolliert."
+		],
+		"cues": [
+			"Ellbogen nah an den Ohren.",
+			"Oberarme fixiert.",
+			"Arme ganz strecken.",
+			"Kontrolliert absenken.",
+			"Core fest."
+		],
+		"mistakes": [
+			"Ellbogen nach außen ausgestellt.",
+			"Hohlkreuz im unteren Rücken.",
+			"Schwung aus den Schultern.",
+			"Keine volle Bewegungsamplitude.",
+			"Band schnell zurückschnellen lassen."
+		]
+	},
+	"resistance-band-pallof-hold": {
+		"description": "Eine isometrische Anti-Rotationsübung mit dem Widerstandsband für schräge Bauchmuskeln und tiefe Bauchmuskulatur. Baut Stabilität in der Wirbelsäule auf, beugt Verletzungen vor und hilft bei den großen Grundübungen.",
+		"breathing": "Atme vor dem Wegdrücken tief ein und spann den Core an; atme beim Halten langsam aus und halte den Druck im Bauchraum.",
+		"safety": [
+			"Nimm einen sicheren Ankerpunkt, damit nichts verrutscht.",
+			"Wähl ein Band, mit dem die Technik sauber bleibt.",
+			"Nicht bei akuten Schmerzen im unteren Rücken.",
+			"Prüf das Band vor dem Training auf Schäden.",
+			"Brich ab bei stechenden Schmerzen in Rumpf oder Schultern."
+		],
+		"steps": [
+			"Geh vom Ankerpunkt weg, bis das Band gespannt ist.",
+			"Spann den Core und die Gesäßmuskeln an.",
+			"Drück die Hände gerade nach vorn, bis die Arme ganz gestreckt sind.",
+			"Halte die Position, ohne den Oberkörper zu verdrehen.",
+			"Atme gleichmäßig weiter und halt gegen den Zug.",
+			"Führ die Hände langsam zurück zur Brust.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Spann an, als käme ein Schlag.",
+			"Hüfte und Schultern nach vorn.",
+			"Blick nach vorn, nicht verdrehen.",
+			"Gesäß fest für mehr Stabilität.",
+			"Schultern nach hinten unten."
+		],
+		"mistakes": [
+			"Oberkörper dreht zum Ankerpunkt.",
+			"Hohlkreuz oder runder unterer Rücken.",
+			"Schultern hochziehen.",
+			"Vom Band weglehnen.",
+			"Zu lange die Luft anhalten."
+		]
+	},
+	"resistance-band-pallof-press": {
+		"description": "Eine Anti-Rotationsübung mit dem Widerstandsband für schräge Bauchmuskeln und den queren Bauchmuskel. Baut Stabilität im Core auf, damit du Drehkräften standhältst; beliebt zur Verletzungsprävention und für funktionelle Kraft.",
+		"breathing": "Atme vor dem Wegdrücken ein und spann den Core an; atme beim Strecken der Arme und Halten aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden.",
+			"Nimm einen stabilen Ankerpunkt, der sich nicht bewegt.",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt.",
+			"Brich ab, wenn der untere Rücken schmerzt."
+		],
+		"steps": [
+			"Spann den Core und die Gesäßmuskeln an.",
+			"Drück das Band gerade nach vorn, bis die Arme ganz gestreckt sind.",
+			"Halt gegen den Zug zur Seite, damit der Oberkörper gerade bleibt.",
+			"Halte die gestreckte Position 2 Sekunden.",
+			"Führ die Hände langsam zurück zur Brust und halt dabei weiter dagegen.",
+			"Wechsle die Seite, wenn du alle Wiederholungen gemacht hast."
+		],
+		"cues": [
+			"Spann an, als käme ein Schlag.",
+			"Hüfte und Schultern nach vorn.",
+			"Gerade drücken, nicht abdriften.",
+			"Wirbelsäule neutral."
+		],
+		"mistakes": [
+			"Oberkörper dreht zum Ankerpunkt.",
+			"Hohlkreuz im unteren Rücken.",
+			"Schwung statt Kontrolle.",
+			"Schultern hochgezogen."
+		]
+	},
+	"resistance-band-pallof-press-walk-out": {
+		"description": "Eine dynamische Anti-Rotationsübung mit dem Band, bei der du vom Ankerpunkt weggehst und dabei stabil bleiben musst. Sie trainiert Bauch und schräge Bauchmuskeln und baut Rotationskraft und Kontrolle auf.",
+		"breathing": "Atme vor dem Losgehen ein; atme langsam aus und halte den Core die ganze Bewegung über fest angespannt.",
+		"safety": [
+			"Prüf, ob der Ankerpunkt sicher und stabil ist.",
+			"Brich sofort ab bei stechenden Schmerzen im unteren Rücken.",
+			"Lass das Band nicht zum Körper zurückschnellen."
+		],
+		"steps": [
+			"Spann den Core fest an und halte die Arme gestreckt vor der Brust.",
+			"Geh mit kleinen, kontrollierten Schritten vom Ankerpunkt weg, damit die Spannung im Band zunimmt.",
+			"Halt gegen den Zug des Bands, damit sich der Oberkörper nicht zum Ankerpunkt dreht.",
+			"Wenn du die größte Entfernung erreicht hast, geh langsam zum Ankerpunkt zurück.",
+			"Halte den Core angespannt und die Arme die ganze Bewegung über gestreckt."
+		],
+		"cues": [
+			"Core fest anspannen",
+			"Arme gestreckt nach vorn",
+			"Gegen die Drehung halten",
+			"Kleine, kontrollierte Schritte",
+			"Schultern zeigen nach vorn"
+		],
+		"mistakes": [
+			"Oberkörper dreht sich mit",
+			"Ellbogen gebeugt",
+			"Zu große oder zu schnelle Schritte",
+			"Vom Ankerpunkt weglehnen"
+		]
+	},
+	"resistance-band-pull-through": {
+		"description": "Ein Hip Hinge mit einem Widerstandsband, das hinter dir befestigt ist, für Gesäßmuskeln und Beinbeuger. Stärkt die hintere Kette; mit durchgehender Spannung gut für Muskelaufbau, Power und zum Aufwärmen.",
+		"breathing": "Atme ein, während du die Hüfte nach hinten schiebst, spann den Core an und atme kräftig aus, während du die Hüfte nach vorn bringst.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht",
+			"Dehn das Band nicht über das 2,5-Fache seiner Länge",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schützen",
+			"Bleib im kontrollierten Tempo, ohne zu rucken",
+			"Leg scharfkantigen Schmuck ab, damit das Band nicht reißt"
+		],
+		"steps": [
+			"Beug dich aus der Hüfte und schieb das Gesäß nach hinten Richtung Ankerpunkt.",
+			"Halte die Wirbelsäule neutral und die Knie leicht gebeugt, während du den Oberkörper absenkst.",
+			"Spür die Dehnung in den Beinbeugern, ohne den Rücken zu runden.",
+			"Spann die Gesäßmuskeln an und bring die Hüfte nach vorn.",
+			"Streck oben die Hüfte ganz durch und halte den Core angespannt.",
+			"Lass das Band kontrolliert zurück in die gebeugte Position ziehen.",
+			"Mach so viele Wiederholungen wie geplant."
+		],
+		"cues": [
+			"Hüfte nach hinten",
+			"Gesäß fest anspannen",
+			"Arme gestreckt",
+			"Wirbelsäule immer neutral",
+			"Aus der Hüfte arbeiten",
+			"Core fest"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Mit den Armen ziehen",
+			"Überstrecken oben",
+			"Hocken statt aus der Hüfte beugen",
+			"Band zurückschnellen lassen",
+			"Zu weit nach vorn lehnen"
+		]
+	},
+	"resistance-band-pull-up": {
+		"name": "Widerstandsband-Klimmzug im Obergriff",
+		"description": "Vertikales Ziehen mit Unterstützung durch ein Widerstandsband, das über die Klimmzugstange gelegt ist, für Latissimus und Bizeps. Baut Zugkraft im Oberkörper auf; gesteigert wird über die Stärke des Bands.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochziehen aus und halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Prüf das Band auf Risse",
+			"Befestige das Band sicher",
+			"Kein Kipping",
+			"Stell das Knie ins Band, damit es weniger leicht zurückschnellt"
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schultern zurück.",
+			"Zieh die Ellbogen nach unten und hinten, bis das Kinn über der Stange ist.",
+			"Spann oben den Latissimus an.",
+			"Lass dich langsam und kontrolliert ab.",
+			"Streck unten die Arme ganz durch, bevor du die nächste Wiederholung machst."
+		],
+		"cues": [
+			"Ellbogen nach unten",
+			"Schulterblätter zusammen",
+			"Körper gerade",
+			"Kontrolliert ablassen"
+		],
+		"mistakes": [
+			"Mit dem Körper schwingen",
+			"Nur halbe Bewegung",
+			"Schultern hochziehen",
+			"Griff zu breit"
+		]
+	},
+	"resistance-band-push-up": {
+		"description": "Liegestütz mit einem Band, das über den oberen Rücken läuft und den Widerstand nach oben hin steigert. Trainiert Brust, Schultern und Trizeps und baut Kraft im Oberkörper und Stabilität im Core auf.",
+		"breathing": "Atme beim Absenken ein und beim Hochdrücken aus. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden.",
+			"Wähl ein passendes Band.",
+			"Brich ab bei Schmerzen in Schulter oder Handgelenk.",
+			"Nicht bei akuten Verletzungen im Oberkörper.",
+			"Dehn das Band nicht zu stark."
+		],
+		"steps": [
+			"Atme ein und beug die Ellbogen, um die Brust Richtung Boden zu senken; die Ellbogen bleiben im 45-Grad-Winkel.",
+			"Halt unten kurz inne, die Oberarme parallel zum Boden.",
+			"Atme aus und drück dich über die Handflächen hoch, bis die Arme gestreckt sind und du wieder in der Ausgangsposition bist.",
+			"Spann oben die Brust an, ohne die Ellbogen durchzustrecken.",
+			"Halte den Core angespannt und den Körper die ganze Zeit gerade.",
+			"Mach so viele Wiederholungen wie geplant und bleib dabei kontrolliert."
+		],
+		"cues": [
+			"Körper in einer Linie.",
+			"Ellbogen bei 45 Grad.",
+			"Oben Brust anspannen.",
+			"Core fest anspannen.",
+			"Über die Handballen drücken."
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken.",
+			"Ellbogen weit ausgestellt.",
+			"Durchhängende Hüfte.",
+			"Unten nicht tief genug.",
+			"Band verrutscht."
+		]
+	},
+	"resistance-band-rear-delt-fly": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die hinteren Schultern, die Stabilität in den Schultern aufbaut und die Haltung verbessert. Die durchgehende Spannung macht sie zur gelenkschonenden Alternative zum Kabelzug.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Auseinanderziehen der Bänder aus und spann dabei den Core an.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Nicht bei akuten Schulterschmerzen",
+			"Fang mit leichtem Widerstand an, bis die Technik sitzt",
+			"Halte die Wirbelsäule neutral, um den unteren Rücken zu schonen"
+		],
+		"steps": [
+			"Lass die Ellbogen leicht gebeugt und zieh die Bänder nach außen und hinten.",
+			"Zieh die Schulterblätter zusammen, sobald die Hände seitlich ankommen.",
+			"Halt am Endpunkt kurz inne.",
+			"Kehr langsam in die Ausgangsposition zurück und halt dabei gegen den Zug des Bands.",
+			"Bleib die ganze Zeit aufrecht und halte den Core angespannt."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Schultern unten",
+			"Ellbogen leicht gebeugt",
+			"Brust raus",
+			"Kontrolliert ziehen"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Mit Schwung arbeiten",
+			"Runder Rücken",
+			"Ellbogen durchgestreckt",
+			"Band hängt durch"
+		]
+	},
+	"resistance-band-reverse-curl": {
+		"description": "Eine Übung mit dem Widerstandsband im Obergriff für Unterarme und Brachialis, für mehr Griffkraft und Muskelaufbau in den Armen. Der zunehmende Widerstand macht sie ideal fürs Training zu Hause.",
+		"breathing": "Atme beim Absenken ein und beim Hochcurlen aus. Halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Fang mit einem leichten Band an, bis die Technik sitzt.",
+			"Nicht bei akuten Schmerzen in Handgelenk oder Ellbogen.",
+			"Bleib aufrecht, um den unteren Rücken nicht zu überlasten."
+		],
+		"steps": [
+			"Atme aus und curl die Hände zu den Schultern, indem du die Ellbogen beugst.",
+			"Halte die Ellbogen an den Seiten und die Handgelenke gerade.",
+			"Spann oben die Unterarme an.",
+			"Atme ein und senk die Hände langsam in die Ausgangsposition.",
+			"Bleib gegen den Zug des Bands kontrolliert."
+		],
+		"cues": [
+			"Ellbogen eng am Körper.",
+			"Handgelenke neutral und gerade.",
+			"Oben anspannen.",
+			"Kontrolliert absenken.",
+			"Kein Schwung."
+		],
+		"mistakes": [
+			"Mit Schwung hochziehen.",
+			"Handgelenke knicken nach hinten ab.",
+			"Ellbogen wandern nach außen.",
+			"Nach hinten lehnen, um nachzuhelfen."
+		]
+	},
+	"resistance-band-reverse-lunge": {
+		"description": "Eine einbeinige Übung für den Unterkörper mit dem Widerstandsband für Gesäßmuskeln, Quadrizeps und Beinbeuger. Baut Kraft, Gleichgewicht und Koordination auf und schont die Knie mehr als der Ausfallschritt nach vorn.",
+		"breathing": "Atme beim Absenken in den Ausfallschritt ein; spann den Core an und atme beim Hochdrücken aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Prüf, ob der Ankerpunkt stabil ist",
+			"Nicht bei akuten Verletzungen an Knie oder Hüfte",
+			"Bleib kontrolliert, damit das Band nicht zurückschnellt",
+			"Halte die Wirbelsäule neutral",
+			"Brich ab, wenn es mehr wehtut als normale Ermüdung"
+		],
+		"steps": [
+			"Mach mit einem Fuß einen großen Schritt nach hinten und setz auf dem Fußballen auf.",
+			"Beug beide Knie, bis der vordere Oberschenkel parallel zum Boden ist.",
+			"Halte das vordere Schienbein senkrecht und das hintere Knie knapp über dem Boden.",
+			"Drück dich über die vordere Ferse hoch, streck die Knie und kehr in die Ausgangsposition zurück.",
+			"Halt gegen den Zug des Bands nach vorn, um aufrecht zu bleiben.",
+			"Wechsle nach deinen Wiederholungen das Bein oder geh abwechselnd."
+		],
+		"cues": [
+			"Brust raus",
+			"Vorderes Knie über den Zehen",
+			"Über die vordere Ferse drücken",
+			"Core fest",
+			"Oberkörper aufrecht",
+			"Kontrolliert zurücktreten"
+		],
+		"mistakes": [
+			"Knie kippt nach innen",
+			"Zu weit nach vorn lehnen",
+			"Vorderes Knie weit über die Zehen",
+			"Zu schnell absenken",
+			"Core nicht angespannt",
+			"Ungleich lange Schritte"
+		]
+	},
+	"resistance-band-seated-row": {
+		"description": "Horizontales Ziehen im Sitzen mit dem Widerstandsband für Latissimus, Rhomboiden und Trapez. Baut Kraft im oberen Rücken auf, verbessert die Haltung und ist die mobile Alternative zum Rudern am Kabelzug.",
+		"breathing": "Atme beim Strecken der Arme ein; atme aus, während du das Band zum Oberkörper ziehst, und spann dabei den Core an.",
+		"safety": [
+			"Leg das Band sicher um die Füße, damit es nicht verrutscht",
+			"Nicht bei akuten Schmerzen in Schulter oder Rücken",
+			"Wähl ein Band, mit dem die Technik sauber bleibt"
+		],
+		"steps": [
+			"Spann den Core an und sitz aufrecht, die Brust raus.",
+			"Zieh das Band zur Taille, indem du die Ellbogen beugst und die Schulterblätter zusammenziehst.",
+			"Halte die Ellbogen beim Ziehen die ganze Zeit nah an den Seiten.",
+			"Halt am Endpunkt kurz inne.",
+			"Streck die Arme langsam zurück in die Ausgangsposition und halte dabei die Spannung."
+		],
+		"cues": [
+			"Schulterblätter zusammen",
+			"Ellbogen bleiben nah",
+			"Brust raus, aufrecht",
+			"Kontrolliert zurück"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Schultern hochziehen",
+			"Mit Schwung ziehen",
+			"Band nach vorn zurückschnellen lassen"
+		]
+	},
+	"resistance-band-seated-single-arm-row": {
+		"description": "Einarmiges horizontales Ziehen im Sitzen mit dem Widerstandsband für Latissimus, Rhomboiden und Bizeps. Baut Kraft im Rücken auf, gleicht Seitenunterschiede aus und verbessert mit steigender Spannung Haltung und Stabilität der Schultern.",
+		"breathing": "Atme beim Zurückführen ein und beim Ziehen des Bands aus; halte den Core die ganze Zeit angespannt.",
+		"safety": [
+			"Befestige das Band sicher, damit es nicht zurückschnellt",
+			"Wähl ein Band, mit dem die Technik sauber bleibt",
+			"Nicht bei akuten Verletzungen an Rücken oder Schulter",
+			"Halte die Handgelenke gerade, um sie nicht zu überlasten",
+			"Brich ab bei stechenden Schmerzen"
+		],
+		"steps": [
+			"Atme aus und zieh das Band zur Seite, indem du den Ellbogen nach hinten führst.",
+			"Zieh am Endpunkt das Schulterblatt Richtung Wirbelsäule.",
+			"Halt kurz inne und halte die Spannung.",
+			"Atme ein und streck den Arm langsam zurück in die Ausgangsposition.",
+			"Führ das Band kontrolliert zurück, ohne es zurückschnellen zu lassen.",
+			"Wechsle die Seite, wenn du alle Wiederholungen mit einem Arm gemacht hast."
+		],
+		"cues": [
+			"Ellbogen nah am Körper",
+			"Schulterblätter zusammen",
+			"Aufrecht, Brust raus",
+			"Kontrolliert nachgeben",
+			"Core fest, nicht verdrehen"
+		],
+		"mistakes": [
+			"Runder Rücken",
+			"Schwung statt Kontrolle",
+			"Schultern hochziehen",
+			"Oberkörper dreht sich mit",
+			"Arm nicht ganz gestreckt"
+		]
+	},
+	"resistance-band-seated-wood-chop": {
+		"description": "Eine Rotationsübung für den Core im Sitzen mit dem Widerstandsband für schräge Bauchmuskeln und Bauch. Baut Rotationskraft und Stabilität auf; ideal für funktionelles Training und Core-Training.",
+		"breathing": "Atme bei der Drehung aus; atme beim Zurückführen in die Ausgangsposition ein und halte den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen im unteren Rücken",
+			"Wähl ein passendes Band",
+			"Befestige den Ankerpunkt sicher",
+			"Brich ab bei Beschwerden in der Wirbelsäule"
+		],
+		"steps": [
+			"Dreh den Oberkörper vom Ankerpunkt weg und zieh das Band diagonal vor dem Körper vorbei.",
+			"Streck die Arme ganz Richtung gegenüberliegende Hüfte, die Ellbogen leicht gebeugt.",
+			"Spann in der Endposition die schrägen Bauchmuskeln an.",
+			"Atme ein und führ die Bewegung zurück in die Ausgangsposition; halt dabei gegen den Zug des Bands.",
+			"Halte die Wirbelsäule die ganze Zeit neutral."
+		],
+		"cues": [
+			"Aus dem Core starten",
+			"Blick folgt den Händen",
+			"Arme gestreckt",
+			"Core fest",
+			"Wirbelsäule immer neutral"
+		],
+		"mistakes": [
+			"Nur mit den Armen statt mit dem Oberkörper",
+			"Runder Rücken",
+			"Band zurückschnellen lassen",
+			"Zu viel Schwung"
+		]
+	},
+	"resistance-band-shoulder-external-rotation": {
+		"description": "Eine Isolationsübung mit dem Widerstandsband für die Außenrotatoren der Schulter, für mehr Stabilität und weniger Verletzungen. Beliebt zum Aufwärmen, in der Reha und als Ergänzungsübung.",
+		"breathing": "Atme beim Zurückführen ein und beim Ausdrehen aus. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Brich ab bei Schulterschmerzen",
+			"Fang mit leichtem Widerstand an",
+			"Nicht bei akuten Schulterverletzungen",
+			"Lass dich in der Reha fachlich begleiten",
+			"Halte das Handgelenk neutral, um es nicht zu überlasten",
+			"Befestige den Ankerpunkt sicher, damit nichts verrutscht"
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht.",
+			"Dreh den Unterarm langsam nach außen, vom Körper weg.",
+			"Halte den Ellbogen die ganze Zeit an der Seite.",
+			"Halt in der vollen Außenrotation kurz inne.",
+			"Führ den Arm kontrolliert zurück und halt dabei gegen das Band.",
+			"Wechsle die Seite, wenn du alle Wiederholungen gemacht hast.",
+			"Mach so viele Sätze wie geplant."
+		],
+		"cues": [
+			"Ellbogen klebt an der Seite",
+			"Nur aus der Schulter drehen",
+			"Handgelenk neutral",
+			"Core fest, Oberkörper dreht nicht mit",
+			"Langsam und kontrolliert",
+			"Schultern nach hinten unten"
+		],
+		"mistakes": [
+			"Ellbogen löst sich vom Körper",
+			"Schwung oder Rucken",
+			"Schultern hochziehen",
+			"Mit dem Oberkörper mitdrehen",
+			"Band schnell zurückschnellen lassen",
+			"Krumme oder schlaffe Haltung"
+		]
+	},
+	"resistance-band-shoulder-internal-rotation": {
+		"description": "Eine Übung mit dem Widerstandsband, die den Subscapularis und die Rotatorenmanschette isoliert, für mehr Stabilität in der Schulter und weniger Verletzungen. Wird oft in der Reha eingesetzt, um die Rotatorenmanschette zu kräftigen.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Eindrehen aus und spann dabei den Core an.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen oder Impingement",
+			"Wärm zuerst die Schultern auf",
+			"Nimm leichten Widerstand, bis die Technik sitzt",
+			"Brich ab bei Beschwerden im Gelenk",
+			"Lass dich nach einer Verletzung fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht.",
+			"Halte den Ellbogen an der Seite und den Oberarm ruhig.",
+			"Dreh den Unterarm gegen den Widerstand des Bands nach innen, Richtung Bauchnabel.",
+			"Halt am Endpunkt kurz inne und spann die Schulter an.",
+			"Führ den Unterarm langsam und kontrolliert in die Ausgangsposition zurück.",
+			"Wechsle die Seite, wenn du alle Wiederholungen gemacht hast."
+		],
+		"cues": [
+			"Ellbogen klebt an der Seite",
+			"Oberarm ruhig",
+			"Am Ende anspannen",
+			"Kontrolliert zurück",
+			"Aufrecht bleiben"
+		],
+		"mistakes": [
+			"Mit Schwung arbeiten",
+			"Ellbogen löst sich vom Körper",
+			"Oberkörper dreht mit",
+			"Schultern hochziehen",
+			"Keine volle Bewegung"
+		]
+	},
+	"resistance-band-shoulder-press": {
+		"description": "Vertikales Drücken mit dem Widerstandsband für Schultern und Trizeps, für Kraft, Masse und Stabilität in den Schultern. Der Widerstand nimmt nach oben hin zu und fordert die Muskeln stärker.",
+		"breathing": "Atme beim Absenken ein; atme beim Drücken über den Kopf aus und spann dabei den Core an.",
+		"safety": [
+			"Fixier das Band unter den Füßen, damit es nicht verrutscht",
+			"Wähl ein passendes Band",
+			"Brich ab bei Schulterschmerzen",
+			"Halte die Wirbelsäule die ganze Zeit neutral"
+		],
+		"steps": [
+			"Atme aus und drück die Hände nach oben, bis die Arme über dem Kopf fast gestreckt sind.",
+			"Halte die Handgelenke gerade, die Ellbogen zeigen leicht nach vorn.",
+			"Halte den Core angespannt, damit du nicht ins Hohlkreuz gehst.",
+			"Atme ein und senk die Hände langsam zurück auf Schulterhöhe.",
+			"Senk kontrolliert ab, damit die Spannung im Band bleibt."
+		],
+		"cues": [
+			"Aus den Schultern drücken",
+			"Core fest",
+			"Gerade nach oben drücken",
+			"Kein Hohlkreuz"
+		],
+		"mistakes": [
+			"Ellbogen oben durchgestreckt",
+			"Hohlkreuz",
+			"Schwung statt Kontrolle",
+			"Band zurückschnellen lassen"
+		]
+	},
+	"resistance-band-shrug": {
+		"description": "Schulterheben mit dem Band für den oberen Trapez, das Kraft im oberen Rücken aufbaut und die Haltung verbessert. Gut fürs Training zu Hause und in der Reha.",
+		"breathing": "Atme beim Absenken der Schultern ein; atme beim Hochziehen und Anspannen aus.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Dehn das Band nicht über das 2,5-Fache seiner Länge",
+			"Halte die Wirbelsäule neutral, um Überlastung zu vermeiden",
+			"Brich ab bei stechenden Schmerzen in Nacken oder Schulter"
+		],
+		"steps": [
+			"Zieh die Schultern gerade nach oben Richtung Ohren.",
+			"Zieh oben die Schulterblätter zusammen.",
+			"Halte die Spannung kurz.",
+			"Senk die Schultern langsam in die Ausgangsposition.",
+			"Halte die Arme die ganze Zeit gestreckt."
+		],
+		"cues": [
+			"Arme gestreckt",
+			"Schulterblätter zusammen",
+			"Nur die Schultern hoch",
+			"Blick nach vorn",
+			"Core anspannen"
+		],
+		"mistakes": [
+			"Ellbogen beim Hochziehen beugen",
+			"Schultern nach vorn oder hinten kreisen",
+			"Band hängt durch",
+			"Ruckartige Bewegung"
+		]
+	},
+	"resistance-band-side-lying-clamshell": {
+		"description": "Eine Übung mit dem Widerstandsband für den mittleren Gesäßmuskel und die Hüftabduktoren, für Stabilität und Kraft in der Hüfte. Beliebt in der Reha, zur Aktivierung der Gesäßmuskeln und zum Aufwärmen.",
+		"breathing": "Atme beim Heben des Knies aus und beim Absenken ein.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Hüfte oder Knie",
+			"Halte die Wirbelsäule neutral",
+			"Nimm bei Bedarf ein leichteres Band"
+		],
+		"steps": [
+			"Spann den Core an und halte die Hüften übereinander.",
+			"Spann das Gesäß an und heb das obere Knie, während die Füße zusammenbleiben.",
+			"Halt oben kurz inne.",
+			"Senk das obere Knie langsam und kontrolliert ab.",
+			"Mach so viele Wiederholungen wie geplant und wechsle dann die Seite."
+		],
+		"cues": [
+			"Hüften übereinander",
+			"Füße zusammen",
+			"Hüfte außen anspannen",
+			"Core fest"
+		],
+		"mistakes": [
+			"Hüfte kippt nach hinten",
+			"Füße gehen auseinander",
+			"Hohlkreuz im unteren Rücken"
+		]
+	},
+	"resistance-band-side-lying-hip-abduction": {
+		"description": "Hüftabduktion in Seitenlage mit dem Widerstandsband für den mittleren und kleinen Gesäßmuskel, für mehr Stabilität in der Hüfte und besseres Gleichgewicht. Wird in Reha und Training eingesetzt, um Verletzungen an Knie und Hüfte vorzubeugen.",
+		"breathing": "Atme beim Absenken des Beins ein; atme beim Heben aus und spann das Gesäß an.",
+		"safety": [
+			"Nicht bei akuten Hüftschmerzen",
+			"Fang mit einem leichten Band an",
+			"Halte die Wirbelsäule neutral",
+			"Brich ab bei Beschwerden im unteren Rücken"
+		],
+		"steps": [
+			"Spann den Core an, um das Becken zu stabilisieren.",
+			"Heb das obere Bein gestreckt gegen den Widerstand des Bands an, die Ferse führt.",
+			"Lass die Zehen nach vorn zeigen und die Hüften übereinander.",
+			"Halt oben kurz inne und spann das Gesäß an.",
+			"Senk das obere Bein langsam in die Ausgangsposition.",
+			"Wechsle nach deinen Wiederholungen die Seite."
+		],
+		"cues": [
+			"Hüften übereinander",
+			"Ferse führt",
+			"Core fest",
+			"Hüfte nicht aufdrehen"
+		],
+		"mistakes": [
+			"Hüfte kippt nach vorn oder hinten",
+			"Mit Schwung arbeiten",
+			"Oberes Knie gebeugt",
+			"Unteres Bein hebt ab"
+		]
+	},
+	"resistance-band-single-arm-bicep-curl": {
+		"description": "Eine einarmige Isolationsübung mit dem Widerstandsband für den Bizeps, für Muskelaufbau und Kraft; hilft, Seitenunterschiede auszugleichen. Gut fürs Training zu Hause oder auf Reisen.",
+		"breathing": "Atme beim Absenken des Bands ein; atme beim Hochcurlen aus und spann dabei den Core an.",
+		"safety": [
+			"Prüf das Band vor dem Training auf Schäden",
+			"Wähl einen Widerstand, mit dem die Technik sauber bleibt",
+			"Nicht bei akuten Ellbogenschmerzen",
+			"Spann den Core an, um den unteren Rücken zu schützen"
+		],
+		"steps": [
+			"Halte den Ellbogen nah an der Seite und den Oberarm ruhig.",
+			"Curl die Hand zur Schulter, indem du den Ellbogen beugst.",
+			"Spann oben den Bizeps an.",
+			"Senk die Hand langsam in die Ausgangsposition.",
+			"Wechsle den Arm, wenn du alle Wiederholungen auf einer Seite gemacht hast."
+		],
+		"cues": [
+			"Ellbogen fest an der Seite",
+			"Oben anspannen",
+			"Kontrolliert absenken",
+			"Handgelenk gerade",
+			"Kein Schwung"
+		],
+		"mistakes": [
+			"Schwung mit dem Körper holen",
+			"Ellbogen wandert nach vorn",
+			"Handgelenke abgeknickt",
+			"Nur halbe Bewegung"
+		]
+	},
+	"resistance-band-single-arm-chest-fly": {
+		"description": "Eine einarmige Übung mit dem Widerstandsband für den großen Brustmuskel, für Muskelaufbau und Kraft in der Brust. Die durchgehende Spannung verbessert die Balance zwischen den Seiten und die Stabilität im Core.",
+		"breathing": "Atme beim Zurückführen ein; atme aus, während du den Arm vor den Körper ziehst. Spann vor jeder Wiederholung den Core an.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher",
+			"Nimm ein leichtes Band, bis die Technik sitzt",
+			"Führ den Arm nicht hinter den Körper",
+			"Brich ab bei Schulterschmerzen"
+		],
+		"steps": [
+			"Spann den Core an und halte die Schultern unten.",
+			"Atme aus und führ den Arm im Bogen vor dem Körper zur Mitte; spann dabei die Brust an.",
+			"Halte am Endpunkt kurz die Spannung.",
+			"Atme ein und führ den Arm langsam zurück; halt dabei gegen das Band.",
+			"Wechsle nach deinen Wiederholungen die Seite.",
+			"Halte den Ellbogen die ganze Zeit leicht gebeugt."
+		],
+		"cues": [
+			"Brust fest anspannen",
+			"Ellbogen locker und fixiert",
+			"Core fest, nicht verdrehen",
+			"Schultern unten",
+			"Im Bogen, nicht schwingen"
+		],
+		"mistakes": [
+			"Oberkörper dreht zum arbeitenden Arm",
+			"Ellbogen durchgestreckt",
+			"Schultern hochziehen",
+			"Band unkontrolliert zurückschnellen lassen",
+			"Schulter am Start überdehnt"
+		]
+	},
+	"resistance-band-single-arm-incline-chest-press": {
+		"description": "Einarmiges Schrägbankdrücken mit dem Widerstandsband für obere Brust und vordere Schultern. Baut Kraft im Oberkörper auf, gleicht Seitenunterschiede aus und fordert den Core für die Stabilität.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Drücken nach vorn aus.",
+		"safety": [
+			"Befestige den Ankerpunkt sicher, bevor du anfängst.",
+			"Nicht bei akuten Schulterverletzungen.",
+			"Wähl ein Band, das du kontrollieren kannst.",
+			"Halte den Nacken neutral, um ihn nicht zu überlasten."
+		],
+		"steps": [
+			"Spann den Core an und zieh die Schulterblätter zusammen.",
+			"Atme aus und drück das Band nach vorn oben, bis der Arm fast gestreckt ist; die Hand wandert dabei leicht zur Körpermitte.",
+			"Spann oben die Brust an.",
+			"Atme ein und kehr langsam in die Ausgangsposition zurück; halte das Band unter Kontrolle.",
+			"Wechsle die Seite, wenn du alle Wiederholungen mit einem Arm gemacht hast."
+		],
+		"cues": [
+			"Core fest, gegen die Drehung halten.",
+			"Ellbogen nach hinten außen.",
+			"Schulterblätter nach unten ziehen.",
+			"Zur Körpermitte drücken, für mehr Brust.",
+			"Nacken neutral."
+		],
+		"mistakes": [
+			"Oberkörper dreht sich mit.",
+			"Schultern hochziehen.",
+			"Ellbogen zu weit ausgestellt.",
+			"Mit Schwung drücken.",
+			"Keine volle Bewegungsamplitude."
+		]
+	},
+	"resistance-band-single-arm-lat-pull-down": {
+		"description": "Einarmiges vertikales Ziehen mit einem Widerstandsband, das über dir befestigt ist, für Latissimus und Bizeps. Baut Kraft im Rücken auf und gleicht Seitenunterschiede aus; eine beliebte mobile Alternative zum Latzug an der Maschine.",
+		"breathing": "Atme ein, während du den Arm nach oben streckst; atme aus, während du das Band nach unten ziehst.",
+		"safety": [
+			"Befestige das Band sicher an einem stabilen Gegenstand.",
+			"Prüf das Band vor dem Training auf Risse oder Verschleiß."
+		],
+		"steps": [
+			"Leite die Bewegung ein, indem du das Schulterblatt nach unten ziehst.",
+			"Zieh den Ellbogen nach unten Richtung Hüfte und halte ihn nah am Oberkörper.",
+			"Spann unten den Latissimus fest an.",
+			"Streck den Arm langsam zurück in die Ausgangsposition und halt dabei gegen den Zug des Bands.",
+			"Halte den Oberkörper stabil und verdreh die Wirbelsäule nicht."
+		],
+		"cues": [
+			"Ellbogen zur Hüfte",
+			"Schulter unten",
+			"Kontrolliert zurück",
+			"Brust raus"
+		],
+		"mistakes": [
+			"Schultern hochziehen",
+			"Mit Schwung arbeiten",
+			"Oberkörper verdrehen",
+			"Ellbogen ausgestellt"
+		]
+	},
+	"resistance-band-single-arm-overhead-press": {
+		"description": "Einarmiges vertikales Drücken mit dem Widerstandsband für Schultern und Trizeps. Baut Kraft und Stabilität in den Schultern auf und gleicht Seitenunterschiede aus.",
+		"breathing": "Atme beim Absenken des Bands ein; atme beim Hochdrücken aus und spann dabei den Core an.",
+		"safety": [
+			"Nicht bei akuten Schulterschmerzen",
+			"Fang mit einem leichten Band an, bis die Technik sitzt",
+			"Spann den Core an, um die Wirbelsäule zu schützen",
+			"Reiß nicht am Band",
+			"Lass dich in der Reha fachlich begleiten"
+		],
+		"steps": [
+			"Spann den Core an und steh aufrecht.",
+			"Drück die Hand Richtung Decke und streck den Arm ganz, ohne den Ellbogen zu blockieren.",
+			"Halte das Handgelenk gerade und den Core die ganze Zeit angespannt.",
+			"Senk die Hand langsam und kontrolliert zurück auf Schulterhöhe.",
+			"Wechsle den Arm, wenn du alle Wiederholungen auf einer Seite gemacht hast."
+		],
+		"cues": [
+			"Core fest",
+			"Ellbogen nah am Körper",
+			"Gerade nach oben drücken",
+			"Wirbelsäule neutral",
+			"Handgelenk in Linie"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Mit dem Band schwingen",
+			"Ellbogen durchgestreckt",
+			"Zur Seite lehnen",
+			"Mit Schwung arbeiten"
+		]
+	},
+	"resistance-band-single-arm-overhead-tricep-extension": {
+		"description": "Eine einarmige Isolationsübung mit dem Widerstandsband für den Trizeps, für Kraft und Definition in den Armen. Über dem Kopf ausgeführt, betont sie den langen Kopf.",
+		"breathing": "Atme beim Strecken aus und beim Absenken ein; halte dabei den Core angespannt.",
+		"safety": [
+			"Nicht bei akuten Schmerzen in Ellbogen oder Schulter",
+			"Wähl ein Band, das du voll kontrollieren kannst",
+			"Streck die Ellbogen nicht ganz durch",
+			"Halte den Rücken gerade"
+		],
+		"steps": [
+			"Atme aus und streck den Ellbogen, bis der Arm über dem Kopf gestreckt ist; der Oberarm bleibt ruhig.",
+			"Spann in der Streckung den Trizeps an.",
+			"Atme ein und beug den Ellbogen langsam, bis das Band hinter dem Kopf ist.",
+			"Halte den Core angespannt und die Wirbelsäule die ganze Zeit neutral.",
+			"Wechsle den Arm, wenn du alle Wiederholungen auf einer Seite gemacht hast."
+		],
+		"cues": [
+			"Ellbogen nah am Kopf",
+			"Oberarm ruhig",
+			"Core fest",
+			"Kontrolliert absenken",
+			"Oben anspannen"
+		],
+		"mistakes": [
+			"Ellbogen nach außen ausgestellt",
+			"Schwung oder Rucken",
+			"Hohlkreuz im unteren Rücken",
+			"Ellbogen oben durchgestreckt",
+			"Keine volle Bewegungsamplitude"
+		]
+	},
+	"resistance-band-single-arm-tricep-pushdown": {
+		"description": "Einarmiges Trizepsdrücken mit dem Widerstandsband, das den Trizeps für Kraft und Muskelaufbau isoliert. Gleicht mit durchgehender Spannung Seitenunterschiede aus und ersetzt den Kabelzug.",
+		"breathing": "Atme beim Zurückführen ein; atme beim Strecken des Arms aus.",
+		"safety": [
+			"Nicht bei akuten Ellbogenschmerzen",
+			"Wähl ein passendes Band",
+			"Brich ab, wenn die Schulter Beschwerden macht",
+			"Sorg für einen stabilen Ankerpunkt"
+		],
+		"steps": [
+			"Tritt zurück, bis das Band gespannt ist, und halte den Oberarm am Oberkörper fixiert.",
+			"Atme aus und streck den Ellbogen, bis du das Band nach unten gedrückt hast und der Arm gestreckt ist.",
+			"Spann in der Streckung den Trizeps an.",
+			"Atme ein und beug den Ellbogen langsam zurück auf 90 Grad.",
+			"Halte die Wirbelsäule neutral und den Core angespannt.",
+			"Wechsle nach deinen Wiederholungen den Arm."
+		],
+		"cues": [
+			"Ellbogen fest an der Seite",
+			"Unten anspannen",
+			"Kontrolliert zurück",
+			"Core fest",
+			"Ganz strecken"
+		],
+		"mistakes": [
+			"Ellbogen wandern",
+			"Mit Schwung arbeiten",
+			"Nur halbe Bewegung",
+			"Zu weit nach vorn lehnen",
+			"Zu fest zugreifen"
+		]
+	},
+	"resistance-band-single-leg-glute-bridge": {
+		"description": "Einbeinige Glute Bridge mit einem Widerstandsband um die Oberschenkel, für Gesäßmuskeln und Beinbeuger. Baut Kraft und Stabilität im Unterkörper auf und gleicht Seitenunterschiede aus; gesteigert wird über die Stärke des Bands oder einen erhöhten Fuß.",
+		"breathing": "Atme beim Absenken der Hüfte ein; atme beim Hochheben aus und spann das Gesäß an.",
+		"safety": [
+			"Überstreck die Lendenwirbelsäule nicht",
+			"Wähl ein passendes Band",
+			"Lass dich bei Problemen mit unterem Rücken oder Hüfte fachlich beraten"
+		],
+		"steps": [
+			"Spann den Core an und drück den unteren Rücken in den Boden.",
+			"Drück dich über die Ferse des aufgestellten Fußes hoch und heb die Hüfte.",
+			"Spann oben das Gesäß an, sodass Schultern und Knie eine gerade Linie bilden.",
+			"Drück die Knie gegen das Band nach außen, um die Spannung zu halten.",
+			"Halte oben kurz.",
+			"Senk die Hüfte langsam und kontrolliert in die Ausgangsposition."
+		],
+		"cues": [
+			"Über die Ferse drücken",
+			"Gesäß fest anspannen",
+			"Hüfte gerade",
+			"Knie nach außen drücken",
+			"Core fest"
+		],
+		"mistakes": [
+			"Hohlkreuz im unteren Rücken",
+			"Hüfte sackt zu einer Seite ab",
+			"Knie fallen nach innen",
+			"Mit Schwung hochkommen"
+		]
+	},
+	"resistance-band-split-squat": {
+		"description": "Eine einbeinige Übung für den Unterkörper mit dem Widerstandsband in Schrittstellung, für Quadrizeps, Gesäßmuskeln und Beinbeuger. Baut Kraft, Stabilität und Gleichgewicht auf; gesteigert wird über die Stärke des Bands oder einen erhöhten Fuß.",
+		"breathing": "Atme beim Absenken ein; atme beim Hochdrücken aus und spann dabei den Core an.",
+		"safety": [
+			"Nicht bei akuten Knieschmerzen",
+			"Nimm ein leichteres Band, wenn das Gleichgewicht noch wackelt",
+			"Erzwing keine Tiefe, die unangenehm ist",
+			"Befestige das Band sicher",
+			"Brich ab, wenn der untere Rücken überlastet wird"
+		],
+		"steps": [
+			"Beug beide Knie und senk dich gerade nach unten ab.",
+			"Geh runter, bis der vordere Oberschenkel parallel zum Boden ist und das hintere Knie knapp über dem Boden schwebt.",
+			"Halte das vordere Knie über dem Sprunggelenk und den hinteren Oberschenkel senkrecht.",
+			"Halt unten kurz inne.",
+			"Drück dich über die vordere Ferse hoch und streck Knie und Hüfte zurück in die Ausgangsposition.",
+			"Halte den Oberkörper aufrecht und den Core die ganze Zeit angespannt.",
+			"Wechsle nach deinen Wiederholungen das Bein."
+		],
+		"cues": [
+			"Brust raus",
+			"Core fest",
+			"Knie in Richtung Zehen",
+			"Über die Ferse drücken",
+			"Im Gleichgewicht bleiben"
+		],
+		"mistakes": [
+			"Vorderes Knie über die Zehen",
+			"Nach vorn lehnen",
+			"Nicht tief genug",
+			"Band verrutscht",
+			"Unsauberer Stand"
+		]
+	}
+}

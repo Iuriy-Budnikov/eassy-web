@@ -1,0 +1,2270 @@
+{
+	"dumbbell-rear-delt-row": {
+		"description": "Variante da remada inclinada com halteres que trabalha os deltoides posteriores e a parte superior das costas para ganhar força e massa muscular e melhorar a estabilidade dos ombros e a postura.",
+		"breathing": "Inspira ao descer os pesos; expira com força ao puxar, com os abdominais contraídos.",
+		"safety": [
+			"Não arredondes nem hiperestendas a coluna",
+			"Começa com pesos leves",
+			"Usa apoio para o peito se a lombar cansar",
+			"Garante uma dobradiça da anca estável",
+			"Evita se tiveres conflito subacromial agudo no ombro"
+		],
+		"steps": [
+			"Abre bem os cotovelos e puxa os halteres em direção ao teto, a liderar com os cotovelos.",
+			"Junta as omoplatas quando a parte de cima dos braços ficar alinhada com o corpo.",
+			"Faz uma pausa curta em cima, a contrair os deltoides posteriores.",
+			"Desce os halteres devagar até os braços ficarem estendidos, sem perder a tensão nos deltoides posteriores.",
+			"Mantém a dobradiça da anca e os abdominais contraídos durante todo o movimento."
+		],
+		"cues": [
+			"Puxa com os cotovelos",
+			"Junta as omoplatas",
+			"Costas direitas",
+			"Cotovelos bem abertos",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Balançar para ganhar impulso",
+			"Cotovelos demasiado fechados",
+			"Hiperestender a coluna",
+			"Projetar a cabeça para a frente"
+		]
+	},
+	"dumbbell-renegade-row": {
+		"description": "Remada unilateral com halteres em posição de prancha, que trabalha as costas e os abdominais para ganhar força, estabilidade e coordenação; muito usada no treino funcional e para melhorar a postura.",
+		"breathing": "Inspira ao descer o haltere; expira ao puxar, sempre com os abdominais contraídos.",
+		"safety": [
+			"Começa com pesos leves para dominar a técnica",
+			"Usa halteres sextavados para não rolarem",
+			"Evita se tiveres dor aguda no ombro ou na lombar",
+			"Se estiveres a começar, afasta mais os pés",
+			"Interrompe se perderes a técnica"
+		],
+		"steps": [
+			"Contrai os abdominais e os glúteos para estabilizar a prancha.",
+			"Passa o peso para o braço esquerdo e puxa o haltere direito até à anca, com o cotovelo junto ao corpo.",
+			"Aperta a omoplata em cima e mantém a anca virada para o chão.",
+			"Desce o haltere com controlo até ao chão.",
+			"Passa para o braço esquerdo e faz a remada.",
+			"Alterna os lados sem rodar o tronco.",
+			"Mantém o corpo em linha reta durante todo o movimento."
+		],
+		"cues": [
+			"Anca nivelada",
+			"Cotovelo atrás, não para cima",
+			"Aperta as costas em cima",
+			"Braço de apoio a empurrar o chão",
+			"Tronco sem rodar",
+			"Pés afastados para ter base"
+		],
+		"mistakes": [
+			"Deixar a anca rodar",
+			"Ombros a descair ou costas arqueadas",
+			"Puxar com balanço",
+			"Pés demasiado juntos, sem estabilidade",
+			"Pega fraca e haltere a rolar"
+		]
+	},
+	"dumbbell-renegade-row-with-push-up": {
+		"description": "Exercício composto para o corpo todo que junta uma flexão a remadas alternadas com halteres em prancha, e trabalha peito, costas e abdominais para ganhar força, estabilidade e resistência.",
+		"breathing": "Inspira na descida da flexão e ao preparar a remada; expira com força ao subir da flexão e ao puxar, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou na lombar",
+			"Usa halteres sextavados para não rolarem",
+			"Se não tiveres estabilidade, começa pela prancha sem pesos",
+			"Mantém a coluna neutra para proteger as costas",
+			"Progride aos poucos para não perderes a técnica"
+		],
+		"steps": [
+			"Dobra os cotovelos, junto ao corpo, para levar o peito em direção ao chão.",
+			"Empurra com as palmas das mãos para estender os braços e voltar à prancha.",
+			"Passa o peso para um braço e puxa o outro haltere até ao lado do corpo, com o cotovelo atrás.",
+			"Aperta a omoplata e mantém a anca virada para o chão.",
+			"Desce o haltere com controlo até ao chão.",
+			"Repete a remada do outro lado.",
+			"Alterna flexão e remadas até completares as repetições."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Anca virada para o chão",
+			"Cotovelos junto ao corpo",
+			"Leva o cotovelo atrás",
+			"Olhar para baixo, cabeça neutra",
+			"Corpo em linha reta"
+		],
+		"mistakes": [
+			"Deixar a anca rodar",
+			"Lombar a descair",
+			"Abrir demasiado os cotovelos",
+			"Fazer a remada à pressa",
+			"Levantar a outra mão antes do tempo",
+			"Arquear as costas na prancha"
+		]
+	},
+	"dumbbell-reverse-lunge-with-curl": {
+		"description": "Afundo para trás com halteres combinado com curl de bíceps, que trabalha quadríceps, glúteos, isquiotibiais e bíceps para ganhar força funcional, massa muscular e equilíbrio; ideal para condicionamento do corpo todo.",
+		"breathing": "Inspira ao descer no afundo e ao fazer o curl; expira ao subir e estender os braços.",
+		"safety": [
+			"Evita se tiveres problemas agudos no joelho ou de equilíbrio.",
+			"Mantém o joelho da frente sobre a ponta do pé.",
+			"Usa pesos mais leves se for a primeira vez que combinas os dois.",
+			"Interrompe se sentires dor nas articulações."
+		],
+		"steps": [
+			"Dá um passo atrás com um pé e desce até a coxa da frente ficar paralela ao chão e o joelho de trás ficar perto do chão, sem lhe tocar.",
+			"Ao mesmo tempo, sobe os halteres em direção aos ombros, com os cotovelos junto ao corpo.",
+			"Empurra com o calcanhar da frente para voltar ao início.",
+			"Desce os halteres com controlo enquanto te levantas.",
+			"Troca de perna na repetição seguinte."
+		],
+		"cues": [
+			"Tronco direito.",
+			"Cotovelos colados ao corpo.",
+			"Empurra com o calcanhar da frente.",
+			"Controla a descida."
+		],
+		"mistakes": [
+			"Joelho a cair para dentro.",
+			"Balançar os pesos no curl.",
+			"Inclinar demasiado para a frente.",
+			"Fazer o movimento à pressa."
+		]
+	},
+	"dumbbell-reverse-grip-bench-press": {
+		"description": "Variante do supino com halteres em pega inversa, que trabalha a parte de cima do peito e os tríceps para ganhar força de empurrar e massa muscular; carrega menos os ombros do que a pega normal.",
+		"breathing": "Inspira na descida e expira com força ao empurrar, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pesos leves para garantires a pega",
+			"Usa alguém a ajudar com cargas pesadas",
+			"Evita se tiveres dor aguda no ombro ou no pulso",
+			"Mantém os cotovelos a 45 graus para proteger os ombros",
+			"Mantém a coluna neutra"
+		],
+		"steps": [
+			"Inspira e desce os halteres devagar em direção à parte de baixo do peito, com os cotovelos fechados a 45 graus.",
+			"Faz uma pausa curta quando os halteres tocarem ou quase tocarem no peito, para esticar bem os peitorais.",
+			"Expira e empurra os halteres para cima num ligeiro arco, até estender os braços sem bloquear os cotovelos.",
+			"Contrai o peito em cima.",
+			"Mantém o controlo e repete as repetições previstas."
+		],
+		"cues": [
+			"Cotovelos fechados",
+			"Contrai o peito em cima",
+			"Pulsos direitos",
+			"Controla a descida",
+			"Empurra com os calcanhares"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Fazer ressaltar os halteres no peito",
+			"Usar balanço em vez de controlo",
+			"Pega demasiado solta",
+			"Arquear demasiado as costas"
+		]
+	},
+	"dumbbell-reverse-grip-bent-over-row": {
+		"description": "Variante da remada inclinada com halteres em pega supinada, que trabalha dorsais, trapézio superior, romboides e bíceps para dar espessura às costas e melhorar a postura; dá ênfase a puxar com controlo a partir da dobradiça da anca.",
+		"breathing": "Inspira ao descer os halteres; expira ao puxá-los em direção ao tronco, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres problemas na lombar",
+			"reduz o peso se perderes a técnica",
+			"Começa com pouco peso para dominar a dobradiça da anca",
+			"Contrai os abdominais para proteger a coluna",
+			"Interrompe se sentires dor aguda nas costas ou nos ombros",
+			"Usa cargas mais leves se estiveres a começar",
+			"Garante apoio firme dos pés para não escorregares"
+		],
+		"steps": [
+			"Contrai os abdominais e junta as omoplatas.",
+			"Puxa os cotovelos para trás e para cima, a levar os halteres em direção à parte de baixo do peito.",
+			"Mantém os cotovelos junto ao corpo e o tronco estável.",
+			"Contrai os músculos das costas em cima e segura um instante.",
+			"Desce os halteres devagar até os braços ficarem estendidos.",
+			"Mantém a dobradiça da anca durante toda a série."
+		],
+		"cues": [
+			"Costas direitas",
+			"Junta as omoplatas",
+			"Cotovelos junto ao corpo",
+			"Puxa com as costas, não com os braços",
+			"Abdominais contraídos",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Balançar os pesos para ganhar impulso",
+			"Abrir demasiado os cotovelos",
+			"Não puxar até ao fim",
+			"Dobrar pela lombar em vez de pela anca",
+			"Apertar demasiado a pega e cansar os antebraços"
+		]
+	},
+	"dumbbell-reverse-grip-bicep-curl": {
+		"description": "Curl com halteres em pega inversa que trabalha braquiorradial, braquial e bíceps para ganhar força nos antebraços e firmeza na pega; a pega pronada dá aos braços um estímulo diferente.",
+		"breathing": "Inspira na descida e expira ao subir os pesos, com os abdominais contraídos para teres estabilidade.",
+		"safety": [
+			"Começa com pesos leves para proteger os pulsos",
+			"Não bloqueies os cotovelos em baixo",
+			"Interrompe se sentires dor no cotovelo ou no pulso",
+			"Usa menos peso do que no curl normal"
+		],
+		"steps": [
+			"Mantém os cotovelos junto ao tronco.",
+			"Expira e sobe os halteres em direção aos ombros, dobrando os cotovelos.",
+			"Contrai os antebraços em cima.",
+			"Inspira e desce os halteres devagar até os braços ficarem estendidos.",
+			"Mantém os pulsos neutros durante todo o movimento."
+		],
+		"cues": [
+			"Cotovelos fixos",
+			"Palmas para baixo",
+			"Contrai os antebraços",
+			"Controla a descida",
+			"Sem balanço"
+		],
+		"mistakes": [
+			"Usar o balanço do corpo",
+			"Abrir os cotovelos para fora",
+			"Dobrar os pulsos para trás",
+			"Amplitude incompleta"
+		]
+	},
+	"dumbbell-reverse-grip-forearm-curl": {
+		"description": "Variante do curl com halteres em pega pronada que trabalha os antebraços e o braquial para ganhar força de pega e massa nos braços; dá mais importância à estabilidade dos pulsos do que ao bíceps.",
+		"breathing": "Inspira na descida e expira ao subir o peso, sempre com os abdominais contraídos.",
+		"safety": [
+			"Começa com pesos leves para não forçar os pulsos",
+			"Interrompe se sentires dor aguda nos pulsos ou nos cotovelos",
+			"Mantém a coluna neutra para não meter as costas no movimento"
+		],
+		"steps": [
+			"Expira e sobe os halteres em direção aos ombros, dobrando os cotovelos, sem mexer a parte de cima dos braços.",
+			"Contrai os antebraços no topo do movimento.",
+			"Faz uma pausa curta sem perder a contração.",
+			"Inspira e desce os halteres devagar até os braços ficarem estendidos.",
+			"Mantém os pulsos direitos e firmes o tempo todo.",
+			"Repete as repetições previstas."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Pulsos direitos, sem dobrar",
+			"Contrai em cima",
+			"Controla a descida",
+			"Braços parados"
+		],
+		"mistakes": [
+			"Balançar os pesos",
+			"Abrir os cotovelos para fora",
+			"Dobrar os pulsos",
+			"Levantar com os ombros",
+			"Bloquear os cotovelos em baixo"
+		]
+	},
+	"dumbbell-scaption-raise": {
+		"description": "Elevação de halteres no plano da omoplata que trabalha a parte da frente e lateral dos deltoides e os estabilizadores da omoplata para ganhar força e estabilidade nos ombros; o plano da omoplata reduz o risco de conflito subacromial.",
+		"breathing": "Inspira ao descer os halteres; expira ao subi-los, com os abdominais contraídos.",
+		"safety": [
+			"Usa pesos leves para não forçar",
+			"Interrompe se sentires dor no ombro",
+			"Mantém a coluna neutra",
+			"Consulta um profissional se tiveres alguma lesão"
+		],
+		"steps": [
+			"Com os cotovelos ligeiramente fletidos, sobe os halteres na diagonal, no plano da omoplata, com os polegares à frente.",
+			"Continua até os braços chegarem à altura dos ombros, a formar um Y.",
+			"Faz uma pausa curta em cima e aperta as omoplatas.",
+			"Desce os halteres devagar e com controlo até à posição inicial.",
+			"Repete as repetições sem perder a postura."
+		],
+		"cues": [
+			"Polegares à frente",
+			"Cotovelos ligeiramente fletidos",
+			"Ombros para baixo e para trás",
+			"Abdominais sempre contraídos",
+			"Movimento suave e controlado"
+		],
+		"mistakes": [
+			"Subir demasiado os braços",
+			"Encolher os ombros",
+			"Usar balanço",
+			"Bloquear os cotovelos",
+			"Arquear a lombar"
+		]
+	},
+	"dumbbell-seal-row": {
+		"description": "Remada com halteres com o peito apoiado que trabalha dorsais, trapézio médio e romboides para dar espessura e força à parte superior das costas; ideal para ganhar massa sem carregar a lombar.",
+		"breathing": "Inspira ao descer os halteres; expira ao puxar e apertar.",
+		"safety": [
+			"Garante que o banco está estável e bem elevado",
+			"Começa com pesos leves para dominar a técnica",
+			"Evita se tiveres dor aguda no ombro ou no pulso",
+			"Mantém a coluna neutra para não forçar o pescoço",
+			"Pede ajuda para montar o exercício com cargas pesadas",
+			"Não hiperestendas os cotovelos"
+		],
+		"steps": [
+			"Afasta as omoplatas e estende os braços por completo para começar.",
+			"Puxa os halteres em direção à parte de cima do abdómen, a levar os cotovelos atrás.",
+			"Junta as omoplatas em cima.",
+			"Segura a contração um instante.",
+			"Desce os halteres devagar e com controlo, até estender os braços.",
+			"Mantém o tronco estável no banco durante todo o movimento."
+		],
+		"cues": [
+			"Junta as omoplatas",
+			"Leva os cotovelos atrás",
+			"Corpo firme como numa prancha",
+			"Pescoço neutro",
+			"Controla a descida",
+			"Sem balanço"
+		],
+		"mistakes": [
+			"Usar o balanço do tronco",
+			"Encolher os ombros",
+			"Não estender os braços por completo",
+			"Arquear a lombar",
+			"Apertar demasiado a pega",
+			"Puxar de forma desigual"
+		]
+	},
+	"dumbbell-seated-bent-over-triceps-kickback": {
+		"description": "Exercício de isolamento com halteres, sentado, que trabalha os tríceps através da extensão do cotovelo para ganhar força e definição nos braços; habitual nos treinos de tronco superior para ganhar massa.",
+		"breathing": "Inspira ao descer os halteres e expira ao estender os braços e contrair os tríceps. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Mantém as costas direitas para não forçar a lombar",
+			"Começa com pesos leves para dominar a técnica",
+			"Não balances nem uses impulso",
+			"Consulta um profissional se sentires dor no cotovelo ou no ombro"
+		],
+		"steps": [
+			"Mantém a parte de cima dos braços parada e paralela ao chão.",
+			"Expira e estende os antebraços para trás, esticando os cotovelos.",
+			"Contrai os tríceps com os braços totalmente estendidos.",
+			"Inspira e dobra os cotovelos devagar para voltar à posição inicial.",
+			"Mantém o controlo durante todo o movimento.",
+			"Faz as repetições que quiseres e troca de braço se fizeres um de cada vez."
+		],
+		"cues": [
+			"Braços parados",
+			"Contrai em cima",
+			"Controla a volta",
+			"Costas direitas",
+			"Cotovelos junto ao corpo"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Deixar os cotovelos ir para a frente",
+			"Arredondar as costas",
+			"Bloquear os cotovelos em cima",
+			"Usar peso a mais"
+		]
+	},
+	"dumbbell-seated-calf-raise": {
+		"description": "Elevação de gémeos sentado, com os halteres sobre as coxas, que trabalha o solear para ganhar força e massa na perna; ideal para trabalho de isolamento numa posição estável.",
+		"breathing": "Inspira ao descer os calcanhares e expira ao subi-los. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita cargas pesadas que comprometam a técnica.",
+			"Não ponhas os halteres sobre as rótulas.",
+			"Se precisares, pede ajuda nas séries pesadas.",
+			"Interrompe se sentires dor no tendão de Aquiles.",
+			"Garante que os pés estão numa superfície estável."
+		],
+		"steps": [
+			"Desce os calcanhares devagar em direção ao chão para esticar bem.",
+			"Empurra com a parte da frente dos pés para subir os calcanhares o mais alto possível.",
+			"Contrai os gémeos em cima e segura um instante.",
+			"Desce os calcanhares com controlo até à posição inicial.",
+			"Mantém a postura firme, sem te inclinares.",
+			"Repete as repetições com um movimento fluido."
+		],
+		"cues": [
+			"Empurra com a frente do pé.",
+			"Contrai em cima.",
+			"Controla a descida.",
+			"Joelhos fletidos.",
+			"Calcanhares bem em baixo.",
+			"Tronco direito."
+		],
+		"mistakes": [
+			"Fazer ressaltar em baixo.",
+			"Amplitude parcial.",
+			"Inclinar para a frente.",
+			"Usar balanço.",
+			"Halteres a escorregar.",
+			"Esticar os joelhos."
+		]
+	},
+	"dumbbell-seated-rear-delt-row": {
+		"description": "Remada com halteres sentado, com o tronco inclinado para a frente, que trabalha os deltoides posteriores e a parte superior das costas para ganhar força nos ombros e melhorar a postura; a inclinação isola o movimento.",
+		"breathing": "Inspira ao descer os pesos; expira ao subir e apertar.",
+		"safety": [
+			"Evita cargas pesadas se tiveres instabilidade no ombro",
+			"Aquece os ombros antes de começar",
+			"Interrompe se sentires a lombar a ressentir-se"
+		],
+		"steps": [
+			"Mantém as costas direitas e os cotovelos ligeiramente fletidos.",
+			"Sobe os halteres para os lados num arco largo, a juntar as omoplatas.",
+			"Sobe até os braços ficarem paralelos ao chão.",
+			"Faz uma pausa curta em cima para contrair os deltoides posteriores.",
+			"Desce os pesos devagar e com controlo até ao início."
+		],
+		"cues": [
+			"Junta as omoplatas",
+			"Cotovelos bem abertos",
+			"Costas direitas",
+			"Puxa com os deltoides posteriores"
+		],
+		"mistakes": [
+			"Balançar os pesos para ganhar impulso",
+			"Arredondar as costas",
+			"Encolher os ombros",
+			"Bloquear os cotovelos"
+		]
+	},
+	"dumbbell-seated-shrug": {
+		"description": "Encolhimento de ombros com halteres, sentado, que trabalha o trapézio superior para ganhar tamanho e força; sentado isolas melhor os ombros, porque tiras o balanço que há de pé.",
+		"breathing": "Inspira na descida; expira ao encolher os ombros, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no pescoço ou no ombro",
+			"Usa um peso que consigas controlar por completo",
+			"Mantém a coluna neutra para não forçar"
+		],
+		"steps": [
+			"Expira e encolhe os ombros a direito em direção às orelhas.",
+			"Contrai o trapézio em cima e segura 1 segundo.",
+			"Inspira e desce os ombros devagar até à posição inicial.",
+			"Mantém os braços esticados o tempo todo.",
+			"Repete as repetições sem rodar os ombros."
+		],
+		"cues": [
+			"Ombros às orelhas",
+			"A direito, para cima e para baixo",
+			"Contrai em cima",
+			"Sem rodar",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Rodar os ombros para a frente",
+			"Usar impulso das pernas",
+			"Dobrar os cotovelos",
+			"Deixar cair os pesos depressa",
+			"Esticar o pescoço para a frente"
+		]
+	},
+	"dumbbell-shoulder-extension": {
+		"description": "Exercício de isolamento com halteres, com o tronco inclinado, que trabalha os deltoides posteriores para ganhar massa nos ombros e melhorar a postura; dá ênfase à abdução horizontal controlada.",
+		"breathing": "Inspira na descida; expira ao estender os braços e contrair os deltoides posteriores. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa pesos mais leves para dar prioridade à técnica",
+			"Aquece primeiro os ombros e a anca",
+			"Interrompe se sentires desconforto no ombro",
+			"Faz o movimento devagar para não forçar"
+		],
+		"steps": [
+			"Mantém os abdominais contraídos e as costas direitas.",
+			"Expira e estende os braços para trás e ligeiramente para cima, a juntar as omoplatas.",
+			"Concentra-te em contrair os deltoides posteriores sem encolher os ombros.",
+			"Faz uma pausa curta em cima, com os braços alinhados com o tronco.",
+			"Inspira e desce os halteres devagar até à posição inicial, a travar o peso.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Junta as omoplatas",
+			"Cotovelos ligeiramente fletidos",
+			"Puxa com as costas das mãos",
+			"Costas direitas",
+			"Controla a descida",
+			"Sente os deltoides posteriores"
+		],
+		"mistakes": [
+			"Balançar os pesos para ganhar impulso",
+			"Arredondar a lombar",
+			"Encolher os ombros",
+			"Dobrar demasiado os cotovelos",
+			"Pegar em peso a mais e perder a técnica",
+			"Não chegar ao fim do movimento em cima"
+		]
+	},
+	"dumbbell-side-raise-to-front-raise": {
+		"description": "Exercício com halteres que junta elevações laterais e frontais e trabalha a parte da frente e do meio dos deltoides para ganhar força e definição nos ombros; com movimentos controlados, melhora a estabilidade e a mobilidade.",
+		"breathing": "Inspira na descida e expira ao subir os pesos.",
+		"safety": [
+			"Começa com pesos leves",
+			"Interrompe se sentires dor no ombro",
+			"Evita se tiveres historial de conflito subacromial"
+		],
+		"steps": [
+			"Sobe os halteres para os lados até à altura dos ombros, com os cotovelos ligeiramente fletidos.",
+			"Leva os halteres para a frente até se encontrarem à altura dos ombros.",
+			"Desce os halteres devagar até à posição inicial, ao lado do corpo.",
+			"Repete a sequência as vezes que quiseres, com as costas direitas."
+		],
+		"cues": [
+			"Ombros em baixo",
+			"Cotovelos soltos, sem bloquear",
+			"Abdominais contraídos, sem balanço",
+			"Palmas para baixo em cima"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Encolher os ombros",
+			"Subir acima da altura dos ombros",
+			"Arquear as costas"
+		]
+	},
+	"dumbbell-single-arm-arnold-press": {
+		"description": "Press acima da cabeça com um haltere de cada vez, com rotação, que trabalha as três porções do deltoide para ganhar massa e força nos ombros, ao mesmo tempo que melhora a estabilidade do tronco e corrige desequilíbrios.",
+		"breathing": "Inspira na descida; expira ao empurrar e rodar para cima, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda no ombro",
+			"Aquece primeiro os ombros",
+			"Começa com pouco peso",
+			"Consulta um profissional se tiveres pouca mobilidade"
+		],
+		"steps": [
+			"Empurra o haltere para cima enquanto rodas o pulso até a palma ficar virada para a frente.",
+			"Estende o braço quase por completo acima da cabeça, com o cotovelo ligeiramente fletido.",
+			"Faz uma pausa curta em cima e contrai o ombro.",
+			"Faz o movimento ao contrário e roda o pulso de volta enquanto desces.",
+			"Volta à altura do ombro com a palma virada para ti.",
+			"Troca de braço no fim das repetições."
+		],
+		"cues": [
+			"Roda o pulso com suavidade",
+			"Abdominais contraídos",
+			"Cotovelos à frente",
+			"Tronco bem direito",
+			"Contrai em cima"
+		],
+		"mistakes": [
+			"Inclinar para um lado",
+			"Rotação incompleta",
+			"Bloquear os cotovelos",
+			"Arquear a lombar",
+			"Usar balanço"
+		]
+	},
+	"dumbbell-single-arm-bench-press": {
+		"description": "Supino com um haltere num banco plano que trabalha peito, ombros e tríceps e obriga o tronco a resistir à rotação; serve para ganhar força de empurrar e corrigir desequilíbrios.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira ao empurrar.",
+		"safety": [
+			"Começa com pouco peso",
+			"Evita se tiveres dor aguda no ombro",
+			"Mantém a coluna neutra",
+			"Não bloqueies os cotovelos",
+			"Garante que os pés estão bem apoiados"
+		],
+		"steps": [
+			"Contrai os abdominais e retrai as omoplatas.",
+			"Inspira e desce o haltere até ao lado do peito, com o cotovelo a 45 graus.",
+			"Faz uma pausa curta quando a parte de cima do braço ficar paralela ao chão.",
+			"Expira e empurra o haltere a direito para cima até estender o braço.",
+			"Mantém o corpo em tensão para não rodar.",
+			"Troca de lado no fim das repetições."
+		],
+		"cues": [
+			"Empurra com o peito.",
+			"Cotovelo fechado.",
+			"Trava a rotação.",
+			"Ombros para baixo e para trás.",
+			"Pés bem assentes."
+		],
+		"mistakes": [
+			"Deixar o tronco rodar",
+			"Abrir demasiado os cotovelos",
+			"Descer demais e forçar o ombro",
+			"Arquear demasiado a lombar",
+			"Usar balanço"
+		]
+	},
+	"dumbbell-single-arm-chest-fly": {
+		"description": "Variante unilateral das aberturas com haltere que isola o peito com um alongamento profundo e trabalha os peitorais para ganhar massa e corrigir desequilíbrios; exige estabilidade do tronco para não rodar.",
+		"breathing": "Inspira na descida; expira ao subir o haltere, a contrair o peito.",
+		"safety": [
+			"Evita se tiveres dor aguda ou conflito subacromial no ombro",
+			"Não estiques o peito para lá do confortável",
+			"Usa menos peso para dominar a técnica",
+			"Mantém a lombar encostada ao banco",
+			"Interrompe se sentires o ombro instável"
+		],
+		"steps": [
+			"Inspira e desce o haltere num arco largo até o braço ficar paralelo ao chão.",
+			"Mantém o cotovelo ligeiramente fletido durante todo o movimento.",
+			"Expira e contrai o peito para trazer o haltere de volta à posição inicial, no mesmo arco.",
+			"Mantém os abdominais contraídos para o tronco não rodar.",
+			"Troca de braço no fim das repetições de um lado."
+		],
+		"cues": [
+			"Cotovelos ligeiramente fletidos",
+			"Contrai o peito em cima",
+			"Ombros para baixo",
+			"Abdominais bem contraídos",
+			"Arco largo",
+			"Sente o peito a esticar"
+		],
+		"mistakes": [
+			"Bloquear os cotovelos durante o movimento",
+			"Descer abaixo da linha do ombro",
+			"Balançar o peso para ganhar impulso",
+			"Deixar o tronco rodar ou arquear",
+			"Apertar demasiado o haltere"
+		]
+	},
+	"dumbbell-single-arm-close-grip-bench-press": {
+		"description": "Supino com um haltere, com o cotovelo junto ao corpo, que trabalha os tríceps e a parte interior do peito para ganhar força e massa muscular; desenvolve a estabilidade de cada lado e corrige desequilíbrios.",
+		"breathing": "Inspira na descida e expira com força ao empurrar. Mantém os abdominais contraídos o tempo todo para não rodares.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Usa menos peso se tiveres pouca estabilidade no tronco",
+			"Não bloqueies os cotovelos em cima, para não forçar a articulação",
+			"Garante que o banco está estável e não vira",
+			"Consulta um profissional se tiveres dor no pulso ou no cotovelo"
+		],
+		"steps": [
+			"Inspira e desce o haltere em direção ao peito, com o cotovelo fechado e junto ao corpo.",
+			"Desce até a parte de cima do braço ficar paralela ao chão ou um pouco abaixo.",
+			"Expira e empurra o haltere a direito para cima até estender o braço, sem bloquear o cotovelo.",
+			"Contrai os tríceps em cima, sem perder a estabilidade do tronco.",
+			"Faz as repetições e troca de braço."
+		],
+		"cues": [
+			"Cotovelo bem fechado",
+			"Abdominais bem contraídos",
+			"Empurra com os tríceps",
+			"Ombro em baixo",
+			"Tronco sem rodar"
+		],
+		"mistakes": [
+			"Abrir os cotovelos para fora",
+			"Deixar o tronco rodar",
+			"Empurrar com balanço",
+			"Levantar a anca do banco",
+			"Amplitude incompleta"
+		]
+	},
+	"dumbbell-single-arm-hammer-shoulder-press": {
+		"description": "Press acima da cabeça com um haltere e pega neutra, que trabalha deltoides e tríceps para ganhar força e massa nos ombros, ao mesmo tempo que melhora a estabilidade do tronco e o equilíbrio entre lados.",
+		"breathing": "Inspira na descida e expira com força ao empurrar, sem deixar de contrair os abdominais.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Evita se tiveres dor aguda no ombro",
+			"Mantém a coluna neutra para proteger as costas",
+			"Uma descida controlada poupa as articulações",
+			"Não abras demasiado os cotovelos"
+		],
+		"steps": [
+			"Inspira e contrai bem os abdominais.",
+			"Empurra o haltere acima da cabeça até estender o braço por completo, com o bíceps junto à orelha.",
+			"Faz uma pausa curta em cima e contrai o ombro.",
+			"Expira enquanto desces o haltere com controlo até à altura do ombro.",
+			"Faz todas as repetições de um lado antes de trocar de braço."
+		],
+		"cues": [
+			"Abdominais contraídos para não rodar",
+			"Ombro em baixo",
+			"Empurra a direito",
+			"Cotovelo ligeiramente à frente",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Tronco a balançar ou a rodar",
+			"Encolher os ombros",
+			"Bloquear os cotovelos em cima",
+			"Usar impulso das pernas",
+			"Arquear a lombar"
+		]
+	},
+	"dumbbell-single-arm-incline-bench-press": {
+		"description": "Supino inclinado com um haltere que trabalha a parte de cima do peito, a parte da frente dos ombros e os tríceps, ao mesmo tempo que melhora a estabilidade do tronco e corrige desequilíbrios; serve para ganhar força, massa muscular e coordenação nos exercícios de empurrar.",
+		"breathing": "Inspira na descida; expira ao empurrar o peso para cima, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar a estabilidade",
+			"Interrompe se sentires dor no ombro",
+			"Mantém os pés bem assentes para ter base",
+			"Não arqueies demasiado as costas",
+			"Controla a descida para proteger os ombros"
+		],
+		"steps": [
+			"Contrai os abdominais e retrai as omoplatas.",
+			"Inspira e desce o haltere num arco controlado em direção à parte de cima do peito, com o cotovelo a 45 graus do tronco.",
+			"Desce até o cotovelo ficar um pouco abaixo do banco ou até sentires o peito a esticar.",
+			"Expira e empurra o haltere para cima até estender o braço, sem bloquear o cotovelo.",
+			"Contrai o peito em cima.",
+			"Faz as repetições de um lado e depois troca de braço."
+		],
+		"cues": [
+			"Abdominais contraídos",
+			"Cotovelo fechado a 45 graus",
+			"Empurra com o peito",
+			"Tronco sem rodar",
+			"Omoplatas retraídas"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Rodar o tronco para o lado que trabalha",
+			"Empurrar com balanço",
+			"Arquear demasiado a lombar",
+			"Deixar cair o haltere sem controlo"
+		]
+	},
+	"dumbbell-single-arm-neutral-grip-overhead-press": {
+		"description": "Press vertical com um haltere e pega neutra que trabalha os ombros e os tríceps para ganhar força na parte superior do corpo e corrigir desequilíbrios; melhora a estabilidade do tronco.",
+		"breathing": "Inspira na descida; expira ao empurrar acima da cabeça, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro",
+			"Garante que tens mobilidade no ombro antes de pôr carga",
+			"Faz retroversão da bacia para proteger a coluna",
+			"Começa com pesos leves",
+			"Não hiperestendas os cotovelos"
+		],
+		"steps": [
+			"Expira e empurra o haltere acima da cabeça até estender o cotovelo por completo.",
+			"Em cima, alinha pulso, cotovelo e ombro.",
+			"Inspira e desce o haltere devagar até à posição inicial.",
+			"Mantém os abdominais contraídos para não rodares.",
+			"Troca de braço no fim das repetições de um lado."
+		],
+		"cues": [
+			"Empurra no plano da omoplata",
+			"Abdominais bem contraídos",
+			"Cotovelo a 45 graus",
+			"Cabeça à frente em cima",
+			"Pulso sempre neutro"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Cotovelos abertos",
+			"Balançar para ganhar impulso",
+			"Rodar o tronco",
+			"Não bloquear em cima"
+		]
+	},
+	"dumbbell-single-arm-overhead-tricep-extension": {
+		"description": "Exercício unilateral com haltere que isola os tríceps, com ênfase na porção longa, para ganhar força e volume nos braços e corrigir desequilíbrios; faz-se de pé ou sentado.",
+		"breathing": "Inspira ao descer o haltere e expira ao estender o braço.",
+		"safety": [
+			"Evita se tiveres conflito subacromial no ombro",
+			"Usa pouco peso para dominar a técnica",
+			"Mantém a coluna neutra para proteger as costas",
+			"Não hiperestendas o cotovelo"
+		],
+		"steps": [
+			"Mantém a parte de cima do braço parada e o cotovelo fechado.",
+			"Dobra o cotovelo para descer o haltere atrás da cabeça.",
+			"Desce até o antebraço tocar no bíceps ou até sentires o tríceps a esticar.",
+			"Faz uma pausa curta em baixo.",
+			"Estende o braço por completo, a contrair o tríceps.",
+			"Contrai o tríceps em cima.",
+			"Troca de braço no fim das repetições."
+		],
+		"cues": [
+			"Cotovelo junto à cabeça",
+			"Braço fixo",
+			"Controla a descida",
+			"Contrai em cima",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Abrir os cotovelos para fora",
+			"Balançar para ganhar impulso",
+			"Amplitude incompleta",
+			"Arquear a lombar"
+		]
+	},
+	"dumbbell-single-arm-preacher-curl": {
+		"description": "Exercício de isolamento com um haltere no banco Scott que trabalha o bíceps para ganhar massa e simetria; o apoio tira o balanço e obriga a uma técnica rigorosa.",
+		"breathing": "Inspira ao descer o peso e expira ao subi-lo, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Evita se tiveres dor aguda no cotovelo ou no tendão do bíceps",
+			"Mantém o cotovelo ligeiramente fletido em baixo",
+			"Mantém a parte de cima do braço encostada ao apoio",
+			"Interrompe se perderes a técnica, para não te lesionares"
+		],
+		"steps": [
+			"Sobe o haltere dobrando o cotovelo, com a parte de cima do braço fixa contra o apoio.",
+			"Contrai o bíceps em cima, com o antebraço quase na vertical.",
+			"Desce o haltere devagar, estendendo o cotovelo sem o bloquear.",
+			"Mantém a tensão no bíceps durante todo o movimento.",
+			"Troca de braço no fim das repetições de um lado."
+		],
+		"cues": [
+			"Braço colado ao apoio",
+			"Contrai no topo",
+			"Controla a descida",
+			"Cotovelo sem levantar"
+		],
+		"mistakes": [
+			"Balançar para ganhar impulso",
+			"Levantar o cotovelo do apoio",
+			"Hiperestender o cotovelo",
+			"Dobrar demasiado o pulso",
+			"Amplitude incompleta"
+		]
+	},
+	"dumbbell-single-arm-shoulder-press": {
+		"description": "Press acima da cabeça com um haltere que trabalha deltoides e tríceps para ganhar força e estabilidade nos ombros; corrige desequilíbrios e obriga os abdominais a trabalhar para o tronco não rodar.",
+		"breathing": "Inspira na descida e contrai os abdominais; expira com força ao empurrar.",
+		"safety": [
+			"Evita pesos tão altos que comprometam a técnica",
+			"Não arqueies a lombar",
+			"Interrompe se sentires dor no ombro",
+			"Usa menos peso se tiveres pouca mobilidade",
+			"Consulta um profissional se tiveres historial de lesões"
+		],
+		"steps": [
+			"Inspira e contrai os abdominais.",
+			"Expira enquanto empurras o haltere a direito acima da cabeça até o braço ficar totalmente estendido.",
+			"Em cima, mantém pulso, cotovelo e ombro alinhados na vertical.",
+			"Faz uma pausa curta com o braço bloqueado.",
+			"Inspira enquanto desces o haltere devagar até à altura do ombro.",
+			"Mantém o tronco estável, sem te inclinares.",
+			"Troca de lado no fim das repetições com um braço."
+		],
+		"cues": [
+			"Empurra com o cotovelo.",
+			"Abdominais contraídos.",
+			"Cotovelo à frente, a 45 graus.",
+			"Não encolhas os ombros.",
+			"Articulações alinhadas em cima."
+		],
+		"mistakes": [
+			"Inclinar ou rodar o tronco",
+			"Abrir demasiado os cotovelos",
+			"Empurrar com balanço",
+			"Encolher os ombros",
+			"Não bloquear em cima"
+		]
+	},
+	"dumbbell-single-leg-calf-raise": {
+		"description": "Elevação de gémeos de pé, numa perna, com haltere, que trabalha gastrocnémio e solear para ganhar força, resistência e equilíbrio; costuma fazer-se num degrau para ter amplitude completa.",
+		"breathing": "Inspira na descida e expira ao subir o calcanhar, sempre com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar o equilíbrio",
+			"Evita se tiveres dor aguda no tornozelo ou no joelho",
+			"Usa um apoio para não caíres",
+			"Aquece os gémeos antes",
+			"Progride aos poucos para não forçar"
+		],
+		"steps": [
+			"Inspira e desce o calcanhar devagar abaixo do nível do degrau para esticar o gémeo.",
+			"Expira e empurra com a parte da frente do pé para subir o calcanhar o mais alto possível.",
+			"Contrai o gémeo em cima e segura um segundo.",
+			"Desce o calcanhar com controlo para voltar ao início.",
+			"Faz todas as repetições numa perna antes de trocar."
+		],
+		"cues": [
+			"Joelho esticado",
+			"Empurra com a ponta do pé",
+			"Contrai em cima",
+			"Abdominais contraídos",
+			"Apoia-te na parede se precisares"
+		],
+		"mistakes": [
+			"Fazer o movimento à pressa",
+			"Amplitude parcial",
+			"Inclinar para a frente",
+			"Não controlar a descida",
+			"Pouco equilíbrio"
+		]
+	},
+	"dumbbell-single-leg-hip-thrust": {
+		"description": "Hip thrust numa perna com haltere e banco que trabalha glúteos e isquiotibiais para ganhar força na parte inferior do corpo, melhorar o equilíbrio e corrigir desequilíbrios; aumenta a potência funcional para sprints e saltos.",
+		"breathing": "Inspira ao descer a anca e expira ao subir e contrair os glúteos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Contrai os abdominais para proteger a coluna",
+			"Empurra com o calcanhar, não com a ponta do pé",
+			"Faz as mesmas repetições dos dois lados",
+			"Consulta um médico se tiveres problemas na anca"
+		],
+		"steps": [
+			"Contrai os abdominais e recolhe o queixo para manter a coluna neutra.",
+			"Empurra com o calcanhar do pé de apoio para subir a anca em direção ao teto.",
+			"Contrai os glúteos em cima, com o corpo em linha reta dos ombros ao joelho.",
+			"Segura a contração um instante sem arquear a lombar.",
+			"Desce a anca devagar e com controlo, sem perder a tensão nos glúteos.",
+			"Não pouses a anca no chão entre repetições.",
+			"Troca de perna no fim da série."
+		],
+		"cues": [
+			"Empurra com o calcanhar",
+			"Glúteos bem contraídos",
+			"Abdominais contraídos",
+			"Coluna sempre neutra",
+			"Joelho alinhado com o pé",
+			"Costas sem arquear"
+		],
+		"mistakes": [
+			"Arquear a lombar em cima",
+			"Joelho a cair para dentro",
+			"Subir com balanço",
+			"Pousar a anca no chão",
+			"Haltere instável",
+			"Repetições diferentes de cada lado"
+		]
+	},
+	"dumbbell-sit-up": {
+		"description": "Exercício de abdominais com um haltere seguro ao peito que trabalha o reto abdominal e os oblíquos para ganhar força e massa através da flexão da coluna.",
+		"breathing": "Inspira na descida e expira com força ao subir, para manter os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Não hiperestendas a coluna em baixo",
+			"Faz o movimento com controlo para não forçar",
+			"Consulta um profissional se tiveres lesões na coluna",
+			"Segura bem o haltere para não o deixares cair"
+		],
+		"steps": [
+			"Contrai os abdominais, a puxar o umbigo para a coluna.",
+			"Expira e enrola a cabeça, os ombros e o tronco para cima, a descolar do chão.",
+			"Continua a subir até o tronco ficar perpendicular ao chão e os antebraços tocarem nas coxas.",
+			"Faz uma pausa curta em cima e contrai os abdominais.",
+			"Inspira e desce o tronco devagar e com controlo até à posição inicial.",
+			"Mantém a lombar encostada ao chão o tempo todo."
+		],
+		"cues": [
+			"Olhar em frente",
+			"Queixo recolhido",
+			"Calcanhares no chão",
+			"Abdominais contraídos",
+			"Sem balanço",
+			"Costas direitas"
+		],
+		"mistakes": [
+			"Puxar com o pescoço",
+			"Subir com a anca em vez de enrolar o tronco",
+			"Arquear a lombar",
+			"Subir aos esticões",
+			"Deixar de contrair os abdominais",
+			"Pés a levantar do chão"
+		]
+	},
+	"dumbbell-snatch": {
+		"description": "Levantamento explosivo do corpo todo, do chão até acima da cabeça com um haltere, que trabalha glúteos, isquiotibiais, quadríceps e ombros para ganhar potência, velocidade e coordenação; muito usado no treino funcional.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de puxar e expira com força ao estender a anca e ao bloquear em cima.",
+		"safety": [
+			"Evita se tiveres dor aguda nas costas",
+			"Começa com pouco peso para aprender a técnica",
+			"Usa menos peso para trabalhar a coordenação",
+			"Garante uma posição estável acima da cabeça",
+			"Controla a descida para não deixares cair o peso",
+			"Volta à posição inicial entre repetições"
+		],
+		"steps": [
+			"Empurra com os calcanhares para estender a anca e os joelhos, com o haltere junto ao corpo.",
+			"Faz a tripla extensão explosiva da anca, dos joelhos e dos tornozelos e encolhe o ombro.",
+			"Roda o cotovelo depressa e mete-te por baixo do peso em agachamento para o receber acima da cabeça.",
+			"Empurra a mão para cima até bloquear o braço por completo, com o bíceps junto à orelha.",
+			"Levanta-te por completo, estendendo a anca e os joelhos, com os glúteos contraídos.",
+			"Desce o haltere com controlo até ao ombro e depois até ao chão, e volta à posição inicial."
+		],
+		"cues": [
+			"Peso junto ao corpo",
+			"Empurra com as pernas",
+			"Anca explosiva",
+			"Bloqueia em cima",
+			"Abdominais contraídos",
+			"Encolhe bem alto"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Puxar com os braços cedo demais",
+			"Peso a afastar-se do corpo",
+			"Não bloquear em cima",
+			"Receber sem agachar"
+		]
+	},
+	"dumbbell-spider-curls": {
+		"description": "Variante de isolamento do curl, de barriga para baixo num banco inclinado, que trabalha o bíceps para uma contração máxima e ganho de massa, com técnica rigorosa e sem balanço.",
+		"breathing": "Inspira na descida; expira e contrai os abdominais ao subir.",
+		"safety": [
+			"Não uses peso a mais para não perderes a técnica",
+			"Mantém o pescoço neutro para não o forçar",
+			"Interrompe se sentires desconforto no ombro",
+			"Usa pesos mais leves se estiveres a começar"
+		],
+		"steps": [
+			"Mantém a parte de cima dos braços parada, encostada ao banco.",
+			"Expira e dobra os cotovelos para subir os halteres em direção aos ombros.",
+			"Contrai os bíceps em cima durante 1 segundo.",
+			"Inspira e desce os halteres devagar até os braços ficarem estendidos.",
+			"Mantém os cotovelos fixos e os ombros parados.",
+			"Repete as repetições com o peito encostado ao banco."
+		],
+		"cues": [
+			"Cotovelos fixos no banco",
+			"Bíceps bem contraídos",
+			"Sem balanço",
+			"Estica bem em baixo",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Levantar o peito do banco",
+			"Amplitude parcial",
+			"Deixar os cotovelos ir para a frente",
+			"Apertar demasiado a pega e forçar os pulsos"
+		]
+	},
+	"dumbbell-squat-with-bicep-curl": {
+		"description": "Agachamento com halteres combinado com curl de bíceps, que trabalha quadríceps, glúteos e bíceps para ganhar força e tonificar o corpo todo; um exercício composto eficaz para condicionamento e para treinos curtos.",
+		"breathing": "Inspira na descida do agachamento; expira na subida e no curl.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho ou no cotovelo",
+			"Usa pesos mais leves se não estiveres habituado a exercícios combinados",
+			"Mantém a coluna neutra para não forçar as costas",
+			"Interrompe se sentires tonturas ou desconforto",
+			"Aquece as articulações antes de começar"
+		],
+		"steps": [
+			"Inspira e dobra os joelhos e a anca para descer em agachamento, com as costas direitas e os halteres ao lado do corpo.",
+			"Desce até as coxas ficarem paralelas ao chão ou até onde a mobilidade deixar.",
+			"Expira e empurra com os calcanhares para te levantares, a levar a anca à frente.",
+			"Ao mesmo tempo, sobe os halteres em direção aos ombros dobrando os cotovelos, sem mexer a parte de cima dos braços.",
+			"Contrai os bíceps no topo do curl.",
+			"Desce os halteres com controlo até ao lado do corpo enquanto te preparas para o agachamento seguinte."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelhos seguem os pés",
+			"Cotovelos junto ao corpo",
+			"Abdominais contraídos",
+			"Calcanhares no chão"
+		],
+		"mistakes": [
+			"Arredondar as costas no agachamento",
+			"Balançar os halteres",
+			"Joelhos a cair para dentro",
+			"Inclinar demasiado para a frente",
+			"Curl incompleto"
+		]
+	},
+	"dumbbell-squat-with-curl-to-shoulder-press": {
+		"description": "Exercício composto para o corpo todo que junta agachamento, curl de bíceps e press de ombro com halteres, e trabalha quadríceps, glúteos, bíceps e deltoides para ganhar força, massa muscular e condicionamento.",
+		"breathing": "Inspira na descida do agachamento e expira ao subir, fazer o curl e empurrar.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou na lombar",
+			"Usa pesos mais leves se perderes a técnica",
+			"Interrompe se os joelhos caírem para dentro",
+			"Consulta um médico se tiveres problemas nas articulações"
+		],
+		"steps": [
+			"Leva a anca atrás e dobra os joelhos para descer em agachamento até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares para subir enquanto sobes os halteres em curl até aos ombros, com os cotovelos junto ao corpo.",
+			"A partir dos ombros, empurra os halteres acima da cabeça até estender os braços por completo.",
+			"Desce os halteres até aos ombros e depois até ao lado do corpo enquanto desces para o agachamento.",
+			"Repete a sequência até completares as repetições.",
+			"Mantém a coluna neutra durante todo o movimento."
+		],
+		"cues": [
+			"Joelhos seguem os pés",
+			"Abdominais bem contraídos",
+			"Cotovelos junto ao corpo no curl",
+			"Empurra a direito para cima",
+			"Empurra com os calcanhares",
+			"Peito sempre para cima"
+		],
+		"mistakes": [
+			"Arredondar as costas no agachamento",
+			"Fazer o curl com balanço",
+			"Abrir os cotovelos no press",
+			"Não descer o suficiente no agachamento",
+			"Hiperestender o pescoço no press"
+		]
+	},
+	"dumbbell-squat-with-hammer-curl": {
+		"description": "Agachamento com halteres combinado com curl martelo, que trabalha quadríceps, glúteos, bíceps e antebraços para ganhar força nas pernas, volume nos braços e resistência geral; costuma ajustar-se com o peso ou a profundidade do agachamento.",
+		"breathing": "Inspira na descida do agachamento e expira na subida e no curl.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho ou no cotovelo",
+			"Usa pesos mais leves para dominar a técnica",
+			"Mantém a coluna neutra",
+			"Interrompe se sentires dor aguda",
+			"Aquece as articulações antes das séries pesadas"
+		],
+		"steps": [
+			"Leva a anca atrás e dobra os joelhos para descer em agachamento até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares para te levantares, com as costas direitas.",
+			"Em cima, sobe os halteres em direção aos ombros, com os cotovelos junto ao corpo.",
+			"Contrai os bíceps no topo do curl.",
+			"Desce os halteres com controlo até ao lado do corpo.",
+			"Repete a sequência até completares as repetições."
+		],
+		"cues": [
+			"Joelhos seguem os pés",
+			"Peito sempre para cima",
+			"Cotovelos junto ao corpo",
+			"Sobe com os calcanhares",
+			"Abdominais contraídos",
+			"Pega neutra e firme"
+		],
+		"mistakes": [
+			"Arredondar as costas no agachamento",
+			"Balançar os pesos no curl",
+			"Joelhos a cair para dentro",
+			"Não descer o suficiente no agachamento",
+			"Bloquear os cotovelos em baixo"
+		]
+	},
+	"dumbbell-standing-calf-raise": {
+		"description": "Elevação de gémeos em pé com halteres que trabalha gastrocnémio e solear para ganhar força, volume e resistência na perna; melhora a estabilidade dos tornozelos e o equilíbrio.",
+		"breathing": "Inspira ao descer os calcanhares e expira ao subi-los; mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita pesos altos se tiveres pouco equilíbrio",
+			"Aquece primeiro os tornozelos",
+			"Interrompe se sentires dor no tendão de Aquiles",
+			"Usa um apoio se precisares de estabilidade"
+		],
+		"steps": [
+			"Empurra com a parte da frente dos pés para subir os calcanhares o mais alto possível.",
+			"Faz uma pausa e contrai os gémeos em cima.",
+			"Desce os calcanhares devagar abaixo do nível inicial para esticar.",
+			"Mantém os joelhos ligeiramente fletidos e o tronco direito.",
+			"Repete as repetições sem usar balanço."
+		],
+		"cues": [
+			"Empurra com a ponta dos pés",
+			"Contrai em cima",
+			"Descida controlada",
+			"Joelhos soltos",
+			"Abdominais contraídos"
+		],
+		"mistakes": [
+			"Fazer ressaltar em baixo",
+			"Usar balanço",
+			"Inclinar para a frente",
+			"Amplitude incompleta",
+			"Joelhos bloqueados"
+		]
+	},
+	"dumbbell-standing-rear-delt-fly": {
+		"description": "Exercício de isolamento em pé, com halteres, que trabalha os deltoides posteriores e a parte superior das costas para dar estabilidade aos ombros e melhorar a postura; faz-se com o tronco inclinado a partir da anca, a abrir os braços para os lados.",
+		"breathing": "Inspira ao descer os halteres; expira ao subi-los, sempre com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres instabilidade no ombro",
+			"Usa pouco peso para dominar a técnica",
+			"Interrompe se sentires dor lombar",
+			"Aquece os ombros antes de começar"
+		],
+		"steps": [
+			"Mantém as costas direitas e os abdominais contraídos.",
+			"Junta as omoplatas.",
+			"Sobe os halteres para os lados num arco largo.",
+			"Puxa com os cotovelos, com os braços ligeiramente fletidos.",
+			"Sobe até os braços ficarem paralelos ao chão.",
+			"Desce os halteres devagar até à posição inicial.",
+			"Mantém a inclinação durante toda a série."
+		],
+		"cues": [
+			"Dobra pela anca",
+			"Contrai os deltoides posteriores",
+			"Os cotovelos guiam o movimento",
+			"Coluna sempre neutra",
+			"Descida controlada"
+		],
+		"mistakes": [
+			"Arredondar a parte de cima das costas",
+			"Balançar para ganhar impulso",
+			"Cotovelos demasiado altos",
+			"Amplitude incompleta",
+			"Apertar demasiado a pega"
+		]
+	},
+	"dumbbell-stiff-leg-deadlift": {
+		"description": "Dobradiça da anca com halteres que trabalha isquiotibiais e glúteos para ganhar força e flexibilidade na cadeia posterior; dá ênfase a esticar bem os isquiotibiais, com os joelhos quase sem fletir.",
+		"breathing": "Inspira ao descer os pesos, contrai os abdominais e expira ao subir.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Não arredondes a coluna para descer mais",
+			"Começa com pouco peso para dominar a técnica",
+			"Interrompe se sentires um puxão nos isquiotibiais",
+			"Mantém os pesos junto ao corpo"
+		],
+		"steps": [
+			"Leva a anca atrás para dobrar pela anca, com as costas direitas e os halteres junto às pernas.",
+			"Desce os halteres até meio da canela, até sentires os isquiotibiais bem esticados.",
+			"Faz uma pausa curta em baixo para sentir o alongamento.",
+			"Usa os isquiotibiais e os glúteos para estender a anca e voltar a ficar de pé.",
+			"Contrai os glúteos em cima sem arquear as costas."
+		],
+		"cues": [
+			"Dobra pela anca",
+			"Canelas na vertical",
+			"Coluna neutra",
+			"Empurra com os calcanhares",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Bloquear os joelhos",
+			"Balançar para ganhar impulso",
+			"Abrir os cotovelos",
+			"Fletir demasiado os joelhos"
+		]
+	},
+	"dumbbell-suitcase-carry": {
+		"description": "Transporte unilateral com um haltere numa mão enquanto caminhas; trabalha os oblíquos, os antebraços e os estabilizadores do tronco para ganhar força de pega, estabilidade e equilíbrio.",
+		"breathing": "Respira de forma contínua e natural; mantém os abdominais contraídos o tempo todo para estabilizar a coluna.",
+		"safety": [
+			"Começa com pouco peso para dominar a técnica",
+			"Evita se tiveres dor aguda nas costas",
+			"Faz movimentos controlados para não perderes o equilíbrio",
+			"Não te vires com um peso pesado na mão",
+			"Consulta um profissional se tiveres problemas no ombro ou na pega",
+			"Pousa o peso com cuidado para proteger os joelhos"
+		],
+		"steps": [
+			"Agacha ou dobra pela anca para pegar bem no haltere.",
+			"Fica de pé, direito, sem inclinar para o lado do peso.",
+			"Contrai os abdominais e, se precisares, abre o outro braço para te equilibrares.",
+			"Caminha em frente com passos curtos e controlados, do calcanhar para a ponta do pé.",
+			"Mantém a coluna neutra e o olhar em frente o tempo todo.",
+			"No fim da distância ou do tempo, agacha para pousar o haltere com segurança.",
+			"Troca de lado e repete."
+		],
+		"cues": [
+			"Corpo direito",
+			"Sem inclinar",
+			"Abdominais contraídos",
+			"Passos curtos",
+			"Ombros nivelados",
+			"Pega firme"
+		],
+		"mistakes": [
+			"Inclinar para o lado do peso",
+			"Curvar o tronco para a frente",
+			"Andar à pressa",
+			"Pega fraca",
+			"Rodar o tronco",
+			"Pousar o peso de repente"
+		]
+	},
+	"dumbbell-sumo-deadlift": {
+		"description": "Variante do peso morto com halteres e pés bem afastados, que trabalha glúteos, quadríceps e isquiotibiais para ganhar força e potência nas pernas; carrega menos a lombar e melhora a mobilidade da anca.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de levantar; expira pela boca no topo do movimento.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Usa cinto com cargas pesadas",
+			"Aquece primeiro a anca e os isquiotibiais",
+			"Interrompe se sentires desconforto no joelho ou nas costas",
+			"Mantém a coluna neutra para não forçar"
+		],
+		"steps": [
+			"Dobra pela anca e flete os joelhos para pegar no haltere ou nos halteres, com a coluna neutra e o peito para cima.",
+			"Contrai os abdominais com uma inspiração funda para o diafragma.",
+			"Empurra com os calcanhares para estender a anca e os joelhos, a subir o peso junto ao corpo.",
+			"Fica bem direito em cima, com a anca totalmente estendida e os glúteos contraídos.",
+			"Dobra pela anca para descer, a levar os glúteos atrás com as costas direitas.",
+			"Flete os joelhos depois de o peso passar os joelhos e volta ao início."
+		],
+		"cues": [
+			"Empurra o chão",
+			"Coluna sempre neutra",
+			"Primeiro a anca atrás",
+			"Joelhos seguem os pés",
+			"Contrai os glúteos em cima"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Joelhos a cair para dentro",
+			"Subir o peso com balanço",
+			"Inclinar para trás no bloqueio",
+			"Abdominais pouco contraídos"
+		]
+	},
+	"dumbbell-sumo-thruster": {
+		"description": "Exercício composto para o corpo todo que junta um agachamento sumo, com os pés bem afastados, a um press explosivo acima da cabeça com halteres, e trabalha quadríceps, glúteos, ombros e tríceps para ganhar potência e condicionamento.",
+		"breathing": "Inspira ao descer no agachamento; expira com força ao subir e empurrar acima da cabeça.",
+		"safety": [
+			"Mantém a coluna neutra para não forçar a lombar",
+			"Garante que tens mobilidade no ombro para evitar conflito subacromial",
+			"Começa com pesos leves para dominar a técnica",
+			"Evita se tiveres dor aguda no joelho ou no ombro"
+		],
+		"steps": [
+			"Desce num agachamento sumo até as coxas ficarem paralelas ao chão.",
+			"Empurra com os calcanhares para subir de forma explosiva.",
+			"Aproveita o impulso das pernas para empurrar os halteres acima da cabeça até bloquear.",
+			"Desce os halteres com controlo até aos ombros.",
+			"Desce logo para o agachamento seguinte."
+		],
+		"cues": [
+			"Empurra com os calcanhares",
+			"Abdominais contraídos",
+			"Cotovelos sempre altos",
+			"Joelhos seguem os pés",
+			"Explode com a anca"
+		],
+		"mistakes": [
+			"Joelhos a cair para dentro",
+			"Arredondar as costas",
+			"Empurrar só com os braços",
+			"Deixar os halteres ir para a frente"
+		]
+	},
+	"dumbbell-tate-press": {
+		"description": "O tate press com halteres é um exercício de isolamento dos tríceps que trabalha a porção longa para ganhar força nos braços e melhorar o bloqueio no supino. Faz-se deitado num banco, com os cotovelos abertos para fora.",
+		"breathing": "Inspira na descida e expira ao empurrar os halteres para cima. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pesos leves para dominar a técnica",
+			"Evita cargas pesadas para proteger os cotovelos e os ombros",
+			"Mantém os pulsos direitos para não os forçar",
+			"Não deixes cair os halteres",
+			"no fim, rola-os para as coxas",
+			"Consulta um médico se tiveres dor no cotovelo ou no ombro"
+		],
+		"steps": [
+			"Dobra os cotovelos, abrindo-os para fora, e desce os halteres em direção ao meio do peito.",
+			"Encosta as pontas dos halteres ao peito, sem mexer a parte de cima dos braços.",
+			"Estende os cotovelos para voltar a subir os halteres, sem bloquear.",
+			"Contrai os tríceps em cima.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos para fora",
+			"Tríceps bem contraídos",
+			"Ombros em baixo",
+			"Mindinhos para cima",
+			"Pulsos direitos"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Levantar os ombros do banco",
+			"Bloquear os cotovelos em cima",
+			"Ombros enrolados para a frente",
+			"Descer os halteres por cima da cara"
+		]
+	},
+	"dumbbell-underhand-grip-front-raise": {
+		"description": "Exercício de isolamento com halteres em pega supinada que trabalha a parte da frente dos ombros e os bíceps para ganhar força e volume nos ombros; serve para ganhar massa e melhorar a postura, com uma flexão do ombro controlada.",
+		"breathing": "Inspira na descida, expira ao subir os pesos e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pesos leves para dominar a técnica",
+			"Interrompe se sentires dor no ombro",
+			"Limita a amplitude para o trapézio não tomar conta do movimento",
+			"Consulta um profissional se tiveres historial de lesões no ombro"
+		],
+		"steps": [
+			"Expira e sobe os halteres à frente até à altura dos ombros, a puxar com os ombros.",
+			"Mantém os braços quase esticados, com os cotovelos ligeiramente fletidos o tempo todo.",
+			"Faz uma pausa curta em cima e contrai a parte da frente dos ombros.",
+			"Inspira e desce os halteres devagar até à posição inicial.",
+			"Faz as repetições que quiseres, sempre com controlo."
+		],
+		"cues": [
+			"Puxa com os cotovelos",
+			"Abdominais contraídos",
+			"Sem balanço",
+			"Contrai em cima"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Subir os braços acima dos ombros",
+			"Dobrar demasiado os pulsos",
+			"Arquear as costas para ajudar"
+		]
+	},
+	"dumbbell-waiter-curls": {
+		"description": "Curl de isolamento com um haltere seguro com as duas mãos como se fosse uma bandeja, que trabalha a porção longa do bíceps para desenvolver o pico e a força de pega; dá forma e controlo ao bíceps.",
+		"breathing": "Inspira ao descer o haltere; expira ao subi-lo, com os abdominais contraídos.",
+		"safety": [
+			"Começa com pouco peso para dominar a pega",
+			"Evita se tiveres dor aguda no cotovelo ou no pulso",
+			"Mantém os abdominais contraídos para segurar a postura",
+			"Não balances nem uses as pernas"
+		],
+		"steps": [
+			"Mantém a parte de cima dos braços parada e os cotovelos junto ao corpo.",
+			"Contrai os bíceps para subir o haltere em direção ao peito.",
+			"Mantém as palmas viradas para cima e o topo do haltere na vertical o tempo todo.",
+			"Contrai os bíceps em cima e segura um instante.",
+			"Desce o haltere devagar até ao início.",
+			"Mantém a tensão nos bíceps sem bloquear os cotovelos."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Palmas sempre para cima",
+			"Contrai em cima",
+			"Controla a descida",
+			"Sem balanço"
+		],
+		"mistakes": [
+			"Usar o balanço do corpo",
+			"Abrir os cotovelos",
+			"Deixar cair o peso depressa",
+			"Hiperestender os cotovelos em baixo",
+			"Pulsos mal alinhados e forçados"
+		]
+	},
+	"dumbbell-weighted-chin-up": {
+		"description": "Puxada vertical numa barra com um haltere preso entre as pernas, que trabalha dorsais e bíceps para ganhar força e massa muscular a puxar; é a progressão das elevações supinadas sem peso.",
+		"breathing": "Inspira na descida, contrai os abdominais e expira durante a subida.",
+		"safety": [
+			"Prende bem o haltere para não escorregar",
+			"Não hiperestendas a lombar",
+			"Começa com pouco peso para dominar a técnica",
+			"Aquece bem os ombros e os cotovelos"
+		],
+		"steps": [
+			"Baixa as omoplatas e leva os cotovelos para baixo para iniciar a puxada.",
+			"Puxa o corpo até o queixo passar a barra.",
+			"Contrai os dorsais em cima e faz uma pausa curta.",
+			"Desce com controlo até os braços ficarem totalmente estendidos.",
+			"Mantém o corpo em linha reta, sem balançar."
+		],
+		"cues": [
+			"Puxa com os cotovelos",
+			"Junta as omoplatas",
+			"Abdominais contraídos",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Usar balanço ou kipping",
+			"Amplitude incompleta",
+			"Não contrair os abdominais",
+			"Deixar cair o haltere antes do tempo"
+		]
+	},
+	"dumbbell-wide-curl": {
+		"description": "O curl com pega larga é um exercício de isolamento com halteres que trabalha a cabeça curta do bíceps e o braquial para ganhar massa e equilibrar os braços. A trajetória mais aberta dá ênfase à parte interior do bíceps e ajuda a corrigir desequilíbrios.",
+		"breathing": "Inspira na descida; expira ao subir os pesos. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pesos leves",
+			"Não bloqueies os cotovelos",
+			"Contrai os abdominais para não balançar",
+			"Interrompe se sentires dor no cotovelo ou no pulso"
+		],
+		"steps": [
+			"Segura os halteres em pega supinada, com os braços soltos ao lado do corpo.",
+			"Expira e sobe os halteres, com os cotovelos fixos e ligeiramente abertos.",
+			"Contrai os bíceps em cima, com os pesos mais afastados do que os ombros.",
+			"Inspira e desce os halteres devagar até estender os braços, sem bloquear os cotovelos.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos fixos e abertos",
+			"Contrai em cima",
+			"Sem balanço",
+			"Palmas para a frente",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar os pesos",
+			"Deixar os cotovelos ir para a frente",
+			"Amplitude incompleta",
+			"Arquear as costas"
+		]
+	},
+	"dumbbell-wood-chop": {
+		"description": "Movimento dinâmico na diagonal com um haltere, como quem corta lenha, que trabalha os oblíquos e os abdominais para ganhar potência de rotação e estabilidade; muito usado no treino funcional para o rendimento desportivo.",
+		"breathing": "Inspira ao voltar à posição inicial; expira com força ao descer o haltere, com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Começa com pouco peso para dominar a técnica",
+			"Mantém a coluna neutra para proteger as costas",
+			"Roda os pés para poupar os joelhos",
+			"Consulta um profissional se tiveres problemas de densidade óssea"
+		],
+		"steps": [
+			"Contrai os abdominais e roda os pés para o lado de partida.",
+			"Roda o tronco e leva o haltere na diagonal, à frente do corpo, em direção à anca oposta, enquanto fletes ligeiramente os joelhos.",
+			"Expira ao descer o haltere, com a força a vir dos abdominais e da anca.",
+			"Faz o movimento ao contrário, rodando de volta à posição inicial, e roda os pés ao mesmo tempo.",
+			"Inspira ao voltar com o haltere ao ombro de partida."
+		],
+		"cues": [
+			"Abdominais bem contraídos",
+			"Roda os pés com o tronco",
+			"A força vem da anca",
+			"Braços esticados",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Usar o balanço dos braços em vez dos abdominais",
+			"Arredondar as costas ao rodar",
+			"Não rodar os pés",
+			"Torcer demasiado a coluna",
+			"Movimentos bruscos e descontrolados"
+		]
+	},
+	"easy-pose-with-neck-stretch": {
+		"description": "Postura de ioga suave, sentada, que alonga o pescoço, a parte superior das costas e a anca para soltar tensões e ganhar flexibilidade; costuma usar-se no aquecimento ou no retorno à calma, para relaxar e ganhar mobilidade.",
+		"breathing": "Expira ao entrar em cada alongamento e inspira ao voltar ao centro; respira fundo e de forma regular.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda no pescoço ou tonturas",
+			"Para se sentires dor aguda ou dormência",
+			"Usa apoios se sentires desconforto na anca",
+			"Consulta um médico se tiveres problemas na cervical"
+		],
+		"steps": [
+			"Estica as pernas à frente e cruza as canelas, com cada pé por baixo do joelho oposto.",
+			"Alonga a coluna para cima, descontrai os ombros longe das orelhas e pousa as mãos nos joelhos.",
+			"Expira e leva o queixo em direção ao peito; mantém durante 3 respirações.",
+			"Inspira e volta ao centro; expira e inclina a orelha direita para o ombro direito, durante 3–5 respirações.",
+			"Inspira e volta ao centro; repete para o lado esquerdo.",
+			"Volta à posição neutra e, se quiseres, troca o cruzamento das pernas."
+		],
+		"cues": [
+			"Coluna alongada",
+			"Ombros descontraídos",
+			"Mexe-te ao ritmo da respiração",
+			"Sem forçar",
+			"Olhar em frente"
+		],
+		"mistakes": [
+			"Curvar a coluna",
+			"Movimentos bruscos",
+			"Puxar com as mãos",
+			"Levantar o ombro oposto",
+			"Suster a respiração"
+		]
+	},
+	"easy-pose-with-twist": {
+		"description": "Torção suave de ioga, sentada, que alonga a coluna, os ombros e o peito para ganhar flexibilidade e reduzir o stress; ideal para iniciantes que procuram mobilidade na coluna e uma massagem aos órgãos.",
+		"breathing": "Inspira para alongar a coluna e expira para aprofundar a torção, com os abdominais ligeiramente contraídos.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda num disco da coluna",
+			"Se sentires desconforto nos joelhos, usa apoios",
+			"Cuidado durante a gravidez",
+			"faz torções abertas",
+			"Não forces para lá do confortável",
+			"Mantém o pescoço alinhado com o tronco",
+			"Consulta um médico se tiveres problemas no pescoço"
+		],
+		"steps": [
+			"Inspira e alonga a coluna, do cóccix ao topo da cabeça.",
+			"Expira e começa a torção na base da coluna, a subir pelo tronco.",
+			"Põe uma mão no joelho oposto para fazer alavanca e a outra no chão, atrás de ti.",
+			"Aprofunda a torção com suavidade a cada expiração, com os ombros descontraídos.",
+			"Olha por cima do ombro de trás, a acompanhar a rotação do tronco.",
+			"Mantém durante 5–10 respirações e depois volta ao centro.",
+			"Repete para o outro lado e, se precisares, troca o cruzamento das pernas."
+		],
+		"cues": [
+			"Primeiro alonga a coluna",
+			"Roda a partir do centro do corpo",
+			"Ísquios bem assentes",
+			"Abre as clavículas",
+			"Ombros longe das orelhas",
+			"Respira com calma"
+		],
+		"mistakes": [
+			"Arredondar as costas",
+			"Forçar a torção",
+			"Levantar uma anca",
+			"Esticar o pescoço para a frente",
+			"Ísquios desnivelados",
+			"Suster a respiração"
+		]
+	},
+	"elevated-plank": {
+		"description": "Exercício isométrico com o peso do corpo que trabalha os músculos do tronco, incluindo abdominais, oblíquos e glúteos, para ganhar estabilidade e resistência; costuma usar-se como versão mais fácil da prancha para iniciantes.",
+		"breathing": "Inspira fundo para contrair os abdominais e expira de forma regular sem perder a tensão.",
+		"safety": [
+			"Evita se tiveres dor aguda no ombro ou no pulso",
+			"Interrompe se sentires desconforto na lombar",
+			"Apoia-te nos antebraços para aliviar os pulsos",
+			"Consulta um médico se estiveres grávida",
+			"Dá prioridade à técnica sobre a duração"
+		],
+		"steps": [
+			"Põe as mãos numa superfície elevada, mesmo por baixo dos ombros.",
+			"Estica as pernas para trás, com os pés afastados à largura da anca.",
+			"Contrai os abdominais, a puxar o umbigo para a coluna, e contrai os glúteos.",
+			"Mantém a coluna neutra, sem deixar a anca descair nem arquear as costas.",
+			"Mantém a posição estável, a respirar com controlo."
+		],
+		"cues": [
+			"Abdominais bem contraídos",
+			"Contrai os glúteos",
+			"Coluna neutra",
+			"Olhar para baixo",
+			"Peso bem distribuído"
+		],
+		"mistakes": [
+			"Anca a descair",
+			"Arquear a lombar",
+			"Pescoço esticado para cima",
+			"Ombros encolhidos",
+			"Abdominais pouco contraídos"
+		]
+	},
+	"ez-bar-bench-press": {
+		"description": "O supino com barra EZ usa uma barra curva num banco plano para trabalhar peito e tríceps, a fim de ganhar força e massa na parte superior do corpo; carrega menos os pulsos e os cotovelos do que a barra direita.",
+		"breathing": "Inspira na descida; expira com força ao empurrar. Contrai os abdominais antes de tirar a barra dos suportes.",
+		"safety": [
+			"Usa alguém a ajudar nas séries pesadas",
+			"Põe as barras de segurança abaixo da altura do peito",
+			"Evita a pega falsa, sem polegar",
+			"Começa com pouco peso",
+			"Consulta um médico se tiveres dor no cotovelo ou no ombro"
+		],
+		"steps": [
+			"Inspira e desce a barra até ao meio do peito, com os cotovelos a 45 graus.",
+			"Mantém os cotovelos junto ao corpo na descida.",
+			"Expira e empurra a barra a direito para cima, estendendo os cotovelos.",
+			"Contrai o peito e os tríceps em cima, sem bloquear os cotovelos.",
+			"Mantém as costas e os glúteos encostados ao banco.",
+			"No fim das repetições, pousa a barra nos suportes."
+		],
+		"cues": [
+			"Cotovelos fechados a 45 graus",
+			"Pés a empurrar o chão",
+			"Tríceps bem contraídos",
+			"Pulsos sempre neutros",
+			"Costelas para baixo"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Fazer ressaltar a barra no peito",
+			"Arquear demasiado as costas",
+			"Bloquear os cotovelos em cima",
+			"Pega desigual na barra"
+		]
+	},
+	"ez-bar-close-grip-preacher-curl": {
+		"description": "Exercício de isolamento com barra EZ no banco Scott que trabalha o bíceps, com ênfase na porção longa, para ganhar força e volume nos braços com uma técnica rigorosa.",
+		"breathing": "Inspira ao descer a barra, expira ao subi-la e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Não estendas os cotovelos por completo, para proteger as articulações.",
+			"Usa pouco peso para manter a técnica rigorosa.",
+			"Ajusta o banco à tua altura."
+		],
+		"steps": [
+			"Sobe a barra EZ em direção aos ombros, com os cotovelos encostados ao apoio.",
+			"Contrai os bíceps no topo do movimento.",
+			"Faz uma pausa curta com o músculo bem contraído.",
+			"Desce a barra devagar até à posição inicial.",
+			"Mantém o controlo e trava o peso durante toda a descida."
+		],
+		"cues": [
+			"Cotovelos no apoio.",
+			"Bíceps bem contraídos em cima.",
+			"Controla a descida.",
+			"Pulsos direitos."
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso.",
+			"Bloquear os cotovelos em baixo.",
+			"Enrolar os ombros para a frente."
+		]
+	},
+	"ez-bar-front-raise": {
+		"description": "As elevações frontais com barra EZ são um exercício de isolamento que trabalha a parte da frente dos ombros para ganhar força e definição, subindo a barra à frente até à altura dos ombros.",
+		"breathing": "Expira ao subir a barra; inspira ao descê-la. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Começa com pouco peso para dominar a técnica",
+			"Usa pega supinada se a pega pronada te causar desconforto",
+			"Mantém os abdominais contraídos para não arquear as costas"
+		],
+		"steps": [
+			"Expira e sobe a barra a direito à frente, com a força dos ombros.",
+			"Mantém os braços esticados, com os cotovelos ligeiramente fletidos o tempo todo.",
+			"Sobe até a barra chegar à altura dos ombros, com os braços paralelos ao chão.",
+			"Faz uma pausa curta em cima e contrai a parte da frente dos ombros.",
+			"Inspira e desce a barra devagar até à posição inicial.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Sobe com os ombros",
+			"Cotovelos ligeiramente fletidos",
+			"Tronco sem balançar",
+			"Contrai os ombros em cima",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Subir demasiado acima dos ombros",
+			"Bloquear os cotovelos por completo",
+			"Inclinar para trás para ajudar",
+			"Deixar cair a barra depressa na descida"
+		]
+	},
+	"ez-bar-military-press": {
+		"description": "Press acima da cabeça com barra EZ que trabalha ombros e tríceps para ganhar força e massa na parte superior do corpo; de pé exige estabilidade do corpo todo, sentado isola mais o movimento.",
+		"breathing": "Inspira ao descer a barra, contrai os abdominais e expira com força ao empurrar.",
+		"safety": [
+			"Evita se tiveres conflito subacromial agudo no ombro",
+			"Usa alguém a ajudar nas séries pesadas",
+			"Aquece bem os ombros",
+			"Não bloqueies os cotovelos com força",
+			"Interrompe se sentires dor no pulso ou no cotovelo"
+		],
+		"steps": [
+			"Agarra a barra EZ em pega pronada, nas partes curvas, um pouco mais afastada do que os ombros.",
+			"Empurra a barra a direito acima da cabeça, numa linha vertical, junto à cara.",
+			"Estende os braços por completo em cima sem bloquear os cotovelos.",
+			"Desce a barra com controlo até à posição inicial, à frente dos ombros.",
+			"Repete as repetições com a coluna neutra."
+		],
+		"cues": [
+			"Barra na vertical",
+			"Cotovelos debaixo da barra",
+			"Abdominais contraídos, costas sem arquear",
+			"Empurra com os calcanhares",
+			"Encolhe os ombros em cima"
+		],
+		"mistakes": [
+			"Arquear demasiado a lombar",
+			"Abrir demasiado os cotovelos",
+			"Empurrar por trás da cabeça",
+			"Não bloquear por completo",
+			"Inclinar demasiado para trás"
+		]
+	},
+	"ez-bar-reverse-grip-bicep-curls": {
+		"description": "Variante do curl com barra EZ em pega pronada que trabalha os antebraços e o braquial para ganhar volume nos braços e força de pega.",
+		"breathing": "Expira ao subir o peso; inspira ao descê-lo.",
+		"safety": [
+			"Começa com pouco peso para proteger os pulsos",
+			"Mantém os pulsos neutros para não os forçar"
+		],
+		"steps": [
+			"Contrai os abdominais e mantém os cotovelos colados ao corpo.",
+			"Sobe a barra em direção aos ombros, dobrando os cotovelos.",
+			"Contrai os antebraços e o braquial em cima.",
+			"Desce a barra com controlo até à posição inicial."
+		],
+		"cues": [
+			"Nós dos dedos para cima",
+			"Cotovelos junto ao corpo",
+			"Pulsos direitos",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Balançar o tronco",
+			"Abrir os cotovelos",
+			"Dobrar demasiado os pulsos",
+			"Usar balanço"
+		]
+	},
+	"ez-bar-seated-close-grip-concentration-curl": {
+		"description": "Exercício de isolamento sentado, com barra EZ e pega estreita, que trabalha o pico e a parte interior do bíceps para ganhar volume e definição nos braços; dá ênfase a uma contração controlada, quase sem balanço.",
+		"breathing": "Inspira na descida e expira ao subir a barra, sempre com os abdominais contraídos.",
+		"safety": [
+			"Evita pesos tão altos que comprometam a técnica",
+			"Não bloqueies os cotovelos em baixo",
+			"Interrompe se sentires dor no cotovelo",
+			"Usa menos peso se estiveres a começar"
+		],
+		"steps": [
+			"Agarra a barra EZ com as palmas para cima, nas curvas interiores, com as mãos mais juntas do que a largura dos ombros.",
+			"Mantém a parte de cima dos braços parada contra as coxas, expira e sobe a barra em direção aos ombros, dobrando os cotovelos.",
+			"Contrai os bíceps em cima durante um segundo.",
+			"Inspira e desce a barra devagar até estender os braços, a travar o peso.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos fixos nas coxas",
+			"Contrai em cima",
+			"Controla a descida",
+			"Corpo sem balançar",
+			"Estende por completo"
+		],
+		"mistakes": [
+			"Subir com balanço",
+			"Deixar os cotovelos sair das coxas",
+			"Amplitude parcial",
+			"Arquear demasiado as costas"
+		]
+	},
+	"ez-bar-shoulder-press": {
+		"description": "Press acima da cabeça com barra EZ que trabalha ombros e tríceps para ganhar força e volume na parte superior do corpo; a pega angulada força menos os pulsos do que a barra direita.",
+		"breathing": "Inspira na descida e expira com força ao empurrar, com os abdominais contraídos.",
+		"safety": [
+			"Aquece os ombros com rotações",
+			"Começa com pouco peso",
+			"Evita se tiveres dor aguda no ombro",
+			"Põe molas nos discos"
+		],
+		"steps": [
+			"Expira e empurra a barra a direito acima da cabeça, até estender os braços sem bloquear os cotovelos.",
+			"Segura um instante em cima, com os ombros estáveis.",
+			"Inspira e desce a barra com controlo até à altura dos ombros.",
+			"Mantém os cotovelos fechados e os abdominais contraídos o tempo todo.",
+			"Repete as repetições com as costas direitas."
+		],
+		"cues": [
+			"Empurra com os ombros",
+			"Abdominais contraídos",
+			"Cotovelos à frente",
+			"Pulso neutro",
+			"Costas sem arquear"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Dar um esticão à barra",
+			"Arquear a lombar",
+			"Bloquear os cotovelos em cima"
+		]
+	},
+	"ez-bar-shrug": {
+		"description": "Encolhimento de ombros com barra EZ que trabalha o trapézio superior e médio para ganhar força e massa, melhorar a postura e dar estabilidade aos ombros; faz-se de pé, a subir os ombros com controlo.",
+		"breathing": "Expira ao subir os ombros; inspira ao descê-los.",
+		"safety": [
+			"Evita se tiveres dor aguda no pescoço ou no ombro",
+			"Põe molas na barra",
+			"Dá prioridade à técnica sobre o peso",
+			"Sem esticões",
+			"Consulta um médico se tiveres historial de conflito subacromial"
+		],
+		"steps": [
+			"Sobe os ombros a direito em direção às orelhas, a contrair o trapézio.",
+			"Segura a contração em cima durante 1–2 segundos.",
+			"Desce os ombros devagar e com controlo até ao início.",
+			"Mantém os braços esticados o tempo todo.",
+			"Mantém a cabeça neutra."
+		],
+		"cues": [
+			"Ombros às orelhas",
+			"Braços sempre esticados",
+			"Trapézio bem contraído",
+			"Sem rodar",
+			"Peito para cima"
+		],
+		"mistakes": [
+			"Rodar os ombros para a frente",
+			"Dobrar os cotovelos",
+			"Usar o balanço do corpo",
+			"Deixar cair o peso depressa",
+			"Cabeça projetada para a frente"
+		]
+	},
+	"ez-bar-spider-curl": {
+		"description": "Exercício de isolamento com barra EZ num banco inclinado que trabalha o bíceps braquial, com ênfase na porção curta e no braquial, para dar pico e espessura ao bíceps e ganhar massa.",
+		"breathing": "Inspira ao descer a barra; expira ao subi-la. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres dor aguda no cotovelo ou no pulso",
+			"Usa pouco peso para dominar a técnica",
+			"Mantém o tronco estável para não forçar a lombar",
+			"Mantém os pulsos neutros"
+		],
+		"steps": [
+			"Agarra a barra EZ com as palmas para cima e os braços totalmente estendidos.",
+			"Mantém a parte de cima dos braços parada e os cotovelos fixos.",
+			"Sobe a barra dobrando os cotovelos até os antebraços ficarem na vertical.",
+			"Contrai os bíceps em cima e segura um instante.",
+			"Desce a barra devagar até estender os braços.",
+			"Repete as repetições sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos fixos",
+			"Contrai em cima",
+			"Braços parados",
+			"Peito encostado ao banco",
+			"Descida controlada",
+			"Estende por completo"
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso",
+			"Deixar os cotovelos ir para a frente",
+			"Amplitude incompleta",
+			"Apertar demasiado a pega e forçar os pulsos",
+			"Subir depressa demais"
+		]
+	},
+	"ez-bar-upright-row": {
+		"description": "Na remada alta com barra EZ puxas a barra curva em direção ao queixo, a trabalhar deltoides e trapézio para alargar os ombros e ganhar força na parte superior das costas; a pega angulada força menos os pulsos.",
+		"breathing": "Expira ao puxar para cima, inspira ao descer a barra e mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Evita se tiveres conflito subacromial no ombro",
+			"Não puxes acima da altura do queixo",
+			"Começa com pouco peso para veres como te sentes",
+			"Consulta um profissional se sentires dor"
+		],
+		"steps": [
+			"Leva os cotovelos para cima e para os lados, com a barra junto ao corpo.",
+			"Continua até a barra chegar à parte de baixo do peito ou ao queixo, com os cotovelos acima dos pulsos.",
+			"Contrai os ombros e o trapézio em cima.",
+			"Desce a barra devagar e com controlo até ao início.",
+			"Mantém as costas direitas e não uses balanço."
+		],
+		"cues": [
+			"Puxa com os cotovelos",
+			"Barra junto ao corpo",
+			"Cotovelos altos",
+			"Sem encolher os ombros",
+			"Controla a descida"
+		],
+		"mistakes": [
+			"Puxar a barra alto demais e provocar conflito no ombro",
+			"Usar balanço",
+			"Arredondar as costas",
+			"Pega demasiado estreita a forçar os pulsos"
+		]
+	},
+	"fire-hydrant": {
+		"description": "Abdução da anca em quatro apoios, com o peso do corpo, que trabalha o glúteo médio e o glúteo mínimo para dar estabilidade à anca e força aos glúteos; ideal para aquecimento e trabalho complementar nos treinos de pernas.",
+		"breathing": "Expira ao subir a perna e inspira ao descê-la, sempre com os abdominais contraídos.",
+		"safety": [
+			"Evita se tiveres dor aguda no joelho ou no pulso",
+			"usa uma almofada ou um tapete",
+			"Não arqueies as costas nem rodes a bacia",
+			"Aquece a anca antes de começar",
+			"Interrompe se sentires a lombar a ressentir-se"
+		],
+		"steps": [
+			"Contrai os abdominais, a puxar o umbigo para a coluna.",
+			"Com o joelho dobrado a 90 graus, sobe uma perna para o lado, a liderar com o joelho.",
+			"Mantém a anca nivelada e virada para o chão, sem rodar o tronco.",
+			"Contrai os glúteos em cima e segura um instante.",
+			"Desce a perna com controlo, sem pousar o joelho no tapete.",
+			"Troca de lado no fim das repetições com uma perna."
+		],
+		"cues": [
+			"Anca virada para o chão",
+			"Sobe com o joelho, não com o calcanhar",
+			"Contrai os glúteos em cima",
+			"Abdominais contraídos, costas direitas",
+			"Tronco sem rodar"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Rodar a anca ou os ombros",
+			"Usar balanço em vez de controlo",
+			"Pousar o joelho entre repetições",
+			"Passar o peso para um lado"
+		]
+	},
+	"flutter-kick": {
+		"description": "Exercício de abdominais com o peso do corpo, deitado de costas, a subir e descer as pernas alternadamente; trabalha a parte de baixo dos abdominais e os flexores da anca para ganhar resistência, estabilidade e força no tronco.",
+		"breathing": "Inspira e expira de forma regular pelo nariz ou pela boca, sem deixar de contrair os abdominais.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda",
+			"Encosta as costas ao tapete para não arquear",
+			"Começa devagar para ganhar controlo",
+			"Consulta um médico se estiveres grávida ou lesionada",
+			"Aquece os abdominais antes de começar"
+		],
+		"steps": [
+			"Encosta a lombar ao tapete e contrai os abdominais.",
+			"Sobe uma perna enquanto desces a outra, alternadamente, como uma tesoura.",
+			"Mantém as pernas esticadas e o movimento a partir da anca.",
+			"Mantém uma amplitude pequena e controlada, sem tocar no chão.",
+			"Continua a alternar com ritmo durante o tempo previsto.",
+			"Respira de forma regular, sem suster a respiração."
+		],
+		"cues": [
+			"Mexe a partir da anca",
+			"Pernas esticadas",
+			"Costas coladas ao chão",
+			"Pontas dos pés esticadas",
+			"Abdominais contraídos",
+			"Joelhos sem dobrar"
+		],
+		"mistakes": [
+			"Arquear a lombar",
+			"Dobrar demasiado os joelhos",
+			"Levantar a cabeça e forçar o pescoço",
+			"Pernadas descontroladas",
+			"Deixar as pernas tocar no chão"
+		]
+	},
+	"foam-roller-calves": {
+		"description": "Técnica de libertação miofascial com rolo de espuma para os gémeos, que solta a tensão no gastrocnémio e no solear para ganhar flexibilidade, reduzir as dores musculares e recuperar melhor.",
+		"breathing": "Inspira fundo pelo nariz e expira devagar pela boca para descontrair o músculo sob pressão.",
+		"safety": [
+			"Evita lesões agudas ou nódoas negras",
+			"Não passes o rolo sobre o tendão de Aquiles nem sobre o joelho",
+			"Interrompe se sentires dor aguda",
+			"Consulta um profissional se tiveres problemas crónicos",
+			"Começa com pouca pressão",
+			"Evita se suspeitares de um coágulo"
+		],
+		"steps": [
+			"Levanta a anca para pôr o peso do corpo sobre o rolo.",
+			"Rola devagar desde acima do tornozelo até abaixo do joelho.",
+			"Para nos pontos sensíveis durante 30–60 segundos.",
+			"Roda ligeiramente a perna para chegar à parte interior e exterior.",
+			"Respira fundo enquanto manténs a pressão.",
+			"Passa para o outro gémeo e repete."
+		],
+		"cues": [
+			"Controla a pressão com o peso do corpo",
+			"Rola devagar, uns 2,5 cm por segundo",
+			"Respira para dentro da tensão",
+			"Vai direto aos pontos sensíveis",
+			"Abdominais contraídos",
+			"Roda a perna para cobrir tudo"
+		],
+		"mistakes": [
+			"Rolar depressa demais",
+			"Fazer pressão sobre articulações ou ossos",
+			"Suster a respiração nas pausas",
+			"Começar com pressão a mais",
+			"Ignorar os sinais de dor",
+			"Saltar uma das pernas"
+		]
+	},
+	"foam-roller-glute-release": {
+		"description": "A libertação dos glúteos com rolo de espuma usa o peso do corpo sobre o rolo para massajar os glúteos e o piriforme, reduzir a tensão e melhorar a mobilidade da anca; ideal para recuperação e aquecimento.",
+		"breathing": "Inspira fundo pelo nariz e expira devagar pela boca para descontrair os músculos enquanto rolas.",
+		"safety": [
+			"Não faças pressão direta sobre o cóccix nem sobre os ossos da anca",
+			"Interrompe se sentires dor aguda, dormência ou formigueiro",
+			"Não passes o rolo sobre lesões recentes ou nódoas negras",
+			"Começa com pouca pressão e aumenta aos poucos",
+			"Consulta um profissional se tiveres algum problema de base"
+		],
+		"steps": [
+			"Cruza um tornozelo sobre o joelho oposto para trabalhar um glúteo de cada vez.",
+			"Passa o peso para o lado da perna cruzada para fazer pressão.",
+			"Rola devagar para a frente e para trás sobre o glúteo, com as mãos e o pé a controlar.",
+			"Para nos pontos sensíveis durante 20–30 segundos, a respirar fundo.",
+			"Troca de lado ao fim de 30–60 segundos."
+		],
+		"cues": [
+			"Respira fundo",
+			"Controla a pressão com as mãos",
+			"Para nos pontos tensos",
+			"Tronco estável",
+			"Evita dor aguda"
+		],
+		"mistakes": [
+			"Rolar sobre ossos ou articulações",
+			"Pressão a mais, com dor aguda",
+			"Peso mal distribuído",
+			"Suster a respiração enquanto rolas"
+		]
+	},
+	"foam-roller-hamstring": {
+		"description": "Automassagem com rolo de espuma nos isquiotibiais para aliviar a tensão, ganhar flexibilidade e recuperar melhor; habitual no aquecimento e depois do treino.",
+		"breathing": "Inspira fundo pelo nariz e expira devagar pela boca para descontrair os músculos durante a pressão.",
+		"safety": [
+			"Evita lesões agudas ou nódoas negras",
+			"Interrompe se sentires dor aguda ou dormência",
+			"Não passes o rolo sobre os joelhos nem sobre os ísquios",
+			"Consulta um profissional se tiveres problemas crónicos",
+			"Faz primeiro um aquecimento leve",
+			"Mantém-te hidratado"
+		],
+		"steps": [
+			"Levanta a anca com as mãos para fazer pressão sobre o rolo.",
+			"Rola devagar para a frente e para trás, desde acima dos joelhos até abaixo dos glúteos.",
+			"Para nos pontos sensíveis durante 30–90 segundos.",
+			"Respira fundo e descontrai sob a pressão.",
+			"Roda ligeiramente a perna para chegar a zonas diferentes.",
+			"Se quiseres mais intensidade, passa a fazer uma perna de cada vez."
+		],
+		"cues": [
+			"Rola devagar e com controlo",
+			"Para nos pontos tensos",
+			"Respira fundo",
+			"Abdominais contraídos",
+			"Evita as zonas ósseas",
+			"Roda a perna para cobrir tudo"
+		],
+		"mistakes": [
+			"Rolar depressa demais",
+			"Fazer pressão sobre as articulações",
+			"Ignorar dor aguda",
+			"Postura descaída",
+			"Esquecer um dos lados"
+		]
+	},
+	"foam-roller-hip-flexor": {
+		"description": "Libertação miofascial com rolo de espuma para os flexores da anca, como o iliopsoas e o reto femoral, que alivia a tensão, melhora a mobilidade da anca e reduz a carga na lombar; habitual nas rotinas de recuperação.",
+		"breathing": "Inspira fundo para descontrair o músculo e expira ao fazer pressão; respira normalmente o resto do tempo.",
+		"safety": [
+			"Não passes o rolo sobre nódoas negras, distensões ou fraturas.",
+			"Interrompe se sentires dor aguda ou dormência.",
+			"Não passes o rolo diretamente na lombar.",
+			"Consulta um profissional se tiveres problemas prévios.",
+			"Respira para não acumulares tensão."
+		],
+		"steps": [
+			"Rola devagar para cima e para baixo na frente da anca para encontrar os pontos sensíveis.",
+			"Para em cada ponto sensível durante 15–30 segundos, com pressão suave.",
+			"Passa o peso do corpo de um lado para o outro para ajustar a pressão.",
+			"Faz pequenas oscilações sobre as zonas tensas.",
+			"Rola todo o comprimento, do osso da anca ao topo do quadríceps, durante 20–30 segundos.",
+			"Troca de lado e repete."
+		],
+		"cues": [
+			"Contrai os abdominais para proteger as costas.",
+			"Respira para dentro da tensão.",
+			"Usa os antebraços para controlar a pressão.",
+			"Rola devagar sobre os pontos sensíveis.",
+			"Anca neutra."
+		],
+		"mistakes": [
+			"Rolar depressa demais sobre os pontos.",
+			"Pressão a mais, com dor aguda.",
+			"Ombros descaídos ou costas arqueadas.",
+			"Ignorar sinais de nervo, como formigueiro.",
+			"Ficar tempo demais no mesmo ponto."
+		]
+	},
+	"foam-roller-it-band": {
+		"description": "Passar o rolo de espuma na banda iliotibial solta a tensão nos músculos à volta, como o tensor da fáscia lata, os glúteos e o vasto lateral, para melhorar a mobilidade da anca e do joelho; habitual para recuperar de tensão ou da síndrome da banda iliotibial.",
+		"breathing": "Respira fundo e de forma regular; expira nos pontos de pressão para descontrair os tecidos.",
+		"safety": [
+			"Interrompe se sentires dor aguda.",
+			"Evita zonas ósseas como o grande trocânter.",
+			"Não passes o rolo sobre tecidos inflamados ou inchados.",
+			"Consulta um profissional se tiveres dor crónica.",
+			"Começa com pressão suave.",
+			"Combina com fortalecimento para melhores resultados."
+		],
+		"steps": [
+			"Estica a perna que vais trabalhar.",
+			"Levanta ligeiramente a anca com a ajuda dos braços e da perna de apoio.",
+			"Rola devagar da anca em direção ao joelho, pela parte de fora da coxa.",
+			"Para 10–30 segundos nos pontos sensíveis.",
+			"Faz uma pressão uniforme sem passar sobre as articulações.",
+			"Inverte o sentido e rola de volta até à anca.",
+			"Troca de lado ao fim de 30–60 segundos."
+		],
+		"cues": [
+			"Abdominais contraídos.",
+			"Usa o peso do corpo para fazer pressão.",
+			"Para e respira nos nós.",
+			"Rola devagar e com controlo.",
+			"Apoia-te nas mãos e na perna.",
+			"Trabalha o músculo, não o osso."
+		],
+		"mistakes": [
+			"Rolar diretamente sobre as articulações.",
+			"Forçar até sentir dor aguda.",
+			"Rolar depressa demais.",
+			"Esquecer os músculos à volta, como os glúteos.",
+			"Não parar nos pontos de gatilho.",
+			"Pouca estabilidade e perda de equilíbrio."
+		]
+	},
+	"foam-roller-lats": {
+		"description": "Libertação miofascial com rolo de espuma no grande dorsal para soltar a tensão e ganhar flexibilidade; usa-se no aquecimento ou na recuperação para melhorar a mobilidade dos ombros e a postura.",
+		"breathing": "Inspira fundo pelo nariz e expira pela boca enquanto descontrais sob a pressão; respira de forma regular para ajudar a soltar.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda ou inflamação.",
+			"Não passes o rolo diretamente sobre a coluna ou as articulações.",
+			"Interrompe se sentires dor aguda.",
+			"Consulta um médico se tiveres problemas prévios."
+		],
+		"steps": [
+			"Contrai os abdominais e encaixa ligeiramente a bacia.",
+			"Rola devagar desde a axila até meio das costelas, com as pernas a controlar o movimento.",
+			"Para nos pontos sensíveis e mantém a pressão durante 30–90 segundos.",
+			"Respira fundo e deixa-te descontrair no desconforto.",
+			"Se precisares, roda ligeiramente o tronco para chegar a outras fibras.",
+			"Depois de terminares um lado, repete do outro."
+		],
+		"cues": [
+			"Rola devagar, só sobre o músculo.",
+			"Descontrai nos pontos sensíveis.",
+			"Abdominais contraídos.",
+			"Pescoço neutro.",
+			"Respira durante o desconforto."
+		],
+		"mistakes": [
+			"Rolar depressa demais.",
+			"Fazer pressão sobre ossos ou articulações.",
+			"Suster a respiração nas pausas.",
+			"Rodar demasiado o tronco."
+		]
+	},
+	"foam-roller-pec-release": {
+		"description": "Passar o rolo de espuma nos peitorais faz uma libertação miofascial dos músculos do peito, reduz a tensão, aumenta a flexibilidade e melhora a mobilidade da parte superior do corpo, a bem da postura e da recuperação.",
+		"breathing": "Respira fundo e de forma contínua para descontrair os músculos; não sustenhas a respiração.",
+		"safety": [
+			"Evita zonas lesionadas e pressão direta sobre a articulação do ombro.",
+			"Interrompe se sentires dor aguda, dormência ou formigueiro.",
+			"Usa menos pressão se estiveres a começar.",
+			"Consulta um profissional se a dor persistir."
+		],
+		"steps": [
+			"Estica para o lado o braço do lado que vais trabalhar.",
+			"Rola devagar para a frente e para trás sobre o peitoral, em movimentos curtos.",
+			"Para nos pontos sensíveis durante 20–30 segundos, a respirar fundo.",
+			"Descontrai sob a pressão para soltar a tensão.",
+			"Troca de lado ao fim de 30–60 segundos."
+		],
+		"cues": [
+			"Controla a pressão com o peso do corpo.",
+			"Respira durante o desconforto.",
+			"Fica longe de ossos e nervos.",
+			"Abdominais contraídos."
+		],
+		"mistakes": [
+			"Rolar sobre ossos ou articulações.",
+			"Começar com pressão a mais.",
+			"Suster a respiração enquanto rolas.",
+			"Ignorar dormência ou formigueiro."
+		]
+	},
+	"forward-and-backward-leg-swing": {
+		"description": "Balanços dinâmicos de perna com o peso do corpo que alongam os flexores da anca, os isquiotibiais e os glúteos para melhorar a mobilidade da anca e preparar o corpo para o trabalho de pernas; habituais no aquecimento, para flexibilidade e estabilidade.",
+		"breathing": "Respira de forma natural e funda: expira quando a perna vai à frente e inspira quando vai atrás.",
+		"safety": [
+			"Evita se tiveres dor aguda na anca ou nas costas",
+			"Usa um apoio se tiveres problemas de equilíbrio",
+			"Abre espaço à tua volta para não bateres em nada",
+			"Interrompe se sentires dor aguda",
+			"Não bloqueies os joelhos",
+			"Progride aos poucos"
+		],
+		"steps": [
+			"Contrai os abdominais para estabilizar o tronco.",
+			"Flete ligeiramente o joelho da perna de apoio.",
+			"Balança a outra perna para a frente a partir da anca, como um pêndulo, com controlo.",
+			"Deixa a perna balançar para trás, para lá da perna de apoio, sem arquear as costas.",
+			"Mantém um movimento fluido e contínuo, concentrado na anca.",
+			"Faz as repetições com uma perna e depois troca."
+		],
+		"cues": [
+			"Mexe a partir da anca",
+			"Abdominais contraídos",
+			"Joelho ligeiramente fletido",
+			"Controla o balanço",
+			"Tronco sem rodar",
+			"Mantém o equilíbrio"
+		],
+		"mistakes": [
+			"Balançar depressa demais",
+			"Bloquear o joelho de apoio",
+			"Arquear a lombar",
+			"Inclinar ou rodar o tronco",
+			"Forçar a amplitude para lá do confortável",
+			"Abdominais pouco contraídos"
+		]
+	},
+	"goblet-cossack-squat": {
+		"description": "Agachamento lateral unilateral com um kettlebell seguro ao peito, que trabalha quadríceps, glúteos e adutores para ganhar força nas pernas, mobilidade na anca e estabilidade; dá ênfase ao movimento no plano frontal e ao controlo de cada lado.",
+		"breathing": "Inspira ao descer no agachamento e expira ao subir. Contrai os abdominais em cada repetição.",
+		"safety": [
+			"Não forces a profundidade para lá da tua mobilidade",
+			"Consulta um profissional se tiveres problemas na anca ou no joelho",
+			"Se o movimento for novo para ti, começa sem peso",
+			"Mantém uma velocidade controlada para não forçar as articulações",
+			"Garante que a perna esticada fica numa superfície estável"
+		],
+		"steps": [
+			"Passa o peso para um lado e dobra o joelho da perna que trabalha.",
+			"Agacha bem fundo enquanto esticas a outra perna para o lado.",
+			"Roda a perna esticada para os dedos ficarem virados para cima, com o calcanhar no chão.",
+			"Mantém o tronco direito e faz uma pausa em baixo para alongar.",
+			"Empurra com o calcanhar da perna que trabalha para estender o joelho e a anca e voltar ao início.",
+			"Passa para o outro lado com fluidez, mantendo a anca baixa."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelho segue o pé",
+			"Calcanhar bem assente",
+			"Abdominais bem contraídos",
+			"Anca baixa na transição"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Inclinar o tronco para a frente",
+			"Joelho a cair para dentro",
+			"Calcanhar a levantar do chão",
+			"Descer à pressa"
+		]
+	}
+}

@@ -3,7 +3,7 @@
 	import mark from '$lib/assets/eassy-mark.svg';
 	import { reopenConsent } from '$lib/consent.svelte';
 	import { FEATURES } from '$lib/features';
-	import { LANGS, LANGUAGES, href, lang, localise, lookup, m } from '$lib/i18n';
+	import { LANGS, LANGUAGES, has, href, lang, localise, lookup, m } from '$lib/i18n';
 
 	/**
 	 * The footer, with the Language switcher (GLOSSARY.md) after Apple's: the
@@ -12,6 +12,9 @@
 
 	const t = $derived(m().common.footer);
 	const key = $derived(lookup(page.url.pathname)?.key ?? '/');
+	/** The same page in a language, or its hub when it's English only (an unindexed exercise). */
+	const target = (l: typeof LANGS[number]) =>
+		localise(has(key, l) ? key : key.startsWith('/exercises/') ? '/exercises' : '/', l);
 
 	/** Remembered so the homepage stops redirecting by browser language. */
 	function choose(chosen: string) {
@@ -69,7 +72,7 @@
 				{#each LANGS as l (l)}
 					<li>
 						<a
-							href={localise(key, l)}
+							href={target(l)}
 							hreflang={LANGUAGES[l].tag}
 							lang={LANGUAGES[l].tag}
 							aria-current={l === lang() ? 'true' : undefined}

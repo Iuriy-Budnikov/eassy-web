@@ -1,0 +1,2249 @@
+{
+	"goblet-lateral-lunge": {
+		"description": "Fente latérale unilatérale, haltère ou kettlebell tenu contre la poitrine, qui cible les quadriceps, les fessiers et les adducteurs pour améliorer la stabilité des hanches et la force latérale dans les mouvements du quotidien.",
+		"breathing": "Inspire en descendant dans la fente ; expire en poussant pour revenir debout. Reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Prends un appui si tu as des problèmes d’équilibre",
+			"Garde le talon de la jambe fléchie au sol",
+			"Commence au poids du corps si tu débutes"
+		],
+		"steps": [
+			"Fais un pas sur le côté avec un pied, en gardant l’autre jambe tendue.",
+			"Plie le genou de la jambe d’appui et recule les hanches pour descendre dans la fente.",
+			"Garde la poitrine droite et le genou dans l’axe des orteils.",
+			"Descends jusqu’à ce que la cuisse de la jambe fléchie soit parallèle au sol.",
+			"Marque une courte pause en bas.",
+			"Pousse dans le talon pour revenir au départ.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Genou dans l’axe des orteils",
+			"Hanches en arrière",
+			"Remonte par le talon"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Se pencher en avant",
+			"Pas latéral trop court",
+			"Descente trop rapide"
+		]
+	},
+	"goblet-step-up": {
+		"description": "Exercice unilatéral du bas du corps, haltère ou kettlebell tenu à hauteur de poitrine, qui cible les quadriceps et les fessiers pour développer la force, l’équilibre et la coordination ; il reproduit la montée d’escaliers avec une charge devant soi qui sollicite la posture.",
+		"breathing": "Inspire en descendant, gaine-toi et expire en montant.",
+		"safety": [
+			"Utilise une box stable pour ne pas glisser",
+			"Commence au poids du corps si tu découvres le travail unilatéral",
+			"À éviter en cas de douleur aiguë au genou",
+			"Garde le genou dans l’axe des orteils",
+			"Échauffe tes articulations avant",
+			"Demande l’avis d’un professionnel en cas de problème préexistant"
+		],
+		"steps": [
+			"Pose un pied entier au centre de la box.",
+			"Pousse dans le talon pour monter sur la box, buste droit.",
+			"Redresse-toi bien sur la box, les deux pieds dessus.",
+			"Redescends sous contrôle avec l’autre pied.",
+			"Reviens en position de départ.",
+			"Alterne les jambes ou fais toutes tes répétitions d’un côté."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Buste droit",
+			"Genou dans l’axe des orteils",
+			"Gainage serré",
+			"Serre les fessiers en haut"
+		],
+		"mistakes": [
+			"Pousser avec la jambe arrière",
+			"Se pencher en avant",
+			"Genou qui rentre",
+			"Laisser tomber la charge"
+		]
+	},
+	"half-kneeling-psoas-stretch": {
+		"description": "Étirement au poids du corps qui cible le psoas et les fléchisseurs de la hanche pour améliorer la mobilité des hanches et soulager les tensions du bas du dos liées à la position assise ; tiens 30 à 60 secondes de chaque côté.",
+		"breathing": "Inspire pour te préparer, expire pour accentuer l’étirement en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au dos ou au genou.",
+			"Mets un coussin sous le genou.",
+			"Arrête en cas de douleur vive.",
+			"Demande l’avis d’un professionnel en cas de problème préexistant."
+		],
+		"steps": [
+			"Avance lentement le poids du corps jusqu’à ce que les hanches soient au-dessus du genou au sol.",
+			"Sens l’étirement à l’avant de la hanche, côté genou au sol, sans cambrer le dos.",
+			"Tiens la position, poitrine sortie et épaules relâchées.",
+			"Respire profondément et relâche-toi dans l’étirement.",
+			"Recule pour relâcher, puis change de côté."
+		],
+		"cues": [
+			"Bascule le bassin vers l’arrière.",
+			"Serre le fessier côté genou au sol.",
+			"Avance depuis la hanche.",
+			"Garde la poitrine haute."
+		],
+		"mistakes": [
+			"Cambrer le bas du dos.",
+			"Genou avant qui part vers l’intérieur.",
+			"Aller trop loin trop vite.",
+			"Laisser le buste partir en avant."
+		]
+	},
+	"hammer-grip-pull-up": {
+		"description": "Variante de la traction en prise neutre qui cible les dorsaux, les biceps et le brachial pour développer la force et la masse du haut du corps ; plus douce pour les épaules et les coudes que la traction classique.",
+		"breathing": "Inspire en descendant, expire fort en montant ; reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule ou au coude.",
+			"Contrôle la descente pour ménager les articulations.",
+			"Gaine-toi pour limiter le balancement."
+		],
+		"steps": [
+			"Abaisse les épaules et tire-les vers l’arrière.",
+			"Tire les coudes vers les hanches pour monter.",
+			"Monte jusqu’à ce que le menton passe au-dessus de la barre.",
+			"Marque une courte pause en contraction maximale.",
+			"Redescends lentement jusqu’à avoir les bras tendus.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Serre les omoplates.",
+			"Tire avec les coudes, pas les mains.",
+			"Gainage serré, sans balancement."
+		],
+		"mistakes": [
+			"Prendre de l’élan avec les jambes.",
+			"Hausser les épaules.",
+			"Amplitude incomplète."
+		]
+	},
+	"hamstring-sweeps": {
+		"description": "Exercice de mobilité dynamique, en avançant, qui combine une charnière de hanche contrôlée et un balayage des bras pour étirer activement et échauffer les ischio-jambiers et les fessiers ; souvent fait avant la course.",
+		"breathing": "Expire en te penchant et en balayant vers le pied ; inspire en te redressant et en passant au pas suivant.",
+		"safety": [
+			"Arrête tout de suite en cas de douleur vive au genou ou au bas du dos.",
+			"Garde l’équilibre pendant que tu avances."
+		],
+		"steps": [
+			"Avance un pied, genou légèrement fléchi.",
+			"Plie aux hanches en poussant les fesses vers l’arrière et en abaissant le buste.",
+			"Balaie les deux mains vers le bas, vers les orteils du pied avant.",
+			"Sens l’étirement dans l’ischio-jambier de la jambe avant.",
+			"Redresse-toi, fais un pas et enchaîne aussitôt le balayage sur l’autre jambe."
+		],
+		"cues": [
+			"Plie aux hanches",
+			"Dos plat",
+			"Balaie vers les orteils",
+			"Genou légèrement fléchi"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genou avant verrouillé",
+			"Aller trop vite",
+			"Genou trop fléchi"
+		]
+	},
+	"hanging-leg-raise": {
+		"description": "Exercice de gainage au poids du corps à la barre de traction qui cible les abdominaux et les fléchisseurs de la hanche pour renforcer la sangle abdominale ; on le simplifie souvent en pliant les genoux.",
+		"breathing": "Expire en montant les jambes ; inspire en les redescendant.",
+		"safety": [
+			"Vérifie que la barre est stable et bien fixée",
+			"Arrête si tu ressens une douleur vive au bas du dos",
+			"Garde une prise ferme pour ne pas glisser"
+		],
+		"steps": [
+			"Gaine-toi et bascule le bassin vers l’arrière.",
+			"Monte les jambes tendues jusqu’à ce qu’elles soient parallèles au sol.",
+			"Marque une courte pause en haut pour bien contracter.",
+			"Redescends lentement les jambes en position de départ.",
+			"Reste stable et évite de te balancer pendant tout le mouvement."
+		],
+		"cues": [
+			"Côtes basses",
+			"Écrase la barre",
+			"Pas de balancement",
+			"Bassin basculé"
+		],
+		"mistakes": [
+			"Lancer les jambes avec l’élan",
+			"Cambrer le bas du dos",
+			"Trop plier les genoux",
+			"Épaules remontées vers les oreilles"
+		]
+	},
+	"heel-taps": {
+		"description": "Exercice de gainage au poids du corps qui cible les obliques pour développer la force en rotation et la stabilité ; allongé sur le dos, on va toucher les talons en alternant les côtés.",
+		"breathing": "Inspire en revenant au centre ; expire à chaque touche sur le côté en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Ne cambre pas le bas du dos",
+			"Rentre le menton pour ménager la nuque",
+			"Va lentement pour garder le contrôle",
+			"Demande l’avis d’un professionnel en cas de problème préexistant"
+		],
+		"steps": [
+			"Gaine-toi et décolle légèrement la tête et les épaules du sol.",
+			"Expire et incline-toi à droite pour amener la main droite vers le talon droit.",
+			"Inspire et reviens au centre, épaules toujours décollées.",
+			"Expire et incline-toi à gauche pour amener la main gauche vers le talon gauche.",
+			"Inspire et reviens au centre.",
+			"Alterne les côtés en contrôlant le mouvement."
+		],
+		"cues": [
+			"Bas du dos plaqué au sol",
+			"Menton rentré",
+			"Contracte les obliques pour aller chercher",
+			"Lentement, sans élan",
+			"Regard vers le plafond"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Tirer avec la nuque",
+			"Prendre de l’élan",
+			"Laisser retomber les épaules",
+			"Bloquer sa respiration"
+		]
+	},
+	"held-squat": {
+		"description": "Exercice isométrique au poids du corps où l’on tient une position de squat profond. Il cible les quadriceps et les fessiers pour développer l’endurance musculaire, la stabilité et la force en position, et améliore souvent la mobilité des hanches.",
+		"breathing": "Respire profondément et calmement pendant tout le maintien ; ne bloque pas ta respiration pour mieux gérer la fatigue.",
+		"safety": [
+			"Prudence si tu as déjà des problèmes au genou ou à la hanche.",
+			"Concentre-toi sur une bonne technique",
+			"la profondeur ne doit pas se faire au détriment de la position du bas du dos."
+		],
+		"steps": [
+			"Inspire et recule les hanches pour descendre en squat profond.",
+			"Arrête la descente quand les cuisses sont parallèles au sol ou plus bas.",
+			"Pousse activement les genoux vers l’extérieur, dans l’axe du milieu du pied.",
+			"Tiens cette position basse le temps prévu, en gardant un maximum de tension.",
+			"Garde la poitrine haute et le regard droit devant pendant tout le maintien.",
+			"Une fois le maintien terminé, pousse dans les pieds pour te relever."
+		],
+		"cues": [
+			"Poitrine sortie, épaules en arrière",
+			"Genoux dans l’axe des orteils",
+			"Garde la tension en bas",
+			"Pieds bien ancrés",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Arrondir le bas du dos en position basse",
+			"Laisser les genoux rentrer",
+			"Trop reporter le poids sur les orteils ou les talons",
+			"Bloquer sa respiration pendant la contraction isométrique"
+		]
+	},
+	"high-knees-jump-rope": {
+		"description": "Exercice dynamique à la corde à sauter qui alterne les montées de genoux à chaque tour pour cibler les quadriceps, les mollets, les fléchisseurs de la hanche et la sangle abdominale, et améliorer l’endurance cardio, la coordination et l’agilité.",
+		"breathing": "Respire régulièrement par le nez et la bouche, en expirant à la montée du genou et en inspirant à la réception.",
+		"safety": [
+			"Choisis une surface amortie pour ménager les articulations",
+			"Porte des chaussures qui maintiennent bien",
+			"Arrête en cas de douleur au genou ou au tibia",
+			"Progresse petit à petit à partir des sauts simples",
+			"À éviter en cas de problème articulaire aigu"
+		],
+		"steps": [
+			"Fais tourner la corde au-dessus de la tête avec les poignets.",
+			"Saute légèrement quand la corde arrive aux pieds en montant un genou vers la poitrine.",
+			"Reçois-toi en douceur sur l’avant du pied, genou légèrement fléchi.",
+			"Change de jambe à chaque tour de corde.",
+			"Garde le buste droit et un rythme régulier."
+		],
+		"cues": [
+			"La corde tourne avec les poignets",
+			"Genou haut vers la poitrine",
+			"Réception sur l’avant du pied",
+			"Gainage serré",
+			"Regard droit devant"
+		],
+		"mistakes": [
+			"Sauter trop haut",
+			"Tourner la corde avec les bras",
+			"Se pencher en arrière",
+			"Réceptions raides",
+			"Rythme irrégulier"
+		]
+	},
+	"hip-circles": {
+		"description": "Exercice de mobilité dynamique en cercles de hanches qui cible les fléchisseurs de la hanche, les fessiers et les adducteurs pour gagner en amplitude et en souplesse ; souvent utilisé à l’échauffement avant une séance du bas du corps.",
+		"breathing": "Respire calmement et profondément pendant tout le cercle, en expirant quand les hanches passent vers l’avant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à la hanche",
+			"Arrête en cas de gêne vive",
+			"Demande l’avis d’un professionnel en cas de blessure"
+		],
+		"steps": [
+			"Décale lentement les hanches d’un côté.",
+			"Amène les hanches vers l’avant en arc régulier.",
+			"Continue le cercle vers l’autre côté.",
+			"Ramène les hanches vers l’arrière jusqu’au départ pour boucler un cercle complet.",
+			"Change de sens après 5 à 10 répétitions de chaque côté."
+		],
+		"cues": [
+			"Seules les hanches bougent",
+			"Gainage actif",
+			"Mouvement fluide",
+			"Genoux souples"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Prendre de l’élan avec le buste",
+			"Mouvements saccadés",
+			"Genoux verrouillés"
+		]
+	},
+	"hollow-hold": {
+		"description": "Exercice isométrique de gainage au poids du corps qui cible le grand droit, le transverse et les obliques pour développer la force statique et la tension du corps, et améliorer la posture et la performance dans les mouvements complexes.",
+		"breathing": "Respire calmement et profondément, en expirant pour serrer davantage le gainage sans lâcher la position.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Ne cambre pas le dos",
+			"passe à une variante plus simple si tu n’y arrives pas",
+			"Nuque neutre pour éviter les tensions",
+			"Arrête en cas de gêne aux hanches ou aux épaules",
+			"Progresse petit à petit à partir de variantes plus faciles"
+		],
+		"steps": [
+			"Gaine-toi pour plaquer fermement le bas du dos au sol.",
+			"Décolle la tête, la nuque et les omoplates de 2 à 5 cm du sol.",
+			"Décolle les jambes tendues de 5 à 15 cm du sol.",
+			"Serre les fessiers et garde tout le corps en tension.",
+			"Tiens la position sans bouger et sans cambrer le dos."
+		],
+		"cues": [
+			"Dos plaqué au sol",
+			"Abdos bien serrés",
+			"Pointes de pieds tendues",
+			"Menton neutre",
+			"Tension partout"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Crisper la nuque",
+			"Laisser tomber les jambes",
+			"Gainage incomplet",
+			"Rebondir ou trembler"
+		]
+	},
+	"jackknife-sit-up": {
+		"description": "Exercice de gainage au poids du corps qui cible le grand droit, les fléchisseurs de la hanche et les obliques pour la force et la stabilité ; utilisé en préparation physique et en street workout pour dessiner les abdominaux.",
+		"breathing": "Expire en montant pour engager les abdos ; inspire en redescendant au départ.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos.",
+			"Garde la nuque neutre pour éviter les tensions.",
+			"Reste gainé pour protéger la colonne.",
+			"Commence par la version genoux pliés si tu débutes."
+		],
+		"steps": [
+			"Gaine-toi et expire en décollant en même temps le haut du corps et les jambes tendues du sol.",
+			"Monte jusqu’à ce que les mains aillent vers les orteils, le corps en forme de V.",
+			"Marque une courte pause en haut en contractant les abdos.",
+			"Inspire et redescends lentement les bras et les jambes vers la position de départ.",
+			"Garde les pieds et les mains légèrement décollés du sol pour rester en tension.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Jambes tendues.",
+			"Mains vers les orteils.",
+			"Serre les abdos en haut.",
+			"Contrôle la descente.",
+			"Colonne neutre."
+		],
+		"mistakes": [
+			"Prendre de l’élan au lieu d’utiliser les abdos.",
+			"Cambrer le bas du dos.",
+			"Coller le menton à la poitrine.",
+			"Trop plier les jambes.",
+			"Reposer complètement bras et jambes entre les répétitions."
+		]
+	},
+	"jump-squat": {
+		"description": "Variante pliométrique du squat qui cible les quadriceps, les fessiers et les mollets pour développer l’explosivité ; très utilisée en HIIT et en préparation physique.",
+		"breathing": "Inspire pendant la descente et expire fort en sautant.",
+		"safety": [
+			"Réceptionne-toi sur une surface amortie si possible",
+			"À éviter en cas de douleur aiguë au genou",
+			"Maîtrise bien le squat avant de sauter"
+		],
+		"steps": [
+			"Recule les hanches et plie les genoux pour descendre en squat.",
+			"Lance les bras en arrière pendant la descente pour prendre de l’élan.",
+			"Pousse fort dans les pieds pour sauter le plus haut possible.",
+			"Tends complètement les hanches, les genoux et les chevilles en l’air.",
+			"Réceptionne-toi en douceur sur l’avant des pieds en enchaînant sur le squat suivant."
+		],
+		"cues": [
+			"Réception souple",
+			"Explose vers le haut",
+			"Genoux vers l’extérieur",
+			"Poitrine sortie",
+			"Utilise les bras"
+		],
+		"mistakes": [
+			"Réception jambes raides",
+			"Genoux qui rentrent",
+			"Squat pas assez profond",
+			"Dos arrondi"
+		]
+	},
+	"jumping-mountain-climber": {
+		"description": "Exercice pliométrique complet en planche haute, où l’on ramène les genoux vers la poitrine en sautant et en alternant, pour améliorer l’endurance cardio, la stabilité du tronc et l’explosivité du bas du corps ; très utilisé en HIIT.",
+		"breathing": "Expire en ramenant le genou vers l’avant ; inspire au changement de jambe.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au poignet ou à l’épaule",
+			"Arrête en cas de gêne au bas du dos",
+			"Utilise des variantes simplifiées si tu débutes",
+			"Travaille sur un sol stable",
+			"Contrôle les réceptions pour ménager les genoux",
+			"Consulte un médecin en cas de problème chronique"
+		],
+		"steps": [
+			"Saute en ramenant un pied vers l’avant, genou vers la poitrine.",
+			"En même temps, renvoie l’autre pied en arrière en planche.",
+			"Alterne vite les jambes, comme en courant.",
+			"Garde les hanches à niveau et reste gainé tout du long.",
+			"Reçois-toi en douceur sur l’avant des pieds.",
+			"Garde les épaules stables et la colonne neutre."
+		],
+		"cues": [
+			"Genoux explosifs",
+			"Hanches basses",
+			"Toujours gainé",
+			"Réception souple",
+			"Épaules stables",
+			"Alterne vite"
+		],
+		"mistakes": [
+			"Hanches qui s’affaissent ou montent",
+			"Bas du dos arrondi",
+			"Trop rebondir",
+			"Poignets qui s’écrasent",
+			"Jambes qui travaillent inégalement",
+			"Regarder vers le haut"
+		]
+	},
+	"kettlebell-alternating-row": {
+		"description": "Tirage unilatéral alterné à la kettlebell, buste penché, qui cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le haut du dos, améliorer la posture et la stabilité du tronc.",
+		"breathing": "Inspire en descendant la kettlebell ; expire en la tirant, en te gainant à chaque respiration.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos.",
+			"Prends plus léger si tu manques d’équilibre.",
+			"Arrête si ta technique se dégrade pour éviter les blessures.",
+			"Demande l’avis d’un professionnel si tu as déjà des problèmes d’épaule.",
+			"Garde des appuis stables pour ne pas glisser.",
+			"Progresse petit à petit pour éviter la surcharge."
+		],
+		"steps": [
+			"Tire la kettlebell droite vers les côtes en reculant le coude et en serrant l’omoplate.",
+			"Serre le dos en haut et marque une courte pause.",
+			"Redescends la kettlebell droite sous contrôle pendant que tu tires la gauche.",
+			"Alterne les côtés en gardant le buste stable.",
+			"Garde la colonne neutre tout du long.",
+			"Continue pour le nombre de répétitions de chaque côté."
+		],
+		"cues": [
+			"Coude vers l’arrière.",
+			"Serre les omoplates.",
+			"Dos plat.",
+			"Gainage serré.",
+			"Buste sans rotation.",
+			"Contrôle la descente."
+		],
+		"mistakes": [
+			"Dos rond pendant la flexion.",
+			"Arracher avec le bras au lieu de tirer avec le dos.",
+			"Buste qui tourne à chaque changement.",
+			"Bras libre qui se balance.",
+			"Élan au lieu du contrôle.",
+			"Mauvaise flexion de hanches qui fait plier les genoux."
+		]
+	},
+	"kettlebell-american-swing": {
+		"description": "Swing balistique à la kettlebell, de l’entre-jambes jusqu’au-dessus de la tête, qui cible les fessiers, les ischio-jambiers et les épaules pour développer la puissance, l’endurance et le cardio ; il demande une bonne mobilité des épaules pour être fait en sécurité.",
+		"breathing": "Inspire profondément pendant le passage en arrière pour te gainer ; expire fort pendant la poussée des hanches et le verrouillage au-dessus de la tête.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos ou si ta charnière de hanche est mal maîtrisée",
+			"Vérifie que la mobilité de tes épaules permet de passer au-dessus de la tête sans cambrer",
+			"Commence léger pour maîtriser la technique",
+			"Échauffe tes hanches et tes épaules",
+			"Arrête si ta prise lâche ou si ta technique se dégrade",
+			"Prends d’abord plus léger que pour le swing classique"
+		],
+		"steps": [
+			"Lance la kettlebell en arrière entre les jambes en pliant aux hanches, bras tendus et relâchés.",
+			"Pousse les hanches vers l’avant de façon explosive en serrant les fessiers pour propulser la kettlebell.",
+			"Laisse l’élan amener la kettlebell au-dessus de la tête, bras tendus et verrouillés.",
+			"En haut, garde le corps aligné de la tête aux talons, gainage serré.",
+			"Recule activement les hanches pour guider la kettlebell entre les jambes.",
+			"Enchaîne avec un rythme fluide, en partant des hanches à chaque fois."
+		],
+		"cues": [
+			"Les hanches poussent, les bras guident",
+			"Colonne toujours neutre",
+			"Serre les fessiers en haut",
+			"Biceps près des oreilles en haut",
+			"Ramène-la activement",
+			"La puissance vient de la chaîne postérieure"
+		],
+		"mistakes": [
+			"Bas du dos arrondi pendant la flexion",
+			"Monter avec les bras au lieu des hanches",
+			"Trop cambrer au-dessus de la tête",
+			"Squatter au lieu de plier aux hanches",
+			"Laisser retomber la kettlebell sans contrôle",
+			"Compenser un manque de mobilité des épaules"
+		]
+	},
+	"kettlebell-arnold-press": {
+		"description": "Le développé Arnold à la kettlebell est un développé au-dessus de la tête avec rotation qui cible les trois faisceaux du deltoïde, les triceps et le haut des pectoraux pour développer la force, la stabilité et l’équilibre musculaire des épaules ; idéal pour la préparation et la prise de muscle du haut du corps.",
+		"breathing": "Inspire pendant la descente, expire en poussant et en tournant vers le haut, en restant gainé.",
+		"safety": [
+			"Commence léger pour maîtriser la rotation",
+			"Garde la colonne neutre pour ménager le bas du dos",
+			"Arrête en cas de douleur à l’épaule",
+			"Garde les poignets alignés pour éviter les tensions",
+			"Prends d’abord plus léger que pour la version aux haltères"
+		],
+		"steps": [
+			"Pousse les kettlebells vers le haut en tournant les poignets vers l’extérieur.",
+			"Tends complètement les bras au-dessus de la tête, paumes vers l’avant.",
+			"Gaine-toi en haut pour stabiliser.",
+			"Redescends lentement les kettlebells en tournant les poignets vers l’intérieur.",
+			"Reviens en position de départ, paumes vers toi.",
+			"Marque une courte pause avant la répétition suivante."
+		],
+		"cues": [
+			"Rotation fluide des poignets",
+			"Coudes vers l’avant",
+			"Gainage serré",
+			"Ne cambre pas",
+			"Pousse bien droit"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec les jambes",
+			"Laisser le dos se cambrer",
+			"Rotation incomplète",
+			"Coudes trop écartés en bas",
+			"Prise relâchée sur les kettlebells"
+		]
+	},
+	"kettlebell-bench-press": {
+		"description": "Développé couché à la kettlebell qui cible la poitrine, les épaules et les triceps pour développer la force et la stabilité du haut du corps ; la charge décentrée sollicite le gainage et améliore la coordination.",
+		"breathing": "Inspire en descendant les kettlebells ; expire en poussant. Gaine-toi avant chaque répétition.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Ne casse pas les poignets pour éviter les tensions",
+			"Reste gainé pour protéger le bas du dos",
+			"Fais-toi parer sur les charges lourdes",
+			"Échauffe tes épaules avant de commencer"
+		],
+		"steps": [
+			"Allonge-toi sur le banc, kettlebells à hauteur de poitrine, pieds à plat au sol.",
+			"Gaine-toi et serre les fessiers contre le banc.",
+			"Pousse les kettlebells vers le plafond en tendant les bras, sans verrouiller les coudes.",
+			"Serre les pectoraux en haut.",
+			"Redescends lentement les kettlebells près de la poitrine.",
+			"Garde les coudes à 45 degrés tout du long."
+		],
+		"cues": [
+			"Poignets droits au-dessus des coudes",
+			"Coudes rentrés à 45 degrés",
+			"Pousse dans les talons",
+			"Serre les pectoraux en haut",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Poignets cassés en arrière",
+			"Trop cambrer le dos",
+			"Pousser avec l’élan",
+			"Verrouiller les coudes en haut"
+		]
+	},
+	"kettlebell-bent-over-row": {
+		"description": "Le rowing penché à la kettlebell est un tirage horizontal qui cible les dorsaux, les trapèzes et les rhomboïdes pour renforcer le haut du dos et améliorer la posture ; se fait souvent à un ou deux bras en entraînement fonctionnel.",
+		"breathing": "Inspire en descendant les kettlebells ; expire en tirant et en serrant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends plus léger si la mobilité de tes hanches t’empêche de garder le dos plat",
+			"Arrête en cas de vertige ou de douleur vive",
+			"Garde des appuis stables sur un sol plat"
+		],
+		"steps": [
+			"Gaine-toi et serre les omoplates.",
+			"Recule les coudes près du corps pour tirer les kettlebells vers le bas des côtes.",
+			"Serre les muscles du dos en haut du tirage.",
+			"Redescends lentement les kettlebells jusqu’à avoir les bras tendus.",
+			"Garde le dos plat et la flexion de hanches stable tout du long."
+		],
+		"cues": [
+			"Dos plat",
+			"Coudes près du corps",
+			"Serre les omoplates",
+			"Tire avec le dos, pas les bras",
+			"Toujours gainé"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Se balancer pour prendre de l’élan",
+			"Coudes trop écartés",
+			"Tête qui tombe vers l’avant",
+			"Omoplates pas assez serrées"
+		]
+	},
+	"kettlebell-bent-over-single-arm-row": {
+		"description": "Tirage horizontal unilatéral à la kettlebell qui cible les dorsaux, les rhomboïdes et les trapèzes pour renforcer le haut du dos, corriger les déséquilibres et améliorer la posture et la stabilité du tronc.",
+		"breathing": "Inspire en descendant la kettlebell, expire en la tirant tout en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos.",
+			"Prends plus léger si ta prise lâche.",
+			"Arrête en cas de gêne à l’épaule.",
+			"Reste gainé pour ne pas arrondir le dos.",
+			"Commence avec un appui."
+		],
+		"steps": [
+			"Serre l’omoplate pour amorcer le tirage.",
+			"Tire le coude vers la hanche en le gardant près du corps.",
+			"Serre les muscles du dos en haut du mouvement.",
+			"Redescends lentement la kettlebell jusqu’à avoir le bras tendu.",
+			"Garde le buste stable, sans rotation.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Serre l’omoplate.",
+			"Coude vers l’arrière.",
+			"Dos plat.",
+			"Gainage serré.",
+			"Buste sans rotation."
+		],
+		"mistakes": [
+			"Bas du dos arrondi.",
+			"Se balancer pour prendre de l’élan.",
+			"Coude trop écarté.",
+			"Laisser tomber la kettlebell trop vite.",
+			"Hanches qui tournent."
+		]
+	},
+	"kettlebell-bicep-curl": {
+		"description": "Le curl biceps à la kettlebell isole les biceps avec une charge décentrée qui sollicite davantage la prise et le temps sous tension, pour développer la force et le volume des bras.",
+		"breathing": "Inspire en descendant la kettlebell ; expire en montant. Reste gainé tout du long.",
+		"safety": [
+			"Commence léger",
+			"Ne casse pas les poignets",
+			"Arrête en cas de douleur au coude",
+			"Tiens bien la poignée pour qu’elle ne glisse pas"
+		],
+		"steps": [
+			"Garde les coudes collés au corps.",
+			"Monte la kettlebell vers les épaules en pliant les coudes.",
+			"Contracte les biceps en haut.",
+			"Redescends lentement la kettlebell jusqu’à avoir les bras tendus.",
+			"Garde le buste stable."
+		],
+		"cues": [
+			"Coudes collés au corps",
+			"Serre en haut",
+			"Contrôle la descente",
+			"Pas d’élan",
+			"Prise au milieu de la poignée"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec le buste",
+			"Coudes qui s’écartent",
+			"Laisser tomber la charge",
+			"Bras pas complètement tendus en bas"
+		]
+	},
+	"kettlebell-bulgarian-split-squat": {
+		"description": "Exercice unilatéral du bas du corps, pied arrière surélevé sur un banc, kettlebell tenue en goblet contre la poitrine. Il cible les quadriceps et les fessiers pour développer la force, la stabilité et corriger les déséquilibres ; très utilisé pour la prise de muscle et l’entraînement fonctionnel.",
+		"breathing": "Inspire pendant la descente ; expire fort en remontant.",
+		"safety": [
+			"Commence au poids du corps",
+			"Vérifie que le banc est stable",
+			"À éviter en cas de douleur aiguë au genou",
+			"Demande une bonne mobilité des hanches",
+			"Répartis l’appui sur le milieu du pied"
+		],
+		"steps": [
+			"Gaine-toi et garde le buste droit.",
+			"Plie le genou avant pour descendre jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Pousse dans le talon avant pour tendre le genou et la hanche et revenir au départ.",
+			"Serre les fessiers en haut.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Genou au-dessus des orteils",
+			"Pousse dans le talon",
+			"Gainage serré",
+			"Buste droit",
+			"Fessiers serrés"
+		],
+		"mistakes": [
+			"Genou avant qui rentre",
+			"Trop se pencher en avant",
+			"Talon qui décolle",
+			"Poids mal réparti"
+		]
+	},
+	"kettlebell-clean": {
+		"description": "Mouvement explosif complet qui amène la kettlebell du sol en position rack à hauteur de poitrine, en ciblant les fessiers, les ischio-jambiers et les quadriceps pour développer la puissance, la force et la coordination.",
+		"breathing": "Inspire pendant le passage en arrière et gaine-toi ; expire fort pendant la poussée des hanches et la réception.",
+		"safety": [
+			"À éviter en cas de problème aigu au bas du dos ou au poignet",
+			"Utilise une prise en crochet pour que la kettlebell ne tape pas l’avant-bras",
+			"Commence léger pour maîtriser la technique",
+			"Garde la colonne neutre pour protéger le dos",
+			"Contrôle la descente pour éviter les à-coups"
+		],
+		"steps": [
+			"Recule les hanches et lance la kettlebell entre les jambes pour charger les ischio-jambiers et les fessiers.",
+			"Pousse les hanches vers l’avant de façon explosive et tends les genoux pour propulser la kettlebell.",
+			"Garde la kettlebell près du corps sur une trajectoire verticale, coude serré.",
+			"Tourne le poignet pour passer la main dans la poignée quand la kettlebell arrive à la poitrine.",
+			"Réceptionne-la en douceur en position rack, coude bas et poignet neutre.",
+			"Plie aux hanches pour laisser redescendre la kettlebell entre les jambes avant la répétition suivante."
+		],
+		"cues": [
+			"Pousse avec les hanches",
+			"Kettlebell près du corps",
+			"Passe la main à travers",
+			"Réception souple en rack",
+			"Colonne toujours neutre"
+		],
+		"mistakes": [
+			"Tirer avec le bras au lieu des hanches",
+			"Kettlebell qui tape le poignet faute de bonne trajectoire",
+			"Dos rond pendant la flexion",
+			"Trop utiliser les biceps comme pour un curl",
+			"Laisser la kettlebell s’éloigner du corps"
+		]
+	},
+	"kettlebell-clean-and-jerk": {
+		"description": "Mouvement dynamique complet à la kettlebell qui enchaîne un épaulé en rack et un jeté au-dessus de la tête, en ciblant les jambes, les fessiers, les épaules et la sangle abdominale pour la puissance, la force et la coordination ; un classique du CrossFit et de l’entraînement fonctionnel.",
+		"breathing": "Inspire pendant le passage en arrière et la flexion, gaine-toi, puis expire fort pendant la poussée des hanches et le verrouillage.",
+		"safety": [
+			"Maîtrise d’abord le swing et l’épaulé à la kettlebell",
+			"Commence léger pour peaufiner la technique",
+			"Tourne bien le bras pour que la kettlebell ne tape pas le poignet",
+			"Garde la colonne neutre pour protéger le bas du dos",
+			"Contrôle la descente pour éviter les blessures",
+			"Fais-toi coacher sur la technique si tu débutes"
+		],
+		"steps": [
+			"Lance la kettlebell en arrière entre les jambes, bras tendu.",
+			"Pousse les hanches vers l’avant de façon explosive et tends les jambes pour propulser la kettlebell.",
+			"Garde la kettlebell près du corps et tourne la main pour la poser en rack contre l’épaule.",
+			"Depuis le rack, fléchis légèrement les genoux.",
+			"Pousse de façon explosive avec les jambes et passe sous la kettlebell.",
+			"Verrouille le bras au-dessus de la tête, biceps près de l’oreille et corps aligné.",
+			"Ramène la kettlebell sous contrôle en rack, puis laisse-la redescendre entre les jambes pour la répétition suivante."
+		],
+		"cues": [
+			"Les hanches font le travail",
+			"Kettlebell près du corps",
+			"Passe sous la charge",
+			"Gainage serré tout du long",
+			"Colonne toujours neutre",
+			"Réception souple en rack"
+		],
+		"mistakes": [
+			"Kettlebell qui s’écrase sur l’avant-bras",
+			"Dos rond pendant la flexion",
+			"Tirer avec les bras",
+			"Flexion trop tardive au jeté",
+			"Dos cambré au-dessus de la tête sans verrouiller",
+			"Mauvais enchaînement entre les phases"
+		]
+	},
+	"kettlebell-clean-and-push-press": {
+		"description": "Mouvement explosif complet qui enchaîne un épaulé à la kettlebell en rack et un développé poussé au-dessus de la tête, en ciblant les fessiers, les quadriceps, les épaules et la sangle abdominale pour la puissance, la force et le cardio.",
+		"breathing": "Inspire pendant le passage en arrière et la flexion, gaine-toi et expire fort pendant la poussée des hanches et le développé.",
+		"safety": [
+			"Maîtrise d’abord le swing et l’épaulé à la kettlebell",
+			"Commence léger pour travailler la technique",
+			"Évite que la kettlebell tape le poignet en rack",
+			"Garde toujours la colonne neutre",
+			"Vérifie que la mobilité de tes épaules permet de pousser au-dessus de la tête en sécurité",
+			"Contrôle la descente pour ménager les articulations"
+		],
+		"steps": [
+			"Lance franchement les kettlebells en arrière entre les jambes.",
+			"Pousse les hanches vers l’avant de façon explosive pour amener les kettlebells en rack, en tournant les poignets.",
+			"Stabilise-toi en rack, coudes serrés et gainage serré.",
+			"Fléchis légèrement les genoux en gardant le buste droit.",
+			"Pousse dans les talons et les hanches pour monter les deux kettlebells au-dessus de la tête en même temps.",
+			"Verrouille complètement les bras, kettlebells au-dessus des épaules.",
+			"Redescends sous contrôle en rack, puis au sol si c’est la fin de la répétition."
+		],
+		"cues": [
+			"Les hanches lancent l’épaulé",
+			"Kettlebells près du corps",
+			"Coudes serrés en rack",
+			"Explose depuis la flexion",
+			"Gainage serré tout du long",
+			"Verrouillage solide en haut"
+		],
+		"mistakes": [
+			"Dos rond à l’épaulé",
+			"Kettlebells qui s’écrasent sur les avant-bras",
+			"Trop cambrer pendant le développé",
+			"Extension de hanches incomplète",
+			"Prise ou poignet relâchés",
+			"Se pencher en arrière au verrouillage"
+		]
+	},
+	"kettlebell-clean-press": {
+		"description": "Exercice polyarticulaire complet qui enchaîne un épaulé à la kettlebell du sol en position rack et un développé au-dessus de la tête, en ciblant les fessiers, les épaules et la sangle abdominale pour la puissance, la force et la coordination ; se fait le plus souvent à un bras.",
+		"breathing": "Inspire pendant la flexion et la préparation, expire fort pendant la poussée des hanches et le développé ; reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule ou au poignet.",
+			"Commence léger pour maîtriser la technique.",
+			"Garde toujours la colonne neutre.",
+			"Dégage l’espace autour de toi."
+		],
+		"steps": [
+			"Lance la kettlebell en arrière entre les jambes, puis pousse les hanches vers l’avant de façon explosive pour la faire monter.",
+			"Recule le coude pour guider la kettlebell près du corps jusqu’en rack sur l’avant-bras.",
+			"Stabilise-toi en rack, gainage serré, poignet droit et coude serré.",
+			"Pousse la kettlebell au-dessus de la tête jusqu’à avoir le bras tendu, biceps près de l’oreille.",
+			"Redescends sous contrôle en position rack.",
+			"Ramène la kettlebell au sol ou entre les jambes pour la répétition suivante."
+		],
+		"cues": [
+			"Pousse avec les hanches, pas les bras.",
+			"Réception souple sur l’avant-bras.",
+			"Pousse à la verticale au-dessus de l’épaule.",
+			"Serre les fessiers au verrouillage.",
+			"Coude serré."
+		],
+		"mistakes": [
+			"Tirer avec le bras au lieu des hanches.",
+			"Kettlebell qui s’écrase sur l’avant-bras.",
+			"Cambrer le bas du dos pendant le développé.",
+			"Poignet cassé en rack.",
+			"Se pencher à l’opposé de la kettlebell."
+		]
+	},
+	"kettlebell-clean-squat-and-press": {
+		"description": "Enchaînement complet à la kettlebell qui combine un épaulé, un squat et un développé au-dessus de la tête pour développer la force, la puissance et la coordination, en ciblant les quadriceps, les fessiers, les épaules et la sangle abdominale.",
+		"breathing": "Inspire pendant l’épaulé et la descente du squat ; expire fort pendant le développé et la remontée.",
+		"safety": [
+			"Reste gainé pour protéger le dos",
+			"Évite que la kettlebell tape le poignet en rack",
+			"Échauffe tes épaules et tes hanches",
+			"Commence léger",
+			"Arrête en cas de douleur à l’épaule ou au dos",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Pousse fort dans les talons pour épauler la kettlebell en rack contre la poitrine, avant-bras vertical.",
+			"Depuis le rack, recule les hanches et plie les genoux pour squatter jusqu’à ce que les cuisses soient parallèles au sol.",
+			"Remonte en poussant dans les talons tout en poussant la kettlebell au-dessus de la tête, bras tendu.",
+			"Redescends la kettlebell sous contrôle en position rack.",
+			"Fais l’épaulé à l’envers pour reposer la kettlebell au sol."
+		],
+		"cues": [
+			"Kettlebell près du corps",
+			"Gainage serré tout du long",
+			"Coude sous la kettlebell en rack",
+			"Hanches explosives",
+			"Colonne toujours neutre",
+			"Pousse à la verticale"
+		],
+		"mistakes": [
+			"Kettlebell qui tape le poignet",
+			"Dos rond à l’épaulé",
+			"Genoux qui rentrent au squat",
+			"Pousser avec le poignet cassé",
+			"Trop cambrer le bas du dos",
+			"Mauvais enchaînement entre les phases"
+		]
+	},
+	"kettlebell-curtsy-lunge": {
+		"description": "Variante unilatérale de la fente où la jambe arrière croise derrière la jambe avant, avec une kettlebell, pour cibler les fessiers et les quadriceps et améliorer la force du bas du corps, la stabilité des hanches et l’équilibre.",
+		"breathing": "Inspire en descendant dans la fente, expire en remontant par le talon avant en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Descends moins bas si ta mobilité de hanche est limitée",
+			"Contrôle le mouvement pour ménager les articulations",
+			"Demande l’avis d’un professionnel en cas de problème au genou"
+		],
+		"steps": [
+			"Recule un pied en diagonale derrière l’autre, en le croisant comme pour une révérence.",
+			"Plie les deux genoux jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Garde le genou avant au-dessus de la cheville et les hanches de face.",
+			"Pousse dans le talon avant pour remonter et ramener les pieds ensemble.",
+			"Change de côté ou alterne selon le programme."
+		],
+		"cues": [
+			"Buste droit",
+			"Hanches de face",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon avant",
+			"Gainage actif"
+		],
+		"mistakes": [
+			"Buste qui part en avant",
+			"Genou avant qui rentre",
+			"Hanches qui tournent",
+			"Pas trop loin en arrière",
+			"Talon arrière qui s’affaisse"
+		]
+	},
+	"kettlebell-deadlift": {
+		"description": "Le soulevé de terre à la kettlebell est une charnière de hanche qui cible les fessiers, les ischio-jambiers et le bas du dos pour renforcer la chaîne postérieure et la force utile pour soulever des charges au quotidien.",
+		"breathing": "Inspire profondément pour te gainer avant de soulever, expire au point difficile de la montée.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends plus léger pour apprendre la technique",
+			"Dégage l’espace autour de toi",
+			"Commence par t’entraîner à la charnière de hanche au poids du corps",
+			"Consulte un médecin si tu as des antécédents de blessure"
+		],
+		"steps": [
+			"Recule les hanches pour plier, genoux légèrement fléchis, poitrine sortie.",
+			"Saisis la poignée de la kettlebell à deux mains, bras tendus.",
+			"Gaine-toi, engage les dorsaux et pousse les talons dans le sol.",
+			"Tends les hanches et les genoux pour te redresser, kettlebell près du corps.",
+			"Serre les fessiers en haut, épaules au-dessus des hanches.",
+			"Recule les hanches pour reposer la kettlebell au sol sous contrôle."
+		],
+		"cues": [
+			"Hanches en arrière d’abord",
+			"Colonne toujours neutre",
+			"Pousse dans les talons",
+			"Charge près du corps",
+			"Serre les fessiers",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Squatter au lieu de plier aux hanches",
+			"Laisser la kettlebell s’éloigner",
+			"Hyperextension en haut",
+			"Prise qui lâche",
+			"Talons qui décollent"
+		]
+	},
+	"kettlebell-farmers-walk": {
+		"description": "Marche chargée, une kettlebell dans chaque main le long du corps, qui cible les avant-bras, les trapèzes et la sangle abdominale pour développer la force de préhension et la stabilité de tout le corps ; on la fait évoluer avec la charge ou la distance.",
+		"breathing": "Inspire et gaine-toi avant de soulever ; respire par le nez, peu profondément et en rythme, pendant la marche.",
+		"safety": [
+			"Garde le dos plat quand tu soulèves et reposes les charges",
+			"Arrête si ta prise lâche pour ne pas te faire tomber les charges sur les pieds",
+			"Vérifie que le passage est dégagé"
+		],
+		"steps": [
+			"Pousse dans le sol pour te redresser et soulever les kettlebells, dos plat.",
+			"Serre légèrement les omoplates et gaine-toi.",
+			"Marche à petits pas contrôlés en limitant le balancement du buste.",
+			"Reste grand et regarde droit devant sur toute la distance.",
+			"Arrête-toi et plie aux hanches pour reposer les charges en sécurité."
+		],
+		"cues": [
+			"Serre fort",
+			"Côtes basses",
+			"Petits pas",
+			"Colonne grande",
+			"Épaules en arrière"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Charges qui se balancent",
+			"Pas trop grands",
+			"Épaules remontées",
+			"Se pencher sur le côté"
+		]
+	},
+	"kettlebell-floor-press": {
+		"description": "Le développé couché au sol à la kettlebell est une poussée horizontale faite allongé au sol, qui cible les pectoraux et les triceps pour développer la force et la masse du haut du corps, tout en renforçant la stabilité des épaules grâce à l’amplitude limitée.",
+		"breathing": "Inspire en descendant les kettlebells, expire en poussant, et reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de blessure aiguë à l’épaule",
+			"Commence léger",
+			"Dégage l’espace autour de toi",
+			"Demande l’avis d’un professionnel en cas de problème au poignet"
+		],
+		"steps": [
+			"Gaine-toi pour plaquer le bas du dos.",
+			"Pousse les kettlebells vers le haut en tendant complètement les bras.",
+			"Garde les avant-bras verticaux et les omoplates plaquées au sol.",
+			"Marque une courte pause en haut sans verrouiller les coudes.",
+			"Redescends les kettlebells sous contrôle jusqu’à ce que le haut des bras touche le sol.",
+			"Enchaîne tes répétitions en gardant la tension."
+		],
+		"cues": [
+			"Coudes à 45 degrés",
+			"Omoplates basses et serrées",
+			"Gainage serré, dos plat",
+			"Prise ferme, poignets droits"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Cambrer le bas du dos",
+			"Faire rebondir les coudes au sol",
+			"Verrouiller les coudes en haut"
+		]
+	},
+	"kettlebell-front-raise": {
+		"description": "Les élévations frontales à la kettlebell isolent l’avant des deltoïdes pour développer la force, l’endurance et le dessin des épaules ; efficaces pour la prise de muscle et la stabilité avec des montées contrôlées.",
+		"breathing": "Inspire pendant la descente ; expire en montant la kettlebell, en restant gainé tout du long.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial aigu",
+			"Prends léger pour privilégier la technique",
+			"Ne te balance pas pour monter la charge",
+			"Garde les coudes légèrement fléchis pour ménager les articulations",
+			"Arrête en cas de tension au bas du dos"
+		],
+		"steps": [
+			"Expire et monte la kettlebell droit devant toi depuis les épaules, bras presque tendus.",
+			"Monte jusqu’à ce que les bras soient parallèles au sol ou un peu au-dessus.",
+			"Marque une courte pause en haut en contractant l’avant des épaules.",
+			"Inspire et redescends lentement la kettlebell en position de départ.",
+			"Enchaîne tes répétitions en gardant le contrôle."
+		],
+		"cues": [
+			"Monte avec les épaules",
+			"Coudes légèrement fléchis",
+			"Gainage serré",
+			"Pas de balancement",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Prendre de l’élan avec le buste",
+			"Coudes complètement verrouillés",
+			"Monter au-dessus des épaules",
+			"Oublier le gainage",
+			"Laisser tomber la charge"
+		]
+	},
+	"kettlebell-goblet-bulgarian-split-squat": {
+		"description": "Variante unilatérale de la fente, kettlebell tenue à hauteur de poitrine et pied arrière surélevé, qui cible les quadriceps et les fessiers pour développer la force et la stabilité sur une jambe.",
+		"breathing": "Inspire en descendant, gaine-toi en bas et expire en remontant.",
+		"safety": [
+			"Vérifie que le banc est stable",
+			"Commence plus léger pour maîtriser l’équilibre"
+		],
+		"steps": [
+			"Gaine-toi et garde le buste droit.",
+			"Descends les hanches jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le genou avant dans l’axe des orteils.",
+			"Pousse dans le pied avant pour revenir en position de départ."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Coudes serrés",
+			"Pousse dans le talon",
+			"Côtes basses"
+		],
+		"mistakes": [
+			"Talon avant qui décolle",
+			"Trop se pencher en avant",
+			"Genou qui rentre",
+			"Jambe arrière qui fait le travail"
+		]
+	},
+	"kettlebell-goblet-carry": {
+		"description": "Marche chargée avec une kettlebell tenue contre la poitrine, qui cible la sangle abdominale, la prise et le haut du dos pour développer la force, améliorer la posture et la condition fonctionnelle ; se fait sur une distance ou une durée donnée.",
+		"breathing": "Respire normalement et en continu par le nez ; gaine-toi à chaque expiration sans bloquer ta respiration.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"Garde un passage dégagé",
+			"Marche sur un sol stable et antidérapant",
+			"À éviter en cas de douleur aiguë au dos",
+			"Progresse petit à petit, pas plus de 10 % par semaine",
+			"Arrête si ta technique se dégrade ou en cas de douleur"
+		],
+		"steps": [
+			"Tiens fermement la kettlebell par les cornes à hauteur de poitrine.",
+			"Gaine-toi, abaisse les côtes et serre les fessiers.",
+			"Avance à petits pas contrôlés, du talon vers la pointe.",
+			"Reste droit et ne laisse pas le buste se pencher ni tourner.",
+			"Garde les genoux légèrement fléchis et une allure régulière tout du long.",
+			"À la fin, repose la kettlebell au sol sous contrôle."
+		],
+		"cues": [
+			"Gainage serré",
+			"Épaules basses et en arrière",
+			"Marche posément",
+			"Résiste à la charge",
+			"Garde la tension"
+		],
+		"mistakes": [
+			"Se pencher en avant",
+			"Dos rond ou cambré",
+			"Épaules remontées",
+			"Pas précipités",
+			"Serrer trop fort",
+			"Mauvaise respiration"
+		]
+	},
+	"kettlebell-goblet-curtsy-lunge": {
+		"description": "Exercice unilatéral du bas du corps, kettlebell tenue à hauteur de poitrine, qui cible les fessiers et les quadriceps pour développer la force et la stabilité des hanches grâce à un pas en diagonale.",
+		"breathing": "Inspire en reculant et en descendant dans la fente ; expire en remontant.",
+		"safety": [
+			"Assure tes appuis avant de descendre",
+			"Arrête si tu ressens une douleur vive au genou",
+			"Garde la colonne neutre tout du long"
+		],
+		"steps": [
+			"Mets le poids sur un pied et recule l’autre jambe en diagonale derrière toi.",
+			"Descends les hanches jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Garde le buste droit et le genou avant dans l’axe des orteils.",
+			"Pousse dans le talon avant pour revenir en position de départ.",
+			"Fais toutes tes répétitions d’un côté ou alterne les jambes selon le programme."
+		],
+		"cues": [
+			"Poitrine sortie",
+			"Pas en diagonale",
+			"Hanches de face",
+			"Poids sur le talon avant",
+			"Écrase la poignée"
+		],
+		"mistakes": [
+			"Hanches qui tournent",
+			"Genou arrière qui tape le sol",
+			"Genou avant qui rentre",
+			"Trop se pencher en avant"
+		]
+	},
+	"kettlebell-goblet-pulse-squat": {
+		"description": "Variante du squat à la kettlebell avec de petites pulsations en bas pour allonger le temps sous tension, qui cible les quadriceps et les fessiers pour la prise de muscle et l’endurance.",
+		"breathing": "Inspire pour te gainer avant de descendre, bloque ta respiration ou respire peu profondément pendant les pulsations, et expire fort en remontant.",
+		"safety": [
+			"Tiens fermement la kettlebell par les cornes.",
+			"Garde la colonne neutre pendant tout le mouvement."
+		],
+		"steps": [
+			"Inspire et descends en pliant les genoux et les hanches, poitrine droite.",
+			"Descends au moins jusqu’à ce que les cuisses soient parallèles au sol.",
+			"Fais 1 à 3 petites pulsations en bas, en remontant légèrement puis en redescendant.",
+			"Expire et pousse dans le sol pour revenir en position de départ."
+		],
+		"cues": [
+			"Écrase la poignée",
+			"Coudes à l’intérieur des genoux",
+			"Poitrine sortie",
+			"Pousse dans les pieds"
+		],
+		"mistakes": [
+			"Poitrine qui s’affaisse",
+			"Talons qui décollent",
+			"Rebonds incontrôlés",
+			"Genoux qui rentrent"
+		]
+	},
+	"kettlebell-goblet-reverse-lunge": {
+		"description": "Exercice unilatéral du bas du corps, kettlebell tenue contre la poitrine, où l’on recule dans la fente pour cibler les quadriceps et les fessiers et travailler la force des jambes, l’équilibre et le gainage ; une variante de fente douce pour les genoux.",
+		"breathing": "Inspire en descendant dans la fente ; expire en remontant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Prends plus léger si tu manques d’équilibre",
+			"Garde le genou avant dans l’axe des orteils",
+			"Commence au poids du corps pour la technique",
+			"Demande l’avis d’un professionnel en cas de problème de dos"
+		],
+		"steps": [
+			"Recule un pied et pose-le à plat.",
+			"Plie les deux genoux jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Garde le buste droit et le genou avant au-dessus de la cheville.",
+			"Pousse dans le talon avant pour tendre les genoux et les hanches et ramener le pied arrière.",
+			"Change de jambe ou fais toutes tes répétitions d’un côté."
+		],
+		"cues": [
+			"Buste grand",
+			"Genou avant dans l’axe des orteils",
+			"Pousse dans le talon avant",
+			"Gainage serré",
+			"Coudes serrés"
+		],
+		"mistakes": [
+			"Se pencher en avant",
+			"Genou qui rentre",
+			"Descente trop rapide",
+			"Appuis trop étroits",
+			"Mauvaise prise sur la kettlebell"
+		]
+	},
+	"kettlebell-goblet-squat-to-lunge": {
+		"description": "Le goblet squat à fente à la kettlebell enchaîne un squat sur deux jambes et une fente unilatérale pour cibler les quadriceps, les fessiers et la sangle abdominale et développer la force du bas du corps, l’équilibre et la coordination.",
+		"breathing": "Inspire pendant la descente du squat et de la fente, expire en remontant en restant gainé pour stabiliser la colonne.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou au dos",
+			"Prends plus léger si tu manques d’équilibre",
+			"Garde des appuis stables",
+			"Arrête si ta technique se dégrade",
+			"Demande conseil à un professionnel pour adapter l’exercice"
+		],
+		"steps": [
+			"Inspire et descends en squat en reculant les hanches, genoux dans l’axe des orteils, jusqu’à ce que les cuisses soient parallèles au sol.",
+			"Expire et pousse dans les talons pour te redresser complètement.",
+			"Inspire et recule un pied en fente arrière, en descendant jusqu’à ce que le genou arrière frôle le sol et que le genou avant soit au-dessus de la cheville.",
+			"Expire et pousse dans le talon avant pour revenir debout.",
+			"Refais la fente sur l’autre jambe.",
+			"Alterne squat et fentes pour le nombre de répétitions.",
+			"Garde le buste droit et le gainage tout du long."
+		],
+		"cues": [
+			"Poitrine haute",
+			"Genoux dans l’axe des orteils",
+			"Gainage serré",
+			"Pousse dans les talons",
+			"Buste droit",
+			"Transitions contrôlées"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Se pencher en avant",
+			"Genou arrière qui tape le sol",
+			"Gainage relâché",
+			"Pas inégaux",
+			"Transitions précipitées"
+		]
+	},
+	"kettlebell-high-pull": {
+		"description": "Tirage explosif à la kettlebell qui cible les fessiers, les ischio-jambiers, les trapèzes et les deltoïdes pour développer la puissance et le cardio ; c’est l’étape entre le swing et l’arraché.",
+		"breathing": "Inspire pendant le passage en arrière, expire fort pendant la poussée des hanches et le tirage.",
+		"safety": [
+			"Maîtrise le swing à un bras avant de t’y mettre",
+			"Commence léger",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde le coude haut pour ménager l’épaule",
+			"Contrôle la descente pour éviter les à-coups",
+			"Garde le poignet droit"
+		],
+		"steps": [
+			"Lance la kettlebell en arrière entre les jambes en inspirant.",
+			"Pousse les hanches vers l’avant de façon explosive, dans les talons, pour faire monter la kettlebell.",
+			"Quand la kettlebell arrive à hauteur de poitrine, tire le coude haut et large vers l’épaule.",
+			"Garde le poignet droit et la kettlebell près du corps.",
+			"Renvoie la kettlebell vers le bas sur la même trajectoire, sous contrôle.",
+			"Enchaîne le swing depuis l’entre-jambes sans pause.",
+			"Change de bras après ta série."
+		],
+		"cues": [
+			"Les hanches d’abord",
+			"Coude plus haut que le poignet",
+			"Kettlebell près du corps",
+			"Gainage serré",
+			"Colonne toujours neutre"
+		],
+		"mistakes": [
+			"Dos rond pendant la flexion",
+			"Tirer avec le bras au lieu des hanches",
+			"Laisser la kettlebell s’éloigner du corps",
+			"Hausser les épaules",
+			"Laisser retomber la kettlebell sans contrôle"
+		]
+	},
+	"kettlebell-hip-thrust": {
+		"description": "Extension de hanches lestée d’une kettlebell, haut du dos appuyé sur un banc, qui cible les fessiers et les ischio-jambiers pour développer la force et la puissance de la chaîne postérieure.",
+		"breathing": "Inspire en descendant les hanches ; expire fort en les poussant vers le haut.",
+		"safety": [
+			"Cale le banc contre un mur ou un objet lourd",
+			"Mets un coussin ou une serviette sous la kettlebell si elle te gêne",
+			"Arrête si tu ressens une douleur vive au bas du dos"
+		],
+		"steps": [
+			"Gaine-toi et tiens bien la kettlebell avec les mains.",
+			"Pousse dans les talons pour monter les hanches jusqu’à l’extension complète.",
+			"Serre fort les fessiers en haut en gardant le menton rentré.",
+			"Vérifie que les épaules, les hanches et les genoux forment une ligne droite.",
+			"Redescends les hanches sous contrôle jusqu’à ce que les fesses frôlent le sol."
+		],
+		"cues": [
+			"Menton rentré",
+			"Côtes basses",
+			"Pousse dans les talons",
+			"Serre les fessiers",
+			"Tibias verticaux en haut"
+		],
+		"mistakes": [
+			"Hyperextension du bas du dos",
+			"Basculer la tête en arrière",
+			"Talons qui décollent",
+			"Extension de hanches incomplète",
+			"Banc qui glisse en arrière"
+		]
+	},
+	"kettlebell-incline-bench-press": {
+		"description": "Développé incliné à la kettlebell qui cible le haut des pectoraux, l’avant des épaules et les triceps pour développer la force et la masse du haut du corps ; la prise neutre sur banc réglable met l’accent sur le faisceau claviculaire.",
+		"breathing": "Inspire pendant la descente ; expire fort en poussant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Vérifie que le banc est bien bloqué",
+			"Prends plus léger si ta prise est instable",
+			"Arrête en cas de gêne au niveau de la coiffe des rotateurs",
+			"Garde les pieds bien ancrés pour la stabilité"
+		],
+		"steps": [
+			"Inspire et gaine-toi.",
+			"Pousse les kettlebells vers le plafond en tendant les bras.",
+			"Serre les pectoraux en haut sans verrouiller les coudes.",
+			"Expire et redescends les kettlebells sous contrôle vers la poitrine.",
+			"Enchaîne tes répétitions.",
+			"Redresse-toi prudemment pour reposer les kettlebells."
+		],
+		"cues": [
+			"Coudes à 45 degrés du buste",
+			"Omoplates basses et serrées",
+			"Pousse dans les talons",
+			"Poignets neutres",
+			"Pousse en arc"
+		],
+		"mistakes": [
+			"Coudes trop écartés",
+			"Trop cambrer le bas du dos",
+			"Faire rebondir les charges sur la poitrine",
+			"Fesses qui décollent du banc",
+			"Verrouiller les coudes en haut"
+		]
+	},
+	"kettlebell-kneeling-wood-chop": {
+		"description": "Exercice de rotation en position semi-agenouillée avec une kettlebell, qui cible les obliques et les abdominaux pour développer la force fonctionnelle, la stabilité et la coordination ; il reproduit les mouvements en diagonale du sport.",
+		"breathing": "Expire pendant la montée en diagonale ; inspire en ramenant la kettlebell au départ. Reste gainé tout du long.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Commence léger",
+			"Demande l’avis d’un professionnel en cas de problème à la hanche ou à l’épaule",
+			"Garde la colonne neutre pour protéger le dos",
+			"Arrête en cas de douleur vive"
+		],
+		"steps": [
+			"Expire et tourne le buste pour monter la kettlebell en diagonale devant toi, vers l’épaule opposée.",
+			"Garde les bras tendus, coudes légèrement fléchis, et suis la charge des yeux.",
+			"Va jusqu’au bout du mouvement en haut en gardant la colonne neutre.",
+			"Inspire et ramène la kettlebell sous contrôle vers la hanche de départ.",
+			"Résiste à l’élan pendant tout le retour."
+		],
+		"cues": [
+			"La rotation part du tronc",
+			"Hanches de face",
+			"Les yeux suivent la kettlebell",
+			"Reste grand",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Tourner avec le bas du dos",
+			"Balancer avec les bras",
+			"Buste qui penche",
+			"Élan au retour",
+			"Hanches qui tournent trop"
+		]
+	},
+	"kettlebell-lateral-raise": {
+		"description": "Les élévations latérales à la kettlebell isolent le faisceau moyen des deltoïdes pour élargir les épaules et les stabiliser ; la charge décentrée des kettlebells rend l’exercice plus exigeant, idéal pour la prise de muscle et l’endurance.",
+		"breathing": "Inspire pendant la descente et expire pendant la montée ; reste gainé tout du long.",
+		"safety": [
+			"Évite les charges trop lourdes qui dégradent la technique",
+			"Arrête en cas de douleur à l’épaule",
+			"Échauffe d’abord tes épaules",
+			"Prends plus léger si tu débutes"
+		],
+		"steps": [
+			"Expire et monte les bras sur les côtés jusqu’à ce que les coudes arrivent à hauteur d’épaules.",
+			"Garde les coudes légèrement fléchis et monte avec les coudes.",
+			"Marque une courte pause en haut et contracte les épaules.",
+			"Inspire et redescends lentement les kettlebells en position de départ.",
+			"Garde la colonne neutre et ne hausse pas les épaules."
+		],
+		"cues": [
+			"Monte avec les coudes",
+			"Coudes légèrement fléchis",
+			"Colonne neutre",
+			"Serre en haut",
+			"Descente contrôlée"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Monter au-dessus des épaules",
+			"Hausser les épaules",
+			"Coudes verrouillés",
+			"Buste qui penche"
+		]
+	},
+	"kettlebell-lunge-and-press": {
+		"description": "Exercice polyarticulaire complet qui enchaîne une fente avant et un développé au-dessus de la tête avec une kettlebell, en ciblant les quadriceps, les fessiers, les épaules et la sangle abdominale pour la force, l’équilibre et le cardio.",
+		"breathing": "Inspire en descendant dans la fente, expire en remontant et en poussant au-dessus de la tête, en restant gainé.",
+		"safety": [
+			"À éviter en cas de blessure aiguë au genou ou à l’épaule",
+			"Commence léger",
+			"Garde la colonne neutre",
+			"Garde assez de place pour avancer",
+			"Arrête en cas de douleur articulaire",
+			"Avance la jambe opposée au bras chargé pour l’équilibre"
+		],
+		"steps": [
+			"Avance la jambe opposée au bras qui tient la kettlebell.",
+			"Plie les deux genoux jusqu’à ce que la cuisse avant soit parallèle au sol et que le genou arrière frôle le sol.",
+			"Pousse dans le talon avant pour te redresser tout en poussant la kettlebell au-dessus de la tête.",
+			"Tends complètement le bras en haut, épaule stable.",
+			"Redescends la kettlebell en rack sous contrôle.",
+			"Ramène la jambe avant au départ."
+		],
+		"cues": [
+			"Buste droit",
+			"Genou dans l’axe des orteils",
+			"Pousse dans le talon",
+			"Gainage serré tout du long",
+			"Pousse bien droit",
+			"Contrôle la descente"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Se pencher en avant",
+			"Développé par à-coups",
+			"Dos cambré",
+			"Fente pas assez profonde",
+			"Coudes verrouillés"
+		]
+	},
+	"kettlebell-overhead-tricep-extension": {
+		"description": "Extension au-dessus de la tête avec une kettlebell qui isole les triceps, surtout le long chef, pour développer la force et le volume des bras ; la charge décentrée sollicite les épaules et le gainage pour stabiliser.",
+		"breathing": "Inspire en descendant la kettlebell, expire en tendant les bras.",
+		"safety": [
+			"Commence léger pour maîtriser la technique",
+			"À éviter en cas de douleur à l’épaule ou au coude",
+			"Dégage l’espace au-dessus de toi",
+			"Reste gainé pour ne pas cambrer le dos"
+		],
+		"steps": [
+			"Plie les coudes pour descendre la kettlebell derrière la tête, haut des bras immobile.",
+			"Descends jusqu’à ce que les avant-bras touchent les biceps ou aussi loin que ta mobilité le permet, en sentant l’étirement des triceps.",
+			"Contracte les triceps pour tendre les coudes et remonter la kettlebell au-dessus de la tête.",
+			"Tends complètement les bras en haut en serrant les triceps.",
+			"Enchaîne tes répétitions en restant gainé."
+		],
+		"cues": [
+			"Coudes près des oreilles",
+			"Gainage serré",
+			"Serre les triceps en haut",
+			"Haut des bras immobile",
+			"Poignets droits et fermes"
+		],
+		"mistakes": [
+			"Coudes qui s’écartent",
+			"Cambrer le bas du dos",
+			"Monter avec l’élan",
+			"Amplitude incomplète",
+			"Prise trop lâche"
+		]
+	},
+	"kettlebell-push-press": {
+		"description": "Développé explosif complet à la kettlebell avec impulsion des jambes, qui cible les épaules, les triceps, les quadriceps et les fessiers pour développer la puissance et l’endurance de force ; se fait à une ou deux kettlebells.",
+		"breathing": "Inspire pendant la flexion, expire fort pendant l’impulsion et le développé, en restant gainé.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial aigu ou de douleur au bas du dos.",
+			"Vérifie que la mobilité de tes épaules suffit avant de charger lourd.",
+			"Commence léger pour maîtriser la technique.",
+			"Garde les talons au sol pour ne pas basculer.",
+			"Ne dépasse pas ton 5RM si tu ne peux pas lâcher la charge en sécurité.",
+			"Demande l’avis d’un professionnel pour la technique."
+		],
+		"steps": [
+			"Fléchis légèrement les genoux, talons au sol et buste droit.",
+			"Pousse les hanches et les jambes vers le haut de façon explosive pour créer l’élan.",
+			"Pousse la kettlebell au-dessus de la tête quand elle ralentit, jusqu’à avoir le bras tendu.",
+			"Verrouille le coude, kettlebell au-dessus de l’épaule et biceps près de l’oreille.",
+			"Redescends sous contrôle en rack en fléchissant légèrement les genoux pour amortir.",
+			"Enchaîne tes répétitions en gardant la colonne neutre."
+		],
+		"cues": [
+			"Pousse avec les jambes, pas les bras.",
+			"Coudes serrés.",
+			"Talons au sol.",
+			"Gainage serré tout du long.",
+			"Épaules basses, loin des oreilles.",
+			"Pousse en ligne droite."
+		],
+		"mistakes": [
+			"Pousser seulement avec les bras, sans les jambes.",
+			"Cambrer le dos au verrouillage.",
+			"Hausser les épaules.",
+			"Genoux qui rentrent.",
+			"Bras pas complètement tendus en haut.",
+			"Laisser retomber la charge sans contrôle à la descente."
+		]
+	},
+	"kettlebell-rear-delt-row": {
+		"description": "Tirage à la kettlebell buste penché qui cible l’arrière des deltoïdes et le haut du dos pour la stabilité des épaules et la posture ; utilisé pour la force et la prise de muscle du haut du corps.",
+		"breathing": "Inspire pendant la descente, expire en tirant et en serrant.",
+		"safety": [
+			"Évite les à-coups",
+			"Commence léger",
+			"Garde la nuque neutre",
+			"Plie bien aux hanches",
+			"Consulte un médecin en cas de problème à l’épaule"
+		],
+		"steps": [
+			"Gaine-toi et tire les kettlebells vers le bas des côtes.",
+			"Monte les coudes vers le haut et l’extérieur, à 45 à 60 degrés.",
+			"Serre les omoplates en haut.",
+			"Tiens la contraction une seconde.",
+			"Redescends lentement les kettlebells en position de départ.",
+			"Enchaîne tes répétitions."
+		],
+		"cues": [
+			"Serre les omoplates",
+			"Coudes légèrement écartés",
+			"Dos plat",
+			"Tire avec l’arrière des épaules",
+			"Colonne neutre"
+		],
+		"mistakes": [
+			"Se balancer pour prendre de l’élan",
+			"Dos rond",
+			"Tirer seulement avec les biceps",
+			"Coudes trop écartés",
+			"Tête qui tombe vers l’avant"
+		]
+	},
+	"kettlebell-renegade-row": {
+		"description": "Exercice de stabilité polyarticulaire qui combine une planche haute et des tirages alternés à un bras avec des kettlebells, pour cibler les dorsaux et la sangle abdominale et développer la force anti-rotation.",
+		"breathing": "Expire en tirant la charge en te gainant fort ; inspire en la reposant au sol.",
+		"safety": [
+			"Utilise des kettlebells à base plate pour qu’elles ne roulent pas",
+			"À éviter en cas de douleur au poignet",
+			"Garde la colonne neutre tout du long"
+		],
+		"steps": [
+			"Gaine-toi et serre les fessiers pour garder le dos plat et rigide.",
+			"Pousse fort dans le sol avec un bras en tirant l’autre kettlebell vers la hanche.",
+			"Garde les hanches parallèles au sol, sans les laisser tourner.",
+			"Redescends la charge sous contrôle en position de départ.",
+			"Recommence de l’autre côté en alternant les bras pour le nombre de répétitions voulu."
+		],
+		"cues": [
+			"Hanches à plat",
+			"Écrase la poignée",
+			"Repousse le sol",
+			"Résiste à la rotation",
+			"Fessiers serrés"
+		],
+		"mistakes": [
+			"Tourner les hanches pour monter la charge",
+			"Bas du dos qui s’affaisse",
+			"Pieds trop serrés",
+			"Poignets qui s’écrasent"
+		]
+	},
+	"kettlebell-reverse-lunge-and-press": {
+		"description": "Fente arrière à la kettlebell combinée à un développé au-dessus de la tête, qui cible les quadriceps, les fessiers et les deltoïdes pour développer la force de tout le corps, la stabilité et la coordination ; se fait souvent à un bras pour travailler l’équilibre.",
+		"breathing": "Inspire en descendant dans la fente, expire fort en remontant et en poussant au-dessus de la tête, en restant gainé.",
+		"safety": [
+			"Choisis une kettlebell que tu contrôles",
+			"Garde la colonne neutre pour ménager le bas du dos",
+			"Arrête en cas de douleur à l’épaule ou au genou",
+			"Garde des appuis stables pour ne pas tomber"
+		],
+		"steps": [
+			"Recule la jambe du même côté que la kettlebell et plie les deux genoux jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le buste droit et le genou avant au-dessus de la cheville, genou arrière juste au-dessus du sol.",
+			"Pousse dans le talon avant pour te redresser en poussant en même temps la kettlebell au-dessus de la tête, bras tendu.",
+			"Redescends la kettlebell en rack en te préparant pour la fente suivante.",
+			"Fais toutes tes répétitions d’un côté, puis passe la kettlebell dans l’autre main et recommence avec l’autre jambe."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Buste droit",
+			"Pousse bien droit au-dessus de la tête",
+			"Coude serré en rack",
+			"Gainage serré tout du long"
+		],
+		"mistakes": [
+			"Se pencher en avant pendant la fente",
+			"Hausser les épaules au développé",
+			"Genou avant qui rentre",
+			"Descente trop rapide",
+			"Perdre l’équilibre en reculant"
+		]
+	},
+	"kettlebell-romanian-deadlift": {
+		"description": "Le soulevé de terre roumain à la kettlebell est une charnière de hanche qui cible les ischio-jambiers et les fessiers pour renforcer la chaîne postérieure et améliorer la mécanique des hanches ; utilisé pour la stabilité et la prévention des blessures.",
+		"breathing": "Inspire en pliant aux hanches et en descendant la kettlebell, expire en poussant les hanches vers l’avant pour te redresser.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos.",
+			"Commence léger pour maîtriser la technique.",
+			"Échauffe d’abord tes hanches et tes ischio-jambiers.",
+			"Arrête en cas de douleur vive au dos ou aux ischio-jambiers."
+		],
+		"steps": [
+			"Recule les hanches pour amorcer la flexion, tibias verticaux.",
+			"Descends la kettlebell le long des jambes jusqu’à sentir l’étirement des ischio-jambiers ou jusqu’à ce que le buste soit parallèle au sol.",
+			"Garde la kettlebell près du corps pendant toute la descente.",
+			"Pousse les hanches vers l’avant, dans les talons, pour te redresser en serrant les fessiers en haut.",
+			"Ne cambre pas le bas du dos en haut."
+		],
+		"cues": [
+			"Plie aux hanches, ne squatte pas.",
+			"Dos plat et neutre.",
+			"Serre les fessiers pour remonter.",
+			"La kettlebell frôle les jambes.",
+			"Recule les hanches comme pour fermer une porte."
+		],
+		"mistakes": [
+			"Dos rond pendant la flexion.",
+			"Trop plier les genoux, comme un squat.",
+			"Laisser la kettlebell s’éloigner du corps.",
+			"Hyperextension du bas du dos en haut.",
+			"Oublier le gainage."
+		]
+	},
+	"kettlebell-shoulder-press": {
+		"description": "Développé au-dessus de la tête aux kettlebells qui cible les deltoïdes et les triceps pour développer la force et la stabilité des épaules ; la charge décentrée demande du gainage et de l’équilibre pour une puissance fonctionnelle.",
+		"breathing": "Inspire pendant la descente ; expire en poussant au-dessus de la tête, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Prends plus léger si ta mobilité est limitée",
+			"Garde la colonne neutre pour ménager le bas du dos",
+			"Place bien la kettlebell en rack pour ménager le poignet",
+			"Arrête en cas de vertige ou d’instabilité"
+		],
+		"steps": [
+			"Gaine-toi, serre les fessiers et agrippe le sol avec les orteils.",
+			"Pousse les kettlebells au-dessus de la tête en tendant les coudes, en léger arc pour dégager la tête.",
+			"Verrouille complètement les bras, kettlebells alignées au-dessus des épaules.",
+			"Marque une courte pause en haut pour te stabiliser.",
+			"Redescends les kettlebells sous contrôle en rack, en engageant les dorsaux.",
+			"Enchaîne tes répétitions en gardant tout le corps en tension."
+		],
+		"cues": [
+			"Épaules basses",
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Coudes vers l’avant",
+			"Colonne neutre",
+			"Biceps près des oreilles"
+		],
+		"mistakes": [
+			"Cambrer le bas du dos",
+			"Hausser les épaules",
+			"Coudes trop écartés",
+			"Laisser retomber la charge",
+			"Poignets cassés en arrière",
+			"Se pencher d’un côté à l’autre"
+		]
+	},
+	"kettlebell-shrug": {
+		"description": "Haussement d’épaules à la kettlebell qui cible le haut des trapèzes pour gagner en force et en volume et améliorer la posture ; courant dans les programmes de prise de muscle du haut du corps.",
+		"breathing": "Inspire pendant la descente ; expire en montant les épaules, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule ou à la nuque",
+			"Commence léger",
+			"Garde la colonne neutre"
+		],
+		"steps": [
+			"Monte les épaules bien droit vers les oreilles sans plier les coudes.",
+			"Marque une pause en haut et contracte les trapèzes.",
+			"Redescends lentement les épaules en position de départ."
+		],
+		"cues": [
+			"Bras tendus",
+			"Ne fais pas rouler les épaules",
+			"Serre fort les trapèzes",
+			"Regard droit devant"
+		],
+		"mistakes": [
+			"Faire rouler les épaules",
+			"Plier les coudes",
+			"Prendre de l’élan"
+		]
+	},
+	"kettlebell-single-arm-push-press": {
+		"description": "Développé unilatéral à la kettlebell au-dessus de la tête avec impulsion des jambes, qui cible les épaules, les quadriceps et les fessiers pour développer l’explosivité, la force du haut du corps et la stabilité du tronc ; courant en entraînement fonctionnel et en préparation physique.",
+		"breathing": "Inspire pendant la flexion, gaine-toi, expire pendant l’impulsion et le développé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë à l’épaule",
+			"Commence léger",
+			"Contrôle chaque phase",
+			"Reste gainé pour ne pas pencher",
+			"Ne cambre pas trop"
+		],
+		"steps": [
+			"Fléchis les genoux en quart de squat, poitrine sortie.",
+			"Pousse les hanches et les jambes vers le haut de façon explosive.",
+			"En même temps, pousse la kettlebell au-dessus de la tête en tournant le poignet vers l’avant.",
+			"Verrouille complètement le bras, kettlebell au-dessus de l’épaule.",
+			"Redescends la kettlebell sous contrôle en rack.",
+			"Fais tes répétitions d’un côté, puis change de bras."
+		],
+		"cues": [
+			"Pousse dans les talons",
+			"Gainage serré",
+			"Le coude suit son arc",
+			"Regard droit devant",
+			"Colonne neutre"
+		],
+		"mistakes": [
+			"Se pencher à l’opposé de la charge",
+			"Fléchir trop les genoux",
+			"Descente trop rapide",
+			"Poignet mal aligné",
+			"Buste qui tourne"
+		]
+	},
+	"kettlebell-single-arm-swing": {
+		"description": "Charnière de hanche balistique à un bras avec une kettlebell, qui cible les fessiers, les ischio-jambiers et la sangle abdominale pour développer l’explosivité, le cardio et la stabilité anti-rotation.",
+		"breathing": "Inspire pendant le passage en arrière, expire fort pendant la poussée des hanches.",
+		"safety": [
+			"Maîtrise d’abord le swing à deux mains",
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends d’abord plus léger",
+			"Garde la colonne neutre",
+			"Contrôle la trajectoire de la kettlebell"
+		],
+		"steps": [
+			"Plie aux hanches pour saisir la kettlebell d’une main, l’autre bras tendu pour l’équilibre.",
+			"Lance la kettlebell en arrière entre les jambes, gainage serré.",
+			"Pousse les hanches vers l’avant de façon explosive pour amener la kettlebell à hauteur de poitrine.",
+			"Laisse la kettlebell flotter un instant en haut, bras tendu.",
+			"Contrôle la descente en pliant aux hanches et en guidant la kettlebell vers l’arrière.",
+			"Enchaîne tes répétitions, puis change de côté."
+		],
+		"cues": [
+			"La puissance vient des hanches",
+			"Épaule basse",
+			"Gainage serré",
+			"Résiste à la rotation",
+			"Bras tendu comme un pendule"
+		],
+		"mistakes": [
+			"Squatter au lieu de plier aux hanches",
+			"Dos rond",
+			"Hausser l’épaule",
+			"Serrer trop fort",
+			"Laisser le buste tourner"
+		]
+	},
+	"kettlebell-single-leg-deadlift": {
+		"description": "Charnière de hanche unilatérale avec une kettlebell qui cible les ischio-jambiers et les fessiers pour développer la force du bas du corps, l’équilibre et la stabilité ; efficace pour corriger les déséquilibres et gagner en condition fonctionnelle.",
+		"breathing": "Inspire en pliant aux hanches ; expire en poussant les hanches vers l’avant pour te redresser.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Commence léger pour maîtriser l’équilibre",
+			"Prends un appui si tu débutes",
+			"Contrôle le mouvement",
+			"Arrête en cas de douleur vive",
+			"Demande l’avis d’un professionnel en cas de problème préexistant"
+		],
+		"steps": [
+			"Plie aux hanches en les reculant.",
+			"Tends la jambe libre derrière toi.",
+			"Descends la kettlebell vers le sol en la gardant près de la jambe d’appui.",
+			"Garde la colonne neutre et les hanches de face.",
+			"Pousse dans le talon d’appui pour tendre les hanches.",
+			"Serre les fessiers en haut pour te redresser.",
+			"Change de jambe après tes répétitions."
+		],
+		"cues": [
+			"Plie aux hanches",
+			"Dos neutre",
+			"Hanches en arrière",
+			"Hanches face au sol",
+			"Pousse dans le talon",
+			"Serre les fessiers en haut"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Hanches qui tournent",
+			"Genou verrouillé",
+			"Kettlebell qui s’éloigne",
+			"Trop se plier à la taille",
+			"Perdre l’équilibre en allant trop vite"
+		]
+	},
+	"kettlebell-single-leg-romanian-deadlift": {
+		"description": "Charnière de hanche unilatérale avec une kettlebell qui cible les ischio-jambiers et les fessiers pour renforcer la chaîne postérieure, l’équilibre et la stabilité ; corrige les déséquilibres et améliore la coordination.",
+		"breathing": "Inspire en pliant aux hanches, gaine-toi, expire en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au dos",
+			"Commence léger pour l’équilibre",
+			"Prends un appui si tu manques de stabilité",
+			"Arrête en cas de douleur vive"
+		],
+		"steps": [
+			"Plie aux hanches en poussant les fesses vers l’arrière.",
+			"Tends la jambe libre derrière toi pour l’équilibre.",
+			"Descends la kettlebell vers le sol en la gardant près de la jambe d’appui.",
+			"Garde la colonne neutre et les hanches à niveau.",
+			"Pousse dans le talon pour revenir au départ.",
+			"Serre les fessiers en haut."
+		],
+		"cues": [
+			"Plie aux hanches",
+			"Dos plat",
+			"Hanches à niveau",
+			"Pousse dans le talon",
+			"Regard vers le sol"
+		],
+		"mistakes": [
+			"Dos arrondi",
+			"Hanches qui tournent",
+			"Genou verrouillé",
+			"Descente trop rapide",
+			"Hanches pas à niveau"
+		]
+	},
+	"kettlebell-split-squat": {
+		"description": "Exercice unilatéral du bas du corps avec une kettlebell qui cible les quadriceps et les fessiers pour développer la force, la stabilité et l’équilibre sur une jambe ; utilisé pour corriger les déséquilibres musculaires et améliorer la mobilité des hanches.",
+		"breathing": "Inspire pendant la descente pour te gainer, expire en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Garde des appuis stables pour ne pas glisser",
+			"Prends plus léger si tu manques d’équilibre",
+			"Demande l’avis d’un professionnel si tu as déjà une blessure à la hanche ou au genou",
+			"Échauffe d’abord tes chevilles et tes hanches"
+		],
+		"steps": [
+			"Inspire et plie les deux genoux pour descendre jusqu’à ce que la cuisse avant soit parallèle au sol.",
+			"Garde le genou avant dans l’axe des orteils et descends le genou arrière vers le sol.",
+			"Marque une courte pause en bas.",
+			"Expire et pousse dans le talon avant pour tendre les genoux et revenir au départ.",
+			"Garde le buste droit et reste gainé tout du long.",
+			"Change de côté après tes répétitions sur une jambe."
+		],
+		"cues": [
+			"Pousse dans le talon avant",
+			"Buste droit",
+			"Genoux dans l’axe des orteils",
+			"Gainage serré",
+			"Genou avant au-dessus de la cheville"
+		],
+		"mistakes": [
+			"Trop se pencher en avant",
+			"Genou avant qui rentre",
+			"Talon arrière qui s’affaisse",
+			"Pas assez profond",
+			"Écartement des pieds irrégulier"
+		]
+	},
+	"kettlebell-squat-to-curl": {
+		"description": "Goblet squat à la kettlebell combiné à un curl biceps, qui cible les quadriceps, les fessiers et les biceps pour la force et la masse de tout le corps ; le curl se fait en bas du squat pour travailler la stabilité du tronc et la mobilité.",
+		"breathing": "Inspire pendant la descente du squat et la descente du curl ; expire en remontant et pendant la montée du curl, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Garde la colonne neutre tout du long",
+			"Choisis une charge que tu contrôles",
+			"Ne force pas la profondeur au-delà de ta mobilité"
+		],
+		"steps": [
+			"Recule les hanches et plie les genoux pour descendre en squat profond, poitrine sortie.",
+			"En bas du squat, tends les bras pour descendre complètement la kettlebell.",
+			"Remonte la kettlebell vers la poitrine en pliant les coudes, près du corps.",
+			"Pousse dans les talons pour te redresser en serrant les fessiers en haut.",
+			"Enchaîne tes répétitions en gardant la colonne neutre."
+		],
+		"cues": [
+			"Poitrine fière",
+			"Genoux dans l’axe des orteils",
+			"Gainage serré",
+			"Coudes serrés",
+			"Talons au sol"
+		],
+		"mistakes": [
+			"Dos rond",
+			"Genoux qui rentrent",
+			"Élan sur le curl",
+			"Squat pas assez profond"
+		]
+	},
+	"kettlebell-squat-to-upright-row": {
+		"description": "Mouvement polyarticulaire complet qui combine un squat et un tirage vertical avec une kettlebell, en ciblant les quadriceps, les fessiers, les épaules et les trapèzes pour développer la force, l’endurance et la coordination.",
+		"breathing": "Inspire pendant la descente du squat ; expire en te redressant et en tirant.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial aigu",
+			"Ne tire pas plus haut que les épaules pour éviter le conflit",
+			"Commence léger pour la technique",
+			"Garde la colonne neutre pour protéger le bas du dos"
+		],
+		"steps": [
+			"Recule les hanches et plie les genoux pour descendre en squat jusqu’à ce que les cuisses soient parallèles au sol, kettlebell près du corps.",
+			"Pousse dans les talons pour tendre les jambes et te redresser.",
+			"En même temps, tire les coudes vers le haut et l’extérieur pour monter la kettlebell à hauteur de poitrine.",
+			"Garde les coudes plus hauts que les poignets pendant tout le tirage.",
+			"Redescends la kettlebell sous contrôle en position de départ.",
+			"Enchaîne la répétition suivante de façon fluide."
+		],
+		"cues": [
+			"Genoux dans l’axe des orteils",
+			"Les coudes mènent le tirage",
+			"Dos neutre",
+			"Toujours gainé",
+			"Charge près du corps"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Tirer trop haut au risque de blesser l’épaule",
+			"Dos rond pendant le squat",
+			"Trop hausser les épaules",
+			"Tout miser sur l’élan sans contrôle"
+		]
+	},
+	"kettlebell-step-up": {
+		"description": "Exercice unilatéral du bas du corps où l’on monte sur une box avec des kettlebells en main, qui cible les quadriceps et les fessiers pour développer la force, l’endurance et la stabilité ; corrige les déséquilibres grâce à une montée et une descente contrôlées.",
+		"breathing": "Inspire en descendant, expire en montant en restant gainé.",
+		"safety": [
+			"Utilise une box stable qui ne bascule pas",
+			"Commence au poids du corps si tu débutes",
+			"À éviter en cas de douleur aiguë au genou",
+			"Pose bien tout le pied",
+			"Échauffe tes hanches et tes chevilles",
+			"Arrête si tu perds l’équilibre"
+		],
+		"steps": [
+			"Pose tout le pied avant à plat au centre de la box.",
+			"Pousse dans le talon pour tendre la hanche et le genou et monter sur la box.",
+			"Amène le pied arrière en suspension ou pose-le sur la box, en serrant le fessier.",
+			"Redescends le pied arrière au sol sous contrôle.",
+			"Redescends le pied avant pour revenir au départ.",
+			"Change de jambe d’appui après tes répétitions.",
+			"Garde le buste droit."
+		],
+		"cues": [
+			"Pousse dans le talon",
+			"Buste droit",
+			"Gainage serré",
+			"Genou dans l’axe des orteils",
+			"Descente contrôlée",
+			"Serre le fessier en haut"
+		],
+		"mistakes": [
+			"Pousser avec le pied arrière",
+			"Se pencher en avant",
+			"Pied pas entièrement sur la box",
+			"Descente trop rapide",
+			"Genou qui rentre",
+			"Gainage relâché"
+		]
+	},
+	"kettlebell-sumo-deadlift": {
+		"description": "Le soulevé de terre sumo à la kettlebell se fait pieds écartés pour cibler les fessiers, les ischio-jambiers et l’intérieur des cuisses, et développer la force du bas du corps et la stabilité des hanches ; l’accent est mis sur la charnière de hanche avec moins de contrainte sur le bas du dos.",
+		"breathing": "Inspire pendant la descente pour te gainer ; expire fort en poussant avec les hanches pour remonter.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends plus léger pour maîtriser la technique",
+			"Porte des chaussures à semelle plate pour la stabilité",
+			"Reste gainé pour protéger la colonne"
+		],
+		"steps": [
+			"Pousse dans les talons pour tendre les genoux et les hanches en même temps, kettlebell près du corps.",
+			"Redresse-toi complètement, hanches et genoux tendus, fessiers serrés.",
+			"Plie d’abord aux hanches, puis fléchis les genoux pour descendre la kettlebell sous contrôle.",
+			"Garde la colonne neutre et reste gainé tout du long.",
+			"Laisse la kettlebell toucher le sol entre chaque répétition."
+		],
+		"cues": [
+			"Hanches en arrière d’abord",
+			"Genoux dans l’axe des orteils",
+			"Trajectoire verticale",
+			"Serre les fessiers en haut",
+			"Poitrine sortie, regard devant"
+		],
+		"mistakes": [
+			"Dos rond pendant le tirage",
+			"Genoux qui rentrent",
+			"Plier les genoux plutôt que les hanches",
+			"Hyperextension en haut"
+		]
+	},
+	"kettlebell-sumo-deadlift-to-high-pull": {
+		"description": "Exercice polyarticulaire dynamique qui enchaîne un soulevé de terre sumo et un tirage haut avec une kettlebell, en ciblant les fessiers, les ischio-jambiers, les quadriceps, les trapèzes et les épaules pour développer la puissance, la force et le cardio.",
+		"breathing": "Inspire en descendant la kettlebell, gaine-toi, et expire fort pendant le tirage explosif.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial aigu ou de blessure au bas du dos",
+			"Prends plus léger si tu découvres les mouvements explosifs",
+			"Échauffe bien tes hanches et tes épaules",
+			"Arrête en cas de douleur aux épaules ou au dos",
+			"Dégage l’espace autour de toi pour les mouvements de la kettlebell"
+		],
+		"steps": [
+			"Pousse dans les pieds pour tendre les hanches et les genoux, kettlebell près du corps.",
+			"En extension complète, hausse les épaules de façon explosive.",
+			"Tire les coudes haut et large pour monter la kettlebell à hauteur du menton.",
+			"Inverse le mouvement en pliant aux hanches et aux genoux pour descendre la kettlebell sous contrôle.",
+			"Touche légèrement le sol avec la kettlebell et replace-toi.",
+			"Enchaîne de façon fluide, sans pause."
+		],
+		"cues": [
+			"Repousse le sol",
+			"Hausse les épaules avant de tirer",
+			"Coudes hauts et larges",
+			"Charge près du corps",
+			"Colonne toujours neutre",
+			"Explose depuis les hanches"
+		],
+		"mistakes": [
+			"Dos rond pendant la flexion",
+			"Tirer d’abord avec les bras",
+			"Genoux qui rentrent",
+			"Épaules qui partent vers l’avant",
+			"Laisser retomber la kettlebell sans contrôle",
+			"Extension de hanches incomplète"
+		]
+	},
+	"kettlebell-sumo-squat": {
+		"description": "Le squat sumo à la kettlebell est une variante pieds écartés qui cible les fessiers, les quadriceps et les adducteurs pour développer la force du bas du corps, la mobilité et la stabilité des hanches.",
+		"breathing": "Inspire pendant la descente, gaine-toi, expire fort en remontant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou ou à la hanche",
+			"Échauffe tes hanches et tes chevilles",
+			"Prends plus léger si ta technique se dégrade",
+			"Arrête en cas de gêne au bas du dos",
+			"Garde des appuis stables"
+		],
+		"steps": [
+			"Inspire et recule les hanches en pliant les genoux.",
+			"Descends jusqu’à ce que les cuisses soient parallèles au sol, genoux dans l’axe des orteils.",
+			"Marque une courte pause en bas, dos droit.",
+			"Expire et pousse dans les talons pour te redresser.",
+			"Serre les fessiers en haut du mouvement.",
+			"Enchaîne tes répétitions en gardant le buste droit."
+		],
+		"cues": [
+			"Genoux dans l’axe des pieds",
+			"Poitrine sortie, dos plat",
+			"Pousse dans les talons",
+			"Serre les fessiers en haut",
+			"Toujours gainé"
+		],
+		"mistakes": [
+			"Genoux qui rentrent",
+			"Bas du dos arrondi",
+			"Pas assez profond",
+			"Trop se pencher en avant",
+			"Prise trop lâche"
+		]
+	},
+	"kettlebell-swing-clean": {
+		"description": "Charnière de hanche explosive qui fait passer la kettlebell du swing à la position rack, en ciblant les fessiers, les ischio-jambiers et la sangle abdominale pour la puissance, la force et le cardio ; c’est le swing de base avec plus de contrôle.",
+		"breathing": "Inspire pendant le passage en arrière et gaine-toi ; expire fort pendant la poussée des hanches et l’extension.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Maîtrise d’abord le swing de base",
+			"Commence léger pour apprendre la technique",
+			"Dégage l’espace pour ce mouvement balistique",
+			"Reste gainé pour ne pas cambrer"
+		],
+		"steps": [
+			"Lance la kettlebell en arrière entre les jambes en pliant bien aux hanches, colonne neutre.",
+			"Pousse les hanches vers l’avant de façon explosive et tends les genoux pour faire monter la kettlebell, le bras ne fait que guider.",
+			"Recule le coude près du corps quand la kettlebell arrive à hauteur de poitrine.",
+			"Tourne la main et passe-la à travers pour réceptionner la kettlebell en rack, contre l’avant-bras et le biceps.",
+			"Relance doucement la kettlebell vers l’avant pour enchaîner sur le passage en arrière suivant."
+		],
+		"cues": [
+			"Pousse avec les hanches, pas les bras.",
+			"Kettlebell près du corps.",
+			"Passe la main à travers jusqu’au rack.",
+			"Colonne neutre.",
+			"Serre les fessiers en haut."
+		],
+		"mistakes": [
+			"Kettlebell qui tape l’avant-bras",
+			"Balancer avec les bras au lieu des hanches",
+			"Dos rond pendant la flexion",
+			"Kettlebell qui s’éloigne du corps",
+			"Hyperextension en haut"
+		]
+	},
+	"kettlebell-turkish-get-up": {
+		"description": "Exercice complet et technique qui fait passer de la position allongée à debout avec une kettlebell au-dessus de la tête, en ciblant les épaules, la sangle abdominale et les fessiers pour améliorer la stabilité et la coordination.",
+		"breathing": "Inspire avant de commencer, expire en te redressant, respire normalement pendant les transitions et reste bien gainé.",
+		"safety": [
+			"Maîtrise d’abord le mouvement sans charge",
+			"Garde le poignet droit",
+			"Arrête en cas de douleur à l’épaule",
+			"Prévois assez d’espace"
+		],
+		"steps": [
+			"Roule sur le coude opposé en gardant la charge verrouillée au-dessus de toi.",
+			"Pousse jusqu’à prendre appui sur la main, poitrine haute.",
+			"Monte les hanches et ramène la jambe tendue en arrière jusqu’à te retrouver à genou.",
+			"Redresse les hanches pour te mettre à genoux, buste droit.",
+			"Lève-toi en poussant dans le pied avant.",
+			"Refais le mouvement à l’envers, lentement, pour revenir au départ."
+		],
+		"cues": [
+			"Les yeux sur la kettlebell",
+			"Bras vertical",
+			"Épaule alignée sous la charge",
+			"Bouge posément",
+			"Gainage serré"
+		],
+		"mistakes": [
+			"Plier le coude",
+			"Aller trop vite",
+			"Talon qui décolle",
+			"Perdre le gainage",
+			"Quitter la charge des yeux"
+		]
+	},
+	"kettlebell-upright-row": {
+		"description": "Le tirage vertical à la kettlebell monte la charge des cuisses jusqu’à la poitrine en ciblant les deltoïdes, les trapèzes et les rhomboïdes pour la force et la masse du haut du corps ; l’accent est mis sur un tirage vertical contrôlé pour élargir les épaules.",
+		"breathing": "Inspire pendant la descente ; expire en tirant, en restant gainé.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial",
+			"Garde les coudes sous les épaules pour éviter la compression",
+			"Prends léger pour maîtriser la technique",
+			"Demande l’avis d’un professionnel en cas de problème préexistant"
+		],
+		"steps": [
+			"Tire la kettlebell vers le haut en menant avec les coudes, près du corps.",
+			"Monte les coudes vers l’extérieur et le haut jusqu’à ce que la kettlebell arrive à hauteur de poitrine.",
+			"Serre les omoplates en haut.",
+			"Redescends lentement la kettlebell sous contrôle jusqu’au départ.",
+			"Garde la colonne neutre tout du long."
+		],
+		"cues": [
+			"Les coudes mènent",
+			"Charge près du corps",
+			"Serre les omoplates",
+			"Contrôle la descente",
+			"Épaules neutres"
+		],
+		"mistakes": [
+			"Monter les coudes trop haut",
+			"Prendre de l’élan",
+			"Épaules enroulées",
+			"Oublier le gainage",
+			"Charger trop lourd"
+		]
+	},
+	"kettlebell-walking-lunge": {
+		"description": "La fente marchée à la kettlebell est un exercice polyarticulaire unilatéral du bas du corps qui cible les quadriceps, les fessiers et les ischio-jambiers pour développer la force, la stabilité et l’équilibre ; elle améliore les mouvements du quotidien et la performance sportive.",
+		"breathing": "Inspire en descendant dans la fente ; expire en remontant par le talon avant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au genou",
+			"Prends d’abord plus léger pour l’équilibre",
+			"Marche sur un sol stable",
+			"Arrête si ta technique se dégrade",
+			"Échauffe d’abord tes hanches et tes chevilles"
+		],
+		"steps": [
+			"Avance la jambe droite et pose le pied du talon vers la pointe.",
+			"Plie les deux genoux pour descendre jusqu’à ce que le genou arrière frôle le sol.",
+			"Garde le genou avant au-dessus de la cheville et le buste droit.",
+			"Pousse dans le talon avant pour te redresser et ramener la jambe arrière.",
+			"Enchaîne aussitôt la fente suivante avec la jambe gauche.",
+			"Alterne les jambes sans t’arrêter, en gardant contrôle et équilibre."
+		],
+		"cues": [
+			"Gainage serré",
+			"Genou au-dessus de la cheville",
+			"Pousse dans le talon",
+			"Buste droit",
+			"Pas contrôlé"
+		],
+		"mistakes": [
+			"Genou qui rentre",
+			"Trop se pencher en avant",
+			"Pas trop courts qui limitent la profondeur",
+			"Genou arrière qui tape le sol",
+			"Perdre l’équilibre en allant trop vite"
+		]
+	},
+	"kettlebell-wood-chop": {
+		"description": "Mouvement dynamique où l’on balance la kettlebell en diagonale devant le corps, qui cible les obliques, les abdominaux et les dorsaux pour développer la puissance en rotation et la stabilité du tronc ; courant en entraînement fonctionnel pour la performance dans des sports comme le golf.",
+		"breathing": "Inspire en revenant au départ ; expire fort pendant la rotation, en restant gainé.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Commence léger",
+			"Garde la colonne neutre",
+			"Dégage l’espace autour de toi",
+			"Arrête si ta technique se dégrade"
+		],
+		"steps": [
+			"Gaine-toi et pivote depuis les hanches.",
+			"Tourne le buste de façon explosive et balance la kettlebell en diagonale devant toi vers l’épaule opposée.",
+			"Pousse avec les fessiers et les hanches en pivotant sur le pied arrière.",
+			"Va jusqu’au bout en haut, bras tendus.",
+			"Reviens sous contrôle en position de départ.",
+			"Change de côté après tes répétitions."
+		],
+		"cues": [
+			"Tourne depuis les hanches",
+			"Les yeux suivent la kettlebell",
+			"Gainage serré",
+			"Pivote sur le pied arrière",
+			"Serre les fessiers en haut"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Élan au lieu du contrôle",
+			"Tourner avec les genoux",
+			"Serrer trop fort",
+			"Ne pas pivoter le pied"
+		]
+	},
+	"kipping-pull-up": {
+		"description": "Tirage vertical dynamique qui utilise l’élan des hanches et du tronc pour aider les dorsaux et le haut du corps, en ciblant le dos, les bras et la sangle abdominale pour le cardio et la puissance sur des séries longues en CrossFit.",
+		"breathing": "Inspire pendant la descente et la phase cambrée, expire fort pendant la poussée des hanches et le tirage.",
+		"safety": [
+			"À éviter en cas de conflit sous-acromial ou d’instabilité de l’épaule",
+			"Maîtrise d’abord 1 à 3 tractions strictes",
+			"Referme bien les pouces autour de la barre",
+			"Contrôle le balancement pour ménager les articulations",
+			"Limite le volume pour éviter la surcharge",
+			"Fais-toi coacher sur la technique"
+		],
+		"steps": [
+			"Lance le balancement en position creuse : repousse la barre, pieds devant, gainage serré.",
+			"Passe en position cambrée : poitrine vers l’avant, pieds derrière la barre.",
+			"Pousse les hanches vers l’avant de façon explosive, genoux légèrement montés, pendant que le corps repasse en position creuse.",
+			"Tire fort la barre vers le bas en pliant les coudes pour monter le menton au-dessus.",
+			"Dès que le menton passe, repousse-toi de la barre pour relancer le balancement.",
+			"Contrôle la descente de la position cambrée à la position creuse, en gardant la tension pour la répétition suivante."
+		],
+		"cues": [
+			"Les épaules lancent le tirage",
+			"Gainage serré tout du long",
+			"Explose depuis les hanches",
+			"Coudes vers les côtes",
+			"Repousse la barre en haut",
+			"Garde le corps en tension"
+		],
+		"mistakes": [
+			"Balancement désordonné",
+			"Gainage trop faible",
+			"Pas assez de force en traction stricte",
+			"Trop compter sur l’élan",
+			"Amplitude incomplète en haut",
+			"Prise trop serrée"
+		]
+	},
+	"landmine-romanian-deadlift": {
+		"description": "Charnière de hanche à la barre sur landmine qui cible les ischio-jambiers et les fessiers pour renforcer la chaîne postérieure et la stabilité ; idéal pour la prise de muscle et la prévention des blessures.",
+		"breathing": "Inspire pendant la descente, gaine-toi, et expire fort en poussant les hanches vers l’avant.",
+		"safety": [
+			"À éviter en cas de douleur aiguë au bas du dos",
+			"Prends léger pour maîtriser la technique",
+			"Arrête si la raideur des ischio-jambiers te fait arrondir le dos",
+			"Vérifie que la landmine est bien fixée pour qu’elle ne glisse pas"
+		],
+		"steps": [
+			"Plie aux hanches pour saisir l’extrémité de la barre à deux mains en pronation, puis redresse-toi, barre contre les cuisses.",
+			"Recule les hanches en gardant les genoux légèrement fléchis et la colonne neutre.",
+			"Descends la barre en arc, près des jambes, jusqu’à sentir un bon étirement des ischio-jambiers.",
+			"Pousse les hanches vers l’avant avec les fessiers et les ischio-jambiers pour revenir au départ.",
+			"Serre les fessiers en haut sans cambrer le dos."
+		],
+		"cues": [
+			"Hanches en arrière d’abord",
+			"La barre frôle les jambes",
+			"Colonne toujours neutre",
+			"Serre les fessiers pour remonter",
+			"Sens l’étirement des ischio-jambiers"
+		],
+		"mistakes": [
+			"Bas du dos arrondi",
+			"Genoux trop fléchis",
+			"Barre qui part vers l’avant",
+			"Hyperextension en haut"
+		]
+	}
+}

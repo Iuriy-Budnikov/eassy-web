@@ -1,0 +1,2222 @@
+{
+	"quadruped-t-spine-rotation": {
+		"description": "Ejercicio de movilidad con el peso corporal, a cuatro patas, que busca ganar rotación y extensión en la columna torácica. Mejora la postura de la parte alta de la espalda y la salud de la columna.",
+		"breathing": "Inspira al girar hacia abajo; suelta el aire con fuerza al girar hacia arriba hasta la máxima extensión y rotación. Mantén el core tenso.",
+		"safety": [
+			"Para de inmediato si notas un dolor punzante en el cuello o la zona lumbar.",
+			"Mantén un recorrido suave y controlado."
+		],
+		"steps": [
+			"Inspira y gira el codo hacia abajo, hacia la muñeca de apoyo.",
+			"Suelta el aire y gira el torso despacio hacia arriba, guiando con el codo y la mirada.",
+			"Lleva el codo hacia el techo para rotar al máximo la columna torácica.",
+			"Mantén estables la cadera y la zona lumbar durante todo el movimiento.",
+			"Vuelve a la posición inicial y repite las veces que quieras."
+		],
+		"cues": [
+			"Guía con el codo.",
+			"Cadera nivelada.",
+			"Gira el pecho.",
+			"Mira hacia donde giras."
+		],
+		"mistakes": [
+			"Dejar que la cadera se desplace o gire demasiado.",
+			"Ir con prisas o con impulso.",
+			"Doblar el codo de apoyo."
+		]
+	},
+	"quick-feet": {
+		"description": "Ejercicio de agilidad con el peso corporal, con toques rápidos de pies en el sitio, que trabaja cuádriceps y gemelos para ganar velocidad de pies y coordinación; habitual en calentamientos deportivos y en el acondicionamiento.",
+		"breathing": "Inspira de forma constante por la nariz; suelta el aire durante los toques; mantén un ritmo regular.",
+		"safety": [
+			"Calienta antes las articulaciones",
+			"Usa calzado que sujete bien",
+			"Hazlo sobre una superficie blanda",
+			"Empieza despacio para ganar control",
+			"Evítalo si tienes dolor agudo de tobillo",
+			"Vigila la periostitis tibial"
+		],
+		"steps": [
+			"Dobla un poco las rodillas e inclínate hacia delante desde la cadera.",
+			"Levanta los pies del suelo 2–8 cm, alternándolos rápidamente.",
+			"Empuja con la parte delantera del pie para dar toques rápidos.",
+			"Mueve los brazos al contrario que las piernas.",
+			"Mantén el tronco estable y el core tenso."
+		],
+		"cues": [
+			"Ligero sobre las puntas",
+			"Brazos enérgicos",
+			"Core tenso",
+			"Pies rápidos",
+			"Mirada al frente",
+			"Centro de gravedad bajo"
+		],
+		"mistakes": [
+			"Bajar demasiado los talones",
+			"Botar con el tronco",
+			"Brazos descoordinados",
+			"Bloquear las rodillas",
+			"Subir demasiado las rodillas",
+			"Perder el equilibrio"
+		]
+	},
+	"reclined-bound-angle-pose": {
+		"description": "Postura de yoga restaurativa, tumbado boca arriba con las plantas de los pies juntas, que estira aductores y flexores de cadera. Se usa para relajarse a fondo, mejorar la movilidad de cadera y abrir el pecho.",
+		"breathing": "Inspira hondo para expandir el pecho y el abdomen; suelta el aire despacio para relajarte más y soltar la tensión de la cadera.",
+		"safety": [
+			"Si notas dolor en las rodillas,",
+			"pon bloques o cojines bajo la parte externa de los muslos como apoyo.",
+			"Evítalo si tienes una lesión reciente de rodilla o de ingle.",
+			"Usa apoyos si el estiramiento es demasiado intenso."
+		],
+		"steps": [
+			"Acerca con suavidad los talones a la pelvis hasta notar un estiramiento cómodo.",
+			"Deja que la gravedad lleve las rodillas hacia el suelo.",
+			"Relaja por completo la cara interna de los muslos y la cadera.",
+			"Mantén la postura el tiempo que quieras,",
+			"centrándote en respiraciones profundas",
+			"y lentas.",
+			"Para salir,",
+			"usa las manos para juntar las rodillas con suavidad."
+		],
+		"cues": [
+			"Relaja la cara interna de los muslos.",
+			"Plantas de los pies juntas.",
+			"Respira hondo hacia la tripa.",
+			"Hombros pesados sobre el suelo."
+		],
+		"mistakes": [
+			"Forzar las rodillas hacia abajo.",
+			"Tensar el cuello o los hombros.",
+			"Aguantar la respiración durante el estiramiento."
+		]
+	},
+	"reclining-pigeon-pose": {
+		"description": "Estiramiento de yoga boca arriba que abre la cadera y trabaja glúteos, piramidal e isquiotibiales para mejorar la movilidad y soltar tensión; ideal para principiantes como postura restaurativa.",
+		"breathing": "Inspira para prepararte y suelta el aire para profundizar el estiramiento sin dejar de activar el core.",
+		"safety": [
+			"Evítalo si tienes una lesión de rodilla o de cadera",
+			"Para si empeora el dolor ciático",
+			"Apoya la cabeza si el cuello se levanta",
+			"Adáptalo durante el embarazo",
+			"Flexiona el pie para proteger la rodilla"
+		],
+		"steps": [
+			"Dobla la rodilla derecha y cruza el tobillo derecho sobre el muslo izquierdo, por encima de la rodilla, con el pie derecho flexionado.",
+			"Pasa el brazo derecho entre las piernas y el izquierdo por fuera del muslo izquierdo, y entrelaza las manos detrás de él.",
+			"Levanta el pie izquierdo del suelo y acerca la rodilla izquierda al pecho.",
+			"Aguanta 5–10 respiraciones y relájate un poco más en cada espiración.",
+			"Suelta con suavidad, baja el pie izquierdo, descruza las piernas y cambia de lado."
+		],
+		"cues": [
+			"Pie cruzado flexionado",
+			"Zona lumbar pegada al suelo",
+			"Respira hacia la cadera",
+			"Hombros relajados",
+			"Columna neutra",
+			"Tira con suavidad"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Forzar la rodilla hacia el pecho",
+			"Tensar el cuello hacia arriba",
+			"Cadera desnivelada",
+			"Acortar el tiempo de la postura"
+		]
+	},
+	"resistance-band-alternating-chest-fly": {
+		"description": "La apertura de pecho alterna con banda elástica es un ejercicio de aislamiento para el pectoral con tensión constante, que imita las aperturas en polea mediante la aducción horizontal. Sirve para ganar masa y fuerza en el pecho; ideal para entrenar en casa o para rematar en el gimnasio.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire en la contracción mientras tensas el core.",
+		"safety": [
+			"Fija bien el anclaje para que no se suelte",
+			"Usa una banda con la que mantengas la técnica",
+			"Evítalo si tienes dolor agudo de hombro",
+			"Tensa el core para mantenerte estable",
+			"No dejes que la banda dé un latigazo",
+			"controla todas las fases"
+		],
+		"steps": [
+			"Lleva un brazo por delante del cuerpo trazando un arco hacia el centro.",
+			"Aprieta el pecho en la contracción máxima.",
+			"Haz una breve pausa con el pectoral contraído.",
+			"Vuelve despacio a la posición inicial resistiendo la tensión de la banda.",
+			"Cambia al otro brazo.",
+			"Mantén el core estable y el cuerpo erguido."
+		],
+		"cues": [
+			"Aprieta fuerte el pecho",
+			"Codos un poco flexionados",
+			"En arco, no en línea recta",
+			"Controla la vuelta",
+			"Estable, sin girar"
+		],
+		"mistakes": [
+			"Bloquear los codos",
+			"Balancear el brazo con impulso",
+			"Llevar los brazos demasiado atrás",
+			"Balancear el cuerpo para ayudarte",
+			"Anclaje mal sujeto"
+		]
+	},
+	"resistance-band-alternating-lateral-raise": {
+		"description": "Ejercicio de aislamiento con banda elástica para el deltoides lateral que da anchura y fuerza a los hombros; al hacerse alterno, exige más estabilidad del core y una tensión controlada.",
+		"breathing": "Inspira al bajar el brazo; suelta el aire al subirlo. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o pinzamiento",
+			"Elige una banda que te permita una buena técnica",
+			"Para si notas molestias en la articulación",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Tensa el core y mantén el cuerpo erguido.",
+			"Sube un brazo hacia el lado, guiando con el codo, hasta la altura del hombro.",
+			"Haz una breve pausa arriba.",
+			"Baja el brazo despacio a la posición inicial.",
+			"Cambia al otro brazo.",
+			"Repite las repeticiones sin perder el control."
+		],
+		"cues": [
+			"Guía con los codos",
+			"Hombros abajo",
+			"Codos un poco flexionados",
+			"Controla la bajada",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Balancear los brazos con impulso",
+			"Encoger los hombros",
+			"Subir demasiado",
+			"Arquear la espalda",
+			"Agarrar con demasiada fuerza"
+		]
+	},
+	"resistance-band-assisted-chin-up": {
+		"description": "Tirón vertical asistido con banda elástica y agarre supino que trabaja dorsales y bíceps para ganar fuerza y resistencia en el tren superior y avanzar hacia las dominadas supinas sin asistencia.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Sujeta bien la banda a la barra",
+			"No bloquees del todo los codos",
+			"Para si notas dolor de hombro o codo",
+			"Usa un cajón para colocarte sin forzar"
+		],
+		"steps": [
+			"Baja las escápulas y llévalas hacia atrás.",
+			"Lleva los codos hacia abajo y atrás para empezar el tirón.",
+			"Sube hasta que la barbilla pase la barra.",
+			"Aprieta la espalda arriba y haz una breve pausa.",
+			"Baja despacio y con control hasta extender del todo los brazos.",
+			"Mantén el cuerpo recto en todo momento."
+		],
+		"cues": [
+			"Guía con los codos",
+			"Hombros abajo",
+			"Core bien tenso",
+			"Controla la bajada",
+			"Lleva el pecho a la barra"
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso",
+			"Encoger los hombros",
+			"No bajar del todo",
+			"Hacer kipping en vez de un tirón estricto",
+			"Agarrar demasiado abierto al principio"
+		]
+	},
+	"resistance-band-assisted-dip": {
+		"description": "Fondo asistido en paralelas con banda elástica que trabaja pecho, hombros y tríceps para ganar fuerza y estabilidad en el tren superior; adecuado para principiantes que quieren llegar a los fondos sin asistencia.",
+		"breathing": "Inspira al bajar y tensa el core; suelta el aire al subir.",
+		"safety": [
+			"Sujeta bien la banda a las paralelas.",
+			"Para si notas dolor de hombro o codo.",
+			"Usa una banda más gruesa si necesitas más ayuda.",
+			"No hiperextiendas los codos.",
+			"Prioriza la técnica sobre la profundidad."
+		],
+		"steps": [
+			"Tensa el core y mantén el pecho arriba.",
+			"Inspira y dobla los codos para bajar despacio.",
+			"Baja hasta que los brazos queden paralelos al suelo.",
+			"Suelta el aire y empuja con las palmas para extender los brazos.",
+			"Sube hasta la posición inicial.",
+			"No bloquees los codos arriba.",
+			"Repite las repeticiones sin perder el control."
+		],
+		"cues": [
+			"Codos cerrados.",
+			"Core tenso todo el tiempo.",
+			"Mirada al frente.",
+			"Costillas abajo.",
+			"Empuja con las palmas."
+		],
+		"mistakes": [
+			"Abrir demasiado los codos.",
+			"Rebotar abajo.",
+			"Inclinarse demasiado hacia delante.",
+			"Bloquear los codos arriba.",
+			"Hundir los hombros."
+		]
+	},
+	"resistance-band-assisted-hammer-grip-pull-up": {
+		"description": "Tirón vertical asistido con banda elástica y agarre neutro (martillo) que trabaja dorsales, bíceps y la parte alta de la espalda para ganar fuerza en el tren superior y avanzar hacia las dominadas sin asistencia.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir, sin dejar de tensar el core.",
+		"safety": [
+			"Sujeta bien la banda para que no se suelte.",
+			"Evítalo si tienes dolor agudo de hombro.",
+			"Calienta antes los hombros y el agarre.",
+			"No bloquees los codos abajo."
+		],
+		"steps": [
+			"Tensa el core y baja los hombros.",
+			"Lleva los codos hacia abajo y atrás para subir el cuerpo.",
+			"Sube la barbilla por encima de la barra apretando la espalda.",
+			"Aguanta un momento arriba.",
+			"Baja despacio hasta extender del todo los brazos.",
+			"Repite sin balancearte."
+		],
+		"cues": [
+			"Guía con los codos.",
+			"Cuerpo rígido.",
+			"Aprieta las escápulas."
+		],
+		"mistakes": [
+			"Coger impulso o hacer kipping.",
+			"Recorrido incompleto.",
+			"Abrir los codos hacia fuera."
+		]
+	},
+	"resistance-band-assisted-wide-grip-pull-up": {
+		"description": "Tirón vertical asistido con una banda elástica enganchada a la barra de dominadas que trabaja dorsales y la parte alta de la espalda para ganar fuerza de tirón y anchura de espalda; se progresa cambiando la resistencia de la banda.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Sujeta bien la banda para que no se suelte.",
+			"Elige una banda con la que hagas 5–8 repeticiones controladas.",
+			"Evita los tirones bruscos para proteger los hombros.",
+			"Tensa el core para no forzar la espalda.",
+			"Consulta a un médico si tienes problemas de hombro o codo."
+		],
+		"steps": [
+			"Lleva las escápulas atrás y activa los dorsales.",
+			"Lleva los codos hacia abajo y atrás para subir el cuerpo.",
+			"Sube la barbilla por encima de la barra con el cuerpo recto.",
+			"Haz una breve pausa arriba y aprieta la espalda.",
+			"Baja despacio y con control hasta extender del todo los brazos.",
+			"Repite las repeticiones sin perder la técnica."
+		],
+		"cues": [
+			"Tira con la espalda, no con los brazos.",
+			"Cuerpo rígido, sin balanceo.",
+			"Codos a los costados.",
+			"Hombros abajo y atrás."
+		],
+		"mistakes": [
+			"Coger impulso o hacer kipping.",
+			"Recorrido incompleto arriba o abajo.",
+			"Encoger los hombros.",
+			"Arquear la zona lumbar."
+		]
+	},
+	"resistance-band-barbell-deadlift": {
+		"description": "Variante del peso muerto con barra y bandas elásticas, que dan resistencia variable, para trabajar glúteos, isquiotibiales y espalda baja y ganar fuerza y potencia en la cadena posterior, con énfasis en un bloqueo explosivo.",
+		"breathing": "Inspira hondo para tensar el core antes de tirar, suelta el aire con fuerza al bloquear y mantén la tensión al bajar.",
+		"safety": [
+			"Revisa que las bandas no estén rotas antes de usarlas",
+			"Empieza con poco peso para adaptarte a la tensión",
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Usa una plataforma para anclar bien las bandas",
+			"Controla la bajada para que las bandas no den un latigazo"
+		],
+		"steps": [
+			"Empuja el suelo con los talones para extender rodillas y cadera a la vez, con la barra cerca de las espinillas.",
+			"Acelera hacia arriba a medida que aumenta la tensión de las bandas, con la barra en vertical.",
+			"Extiende del todo cadera y rodillas arriba y aprieta los glúteos sin arquear la espalda.",
+			"Lleva la cadera atrás y baja la barra con control por los muslos y las espinillas.",
+			"Dobla las rodillas cuando la barra las pase y deja la barra en el suelo con la espalda recta."
+		],
+		"cues": [
+			"Barra pegada al cuerpo",
+			"Cadera más baja que los hombros",
+			"Empuja con los talones",
+			"Aprieta glúteos arriba",
+			"Espalda neutra"
+		],
+		"mistakes": [
+			"Redondear la espalda al tirar",
+			"Dejar que la barra se adelante",
+			"Tensión desigual en las bandas",
+			"Hiperextender al bloquear",
+			"No extender del todo la cadera"
+		]
+	},
+	"resistance-band-bench-press": {
+		"description": "El press de banca con banda elástica es un empuje del tren superior que trabaja pecho, tríceps y la parte delantera del hombro para ganar fuerza en el bloqueo y explosividad, con una resistencia variable que cuida las articulaciones.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al empujar.",
+		"safety": [
+			"Revisa que las bandas no estén dañadas antes de usarlas",
+			"Ancla bien las bandas para que no se suelten",
+			"Empieza con poca resistencia",
+			"Evítalo si tienes dolor agudo de hombro",
+			"Usa a alguien que te asista en las variantes pesadas con barra"
+		],
+		"steps": [
+			"Coge los extremos de la banda con las palmas hacia delante y las manos algo más abiertas que los hombros.",
+			"Inspira y baja las manos hasta la mitad del pecho, con los codos a 45 grados.",
+			"Suelta el aire y empuja hacia arriba con fuerza hasta casi extender los brazos.",
+			"Aprieta el pecho arriba sin perder la tensión del core.",
+			"Controla la bajada sin dejar que la banda tire de golpe.",
+			"Repite las repeticiones con los pies bien apoyados."
+		],
+		"cues": [
+			"Codos a 45 grados",
+			"Escápulas bien fijas",
+			"Empuja con los talones",
+			"Aprieta fuerte el pecho",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Abrir mucho los codos",
+			"Arquear demasiado la espalda",
+			"Dejar que la banda tire de golpe al bajar",
+			"Tensión desigual en la banda",
+			"Encoger los hombros"
+		]
+	},
+	"resistance-band-bent-over-row": {
+		"description": "Tirón horizontal con banda elástica que trabaja dorsales, trapecio y romboides para fortalecer la parte alta de la espalda y mejorar la postura; se ajusta con la tensión de la banda y es ideal para entrenar en casa.",
+		"breathing": "Inspira al extender los brazos; suelta el aire al llevar la banda hacia el torso mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Usa una banda con la resistencia adecuada",
+			"Pisa bien la banda",
+			"Para si notas molestias en el hombro",
+			"Calienta antes la cadera y la espalda"
+		],
+		"steps": [
+			"Tensa el core y lleva las escápulas atrás.",
+			"Tira de la banda hacia las costillas bajas llevando los codos atrás.",
+			"Junta las escápulas arriba.",
+			"Haz una breve pausa para notar la contracción.",
+			"Extiende despacio los brazos hasta la posición inicial.",
+			"Mantén la columna neutra en todo momento.",
+			"Repite las repeticiones."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Codos pegados al cuerpo",
+			"Espalda recta, core tenso",
+			"Tira con la espalda, no con los brazos",
+			"Mira abajo, cuello neutro"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Tirar con impulso",
+			"Abrir los codos",
+			"Dejar que la banda tire de golpe",
+			"Encoger los hombros"
+		]
+	},
+	"resistance-band-bent-over-rear-delt-fly": {
+		"name": "Apertura invertida inclinada con banda elástica",
+		"description": "Ejercicio de aislamiento con el torso inclinado y banda elástica que trabaja el deltoides posterior y la parte alta de la espalda para fortalecer los hombros y mejorar la postura; útil para el equilibrio muscular y la salud del hombro.",
+		"breathing": "Inspira al bajar los brazos, suelta el aire al subirlos y mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Pisa bien la banda",
+			"No des tirones ni cojas impulso",
+			"Mantén la columna neutra para proteger la espalda",
+			"Empieza con poca resistencia para pulir la técnica",
+			"Mantén el cuello alineado con la columna"
+		],
+		"steps": [
+			"Suelta el aire y abre los brazos hacia los lados con los codos un poco flexionados.",
+			"Junta las escápulas arriba.",
+			"Haz una breve pausa para contraer el deltoides posterior.",
+			"Inspira y baja los brazos despacio a la posición inicial.",
+			"Mantén la espalda recta en todo momento.",
+			"Repite las repeticiones resistiendo la tensión de la banda al bajar."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Espalda recta",
+			"Guía con los codos",
+			"Activa el core",
+			"Baja con control"
+		],
+		"mistakes": [
+			"Balancear los brazos con impulso",
+			"Arquear la espalda",
+			"Bloquear los codos",
+			"Adelantar la cabeza",
+			"Estirar la banda de más"
+		]
+	},
+	"resistance-band-bulgarian-split-squat": {
+		"name": "Sentadilla búlgara con banda elástica",
+		"description": "Ejercicio unilateral de tren inferior con banda elástica y el pie trasero elevado que trabaja cuádriceps y glúteos para ganar fuerza, estabilidad y masa muscular; exige equilibrio y carga cada pierna por separado.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir, con el core tenso.",
+		"safety": [
+			"Sujeta bien la banda para que no se suelte",
+			"Empieza con poca resistencia hasta dominar la técnica",
+			"Evítalo si tienes dolor agudo de rodilla o cadera",
+			"Usa una superficie elevada y estable",
+			"Progresa poco a poco para no sobrecargarte"
+		],
+		"steps": [
+			"Tensa el core y mantén el pecho arriba.",
+			"Inspira y dobla la rodilla delantera para bajar hasta que el muslo delantero quede paralelo al suelo.",
+			"Mantén la rodilla delantera alineada con la punta del pie, sin que se vaya hacia dentro.",
+			"Suelta el aire y empuja con el talón delantero para extender rodilla y cadera y volver arriba.",
+			"Aprieta los glúteos al final del movimiento.",
+			"Cambia de pierna al terminar las repeticiones de un lado."
+		],
+		"cues": [
+			"Empuja con el talón delantero",
+			"Rodilla en línea con el pie",
+			"Core tenso, pecho arriba",
+			"Algo inclinado para más glúteo",
+			"Que la rodilla no pase la punta del pie"
+		],
+		"mistakes": [
+			"La rodilla delantera se va hacia dentro",
+			"Inclinarse demasiado hacia delante",
+			"El pie trasero resbala del banco",
+			"No bajar lo suficiente",
+			"No tensar el core para mantener el equilibrio"
+		]
+	},
+	"resistance-band-chest-press": {
+		"description": "Empuje horizontal con bandas elásticas que trabaja pecho, hombros y tríceps para ganar fuerza y resistencia en el tren superior; ideal para entrenar en casa o de viaje con resistencia variable.",
+		"breathing": "Inspira al volver; suelta el aire con fuerza al empujar hacia delante mientras tensas el core.",
+		"safety": [
+			"Comprueba que el anclaje está bien sujeto",
+			"Usa una banda con la que mantengas la técnica",
+			"Evítalo si tienes dolor agudo de hombro",
+			"Mantén los codos cerrados para proteger los hombros"
+		],
+		"steps": [
+			"Tensa el core y junta las escápulas.",
+			"Suelta el aire y empuja los agarres hacia delante hasta casi estirar los brazos, apretando el pecho.",
+			"Inspira y vuelve despacio a la posición inicial, con los codos a 90 grados.",
+			"Controla la resistencia de la banda en todo momento.",
+			"Repite las repeticiones que quieras con el cuerpo erguido."
+		],
+		"cues": [
+			"Aprieta el pecho al extender",
+			"Codos a 45 grados",
+			"Core tenso, costillas abajo",
+			"Empuja a la altura del pecho"
+		],
+		"mistakes": [
+			"Abrir mucho los codos",
+			"Arquear la zona lumbar",
+			"Dejar que la banda vuelva de golpe",
+			"Anclaje mal sujeto"
+		]
+	},
+	"resistance-band-crossover": {
+		"description": "Cruce con banda elástica que trabaja el pectoral mayor para ganar fuerza y masa en el pecho; imita las aperturas en polea para insistir en la aducción horizontal.",
+		"breathing": "Inspira al volver en la fase excéntrica; suelta el aire y tensa el core al cruzar en la concéntrica.",
+		"safety": [
+			"Revisa que las bandas no estén dañadas antes de usarlas",
+			"Fija bien el anclaje para que no se suelte",
+			"No estires las bandas más de 2,5 veces su longitud",
+			"Empieza con poca resistencia hasta dominar la técnica",
+			"Para si notas dolor de hombro"
+		],
+		"steps": [
+			"Suelta el aire y lleva los agarres en un arco amplio por delante del cuerpo hacia el centro.",
+			"Aprieta el pecho en la contracción máxima, con las manos juntas delante.",
+			"Inspira y vuelve despacio y con control a la posición inicial.",
+			"Mantén los codos un poco flexionados y el torso algo inclinado hacia delante.",
+			"Alterna la mano que queda por encima en cada repetición para completar el recorrido."
+		],
+		"cues": [
+			"Aprieta fuerte el pecho",
+			"Codos un poco flexionados",
+			"Guía con los codos, no con las manos",
+			"Erguido y con la columna neutra",
+			"Controla la vuelta"
+		],
+		"mistakes": [
+			"Dar tirones a las bandas",
+			"Encoger los hombros",
+			"Arquear la espalda en vez de tensar el core",
+			"Dejar que las bandas vuelvan de golpe",
+			"No cerrar del todo el recorrido"
+		]
+	},
+	"resistance-band-curtsy-lunge": {
+		"description": "Zancada cruzada con banda elástica que trabaja cuádriceps, glúteos y aductores para ganar fuerza en el tren inferior y estabilidad de cadera; se progresa con la tensión de la banda o añadiendo peso.",
+		"breathing": "Inspira al bajar y suelta el aire al subir, con el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Sujeta bien la banda para que no salte",
+			"Apóyate en algo si te cuesta mantener el equilibrio",
+			"Para si notas tensión en la zona lumbar"
+		],
+		"steps": [
+			"Lleva la pierna de atrás en diagonal por detrás de la delantera, cruzándola, con la punta del pie hacia fuera.",
+			"Baja la cadera doblando las dos rodillas hasta que la de atrás quede justo por encima del suelo.",
+			"Mantén la rodilla delantera alineada con el tobillo y el torso erguido.",
+			"Haz una breve pausa abajo.",
+			"Empuja con el talón delantero para volver arriba y juntar las piernas.",
+			"Cambia de lado al terminar las repeticiones o alterna."
+		],
+		"cues": [
+			"Cadera mirando al frente",
+			"Rodillas en línea con los pies",
+			"Aprieta glúteos arriba",
+			"Core tenso",
+			"Baja con control"
+		],
+		"mistakes": [
+			"La rodilla se va hacia dentro",
+			"Cruzar demasiado por detrás",
+			"Inclinar el torso hacia delante",
+			"La banda se sube por las piernas"
+		]
+	},
+	"resistance-band-donkey-kick": {
+		"description": "Extensión de cadera a cuatro patas con una minibanda por encima de las rodillas que trabaja glúteos e isquiotibiales para fortalecer y tonificar el tren inferior; una opción de bajo impacto para activar el músculo con poco estrés articular.",
+		"breathing": "Suelta el aire al subir la pierna y apretar el glúteo; inspira al bajarla.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Haz el movimiento controlado para no forzar",
+			"Comprueba que la banda está bien colocada para que no salte",
+			"No subas la pierna por encima de la cadera"
+		],
+		"steps": [
+			"Tensa el core y mantén la espalda neutra.",
+			"Con una rodilla doblada a 90 grados, sube la pierna empujando el talón hacia el techo.",
+			"Aprieta el glúteo arriba con la cadera nivelada.",
+			"Flexiona el pie y mantén la banda en tensión.",
+			"Baja la pierna despacio a la posición inicial sin apoyar la rodilla.",
+			"Haz todas las repeticiones de un lado antes de cambiar."
+		],
+		"cues": [
+			"Aprieta fuerte el glúteo",
+			"Cadera recta",
+			"Columna siempre neutra",
+			"Talón al techo",
+			"Baja con control"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Balancear la pierna",
+			"Girar la cadera",
+			"Apoyar la rodilla en el suelo",
+			"Coger impulso"
+		]
+	},
+	"resistance-band-face-pull": {
+		"description": "Tirón horizontal con banda elástica que trabaja deltoides posterior, romboides y trapecio medio para dar estabilidad al hombro y mejorar la postura; ideal para compensar el exceso de ejercicios de empuje.",
+		"breathing": "Inspira al extender los brazos hacia delante; suelta el aire al tirar y apretar.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Fija bien el anclaje",
+			"Evítalo si te duele el hombro en la rotación externa",
+			"Mantén la columna neutra",
+			"Para si notas hormigueo o entumecimiento",
+			"Usa una banda más suave para priorizar la técnica"
+		],
+		"steps": [
+			"Lleva las escápulas atrás y tira de la banda hacia la cara, con los codos altos y abiertos.",
+			"Rota los hombros hacia fuera hasta que los pulgares apunten a las orejas, formando una «W».",
+			"Junta las escápulas en la contracción máxima.",
+			"Aguanta un momento y extiende despacio los brazos hasta la posición inicial.",
+			"Resiste la tensión de la banda durante toda la vuelta."
+		],
+		"cues": [
+			"Guía con los codos",
+			"Junta las escápulas",
+			"Hombros abajo",
+			"Pulgares a las orejas",
+			"Controla la vuelta"
+		],
+		"mistakes": [
+			"Encoger los hombros",
+			"Dar tirones",
+			"Tirar de la banda en línea recta a la cara",
+			"Echarse demasiado atrás",
+			"Agarre flojo que hace que se escape"
+		]
+	},
+	"resistance-band-front-raise": {
+		"description": "Ejercicio de aislamiento con banda elástica para el deltoides anterior que da fuerza y control al hombro; su tensión constante hace que la flexión del hombro sea suave con las articulaciones, para calentar o como trabajo accesorio.",
+		"breathing": "Inspira antes de subir y suelta el aire al bajar la banda.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Para si notas un dolor punzante en el hombro",
+			"No arquees la zona lumbar",
+			"Mantén las muñecas neutras y rectas"
+		],
+		"steps": [
+			"Inspira y tensa el core.",
+			"Sube despacio los brazos rectos hacia delante hasta la altura de los hombros, con los codos un poco flexionados.",
+			"Haz una breve pausa arriba apretando la parte delantera de los hombros.",
+			"Suelta el aire y baja la banda con control a la posición inicial.",
+			"Repite las repeticiones sin perder la tensión."
+		],
+		"cues": [
+			"Codos un poco flexionados.",
+			"Guía con las muñecas, no con los hombros.",
+			"Espalda recta.",
+			"Hombros lejos de las orejas."
+		],
+		"mistakes": [
+			"Balancear el torso para coger impulso",
+			"Encoger los hombros",
+			"Bloquear los codos",
+			"Dejar que la banda vuelva de golpe"
+		]
+	},
+	"resistance-band-front-squat": {
+		"description": "Variante de la sentadilla frontal con banda elástica que trabaja cuádriceps, glúteos y core para ganar fuerza y estabilidad en el tren inferior; exige un torso erguido y la tensión aumenta a lo largo del recorrido.",
+		"breathing": "Inspira al bajar para tensar el core; suelta el aire con fuerza al subir para mantener la estabilidad.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Pisa la banda con el centro del pie",
+			"Mantén la banda tensa para que no se escape",
+			"Mantén la columna neutra para proteger la espalda",
+			"Empieza con poca resistencia para pulir la técnica"
+		],
+		"steps": [
+			"Inspira y lleva la cadera atrás doblando las rodillas hasta que los muslos queden paralelos al suelo.",
+			"Mantén los codos altos y las rodillas en línea con los pies.",
+			"Suelta el aire y empuja con los talones para extender cadera y rodillas hasta quedar de pie.",
+			"Aprieta los glúteos arriba sin echarte atrás.",
+			"Repite las repeticiones controlando la bajada."
+		],
+		"cues": [
+			"Codos altos",
+			"Pecho arriba",
+			"Rodillas hacia fuera",
+			"Empuja con los talones",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Los codos caen hacia delante",
+			"Rodillas hacia dentro",
+			"Redondear la espalda",
+			"Banda floja"
+		]
+	},
+	"resistance-band-glute-bridge": {
+		"description": "Puente de glúteos con banda elástica que trabaja glúteos, isquiotibiales y core para ganar fuerza y estabilidad; la tensión constante refuerza la extensión y la abducción de cadera.",
+		"breathing": "Inspira al bajar la cadera; suelta el aire al subir y apretar arriba mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja o en las rodillas",
+			"No hiperextiendas la zona lumbar",
+			"Usa una banda con la que mantengas la técnica",
+			"Tensa el core para proteger la columna",
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Consulta a un profesional si tienes dudas"
+		],
+		"steps": [
+			"Tensa el core y aprieta los glúteos.",
+			"Empuja con los talones para subir la cadera hacia el techo, llevando las rodillas hacia fuera contra la banda.",
+			"Arriba, forma una línea recta de los hombros a las rodillas.",
+			"Aguanta la contracción un segundo.",
+			"Baja la cadera despacio hacia el suelo sin perder la tensión de la banda.",
+			"Mantén los glúteos activos sin relajarlos del todo."
+		],
+		"cues": [
+			"Aprieta fuerte los glúteos",
+			"Rodillas hacia fuera",
+			"Empuja con los talones",
+			"Core tenso",
+			"Sin arquear la espalda"
+		],
+		"mistakes": [
+			"Dejar que las rodillas se vayan hacia dentro",
+			"Arquear la zona lumbar",
+			"Coger impulso en vez de controlar",
+			"Subir demasiado e hiperextender",
+			"No tensar el core",
+			"Empujar con las puntas en vez de con los talones"
+		]
+	},
+	"resistance-band-good-morning": {
+		"description": "Bisagra de cadera con banda elástica que trabaja isquiotibiales y glúteos para fortalecer la cadena posterior y mejorar la mecánica de la cadera; adecuado para ganar fuerza con tensión variable.",
+		"breathing": "Inspira al bajar, tensa el core y suelta el aire al llevar la cadera adelante.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Mantén las rodillas un poco flexionadas",
+			"Tensa el core para proteger la columna",
+			"Ponte una toalla en la nuca para ir más cómodo",
+			"Empieza con una banda suave para aprender la técnica"
+		],
+		"steps": [
+			"Lleva la cadera atrás para inclinarte hacia delante, con la espalda recta y el pecho arriba.",
+			"Baja el torso hasta que quede paralelo al suelo o notes el estiramiento en los isquiotibiales.",
+			"Si quieres, haz una breve pausa abajo.",
+			"Aprieta los glúteos para llevar la cadera adelante.",
+			"Vuelve a la posición erguida con la columna neutra.",
+			"Repite las repeticiones sin perder el control."
+		],
+		"cues": [
+			"Primero la cadera atrás",
+			"Espalda siempre recta",
+			"Aprieta glúteos para subir",
+			"Rodillas sueltas",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Bloquear las rodillas",
+			"Subir con la zona lumbar",
+			"Dejar que la banda se escurra",
+			"Movimientos bruscos"
+		]
+	},
+	"resistance-band-hammer-curl": {
+		"description": "Curl martillo con banda elástica y agarre neutro que trabaja bíceps y antebrazos para ganar fuerza y definición en los brazos; la tensión constante ayuda a ganar masa y la banda se lleva a cualquier parte para entrenar en casa.",
+		"breathing": "Inspira al bajar; suelta el aire al subir, con el core tenso todo el tiempo.",
+		"safety": [
+			"Elige una banda con la que hagas todas las repeticiones con buena técnica.",
+			"Evítalo si tienes dolor agudo de codo.",
+			"Mantén las muñecas neutras para no forzarlas."
+		],
+		"steps": [
+			"Tensa el core y ponte erguido con los hombros atrás.",
+			"Inspira y sube las manos hacia los hombros doblando los codos, sin mover los brazos.",
+			"Aprieta los bíceps arriba, con las manos cerca de los hombros.",
+			"Suelta el aire y baja las manos despacio hasta extender del todo, resistiendo la banda.",
+			"Repite las repeticiones sin perder el agarre neutro."
+		],
+		"cues": [
+			"Codos pegados.",
+			"Palmas hacia dentro.",
+			"Controla la bajada.",
+			"Aprieta arriba."
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso.",
+			"Abrir los codos.",
+			"No extender del todo abajo.",
+			"Doblar la muñeca al subir."
+		]
+	},
+	"resistance-band-hammer-grip-pull-up": {
+		"description": "Tirón vertical asistido con banda elástica y agarre neutro que trabaja dorsales y bíceps para ganar fuerza en la espalda y los brazos; ayuda a los principiantes a llegar a las dominadas sin asistencia sin castigar las articulaciones.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al subir mientras tensas el core.",
+		"safety": [
+			"Elige una banda que te permita 8–12 repeticiones controladas",
+			"Revisa que la banda no esté desgastada antes de usarla",
+			"Evítalo si tienes dolor agudo de hombro o codo",
+			"Usa un cajón para subir y bajar con seguridad",
+			"Que los pies no toquen la barra",
+			"Para si te falla el agarre a mitad de serie"
+		],
+		"steps": [
+			"Cuélgate con los brazos extendidos, el core tenso y el cuerpo recto.",
+			"Lleva las escápulas abajo y atrás para empezar el tirón.",
+			"Lleva los codos hacia la cadera para subir hasta que la barbilla pase la barra.",
+			"Aprieta la espalda arriba con una breve pausa.",
+			"Baja despacio hasta extender del todo los brazos, resistiendo el tirón de la banda.",
+			"Controla todo el movimiento sin balancearte."
+		],
+		"cues": [
+			"Hombros abajo",
+			"Codos a la cadera",
+			"Core tenso, sin balanceo",
+			"Extiende del todo abajo",
+			"Aprieta arriba",
+			"Muñecas neutras"
+		],
+		"mistakes": [
+			"Hacer kipping o balancearse para coger impulso",
+			"Encoger los hombros",
+			"Recorrido incompleto",
+			"Abrir los codos",
+			"Agarre demasiado cerrado o abierto",
+			"Perder la tensión del core"
+		]
+	},
+	"resistance-band-hamstring-curl": {
+		"description": "El curl de isquiotibiales con banda elástica aísla los isquiotibiales mediante una flexión de rodilla controlada para ganar fuerza, resistencia y estabilidad y prevenir lesiones, en casa o en el gimnasio.",
+		"breathing": "Suelta el aire al flexionar e inspira al volver; mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Fija bien el anclaje para que no se suelte",
+			"Elige una banda con la que mantengas la técnica",
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Controla la vuelta para no forzar",
+			"Ponte algo acolchado si la banda te roza la piel"
+		],
+		"steps": [
+			"Suelta el aire y dobla la rodilla para llevar el talón hacia el glúteo, apretando los isquiotibiales.",
+			"Haz una breve pausa en la contracción máxima.",
+			"Inspira y extiende la pierna despacio hasta la posición inicial, controlando la banda.",
+			"Mantén la cadera estable y no arquees la espalda.",
+			"Cambia de pierna al terminar las repeticiones."
+		],
+		"cues": [
+			"Aprieta isquios arriba",
+			"Controla la vuelta",
+			"Cadera abajo y estable",
+			"Rodilla recta",
+			"Core tenso",
+			"Talón al glúteo"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Soltar la pierna de golpe",
+			"Coger impulso",
+			"Levantar la cadera",
+			"Recorrido incompleto"
+		]
+	},
+	"resistance-band-high-chest-fly": {
+		"description": "Ejercicio de aislamiento con banda elástica para la parte baja del pecho, con una aducción de arriba abajo, que da fuerza y masa al pectoral con tensión constante.",
+		"breathing": "Inspira al volver; suelta el aire al tirar y apretar.",
+		"safety": [
+			"Fija bien el anclaje para que la banda no salte.",
+			"Evítalo si tienes un pinzamiento agudo de hombro.",
+			"Usa una banda más suave si se rompe la técnica.",
+			"No lleves los hombros más allá de un estiramiento cómodo del pecho.",
+			"Tensa el core para no arquear la zona lumbar."
+		],
+		"steps": [
+			"Contrae el pecho para llevar los agarres hacia abajo y por delante del cuerpo en arco.",
+			"Junta las manos a la altura de la parte baja del pecho y aprieta el pectoral.",
+			"Deshaz el movimiento despacio hasta la posición inicial sin perder la tensión.",
+			"Mantén el core tenso y el cuerpo estable en todo momento.",
+			"Repite las repeticiones sin coger impulso."
+		],
+		"cues": [
+			"Aprieta el pecho abajo.",
+			"Codos fijos y sin bloquear.",
+			"En arco, no en línea recta.",
+			"Hombros abajo y atrás.",
+			"Nota el estiramiento en el pecho."
+		],
+		"mistakes": [
+			"Bloquear los codos y cargar las articulaciones.",
+			"Balancear el cuerpo para coger impulso.",
+			"Llevar los hombros demasiado atrás.",
+			"Adelantar los hombros al volver.",
+			"Agarrar con demasiada fuerza."
+		]
+	},
+	"resistance-band-high-to-low-wood-chop": {
+		"description": "Corte de leña de arriba abajo con banda elástica que trabaja oblicuos, abdominales y hombros para ganar fuerza de rotación y estabilidad del core; se usa en el entrenamiento funcional y para prevenir lesiones.",
+		"breathing": "Suelta el aire durante el golpe; inspira al volver con control.",
+		"safety": [
+			"Revisa la banda y el anclaje antes de usarlos",
+			"No sueltes la banda cuando esté en tensión",
+			"Prioriza la técnica sobre la resistencia",
+			"Asegúrate de tener los pies bien apoyados"
+		],
+		"steps": [
+			"Gira el torso y la cadera para llevar la banda en diagonal hacia abajo por delante del cuerpo.",
+			"Mantén los brazos casi rectos y mueve desde el core.",
+			"Termina con las manos a la altura de la rodilla contraria y el cuerpo girado lejos del anclaje.",
+			"Vuelve despacio a la posición inicial resistiendo el tirón de la banda.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Mueve desde el core",
+			"Brazos rectos",
+			"Gira la cadera con el torso",
+			"Abdominales tensos siempre"
+		],
+		"mistakes": [
+			"Dar tirones a la banda",
+			"Mover con los brazos",
+			"Core poco activo",
+			"Rotación desigual"
+		]
+	},
+	"resistance-band-horizontal-shrug": {
+		"description": "Ejercicio con banda elástica que lleva las escápulas atrás para trabajar romboides y trapecio medio, mejorar la postura y estabilizar las escápulas; es un tirón horizontal sin subir los brazos.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al separar la banda.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de cuello o de hombro.",
+			"Usa una banda suave hasta dominar la técnica.",
+			"Mantén la columna neutra para no forzarla."
+		],
+		"steps": [
+			"Junta las escápulas para empezar el tirón.",
+			"Separa la banda en horizontal por delante del pecho, con los brazos rectos.",
+			"Lleva las escápulas atrás del todo hasta que los brazos formen una T.",
+			"Haz una breve pausa para notar la contracción en la parte alta de la espalda.",
+			"Vuelve despacio a la posición inicial dejando que las escápulas se separen.",
+			"Mantén la tensión y repite."
+		],
+		"cues": [
+			"Junta las escápulas como si pellizcaras un lápiz.",
+			"Brazos rectos, mueve la espalda.",
+			"No encojas los hombros.",
+			"Mirada al frente, pecho arriba."
+		],
+		"mistakes": [
+			"Doblar demasiado los codos y convertirlo en un remo.",
+			"Encoger los hombros hacia las orejas.",
+			"Coger impulso en vez de controlar.",
+			"Arquear la zona lumbar."
+		]
+	},
+	"resistance-band-incline-chest-press": {
+		"description": "Ejercicio con banda elástica que imita el press inclinado y trabaja la parte alta del pecho, la parte delantera del hombro y los tríceps para ganar fuerza y masa en el tren superior; se adapta para entrenar en casa.",
+		"breathing": "Inspira al volver; suelta el aire con fuerza al empujar para tensar el core.",
+		"safety": [
+			"Revisa que las bandas no estén dañadas antes de usarlas",
+			"Fija bien el anclaje para que no se suelte",
+			"Evítalo si tienes un pinzamiento agudo de hombro",
+			"Empieza con una banda más suave hasta dominar la técnica",
+			"Calienta antes los hombros y el pecho"
+		],
+		"steps": [
+			"Suelta el aire y empuja las manos hacia delante y arriba, a 45 grados, hasta casi extender los brazos.",
+			"Aprieta la parte alta del pecho arriba.",
+			"Inspira y vuelve despacio con las manos a la altura del pecho, resistiendo el tirón de la banda.",
+			"Mantén el core activo y los pies firmes en todo momento.",
+			"Repite las repeticiones sin bloquear los codos."
+		],
+		"cues": [
+			"Hombros abajo y atrás",
+			"Empuja con la parte alta del pecho",
+			"Codos a 45 grados",
+			"Muñecas rectas",
+			"Aprieta arriba"
+		],
+		"mistakes": [
+			"Abrir mucho los codos",
+			"Arquear la zona lumbar",
+			"Empujar con impulso",
+			"Encoger los hombros",
+			"No completar la vuelta"
+		]
+	},
+	"resistance-band-kneeling-lat-pull-down": {
+		"description": "Tirón vertical con banda elástica que trabaja dorsales y la parte alta de la espalda para ganar fuerza; se usa a menudo en casa como alternativa al jalón en polea.",
+		"breathing": "Inspira al extender los brazos hacia arriba y suelta el aire al tirar de la banda hacia abajo.",
+		"safety": [
+			"Comprueba que el anclaje está bien sujeto antes de tirar",
+			"Revisa que la banda no esté rota ni desgastada",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Tensa el core y los glúteos para mantenerte de rodillas y erguido.",
+			"Empieza el tirón llevando los codos hacia abajo y atrás.",
+			"Tira de la banda hasta que las manos lleguen a la altura de los hombros.",
+			"Junta las escápulas abajo.",
+			"Extiende despacio los brazos hasta la posición inicial.",
+			"Mantén la banda en tensión durante todo el movimiento."
+		],
+		"cues": [
+			"Codos a los bolsillos",
+			"Pecho arriba",
+			"Costillas abajo",
+			"Aprieta los dorsales"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Encoger los hombros",
+			"Coger impulso",
+			"Sentarse sobre los talones"
+		]
+	},
+	"resistance-band-kneeling-pallof-press": {
+		"description": "Ejercicio antirrotación de rodillas con banda elástica que trabaja oblicuos y la musculatura profunda del core para ganar estabilidad y resistir las fuerzas de rotación; mejora la postura y el rendimiento deportivo.",
+		"breathing": "Inspira para prepararte, suelta el aire al empujar y mantén el core tenso en todo momento para no girar.",
+		"safety": [
+			"Comprueba que el anclaje está bien sujeto para que no se suelte.",
+			"Usa una banda con la que no se rompa la técnica.",
+			"Para si notas un dolor punzante en la espalda o los hombros.",
+			"Arrodíllate sobre una superficie blanda para proteger las rodillas.",
+			"Mantén la columna neutra para no forzarla."
+		],
+		"steps": [
+			"Tensa el core y extiende los brazos rectos hacia delante desde el pecho.",
+			"Resiste el tirón de la banda para que el torso no gire, con la cadera y los hombros mirando al frente.",
+			"Aguanta los brazos extendidos 1–2 segundos.",
+			"Vuelve despacio con las manos al pecho sin perder la estabilidad.",
+			"Repite las repeticiones y cambia de lado."
+		],
+		"cues": [
+			"Tensa como si fueras a recibir un golpe.",
+			"Hombros atrás y abajo.",
+			"Cadera y hombros al frente.",
+			"Costillas abajo, sin arquear.",
+			"Mirada al frente."
+		],
+		"mistakes": [
+			"Dejar que el torso gire hacia el anclaje.",
+			"Arquear o redondear la espalda.",
+			"Encoger los hombros.",
+			"Coger impulso en vez de controlar.",
+			"No tensar del todo el core."
+		]
+	},
+	"resistance-band-lat-pull-down": {
+		"description": "Tirón vertical con bandas elásticas ancladas por encima de la cabeza que trabaja dorsales y la parte alta de la espalda para ganar fuerza; ideal para entrenar en casa con poco material.",
+		"breathing": "Inspira al extender los brazos hacia arriba; suelta el aire al tirar de la banda hacia abajo.",
+		"safety": [
+			"Comprueba que el anclaje está bien sujeto",
+			"Revisa que la banda no esté rota antes de usarla",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Lleva las escápulas abajo y atrás.",
+			"Tira de la banda hacia la parte alta del pecho llevando los codos a los costados.",
+			"Aprieta bien los dorsales abajo.",
+			"Extiende despacio los brazos hasta la posición inicial, resistiendo el tirón.",
+			"Mantén el pecho arriba y el core tenso en todo momento."
+		],
+		"cues": [
+			"Codos abajo",
+			"Pecho arriba",
+			"Hombros lejos de las orejas",
+			"Aprieta las axilas"
+		],
+		"mistakes": [
+			"Encoger los hombros",
+			"Coger impulso",
+			"Echarse demasiado atrás",
+			"Abrir demasiado los codos"
+		]
+	},
+	"resistance-band-lateral-raise": {
+		"description": "Ejercicio con banda elástica que aísla el deltoides lateral para dar anchura y estabilidad a los hombros; la tensión constante ayuda a ganar fuerza y masa en el tren superior, sea cual sea tu nivel.",
+		"breathing": "Suelta el aire al subir los brazos; inspira al bajarlos mientras tensas el core.",
+		"safety": [
+			"Elige una banda que te permita repeticiones completas y controladas",
+			"No subas por encima de los hombros para no forzar",
+			"Mantén el core activo para proteger la zona lumbar",
+			"Empieza con una banda más suave si eres nuevo en el ejercicio"
+		],
+		"steps": [
+			"Tensa el core y mantén el cuerpo erguido con la espalda recta.",
+			"Con los codos un poco flexionados, sube los brazos hacia los lados.",
+			"Sube hasta que los brazos queden paralelos al suelo, formando una T.",
+			"Haz una breve pausa arriba apretando el deltoides lateral.",
+			"Baja despacio los brazos a la posición inicial resistiendo la tensión de la banda."
+		],
+		"cues": [
+			"Guía con los codos",
+			"Hombros lejos de las orejas",
+			"Aprieta los deltoides arriba",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Balancear los brazos con impulso",
+			"Encoger los hombros",
+			"Bloquear los codos",
+			"Dejar que la banda vuelva de golpe"
+		]
+	},
+	"resistance-band-lateral-walk": {
+		"description": "Pasos laterales con minibanda que trabajan abductores de cadera y glúteos para ganar estabilidad y prevenir lesiones en el tren inferior; ideal para calentar, para la rehabilitación y para el rendimiento deportivo.",
+		"breathing": "Suelta el aire al dar el paso contra la resistencia; inspira al acercar el otro pie.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de cadera o rodilla",
+			"Comprueba que la banda está en buen estado",
+			"Para si notas un dolor punzante",
+			"Consulta a un profesional si tienes lesiones"
+		],
+		"steps": [
+			"Pasa el peso a un lado.",
+			"Da un paso lateral con el otro pie, con la banda en tensión y las rodillas en línea con los pies.",
+			"Acerca el otro pie sin juntar los pies más allá del ancho de cadera.",
+			"Mantén la misma altura de sentadilla en todo momento.",
+			"Da los pasos que quieras y cambia de dirección."
+		],
+		"cues": [
+			"Abajo, en sentadilla",
+			"Empuja con los talones",
+			"Rodillas en línea con los pies",
+			"Cadera nivelada"
+		],
+		"mistakes": [
+			"Rodillas hacia dentro",
+			"Ponerse demasiado recto",
+			"Dejar la banda floja",
+			"Pasos con botes o bruscos"
+		]
+	},
+	"resistance-band-low-chest-fly": {
+		"description": "Ejercicio de aislamiento con banda elástica para la parte alta del pecho, con aducción horizontal, que da fuerza y definición; la tensión constante ayuda a ganar masa y a dar forma al tren superior.",
+		"breathing": "Inspira al volver; suelta el aire al tirar y apretar.",
+		"safety": [
+			"Elige una banda con la resistencia adecuada",
+			"Evita los movimientos bruscos",
+			"Para si notas dolor de hombro",
+			"Calienta antes los hombros",
+			"Mantén la columna neutra"
+		],
+		"steps": [
+			"Lleva los brazos hacia arriba y por delante del cuerpo en arco, hacia el centro del pecho.",
+			"Aprieta el pecho en la contracción máxima.",
+			"Vuelve despacio a la posición inicial resistiendo la tensión de la banda.",
+			"Mantén los codos un poco flexionados en todo momento.",
+			"Mantén el core tenso y el cuerpo estable."
+		],
+		"cues": [
+			"Aprieta fuerte el pecho",
+			"Codos sueltos, sin bloquear",
+			"En arco, como si abrazaras un árbol",
+			"Vuelta controlada",
+			"Pies firmes"
+		],
+		"mistakes": [
+			"Balancearse con impulso",
+			"Bloquear los codos",
+			"Estirar de más los hombros",
+			"Echarse atrás para hacer palanca",
+			"Recorrido incompleto"
+		]
+	},
+	"resistance-band-low-to-high-wood-chop": {
+		"description": "Ejercicio de rotación con banda elástica que imita un golpe de hacha de abajo arriba y trabaja oblicuos y core para ganar potencia de rotación y estabilidad; desarrolla fuerza funcional y coordinación en todo el cuerpo.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire con fuerza al girar mientras tensas el core.",
+		"safety": [
+			"Fija bien el anclaje",
+			"Usa una banda con la tensión adecuada",
+			"Evítalo si tienes dolor agudo de espalda",
+			"Mantén la columna neutra",
+			"Empieza con poca resistencia para pulir la técnica",
+			"Para si notas un dolor punzante"
+		],
+		"steps": [
+			"Tensa el core y mantén la columna neutra.",
+			"Gira la cadera y el torso para llevar la banda en diagonal hacia arriba por delante del cuerpo.",
+			"Mantén los brazos rectos, como palancas, y sigue las manos con la mirada.",
+			"Gira el pie de atrás sobre la parte delantera para acompañar la rotación.",
+			"Arriba, lleva las manos a la altura del hombro contrario.",
+			"Vuelve con control a la posición inicial resistiendo el tirón de la banda.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Empieza desde la cadera",
+			"Core tenso",
+			"Brazos como palancas",
+			"Gira sobre el pie de atrás",
+			"Mirada en las manos",
+			"Resiste al volver"
+		],
+		"mistakes": [
+			"Tirar solo con los brazos",
+			"Redondear la espalda",
+			"Dejar que la banda vuelva de golpe",
+			"Doblar demasiado los brazos",
+			"Mala colocación de los pies",
+			"Olvidarse del otro lado"
+		]
+	},
+	"resistance-band-lunge": {
+		"description": "Ejercicio unilateral de tren inferior con una banda elástica bajo el pie delantero que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza, masa y estabilidad; ideal para el entrenamiento funcional y para mejorar el equilibrio.",
+		"breathing": "Inspira al bajar en la zancada; suelta el aire con fuerza al volver arriba.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Elige una resistencia con la que mantengas la técnica",
+			"Para si notas un dolor punzante en la rodilla o la cadera",
+			"Apóyate en algo si te cuesta mantener el equilibrio",
+			"Evítalo si tienes inestabilidad aguda de rodilla"
+		],
+		"steps": [
+			"Da un paso atrás con el pie izquierdo, con los pies separados al ancho de cadera para ganar estabilidad.",
+			"Dobla las dos rodillas para bajar hasta que el muslo delantero quede paralelo al suelo y la rodilla de atrás casi lo roce.",
+			"Empuja con el talón delantero para extender las rodillas y volver a la posición inicial.",
+			"Cambia de pierna al terminar las repeticiones de un lado.",
+			"Mantén el torso erguido y el peso bien repartido en todo momento.",
+			"Mantén la rodilla delantera en línea con el pie, sin que se vaya hacia dentro."
+		],
+		"cues": [
+			"Empuja con el talón delantero",
+			"Rodillas en línea con los pies",
+			"Core tenso, pecho arriba",
+			"Paso atrás algo abierto para ganar estabilidad",
+			"No te inclines hacia delante"
+		],
+		"mistakes": [
+			"La rodilla delantera pasa la punta del pie",
+			"Inclinar el torso hacia delante",
+			"Rebotar la rodilla de atrás en el suelo",
+			"Pies mal colocados",
+			"La rodilla se va hacia dentro"
+		]
+	},
+	"resistance-band-negative-pull-up": {
+		"description": "Fase excéntrica de la dominada, asistida con banda elástica, que trabaja dorsales, trapecio y bíceps para ganar fuerza y resistencia de tirón y avanzar hacia las dominadas completas.",
+		"breathing": "Tensa el core e inspira arriba; suelta el aire despacio durante la bajada controlada.",
+		"safety": [
+			"Comprueba que la barra de dominadas está bien fijada.",
+			"Elige una banda que suponga un reto controlado sin llegar al fallo.",
+			"Evítalo si tienes dolor agudo de hombro o codo.",
+			"Calienta antes los hombros y la espalda.",
+			"No bajes más rápido de lo que puedes controlar."
+		],
+		"steps": [
+			"Coge la barra con agarre prono, rodeándola con los pulgares.",
+			"Tensa el core y lleva las escápulas atrás.",
+			"Baja despacio extendiendo los brazos durante 3–7 segundos.",
+			"Mantén el cuerpo recto sin balancearte.",
+			"Extiende del todo los brazos hasta quedar colgado.",
+			"Sal de la banda y vuelve a colocarte con ayuda de un cajón para la siguiente repetición."
+		],
+		"cues": [
+			"Escápulas abajo.",
+			"Codos cerca del cuerpo.",
+			"Resiste la gravedad.",
+			"Core tenso, sin kipping.",
+			"Solo bajada controlada."
+		],
+		"mistakes": [
+			"Caer demasiado rápido.",
+			"Balancearse o hacer kipping.",
+			"Agarre flojo que hace que se escape la barra.",
+			"Hiperextender los hombros abajo.",
+			"Ayudarse con las piernas al bajar."
+		]
+	},
+	"resistance-band-overhead-pull-apart": {
+		"description": "Ejercicio con banda elástica en el que separas los brazos desde encima de la cabeza para trabajar deltoides posterior, romboides y trapecio, mejorar la postura y estabilizar el hombro; ideal para calentar o como trabajo accesorio.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al separar la banda mientras tensas el core.",
+		"safety": [
+			"Elige una banda con la resistencia adecuada",
+			"Evítalo si tienes dolor agudo de hombro",
+			"Para si notas una molestia punzante",
+			"Mantén el core activo para proteger la zona lumbar"
+		],
+		"steps": [
+			"Inspira y prepárate para tirar.",
+			"Suelta el aire y separa la banda juntando las escápulas.",
+			"Baja la banda en arco por detrás de la cabeza hasta la altura de los hombros.",
+			"Haz una breve pausa para notar la contracción en la parte alta de la espalda.",
+			"Inspira y vuelve despacio y con control a la posición por encima de la cabeza.",
+			"Mantén el cuerpo erguido en todo momento."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Hombros abajo",
+			"Codos un poco flexionados",
+			"Controla la vuelta",
+			"Erguido"
+		],
+		"mistakes": [
+			"Encoger los hombros",
+			"Coger impulso",
+			"Redondear la parte alta de la espalda",
+			"Doblar demasiado los codos",
+			"Dejar que la banda vuelva de golpe"
+		]
+	},
+	"resistance-band-overhead-squat": {
+		"description": "Variante de sentadilla de cuerpo entero con una banda elástica por encima de la cabeza que trabaja cuádriceps y glúteos y activa hombros y core para mejorar la estabilidad, el equilibrio y la movilidad.",
+		"breathing": "Inspira al bajar en la sentadilla; suelta el aire al subir, con el core tenso todo el tiempo.",
+		"safety": [
+			"Evítalo si tienes problemas de hombro o muñeca",
+			"Empieza con una banda suave",
+			"Asegúrate de tener los pies bien apoyados",
+			"No vayas más allá de tu movilidad",
+			"Consulta a un profesional si tienes dolor",
+			"Mantén los tres puntos de apoyo del pie"
+		],
+		"steps": [
+			"Tensa el core y mantén el pecho arriba y la columna neutra.",
+			"Dobla las rodillas y lleva la cadera atrás para bajar en sentadilla.",
+			"Mantén los brazos extendidos por encima de la cabeza con la banda tensa.",
+			"Baja hasta que los muslos queden paralelos al suelo.",
+			"Empuja con los talones para extender cadera y rodillas.",
+			"Mantén el torso erguido y las rodillas alineadas en todo momento.",
+			"Vuelve a la posición inicial del todo extendido."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodillas en línea con los pies",
+			"Empuja contra la banda",
+			"Empuja con los talones",
+			"Core tenso",
+			"Brazos bloqueados"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Rodillas hacia dentro",
+			"Inclinarse hacia delante",
+			"Los brazos se van hacia delante",
+			"No bajar lo suficiente",
+			"Poca tensión en la banda"
+		]
+	},
+	"resistance-band-overhead-tricep-extension": {
+		"description": "Ejercicio de aislamiento con una banda elástica por encima de la cabeza que trabaja el tríceps, con énfasis en la cabeza larga, para ganar fuerza y masa en los brazos; adecuado para entrenar en casa con tensión variable.",
+		"breathing": "Inspira al bajar y suelta el aire al extender los brazos por encima de la cabeza. Tensa el core antes de cada repetición.",
+		"safety": [
+			"Pisa la banda con los dos pies para que no se escape.",
+			"Elige una banda con la que mantengas una técnica estricta.",
+			"No bloquees los codos arriba.",
+			"Para si notas un dolor punzante en el codo o el hombro.",
+			"Mantén la columna neutra para proteger la zona lumbar."
+		],
+		"steps": [
+			"Tensa el core y mantén los brazos fijos.",
+			"Suelta el aire y extiende los codos para subir la banda por encima de la cabeza hasta casi estirar los brazos.",
+			"Aprieta los tríceps arriba.",
+			"Inspira y dobla despacio los codos para bajar las manos por detrás de la cabeza.",
+			"Mantén la banda en tensión en todo momento.",
+			"Repite las repeticiones controlando el movimiento."
+		],
+		"cues": [
+			"Codos cerca de las orejas.",
+			"Brazos fijos.",
+			"Extiende del todo.",
+			"Controla la bajada.",
+			"Core tenso."
+		],
+		"mistakes": [
+			"Abrir los codos hacia fuera.",
+			"Arquear la zona lumbar.",
+			"Coger impulso con los hombros.",
+			"Recorrido incompleto.",
+			"Dejar que la banda vuelva de golpe."
+		]
+	},
+	"resistance-band-pallof-hold": {
+		"description": "Ejercicio isométrico antirrotación para el core con banda elástica que trabaja oblicuos y abdominales profundos para estabilizar la columna y prevenir lesiones; mejora el rendimiento en los ejercicios compuestos.",
+		"breathing": "Inspira hondo para tensar el core antes de empujar; suelta el aire despacio mientras aguantas, sin perder la presión abdominal.",
+		"safety": [
+			"Usa un anclaje firme para que la banda no se suelte.",
+			"Elige una banda con la que mantengas la técnica.",
+			"Evítalo si tienes dolor agudo en la espalda baja.",
+			"Revisa que la banda no esté dañada antes de usarla.",
+			"Para si notas un dolor punzante en el core o los hombros."
+		],
+		"steps": [
+			"Sepárate del anclaje hasta que la banda quede en tensión.",
+			"Tensa el core y aprieta los glúteos.",
+			"Empuja las manos rectas hacia delante hasta extender del todo los brazos.",
+			"Aguanta la posición sin girar el torso.",
+			"Respira de forma regular mientras resistes el tirón.",
+			"Vuelve despacio con las manos al pecho.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Tensa como si fueras a recibir un golpe.",
+			"Cadera y hombros al frente.",
+			"Mirada al frente, sin girar.",
+			"Aprieta los glúteos para estabilizarte.",
+			"Hombros abajo y atrás."
+		],
+		"mistakes": [
+			"Dejar que el torso gire hacia el anclaje.",
+			"Arquear o redondear la zona lumbar.",
+			"Encoger los hombros.",
+			"Inclinarse lejos de la banda.",
+			"Aguantar la respiración demasiado tiempo."
+		]
+	},
+	"resistance-band-pallof-press": {
+		"description": "Ejercicio antirrotación con banda elástica que trabaja oblicuos y transverso del abdomen para dar estabilidad al core y resistir las fuerzas de rotación; se usa para prevenir lesiones y ganar fuerza funcional.",
+		"breathing": "Inspira para tensar el core antes de empujar; suelta el aire al extender los brazos y aguantar.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla.",
+			"Usa un anclaje estable que no se mueva.",
+			"Empieza con poca resistencia hasta dominar la técnica.",
+			"Para si notas dolor en la zona lumbar."
+		],
+		"steps": [
+			"Tensa el core y aprieta los glúteos.",
+			"Empuja la banda recta hacia delante hasta extender del todo los brazos.",
+			"Resiste el tirón de rotación para mantener el torso al frente.",
+			"Aguanta los brazos extendidos 2 segundos.",
+			"Vuelve despacio con las manos al pecho sin dejar de resistir.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Tensa como si fueras a recibir un golpe.",
+			"Cadera y hombros al frente.",
+			"Empuja recto, sin desviarte.",
+			"Columna neutra."
+		],
+		"mistakes": [
+			"Girar el torso hacia el anclaje.",
+			"Arquear la zona lumbar.",
+			"Coger impulso en vez de controlar.",
+			"Subir los hombros."
+		]
+	},
+	"resistance-band-pallof-press-walk-out": {
+		"description": "Ejercicio dinámico antirrotación para el core con banda elástica que pone a prueba la estabilidad mientras te alejas del anclaje. Trabaja abdominales y oblicuos para ganar fuerza y control en la rotación.",
+		"breathing": "Inspira antes de empezar a alejarte; suelta el aire despacio sin dejar de tensar el core durante todo el movimiento.",
+		"safety": [
+			"Comprueba que el anclaje está bien sujeto y es estable.",
+			"Para de inmediato si notas un dolor punzante en la zona lumbar.",
+			"No dejes que la banda vuelva de golpe hacia el cuerpo."
+		],
+		"steps": [
+			"Tensa bien el core, con los brazos rectos delante del pecho.",
+			"Aléjate del anclaje con pasos cortos y controlados, aumentando la tensión de la banda.",
+			"Resiste el tirón de la banda para que el torso no gire hacia el anclaje.",
+			"Cuando llegues a la distancia máxima, vuelve despacio hacia el anclaje.",
+			"Mantén el core tenso y los brazos rectos durante todo el movimiento."
+		],
+		"cues": [
+			"Core bien tenso",
+			"Brazos rectos al frente",
+			"Resiste el giro",
+			"Pasos cortos y controlados",
+			"Hombros al frente"
+		],
+		"mistakes": [
+			"Dejar que el torso gire",
+			"Doblar los codos",
+			"Pasos demasiado largos o rápidos",
+			"Inclinarse lejos del anclaje"
+		]
+	},
+	"resistance-band-pull-through": {
+		"description": "Bisagra de cadera con una banda elástica anclada detrás de ti que trabaja glúteos e isquiotibiales para fortalecer la cadena posterior; se usa para ganar masa y potencia y para calentar, con tensión constante.",
+		"breathing": "Inspira al llevar la cadera atrás, tensa el core y suelta el aire con fuerza al llevar la cadera adelante.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Fija bien el anclaje para que no se suelte",
+			"No estires la banda más de 2,5 veces su longitud",
+			"Mantén la columna neutra para proteger la zona lumbar",
+			"Usa un ritmo controlado para no dar tirones",
+			"Quítate joyas con aristas para no romper la banda"
+		],
+		"steps": [
+			"Flexiona la cadera y lleva los glúteos atrás, hacia el anclaje.",
+			"Mantén la columna neutra y las rodillas un poco flexionadas al bajar el torso.",
+			"Nota el estiramiento en los isquiotibiales sin redondear la espalda.",
+			"Lleva la cadera adelante apretando los glúteos.",
+			"Extiende del todo la cadera arriba sin perder la tensión del core.",
+			"Vuelve con control a la posición de bisagra.",
+			"Repite las repeticiones."
+		],
+		"cues": [
+			"Cadera atrás",
+			"Aprieta fuerte los glúteos",
+			"Brazos rectos",
+			"Columna siempre neutra",
+			"Empuja con la cadera",
+			"Core bien tenso"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Tirar con los brazos",
+			"Hiperextender arriba",
+			"Hacer sentadilla en vez de bisagra",
+			"Dejar que la banda vuelva de golpe",
+			"Inclinarse demasiado hacia delante"
+		]
+	},
+	"resistance-band-pull-up": {
+		"description": "Tirón vertical asistido con una banda elástica en la barra de dominadas que trabaja dorsales y bíceps para ganar fuerza de tirón en el tren superior; se progresa cambiando el grosor de la banda.",
+		"breathing": "Inspira al bajar; suelta el aire al subir y mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Revisa que la banda no esté rota",
+			"Sujeta bien la banda",
+			"No hagas kipping",
+			"Coloca bien la rodilla para que la banda no salte"
+		],
+		"steps": [
+			"Tensa el core y lleva los hombros atrás.",
+			"Lleva los codos hacia abajo y atrás para subir hasta que la barbilla pase la barra.",
+			"Aprieta los dorsales arriba.",
+			"Baja despacio y con control.",
+			"Extiende del todo los brazos abajo antes de la siguiente repetición."
+		],
+		"cues": [
+			"Codos abajo",
+			"Junta las escápulas",
+			"Cuerpo recto",
+			"Controla la bajada"
+		],
+		"mistakes": [
+			"Balancear el cuerpo",
+			"Recorrido parcial",
+			"Encoger los hombros",
+			"Agarre demasiado abierto"
+		]
+	},
+	"resistance-band-push-up": {
+		"description": "Variante de la flexión con una banda elástica cerrada sobre la parte alta de la espalda que añade resistencia variable y trabaja pecho, hombros y tríceps para ganar fuerza en el tren superior y estabilidad en el core.",
+		"breathing": "Inspira al bajar; suelta el aire al subir. Tensa el core antes de cada repetición.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla.",
+			"Elige una banda con la resistencia adecuada.",
+			"Para si notas dolor de hombro o muñeca.",
+			"Evítalo si tienes una lesión aguda en el tren superior.",
+			"No estires la banda de más."
+		],
+		"steps": [
+			"Inspira y dobla los codos para bajar el pecho hacia el suelo, con los codos a 45 grados.",
+			"Haz una breve pausa abajo, con los brazos paralelos al suelo.",
+			"Suelta el aire y empuja con las palmas para extender los brazos y volver arriba.",
+			"Aprieta el pecho arriba sin bloquear los codos.",
+			"Mantén el core activo y el cuerpo recto en todo momento.",
+			"Repite las repeticiones sin perder el control."
+		],
+		"cues": [
+			"Cuerpo en línea recta.",
+			"Codos a 45 grados.",
+			"Aprieta el pecho arriba.",
+			"Core bien tenso.",
+			"Empuja con la base de las manos."
+		],
+		"mistakes": [
+			"Arquear la zona lumbar.",
+			"Abrir mucho los codos.",
+			"Hundir la cadera.",
+			"No bajar lo suficiente.",
+			"Dejar que la banda se escurra."
+		]
+	},
+	"resistance-band-rear-delt-fly": {
+		"name": "Apertura invertida de pie con banda elástica",
+		"description": "Ejercicio de aislamiento con banda elástica que trabaja el deltoides posterior para dar estabilidad al hombro y mejorar la postura; la tensión constante lo convierte en una alternativa a la polea que cuida las articulaciones.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al separar las bandas mientras tensas el core.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Evítalo si tienes dolor agudo de hombro",
+			"Empieza con poca resistencia hasta dominar la técnica",
+			"Mantén la columna neutra para no cargar la zona lumbar"
+		],
+		"steps": [
+			"Con los codos un poco flexionados, tira de las bandas hacia fuera y hacia atrás.",
+			"Junta las escápulas cuando las manos lleguen a los lados.",
+			"Haz una breve pausa en la contracción máxima.",
+			"Vuelve despacio a la posición inicial resistiendo el tirón de la banda.",
+			"Mantén el cuerpo erguido y el core activo en todo momento."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Hombros abajo",
+			"Codos un poco flexionados",
+			"Pecho arriba",
+			"Tirón controlado"
+		],
+		"mistakes": [
+			"Encoger los hombros",
+			"Coger impulso",
+			"Redondear la espalda",
+			"Bloquear los codos",
+			"Dejar la banda floja"
+		]
+	},
+	"resistance-band-reverse-curl": {
+		"description": "Ejercicio con banda elástica y agarre prono que trabaja antebrazos y braquial para ganar fuerza de agarre y masa en los brazos; su tensión variable es ideal para entrenar en casa.",
+		"breathing": "Inspira al bajar; suelta el aire al subir. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Empieza con una banda suave hasta dominar la técnica.",
+			"Evítalo si tienes dolor agudo de muñeca o codo.",
+			"Mantén el cuerpo erguido para no cargar la zona lumbar."
+		],
+		"steps": [
+			"Suelta el aire y sube las manos hacia los hombros doblando los codos.",
+			"Mantén los codos pegados a los costados y las muñecas rectas.",
+			"Aprieta los antebrazos arriba.",
+			"Inspira y baja las manos despacio a la posición inicial.",
+			"Controla la tensión de la banda en todo momento."
+		],
+		"cues": [
+			"Codos pegados al cuerpo.",
+			"Muñecas neutras y rectas.",
+			"Aprieta arriba.",
+			"Controla la bajada.",
+			"Sin balanceos."
+		],
+		"mistakes": [
+			"Subir con impulso.",
+			"Doblar las muñecas hacia atrás.",
+			"Abrir los codos.",
+			"Echarse atrás para ayudarse."
+		]
+	},
+	"resistance-band-reverse-lunge": {
+		"description": "Ejercicio unilateral de tren inferior con banda elástica que trabaja glúteos, cuádriceps e isquiotibiales para ganar fuerza, equilibrio y coordinación; castiga menos las rodillas que la zancada hacia delante.",
+		"breathing": "Inspira al bajar en la zancada; tensa el core y suelta el aire al subir.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Comprueba que el anclaje es estable",
+			"Evítalo si tienes una lesión aguda de rodilla o cadera",
+			"Controla el movimiento para que la banda no dé un latigazo",
+			"Mantén la columna neutra",
+			"Para si notas un dolor que vaya más allá del cansancio normal"
+		],
+		"steps": [
+			"Da un paso largo atrás con un pie y apoya la parte delantera.",
+			"Dobla las dos rodillas para bajar hasta que el muslo delantero quede paralelo al suelo.",
+			"Mantén la espinilla delantera vertical y la rodilla de atrás justo por encima del suelo.",
+			"Empuja con el talón delantero para extender las rodillas y volver a la posición inicial.",
+			"Resiste el tirón de la banda hacia delante para mantener el cuerpo erguido.",
+			"Cambia de pierna al terminar las repeticiones o alterna en cada paso."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodilla delantera sobre el pie",
+			"Empuja con el talón delantero",
+			"Core tenso",
+			"Torso erguido",
+			"Paso atrás controlado"
+		],
+		"mistakes": [
+			"La rodilla se va hacia dentro",
+			"Inclinarse demasiado hacia delante",
+			"La rodilla delantera pasa mucho la punta del pie",
+			"Bajar con prisas",
+			"No tensar el core",
+			"Pasos de distinta longitud"
+		]
+	},
+	"resistance-band-seated-row": {
+		"description": "Tirón horizontal sentado con banda elástica que trabaja dorsales, romboides y trapecio para fortalecer la parte alta de la espalda y mejorar la postura; una alternativa portátil al remo en polea.",
+		"breathing": "Inspira al extender los brazos; suelta el aire al tirar de la banda hacia el torso mientras tensas el core.",
+		"safety": [
+			"Pasa bien la banda por los pies para que no se escape",
+			"Evítalo si tienes dolor agudo de hombro o de espalda",
+			"Usa una banda con la que mantengas la técnica"
+		],
+		"steps": [
+			"Tensa el core y siéntate erguido con el pecho fuera.",
+			"Tira de la banda hacia la cintura doblando los codos y juntando las escápulas.",
+			"Mantén los codos pegados a los costados durante todo el tirón.",
+			"Haz una breve pausa en la contracción máxima.",
+			"Extiende despacio los brazos hasta la posición inicial sin perder la tensión."
+		],
+		"cues": [
+			"Junta las escápulas",
+			"Codos pegados",
+			"Pecho arriba, erguido",
+			"Controla la vuelta"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Encoger los hombros",
+			"Tirar con impulso",
+			"Dejar que la banda vuelva de golpe"
+		]
+	},
+	"resistance-band-seated-single-arm-row": {
+		"description": "Tirón horizontal unilateral sentado con banda elástica que trabaja dorsales, romboides y bíceps para fortalecer la espalda y corregir descompensaciones; mejora la postura y la estabilidad del hombro con una tensión progresiva.",
+		"breathing": "Inspira al volver y suelta el aire al tirar de la banda hacia atrás, con el core tenso todo el tiempo.",
+		"safety": [
+			"Sujeta bien la banda para que no vuelva de golpe",
+			"Elige una banda con la que mantengas la técnica",
+			"Evítalo si tienes una lesión aguda de espalda o de hombro",
+			"Mantén la muñeca recta para no forzarla",
+			"Para si notas un dolor punzante"
+		],
+		"steps": [
+			"Suelta el aire y tira de la banda hacia el costado llevando el codo atrás.",
+			"Lleva la escápula hacia la columna al final del tirón.",
+			"Haz una breve pausa sin perder la tensión.",
+			"Inspira y extiende despacio el brazo hasta la posición inicial.",
+			"Controla la vuelta de la banda sin que tire de golpe.",
+			"Cambia de lado al terminar las repeticiones con un brazo."
+		],
+		"cues": [
+			"Codo pegado al cuerpo",
+			"Junta las escápulas",
+			"Erguido, pecho arriba",
+			"Controla la vuelta",
+			"Core tenso para no girar"
+		],
+		"mistakes": [
+			"Redondear la espalda",
+			"Coger impulso en vez de controlar",
+			"Encoger los hombros",
+			"Dejar que el torso gire",
+			"No extender del todo el brazo"
+		]
+	},
+	"resistance-band-seated-wood-chop": {
+		"description": "Ejercicio de rotación sentado con banda elástica que trabaja oblicuos y abdominales para ganar fuerza de rotación y estabilidad; ideal para el entrenamiento funcional y para trabajar el core.",
+		"breathing": "Suelta el aire al girar; inspira al volver a la posición inicial mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja",
+			"Usa una banda con la resistencia adecuada",
+			"Fija bien el anclaje",
+			"Para si notas molestias en la columna"
+		],
+		"steps": [
+			"Gira el torso hacia el lado contrario al anclaje mientras llevas la banda en diagonal por delante del cuerpo.",
+			"Extiende del todo los brazos hacia la cadera contraria, con los codos un poco flexionados.",
+			"Contrae los oblicuos al final del movimiento.",
+			"Inspira y deshaz el movimiento resistiendo el tirón de la banda hasta la posición inicial.",
+			"Mantén la columna neutra en todo momento."
+		],
+		"cues": [
+			"Empieza desde el core",
+			"Mirada en las manos",
+			"Brazos rectos",
+			"Core bien tenso",
+			"Columna siempre neutra"
+		],
+		"mistakes": [
+			"Mover solo con los brazos y no con el torso",
+			"Redondear la espalda",
+			"Dejar que la banda vuelva de golpe",
+			"Coger demasiado impulso"
+		]
+	},
+	"resistance-band-shoulder-external-rotation": {
+		"description": "Ejercicio de aislamiento con banda elástica para los rotadores externos del hombro que mejora la estabilidad y previene lesiones; se usa mucho para calentar, en rehabilitación y como trabajo accesorio.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al rotar hacia fuera. Tensa el core antes de cada repetición.",
+		"safety": [
+			"Para si notas dolor de hombro",
+			"Empieza con poca resistencia",
+			"Evítalo si tienes una lesión aguda de hombro",
+			"Consulta a un profesional si estás en rehabilitación",
+			"Mantén la muñeca neutra para no forzarla",
+			"Comprueba que el anclaje está bien sujeto para que no se suelte"
+		],
+		"steps": [
+			"Tensa el core y mantén el cuerpo erguido.",
+			"Gira despacio el antebrazo hacia fuera, alejándolo del cuerpo.",
+			"Mantén el codo pegado al costado en todo momento.",
+			"Haz una breve pausa en la máxima rotación externa.",
+			"Vuelve con control a la posición inicial resistiendo la banda.",
+			"Cambia de lado al terminar las repeticiones.",
+			"Repite las series que quieras."
+		],
+		"cues": [
+			"Codo pegado al costado",
+			"Gira solo desde el hombro",
+			"Muñeca neutra",
+			"Core tenso, sin girar el torso",
+			"Lento y controlado",
+			"Hombros abajo y atrás"
+		],
+		"mistakes": [
+			"Separar el codo del cuerpo",
+			"Coger impulso o dar tirones",
+			"Encoger los hombros",
+			"Girar el torso para ayudarse",
+			"Dejar que la banda vuelva de golpe",
+			"Mala postura o encorvarse"
+		]
+	},
+	"resistance-band-shoulder-internal-rotation": {
+		"description": "Ejercicio con banda elástica que aísla el subescapular y el manguito rotador para dar estabilidad al hombro y prevenir lesiones; se usa mucho en rehabilitación para fortalecer el manguito rotador.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al rotar hacia dentro mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro o pinzamiento",
+			"Calienta antes los hombros",
+			"Usa poca resistencia hasta dominar la técnica",
+			"Para si notas molestias en la articulación",
+			"Consulta a un profesional si vienes de una lesión"
+		],
+		"steps": [
+			"Tensa el core y mantén el cuerpo erguido.",
+			"Mantén el codo fijo en el costado y el brazo quieto.",
+			"Gira el antebrazo hacia dentro, hacia el ombligo, contra la resistencia de la banda.",
+			"Haz una breve pausa al final del recorrido apretando el hombro.",
+			"Vuelve despacio y con control a la posición inicial.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Codo pegado al costado",
+			"Brazo quieto",
+			"Aprieta al final",
+			"Controla la vuelta",
+			"Erguido"
+		],
+		"mistakes": [
+			"Balancearse con impulso",
+			"Separar el codo",
+			"Girar el torso",
+			"Encoger los hombros",
+			"Recorrido incompleto"
+		]
+	},
+	"resistance-band-shoulder-press": {
+		"description": "Press vertical con banda elástica que trabaja deltoides y tríceps para ganar fuerza, tamaño y estabilidad en los hombros; la resistencia aumenta arriba, lo que exige más al músculo.",
+		"breathing": "Inspira al bajar; suelta el aire al empujar por encima de la cabeza mientras tensas el core.",
+		"safety": [
+			"Pisa bien la banda para que no se escape",
+			"Elige una banda con la resistencia adecuada",
+			"Para si notas dolor de hombro",
+			"Mantén la columna neutra en todo momento"
+		],
+		"steps": [
+			"Suelta el aire y empuja las manos hacia arriba hasta casi estirar los brazos por encima de la cabeza.",
+			"Mantén las muñecas rectas y los codos algo adelantados.",
+			"Mantén el core tenso para no arquear la espalda.",
+			"Inspira y baja las manos despacio hasta la altura de los hombros.",
+			"Controla la bajada para mantener la banda en tensión."
+		],
+		"cues": [
+			"Empuja con los hombros",
+			"Core tenso",
+			"Empuja en vertical",
+			"Sin arquear la espalda"
+		],
+		"mistakes": [
+			"Bloquear los codos arriba",
+			"Arquear la espalda",
+			"Coger impulso en vez de controlar",
+			"Dejar que la banda vuelva de golpe"
+		]
+	},
+	"resistance-band-shrug": {
+		"description": "Elevación de hombros con banda elástica que trabaja el trapecio superior para fortalecer la parte alta de la espalda y mejorar la postura; adecuado para entrenar en casa y para la rehabilitación.",
+		"breathing": "Inspira al bajar los hombros; suelta el aire al subirlos y apretar.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"No estires la banda más de 2,5 veces su longitud",
+			"Mantén la columna neutra para no forzarla",
+			"Para si notas un dolor punzante en el cuello o el hombro"
+		],
+		"steps": [
+			"Sube los hombros en vertical hacia las orejas.",
+			"Junta las escápulas arriba.",
+			"Aguanta un momento la contracción.",
+			"Baja los hombros despacio a la posición inicial.",
+			"Mantén los brazos rectos en todo momento."
+		],
+		"cues": [
+			"Brazos rectos",
+			"Junta las escápulas",
+			"Solo suben los hombros",
+			"Mirada al frente",
+			"Activa el core"
+		],
+		"mistakes": [
+			"Doblar los codos al subir",
+			"Girar los hombros hacia delante o atrás",
+			"Dejar la banda floja",
+			"Dar tirones"
+		]
+	},
+	"resistance-band-side-lying-clamshell": {
+		"description": "Ejercicio con banda elástica que trabaja el glúteo medio y los abductores de cadera para ganar estabilidad y fuerza en la cadera; se usa mucho en rehabilitación, para activar el glúteo y para calentar.",
+		"breathing": "Suelta el aire al subir la rodilla e inspira al bajarla.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de cadera o rodilla",
+			"Mantén la columna neutra",
+			"Usa una banda más suave si hace falta"
+		],
+		"steps": [
+			"Tensa el core y mantén una cadera sobre la otra.",
+			"Aprieta los glúteos y sube la rodilla de arriba sin separar los pies.",
+			"Haz una breve pausa arriba.",
+			"Baja despacio y con control la rodilla de arriba.",
+			"Repite las repeticiones y cambia de lado."
+		],
+		"cues": [
+			"Cadera apilada",
+			"Pies juntos",
+			"Aprieta la parte externa de la cadera",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Echar la cadera hacia atrás",
+			"Separar los pies",
+			"Arquear la zona lumbar"
+		]
+	},
+	"resistance-band-side-lying-hip-abduction": {
+		"description": "Abducción de cadera tumbado de lado con banda elástica que trabaja glúteo medio y menor para mejorar la estabilidad de la cadera y el equilibrio; se usa en rehabilitación y acondicionamiento para prevenir lesiones de rodilla y cadera.",
+		"breathing": "Inspira al bajar la pierna; suelta el aire al subirla y apretar el glúteo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de cadera",
+			"Empieza con una banda suave",
+			"Mantén la columna neutra",
+			"Para si notas molestias en la zona lumbar"
+		],
+		"steps": [
+			"Tensa el core para estabilizar la pelvis.",
+			"Sube la pierna de arriba recta contra la resistencia de la banda, guiando con el talón.",
+			"Mantén las puntas de los pies al frente y una cadera sobre la otra.",
+			"Haz una breve pausa arriba apretando el glúteo.",
+			"Baja despacio la pierna a la posición inicial.",
+			"Cambia de lado al terminar las repeticiones."
+		],
+		"cues": [
+			"Cadera apilada",
+			"Guía con el talón",
+			"Core tenso",
+			"Sin girar la cadera"
+		],
+		"mistakes": [
+			"Echar la cadera hacia delante o atrás",
+			"Coger impulso",
+			"Doblar la rodilla de arriba",
+			"Levantar la pierna de abajo"
+		]
+	},
+	"resistance-band-single-arm-bicep-curl": {
+		"description": "Ejercicio de aislamiento a un brazo con banda elástica que trabaja el bíceps para ganar masa y fuerza y ayuda a corregir descompensaciones; adecuado para entrenar en casa o de viaje.",
+		"breathing": "Inspira al bajar la banda y suelta el aire al subir mientras tensas el core.",
+		"safety": [
+			"Revisa que la banda no esté dañada antes de usarla",
+			"Elige una resistencia con la que mantengas la técnica",
+			"Evítalo si tienes dolor agudo de codo",
+			"Tensa el core para proteger la zona lumbar"
+		],
+		"steps": [
+			"Mantén el codo pegado al costado y el brazo quieto.",
+			"Sube la mano hacia el hombro flexionando el codo.",
+			"Aprieta el bíceps arriba.",
+			"Baja la mano despacio a la posición inicial.",
+			"Cambia de brazo al terminar las repeticiones de un lado."
+		],
+		"cues": [
+			"Codo pegado al costado",
+			"Aprieta arriba",
+			"Controla la bajada",
+			"Muñeca recta",
+			"Sin balanceos"
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso",
+			"Adelantar el codo",
+			"Doblar las muñecas",
+			"Recorrido parcial"
+		]
+	},
+	"resistance-band-single-arm-chest-fly": {
+		"description": "Ejercicio unilateral con banda elástica que trabaja el pectoral mayor para ganar masa y fuerza en el pecho y mejora el equilibrio muscular y la estabilidad del core gracias a la tensión constante.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al cruzar el brazo por delante del cuerpo. Tensa el core antes de cada repetición.",
+		"safety": [
+			"Fija bien el anclaje",
+			"Usa una banda suave hasta dominar la técnica",
+			"No lleves el brazo por detrás del cuerpo",
+			"Para si notas dolor de hombro"
+		],
+		"steps": [
+			"Tensa el core y mantén los hombros abajo.",
+			"Suelta el aire y lleva el brazo en arco por delante del cuerpo hasta el centro, apretando el pecho.",
+			"Aguanta un momento la contracción máxima.",
+			"Inspira y vuelve despacio a la posición inicial resistiendo la banda.",
+			"Cambia de lado al terminar las repeticiones.",
+			"Mantén el codo un poco flexionado en todo momento."
+		],
+		"cues": [
+			"Aprieta fuerte el pecho",
+			"Codo fijo y sin bloquear",
+			"Core tenso, sin girar",
+			"Hombros abajo",
+			"En arco, sin balanceo"
+		],
+		"mistakes": [
+			"Girar el torso hacia el brazo que trabaja",
+			"Bloquear los codos",
+			"Encoger los hombros",
+			"Dejar que la banda vuelva sin control",
+			"Estirar de más el hombro al empezar"
+		]
+	},
+	"resistance-band-single-arm-incline-chest-press": {
+		"description": "Press inclinado a un brazo con banda elástica que trabaja la parte alta del pecho y la parte delantera del hombro para ganar fuerza en el tren superior y corregir descompensaciones, con el core activo para mantener la estabilidad.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al empujar hacia delante.",
+		"safety": [
+			"Comprueba el anclaje antes de empezar.",
+			"Evítalo si tienes una lesión aguda de hombro.",
+			"Usa una banda con la que mantengas el control.",
+			"Mantén el cuello neutro para no forzarlo."
+		],
+		"steps": [
+			"Tensa el core y junta las escápulas.",
+			"Suelta el aire y empuja la banda hacia delante y arriba hasta casi extender el brazo, con la mano yendo un poco hacia el centro.",
+			"Aprieta el pecho arriba.",
+			"Inspira y vuelve despacio a la posición inicial controlando la banda.",
+			"Cambia de lado al terminar las repeticiones con un brazo."
+		],
+		"cues": [
+			"Core tenso para no girar.",
+			"Codos atrás y abiertos.",
+			"Escápulas abajo.",
+			"Empuja hacia el centro para activar el pecho.",
+			"Cuello neutro."
+		],
+		"mistakes": [
+			"Dejar que el torso gire.",
+			"Encoger los hombros.",
+			"Abrir demasiado los codos.",
+			"Empujar con impulso.",
+			"Recorrido incompleto."
+		]
+	},
+	"resistance-band-single-arm-lat-pull-down": {
+		"description": "Tirón vertical unilateral con una banda elástica anclada por encima de la cabeza que trabaja dorsales y bíceps para fortalecer la espalda y corregir descompensaciones; se usa mucho como alternativa portátil al jalón en máquina.",
+		"breathing": "Inspira al extender el brazo hacia arriba; suelta el aire al tirar de la banda hacia abajo.",
+		"safety": [
+			"Comprueba que la banda está bien anclada a un objeto estable.",
+			"Revisa que la banda no esté rota ni desgastada antes de usarla."
+		],
+		"steps": [
+			"Empieza el movimiento bajando la escápula.",
+			"Lleva el codo hacia la cadera, pegado al torso.",
+			"Aprieta bien el dorsal al final del movimiento.",
+			"Extiende despacio el brazo hasta la posición inicial, resistiendo el tirón de la banda.",
+			"Mantén el torso estable y no gires la columna."
+		],
+		"cues": [
+			"Codo a la cadera",
+			"Hombro abajo",
+			"Controla la vuelta",
+			"Pecho arriba"
+		],
+		"mistakes": [
+			"Encoger los hombros",
+			"Coger impulso",
+			"Girar el torso",
+			"Abrir el codo"
+		]
+	},
+	"resistance-band-single-arm-overhead-press": {
+		"description": "Press vertical unilateral con banda elástica que trabaja deltoides y tríceps para ganar fuerza y estabilidad en el hombro y corregir descompensaciones.",
+		"breathing": "Inspira al bajar la banda y suelta el aire al empujar hacia arriba mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de hombro",
+			"Empieza con una banda suave hasta dominar la técnica",
+			"Mantén el core activo para proteger la columna",
+			"No des tirones a la banda",
+			"Consulta a un profesional si lo usas en rehabilitación"
+		],
+		"steps": [
+			"Tensa el core y mantén el cuerpo erguido.",
+			"Empuja la mano hacia el techo hasta extender del todo el brazo sin bloquear el codo.",
+			"Mantén la muñeca recta y el core tenso en todo momento.",
+			"Baja la mano despacio y con control hasta la altura del hombro.",
+			"Cambia de brazo al terminar las repeticiones de un lado."
+		],
+		"cues": [
+			"Core tenso",
+			"Codo cerca del cuerpo",
+			"Empuja en vertical",
+			"Columna neutra",
+			"Muñeca alineada"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"Balancear la banda",
+			"Bloquear los codos",
+			"Inclinarse hacia un lado",
+			"Coger impulso"
+		]
+	},
+	"resistance-band-single-arm-overhead-tricep-extension": {
+		"description": "Ejercicio de aislamiento a un brazo con banda elástica que trabaja el tríceps para ganar fuerza y definición en los brazos; se hace por encima de la cabeza para insistir en la cabeza larga.",
+		"breathing": "Suelta el aire al extender e inspira al bajar mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de codo o de hombro",
+			"Usa una banda que puedas controlar del todo",
+			"No bloquees los codos",
+			"Mantén la espalda recta"
+		],
+		"steps": [
+			"Suelta el aire y extiende el codo para estirar el brazo por encima de la cabeza, sin mover el brazo.",
+			"Aprieta el tríceps con el brazo extendido.",
+			"Inspira y dobla despacio el codo para bajar la banda por detrás de la cabeza.",
+			"Mantén el core activo y la columna neutra en todo momento.",
+			"Cambia de brazo al terminar las repeticiones de un lado."
+		],
+		"cues": [
+			"Codo pegado a la cabeza",
+			"Brazo quieto",
+			"Core tenso",
+			"Baja con control",
+			"Aprieta arriba"
+		],
+		"mistakes": [
+			"Abrir los codos hacia fuera",
+			"Coger impulso o dar tirones",
+			"Arquear la zona lumbar",
+			"Bloquear los codos arriba",
+			"Recorrido incompleto"
+		]
+	},
+	"resistance-band-single-arm-tricep-pushdown": {
+		"description": "Extensión de tríceps hacia abajo a un brazo con banda elástica que aísla el tríceps para ganar fuerza y masa; corrige descompensaciones con tensión constante y sirve como alternativa a la polea.",
+		"breathing": "Inspira al volver a la posición inicial; suelta el aire al extender el brazo.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de codo",
+			"Usa una banda con la tensión adecuada",
+			"Para si notas molestias en el hombro",
+			"Comprueba que el anclaje es estable"
+		],
+		"steps": [
+			"Da un paso atrás para tensar la banda y mantén el brazo fijo pegado al torso.",
+			"Suelta el aire y extiende el codo para llevar la banda hacia abajo hasta estirar el brazo.",
+			"Aprieta el tríceps con el brazo extendido.",
+			"Inspira y dobla despacio el codo hasta volver a 90 grados.",
+			"Mantén la columna neutra y el core activo.",
+			"Cambia de brazo al terminar las repeticiones."
+		],
+		"cues": [
+			"Codos pegados a los costados",
+			"Aprieta abajo",
+			"Controla la vuelta",
+			"Core tenso",
+			"Extiende del todo"
+		],
+		"mistakes": [
+			"Mover los codos",
+			"Coger impulso",
+			"Recorrido parcial",
+			"Inclinarse demasiado hacia delante",
+			"Agarrar con demasiada fuerza"
+		]
+	},
+	"resistance-band-single-leg-glute-bridge": {
+		"description": "Puente de glúteos a una pierna con una banda elástica alrededor de los muslos que trabaja glúteos e isquiotibiales para ganar fuerza y estabilidad en el tren inferior y corregir descompensaciones; se ajusta con la tensión de la banda o elevando el pie.",
+		"breathing": "Inspira al bajar la cadera; suelta el aire al subir y apretar los glúteos.",
+		"safety": [
+			"No hiperextiendas la zona lumbar",
+			"Elige una banda con la tensión adecuada",
+			"Consulta a un profesional si tienes problemas de espalda baja o de cadera"
+		],
+		"steps": [
+			"Tensa el core y pega la zona lumbar al suelo.",
+			"Empuja con el talón del pie apoyado para subir la cadera.",
+			"Aprieta los glúteos arriba hasta formar una línea recta de los hombros a la rodilla.",
+			"Lleva las rodillas hacia fuera contra la banda para mantener la tensión.",
+			"Aguanta un momento arriba.",
+			"Baja la cadera despacio y con control a la posición inicial."
+		],
+		"cues": [
+			"Empuja con el talón",
+			"Aprieta fuerte los glúteos",
+			"Cadera nivelada",
+			"Rodillas hacia fuera",
+			"Core tenso"
+		],
+		"mistakes": [
+			"Arquear la zona lumbar",
+			"La cadera cae hacia un lado",
+			"Rodillas hacia dentro",
+			"Subir con impulso"
+		]
+	},
+	"resistance-band-split-squat": {
+		"name": "Sentadilla dividida con banda elástica",
+		"description": "Ejercicio unilateral de tren inferior con banda elástica y los pies escalonados que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza, estabilidad y equilibrio; se ajusta con la tensión de la banda o elevando un pie.",
+		"breathing": "Inspira al bajar y suelta el aire al subir mientras tensas el core.",
+		"safety": [
+			"Evítalo si tienes dolor agudo de rodilla",
+			"Usa una banda más suave si te cuesta mantener el equilibrio",
+			"No fuerces la profundidad si te causa molestias",
+			"Comprueba que la banda está bien sujeta",
+			"Para si notas tensión en la zona lumbar"
+		],
+		"steps": [
+			"Dobla las dos rodillas para bajar en vertical.",
+			"Baja hasta que el muslo delantero quede paralelo al suelo y la rodilla de atrás quede justo por encima.",
+			"Mantén la rodilla delantera sobre el tobillo y el muslo de atrás vertical.",
+			"Haz una breve pausa abajo.",
+			"Empuja con el talón delantero para extender rodillas y cadera y volver arriba.",
+			"Mantén el torso erguido y el core activo en todo momento.",
+			"Cambia de pierna al terminar las repeticiones."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Core tenso",
+			"Rodilla en línea con el pie",
+			"Empuja con el talón",
+			"Mantén el equilibrio"
+		],
+		"mistakes": [
+			"La rodilla delantera pasa la punta del pie",
+			"Inclinarse hacia delante",
+			"No bajar lo suficiente",
+			"La banda se escurre",
+			"Pies mal colocados"
+		]
+	}
+}
