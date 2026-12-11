@@ -5,7 +5,7 @@
   "appStoreUrl": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
   "facts": {
     "price": {
-      "value": "$15.99/month or $95.99/year, as listed on fitbod.me for web purchases. No standing lifetime plan",
+      "value": "$15.99 a month or $95.99 a year when bought on Fitbod’s website",
       "source": "https://fitbod.me/faqs/",
       "checked": "2026-12-11"
     },
@@ -15,7 +15,7 @@
       "checked": "2026-12-11"
     },
     "platforms": {
-      "value": "iPhone and Android apps, Apple Watch and Wear OS companion apps; web is for onboarding only. App Store also lists Mac and Vision Pro",
+      "value": "iPhone and Android apps, with Apple Watch and Wear OS companion apps; the web is for onboarding only",
       "source": "https://fitbod.me/faqs/",
       "checked": "2026-12-11"
     },
@@ -30,13 +30,13 @@
       "checked": "2026-12-11"
     },
     "appleHealth": {
-      "value": "Writes workouts, calories and heart rate; reads cardio workouts, heart rate and body measurements like weight and body fat",
+      "value": "Writes workouts, calories and heart rate; reads cardio workouts, calories and heart rate; syncs weight, body fat and other body measurements both ways",
       "source": "https://help.fitbod.me/hc/en-us/articles/360047357794-Apple-Health",
       "checked": "2026-12-11"
     },
     "export": {
-      "value": "Unknown",
-      "source": "",
+      "value": "No export in the app is documented; you can ask Fitbod for a copy of your data under its privacy policy",
+      "source": "https://fitbod.me/privacy-policy/",
       "checked": "2026-12-11"
     },
     "account": {
@@ -45,13 +45,13 @@
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "Account and workout data stored by Fitbod. Linked: health & fitness, contact info, IDs, usage, diagnostics, user content. Tracking: usage data",
+      "value": "App Store label: usage data is used to track you; health and fitness, contact info, identifiers, usage, diagnostics and user content are linked to you",
       "source": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
       "checked": "2026-12-11"
     },
     "ads": {
-      "value": "Unknown",
-      "source": "",
+      "value": "No: there’s no free version, and Fitbod says it charges a subscription instead of showing ads",
+      "source": "https://fitbod.me/cancel-fitbod/",
       "checked": "2026-12-11"
     }
   },
@@ -72,7 +72,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "Integrates with Strava and Health Connect, as well as Apple Health",
+      "value": "Integrates with Strava (on iPhone) and Health Connect (on Android), as well as Apple Health",
       "source": "https://fitbod.me/faqs/",
       "checked": "2026-12-11"
     }

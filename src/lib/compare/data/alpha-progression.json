@@ -5,7 +5,7 @@
   "appStoreUrl": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
   "facts": {
     "price": {
-      "value": "Pro: $12.99/month or $79.99/year (website and US App Store IAP list); yearly has a 14-day free trial for eligible new users",
+      "value": "Pro: $12.99 a month or $79.99 a year; the yearly plan has a 14-day free trial for eligible new users",
       "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
       "checked": "2026-12-11"
     },
@@ -15,8 +15,8 @@
       "checked": "2026-12-11"
     },
     "platforms": {
-      "value": "iPhone (iOS 15.6+, App Store lists it as iPhone only, also Vision Pro) and Android. No iPad-specific listing, web app, or watch app",
-      "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
+      "value": "iPhone and Android. No web app or watch app",
+      "source": "https://alphaprogression.com/en/blog/alpha-progression-pro-worth-it",
       "checked": "2026-12-11"
     },
     "appleWatch": {
@@ -30,7 +30,7 @@
       "checked": "2026-12-11"
     },
     "appleHealth": {
-      "value": "Syncs with Apple Health (Health Connect on Android); the listing does not say which data is read or written",
+      "value": "Syncs with Apple Health",
       "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
       "checked": "2026-12-11"
     },
@@ -40,12 +40,12 @@
       "checked": "2026-12-11"
     },
     "account": {
-      "value": "Not required: a guest account keeps data on the device; a free account syncs it to the cloud across devices",
+      "value": "Optional: use it as a guest with data kept on the device, or create a free account to sync to the cloud",
       "source": "https://alphaprogression.com/en/support",
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "Account data in vendor cloud, guest data on device. Label: tracks Purchases, Identifiers; linked: Fitness, Purchases, Email, Identifiers, Usage",
+      "value": "App Store label: purchases and identifiers are used to track you; fitness data, purchases, email, identifiers and usage data are linked to you",
       "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
       "checked": "2026-12-11"
     },

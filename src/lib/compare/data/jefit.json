@@ -5,7 +5,7 @@
   "appStoreUrl": "https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000",
   "facts": {
     "price": {
-      "value": "Elite costs $12.99/month or $69.99/year on jefit.com; no lifetime plan is listed. The App Store also shows legacy $6.99 and $39.99 tiers.",
+      "value": "Elite costs $12.99 a month or $69.99 a year; no lifetime plan is listed.",
       "source": "https://www.jefit.com/elite",
       "checked": "2026-12-11"
     },
@@ -20,12 +20,12 @@
       "checked": "2026-12-11"
     },
     "appleWatch": {
-      "value": "Watch app logs weight, reps and sets and runs rest and interval timers. Heart rate and calories need Elite; free tier gets 3 sessions.",
-      "source": "https://www.jefit.com/support/faq",
+      "value": "Watch app logs weight, reps and sets and runs rest and interval timers. Heart rate and calories need Elite; the free tier gets 3 watch sessions in total.",
+      "source": "https://www.jefit.com/elite",
       "checked": "2026-12-11"
     },
     "watchStandalone": {
-      "value": "No. FAQ: the watch app needs the phone nearby and syncs with the phone app in real time. The homepage says 'no phone needed'.",
+      "value": "No: the watch app needs the phone nearby.",
       "source": "https://www.jefit.com/support/faq",
       "checked": "2026-12-11"
     },
@@ -35,23 +35,23 @@
       "checked": "2026-12-11"
     },
     "export": {
-      "value": "Full workout history exports to CSV from the Progress tab calendar. The FAQ says export is available in every account (free).",
+      "value": "Full workout history exports to CSV.",
       "source": "https://www.jefit.com/features/log-track",
       "checked": "2026-12-11"
     },
     "account": {
-      "value": "Unknown",
-      "source": "",
+      "value": "You sign in with email, Apple, Google or Facebook.",
+      "source": "https://www.jefit.com/support/faq",
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "App Store label: Data Used to Track You is Usage Data. No Data Linked to You. Device ID is collected for third-party advertising (not linked).",
+      "value": "App Store label: usage data is used to track you; no data is linked to you; a device ID is collected for third-party advertising.",
       "source": "https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000",
       "checked": "2026-12-11"
     },
     "ads": {
-      "value": "Unknown",
-      "source": "",
+      "value": "Jefit’s privacy policy says it may show ads, through networks such as AdMob.",
+      "source": "https://www.jefit.com/privacy-policy",
       "checked": "2026-12-11"
     }
   },
@@ -85,7 +85,7 @@
     },
     {
       "value": "Free Apple Watch use is limited to 3 sessions in total; watch heart rate and calories need Elite.",
-      "source": "https://www.jefit.com/support/faq",
+      "source": "https://www.jefit.com/elite",
       "checked": "2026-12-11"
     },
     {

@@ -5,7 +5,7 @@
   "appStoreUrl": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
   "facts": {
     "price": {
-      "value": "Strong PRO: $4.99/month, $29.99/year, $99.99 lifetime (Strong PRO Forever), per the US App Store In-App Purchases list",
+      "value": "Strong PRO: $4.99 a month, $29.99 a year or $99.99 once for lifetime access (US App Store)",
       "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
       "checked": "2026-12-11"
     },
@@ -20,38 +20,38 @@
       "checked": "2026-12-11"
     },
     "appleWatch": {
-      "value": "Yes; edit weight and reps per set, warm-up sets, rest timers, and live heart rate and calories during a workout",
+      "value": "Yes: edit weight and reps per set, warm-up sets, timers, and live heart rate and calories",
       "source": "https://help.strongapp.io/article/222-strong-for-apple-watch",
       "checked": "2026-12-11"
     },
     "watchStandalone": {
-      "value": "Yes per the App Store listing: Apple Watch app logs workouts \"with or without your iPhone\"",
+      "value": "Yes: the Apple Watch app logs workouts with or without your iPhone",
       "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
       "checked": "2026-12-11"
     },
     "appleHealth": {
-      "value": "Yes; workouts appear in Apple Health (incl. Activity Rings), body weight/body fat and nutrition sync; direction per type not stated",
+      "value": "Yes: workouts (including Activity Rings), body weight, body fat and nutrition sync with Apple Health",
       "source": "https://help.strongapp.io/article/147-sync-with-apple-health",
       "checked": "2026-12-11"
     },
     "export": {
-      "value": "CSV export from in-app Settings on iOS and Android; the help article does not say whether it needs PRO",
+      "value": "CSV export of all data from Settings, on iPhone and Android",
       "source": "https://help.strongapp.io/article/235-export-workout-data",
       "checked": "2026-12-11"
     },
     "account": {
-      "value": "Required: all users are prompted to sign up for a Strong account before using the app",
+      "value": "Required: you sign up for a free Strong account before using the app",
       "source": "https://help.strongapp.io/article/143-strong-account",
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "Data backed up to vendor's Cloud Sync; label Data Linked to You: Health & Fitness, Purchases, Contact Info, Identifiers, Diagnostics, Other; no tracking section",
+      "value": "App Store label: health and fitness data, purchases, email, identifiers and diagnostics are linked to you; nothing is used to track you",
       "source": "https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577",
       "checked": "2026-12-11"
     },
     "ads": {
-      "value": "Unknown",
-      "source": "",
+      "value": "No ads",
+      "source": "https://help.strongapp.io/article/228-what-is-strong",
       "checked": "2026-12-11"
     }
   },
@@ -62,7 +62,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "Android app supports Health Connect (Strong 6.0 for Android, public beta per the help article)",
+      "value": "Android app works with Health Connect (in public beta)",
       "source": "https://help.strongapp.io/article/254-google-fit-health-connect-integration",
       "checked": "2026-12-11"
     },
@@ -72,7 +72,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "Syncs workouts across devices through Strong Cloud, kept tied to the account",
+      "value": "Syncs workouts across devices, including between iPhone and Android, through Strong Cloud",
       "source": "https://help.strongapp.io/article/143-strong-account",
       "checked": "2026-12-11"
     }

@@ -15,7 +15,8 @@ import type { FactKey } from './types';
  *   Alpha Progression has no watch app and is left out.
  * - Free: what the free version keeps without paying (Alpha Progression's
  *   own plans and unlimited logging, then Hevy's 4 routines and 3 months of
- *   stats, Strong's 3 routines, Jefit). Fitbod and StrongLifts have no free
+ *   stats, Strong's 3 routines, then Jefit, whose privacy policy says it
+ *   may show ads). Fitbod and StrongLifts have no free
  *   version and are left out.
  * - Gym app for iPhone: logging, planning and progression on iPhone, then
  *   Apple Watch, then price.

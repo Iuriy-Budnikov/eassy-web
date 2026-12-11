@@ -5,7 +5,7 @@
   "appStoreUrl": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
   "facts": {
     "price": {
-      "value": "Hevy Pro: $2.99/month, $23.99/year, $74.99 lifetime (site FAQ and US App Store); App Store also lists a second $3.99 monthly item",
+      "value": "Hevy Pro: $2.99 a month, $23.99 a year or $74.99 once (US App Store)",
       "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
       "checked": "2026-12-11"
     },
@@ -15,17 +15,17 @@
       "checked": "2026-12-11"
     },
     "platforms": {
-      "value": "iPhone, iPad, Android, web browser, Apple Watch and Wear OS; the App Store also lists Apple Vision compatibility",
+      "value": "iPhone, Android, web browser, Apple Watch and Wear OS",
       "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
       "checked": "2026-12-11"
     },
     "appleWatch": {
-      "value": "Yes: log sets, start rest timers, finish workouts, heart rate during the workout, watch face complications; free and Pro",
+      "value": "Yes: log sets, start rest timers, finish workouts, heart rate during the workout, watch face complications",
       "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
       "checked": "2026-12-11"
     },
     "watchStandalone": {
-      "value": "Vendor says you can leave the phone in the locker room and track the workout fully on the watch; it saves when the watch reconnects",
+      "value": "Yes: Hevy says you can leave the phone in the locker room and track the whole workout on the watch",
       "source": "https://www.hevyapp.com/",
       "checked": "2026-12-11"
     },
@@ -35,29 +35,29 @@
       "checked": "2026-12-11"
     },
     "export": {
-      "value": "CSV export of workouts or measurements in the app (Profile > Settings); not listed as Pro. A separate data API is Pro-only",
+      "value": "CSV export of workouts or body measurements in the app, from Profile > Settings; not listed as Pro",
       "source": "https://help.hevyapp.com/hc/en-us/articles/43708290987415-Exporting-Your-Data-from-Hevy",
       "checked": "2026-12-11"
     },
     "account": {
-      "value": "Unknown",
-      "source": "",
+      "value": "You sign in with email, Google or Apple, and your workouts are kept on your Hevy account",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/34462203494679-Login-Options-Explained-Email-Password-Google-and-Apple-Sign-In",
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "Data stored on Hevy's servers. Label: Linked to You: Purchases, Contact Info, Contacts, Usage Data; no Data Used to Track You",
+      "value": "App Store label: purchases, contact info, contacts and usage data are linked to you; nothing is used to track you",
       "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
       "checked": "2026-12-11"
     },
     "ads": {
-      "value": "No ads: the App Store listing says the app is free with no ads",
+      "value": "No ads",
       "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
       "checked": "2026-12-11"
     }
   },
   "strengths": [
     {
-      "value": "Runs on Android and Wear OS as well as iPhone and Apple Watch, with one account across them",
+      "value": "Runs on Android and Wear OS as well as iPhone and Apple Watch",
       "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
       "checked": "2026-12-11"
     },
@@ -67,13 +67,13 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "Social feed: follow other lifters, like and comment on workouts, exercise leaderboards, Strava sync",
-      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
+      "value": "Social feed: follow other lifters, comment on workouts, exercise leaderboards, Strava sync",
+      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
       "checked": "2026-12-11"
     },
     {
-      "value": "Hevy Trainer (Pro) builds a program from goal, experience and equipment and suggests weights and reps",
-      "source": "https://help.hevyapp.com/hc/en-us/articles/33106320824727-Everything-You-Need-to-Know-About-the-Hevy-App-2026-Features-Guide",
+      "value": "Hevy Trainer (Pro) builds a program from your goal, experience and equipment, with progressive overload",
+      "source": "https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350",
       "checked": "2026-12-11"
     }
   ],

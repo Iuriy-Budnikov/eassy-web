@@ -5,12 +5,12 @@
   "appStoreUrl": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
   "facts": {
     "price": {
-      "value": "App Store In-App Purchases: Pro $4.99/week, $11.99/month, $29.99/quarter, $59.99/year, Pro 5 Years $239.99",
+      "value": "Pro: $4.99 a week, $11.99 a month, $29.99 a quarter or $59.99 a year; 5 years for $199.99–$239.99 (US App Store)",
       "source": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
       "checked": "2026-12-11"
     },
     "freePlan": {
-      "value": "No free tier since 2025: Pro only, a subscription is needed. Yearly plan has a 7-day trial; monthly has none",
+      "value": "No free tier since 2025: Pro only, everyone needs a subscription",
       "source": "https://support.stronglifts.com/article/188-power-pack",
       "checked": "2026-12-11"
     },
@@ -35,7 +35,7 @@
       "checked": "2026-12-11"
     },
     "export": {
-      "value": "CSV export from Settings > Export Data; users stuck on the paywall can get it by emailing support from the app",
+      "value": "CSV export from Settings > Export Data, also reachable from the paywall through Contact Support",
       "source": "https://support.stronglifts.com/article/131-export",
       "checked": "2026-12-11"
     },
@@ -45,7 +45,7 @@
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "On device, or StrongLifts server once logged in. Label: no Data Linked to You or Used to Track You; Not Linked: purchases, device ID, usage, diagnostics",
+      "value": "App Store label: nothing is linked to you or used to track you; purchases, device ID, usage and diagnostics are collected for analytics",
       "source": "https://apps.apple.com/us/app/stronglifts-weight-lifting-log/id488580022",
       "checked": "2026-12-11"
     },
@@ -62,7 +62,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "Set programs (5x5, 5x5 Plus, Madcow 5x5 and others) that plan workouts, weights, sets and reps, with free spreadsheets for each",
+      "value": "Set programs (5x5, 5x5 Plus, Madcow 5x5 and others) that plan workouts, weights, sets and reps, with free spreadsheets for each after an email sign-up",
       "source": "https://stronglifts.com/",
       "checked": "2026-12-11"
     },
