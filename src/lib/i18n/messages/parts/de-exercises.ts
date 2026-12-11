@@ -13,6 +13,7 @@ export default {
 	},
 	meta: {
 		title: '{name}: richtige Ausführung und beanspruchte Muskeln — eassy',
+		titleSearch: '{name} ({search}): richtige Ausführung und beanspruchte Muskeln — eassy',
 		description:
 			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.'
 	},

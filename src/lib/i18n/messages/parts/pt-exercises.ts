@@ -13,6 +13,7 @@ export default {
 	},
 	meta: {
 		title: '{name}: como fazer e músculos trabalhados — eassy',
+		titleSearch: '{name} ({search}): como fazer e músculos trabalhados — eassy',
 		description:
 			'Como fazer {name}: a execução passo a passo, os músculos que trabalha, dicas de técnica e erros comuns, da biblioteca de exercícios da app eassy.'
 	},

@@ -46,6 +46,8 @@ export interface Exercise {
 	/** The English name, for the image's file and alt text fallback. */
 	english: string;
 	aliases: string[];
+	/** Outside English, the short name people search for, where it isn't already in `name`. */
+	search?: string;
 	description: string;
 	difficulty: string | null;
 	equipment: string[];

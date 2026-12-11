@@ -1,6 +1,7 @@
 import type { Lang } from '$lib/i18n';
 import DATA from '$lib/exercises/data/exercises.json';
 import TERMS from '$lib/exercises/data/terms.json';
+import SEARCH from '$lib/exercises/data/search-names.json';
 import type { Exercise } from '$lib/exercises';
 import { groupsOf, type Group } from '$lib/exercises/equipment';
 
@@ -103,6 +104,7 @@ function view(e: Raw, lang: Lang): Exercise {
 		name: own?.name ?? e.name[lang] ?? e.name.en,
 		english: e.name.en,
 		aliases: lang === 'en' ? e.aliases : [],
+		search: lang === 'en' ? undefined : (SEARCH.names as Record<string, Record<string, string>>)[lang]?.[slug],
 		description: own?.description ?? e.description,
 		difficulty: e.difficulty,
 		equipment: e.equipment.map((q) => term('equipment', q, lang)),

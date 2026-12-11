@@ -120,7 +120,9 @@
 </script>
 
 <SearchPage
-	title={fill(t.meta.title, { name: e.name })}
+	title={e.search
+		? fill(t.meta.titleSearch, { name: e.name, search: e.search })
+		: fill(t.meta.title, { name: e.name })}
 	description={fill(t.meta.description, { name: e.name })}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
