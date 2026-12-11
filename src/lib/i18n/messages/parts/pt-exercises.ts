@@ -57,7 +57,7 @@ export default {
 			Biceps: 'Exercícios para os bíceps',
 			Triceps: 'Exercícios para os tríceps',
 			Forearms: 'Exercícios para os antebraços',
-			Lats: 'Exercícios para os dorsais',
+			Lats: 'Exercícios para as costas (dorsais)',
 			Traps: 'Exercícios para os trapézios',
 			'Lower Back': 'Exercícios para a lombar',
 			Abs: 'Exercícios para os abdominais',

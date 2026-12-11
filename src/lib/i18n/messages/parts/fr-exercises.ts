@@ -52,22 +52,22 @@ export default {
 		more: 'Plus d’exercices pour ce muscle',
 		/** Each Muscle hub's heading, by the app's muscle name. */
 		titles: {
-			Chest: 'Exercices pour la poitrine',
+			Chest: 'Exercices pour les pectoraux',
 			Shoulders: 'Exercices pour les épaules',
 			Biceps: 'Exercices pour les biceps',
 			Triceps: 'Exercices pour les triceps',
 			Forearms: 'Exercices pour les avant-bras',
-			Lats: 'Exercices pour les dorsaux',
+			Lats: 'Exercices pour le dos (grand dorsal)',
 			Traps: 'Exercices pour les trapèzes',
-			'Lower Back': 'Exercices pour le bas du dos',
-			Abs: 'Exercices pour les abdominaux',
+			'Lower Back': 'Exercices pour les lombaires',
+			Abs: 'Exercices pour les abdos',
 			Obliques: 'Exercices pour les obliques',
 			Glutes: 'Exercices pour les fessiers',
 			Quads: 'Exercices pour les quadriceps',
 			Hamstrings: 'Exercices pour les ischio-jambiers',
 			Adductors: 'Exercices pour les adducteurs',
 			Abductors: 'Exercices pour les abducteurs',
-			'Hip Flexors': 'Exercices pour les fléchisseurs de la hanche',
+			'Hip Flexors': 'Exercices pour le psoas et les fléchisseurs de la hanche',
 			Calves: 'Exercices pour les mollets',
 			'Tibialis Anterior': 'Exercices pour le tibial antérieur'
 		}
@@ -87,10 +87,10 @@ export default {
 			'smith-machine': 'Exercices à la machine Smith',
 			bands: 'Exercices avec élastique',
 			bodyweight: 'Exercices au poids du corps',
-			'suspension-trainer': 'Exercices avec sangles de suspension',
+			'suspension-trainer': 'Exercices au TRX',
 			'ez-bar': 'Exercices à la barre EZ',
-			'stability-ball': 'Exercices avec ballon de stabilité',
-			'medicine-ball': 'Exercices au ballon médicinal',
+			'stability-ball': 'Exercices au swiss ball',
+			'medicine-ball': 'Exercices au médecine-ball',
 			plates: 'Exercices avec disques'
 		}
 	},
@@ -160,11 +160,11 @@ export default {
 			machine: 'sur machine',
 			'smith-machine': 'à la machine Smith',
 			bands: 'avec élastique',
-			bodyweight: 'au poids du corps',
-			'suspension-trainer': 'avec sangles de suspension',
+			bodyweight: 'sans matériel',
+			'suspension-trainer': 'au TRX',
 			'ez-bar': 'à la barre EZ',
-			'stability-ball': 'avec ballon de stabilité',
-			'medicine-ball': 'au ballon médicinal',
+			'stability-ball': 'au swiss ball',
+			'medicine-ball': 'au médecine-ball',
 			plates: 'avec disques'
 		}
 	},
