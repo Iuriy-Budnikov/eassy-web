@@ -6,6 +6,7 @@ import free from './parts/es-free';
 import compare from './parts/es-compare';
 import alternatives from './parts/es-alternatives';
 import roundups from './parts/es-roundups';
+import exercises from './parts/es-exercises';
 
 /** The site's copy in Spanish (Spain), translated from en.ts (docs/translation.md). */
 const es: Messages = {
@@ -16,6 +17,7 @@ const es: Messages = {
 	compare,
 	alternatives,
 	roundups,
+	exercises,
 	common: {
 		download: 'Descargar',
 		home: 'Inicio',

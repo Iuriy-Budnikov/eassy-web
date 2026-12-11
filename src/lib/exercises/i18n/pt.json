@@ -1,0 +1,260 @@
+{
+	"barbell-deadlift": {
+		"description": "Movimento de dobradiça da anca com barra, para o corpo todo, que trabalha glúteos, isquiotibiais, quadríceps e lombar para ganhar força, massa muscular e potência na cadeia posterior.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de levantar; sustém a respiração na subida e expira em cima ou durante a descida controlada.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda ou hérnias discais",
+			"Usa cinto nas séries pesadas para dar apoio ao tronco",
+			"Aquece bem para evitar distensões",
+			"Interrompe se sentires dor aguda nas costas ou nos joelhos",
+			"Consulta um profissional se tiveres historial de lesões"
+		],
+		"steps": [
+			"Contrai os abdominais e empurra o chão com os pés para iniciar o levantamento.",
+			"Estende os joelhos e a anca ao mesmo tempo, com a barra junto às canelas.",
+			"Mantém a coluna neutra enquanto a anca e os ombros sobem juntos.",
+			"Bloqueia a anca e os joelhos em cima sem hiperestender as costas.",
+			"Dobra a anca para baixar a barra e flete os joelhos depois de a barra os passar.",
+			"Controla a descida para pousar a barra no chão com suavidade."
+		],
+		"cues": [
+			"Barra sobre o meio do pé",
+			"Tira a folga da barra",
+			"Empurra com os calcanhares",
+			"Barra a raspar nas pernas",
+			"Peito para cima, anca atrás",
+			"Bloqueia sem inclinar para trás"
+		],
+		"mistakes": [
+			"Arredondar as costas na subida",
+			"Puxar com os braços",
+			"Anca a subir mais depressa que os ombros",
+			"Barra a afastar-se do corpo",
+			"Hiperestender em cima",
+			"Fazer ressaltar a barra no chão"
+		]
+	},
+	"barbell-back-squat": {
+		"description": "Agachamento com barra que trabalha quadríceps, glúteos e isquiotibiais para ganhar força e potência na parte inferior do corpo; um exercício composto de base para o rendimento atlético em geral.",
+		"breathing": "Inspira fundo para contrair os abdominais antes de descer; expira com força na subida.",
+		"safety": [
+			"Põe as barras de segurança abaixo da profundidade do agachamento",
+			"Começa com pesos leves para dominar a técnica",
+			"Evita se tiveres uma lesão aguda nos joelhos ou na lombar",
+			"Carrega os discos por igual dos dois lados",
+			"Verifica o rack e a barra antes de usar"
+		],
+		"steps": [
+			"Contrai os abdominais e leva a anca atrás enquanto fletes os joelhos para descer.",
+			"Desce até as coxas ficarem paralelas ao chão ou até a dobra da anca ficar abaixo dos joelhos.",
+			"Empurra os joelhos para fora, alinhados com as pontas dos pés, durante toda a descida.",
+			"Empurra com o meio do pé para estender a anca e os joelhos ao mesmo tempo.",
+			"Contrai os glúteos em cima sem arquear a lombar.",
+			"No fim das repetições, avança para pousar a barra no rack."
+		],
+		"cues": [
+			"Peito para cima",
+			"Joelhos seguem os pés",
+			"Empurra com os calcanhares",
+			"Abdominais bem contraídos",
+			"Coluna sempre neutra"
+		],
+		"mistakes": [
+			"Arredondar a lombar",
+			"Joelhos a cair para dentro",
+			"Calcanhares a levantar do chão",
+			"Não descer o suficiente",
+			"Arquear demasiado em cima"
+		]
+	},
+	"barbell-bench-press": {
+		"description": "Exercício composto de empurrar na horizontal, num banco plano com barra, que trabalha peito, tríceps e a parte da frente dos ombros para ganhar força, potência e massa muscular; um básico do powerlifting que se ajusta com a largura da pega e o ritmo.",
+		"breathing": "Inspira na descida (fase excêntrica) e contrai os abdominais; expira com força ao empurrar (fase concêntrica), sem perder a pressão abdominal.",
+		"safety": [
+			"Usa as barras de segurança do rack logo acima do peito",
+			"Fecha sempre os polegares à volta da barra",
+			"Evita a pega falsa, sem polegar",
+			"Começa com pesos leves para dominar a técnica",
+			"Não treines pesado sem alguém a ajudar ou sem barras de segurança"
+		],
+		"steps": [
+			"Inspira fundo e contrai os abdominais.",
+			"Desce a barra com controlo até ao meio do peito, com os cotovelos entre 45 e 75 graus em relação ao tronco.",
+			"Faz uma pausa curta quando a barra toca no peito, sem a fazer ressaltar.",
+			"Expira e empurra a barra para cima, num ligeiro arco em direção à cabeça, com força no peito e nos tríceps.",
+			"Estende os braços por completo sem hiperestender os cotovelos.",
+			"Faz as repetições e depois pousa a barra nos suportes."
+		],
+		"cues": [
+			"Omoplatas para baixo e para trás",
+			"Pés a empurrar o chão",
+			"Cotovelos fechados a 45 graus",
+			"Empurra a barra com o peito",
+			"Pulsos direitos"
+		],
+		"mistakes": [
+			"Abrir demasiado os cotovelos",
+			"Fazer ressaltar a barra no peito",
+			"Levantar a anca do banco",
+			"Não retrair bem as omoplatas",
+			"Dobrar os pulsos para trás"
+		]
+	},
+	"barbell-overhead-press": {
+		"description": "Exercício composto de empurrar na vertical com barra, que trabalha ombros e tríceps para ganhar força e estabilidade na parte superior do corpo; faz-se de pé, a partir do rack, até os braços ficarem totalmente estendidos acima da cabeça.",
+		"breathing": "Inspira fundo em baixo para contrair os abdominais e expira com força na fase concêntrica.",
+		"safety": [
+			"Põe as barras de segurança do rack à altura dos ombros.",
+			"Evita se tiveres conflito subacromial no ombro.",
+			"Mantém a coluna neutra.",
+			"Aquece bem os ombros.",
+			"Não deixes cair a barra para trás da cabeça."
+		],
+		"steps": [
+			"Contrai os abdominais e empurra a barra a direito para cima, estendendo os cotovelos.",
+			"Mantém a cabeça neutra e deixa a barra passar à frente.",
+			"Bloqueia os braços por completo acima da cabeça, com a barra alinhada sobre o meio do pé.",
+			"Encolhe os ombros em cima para dar estabilidade.",
+			"Desce a barra com controlo até à posição inicial, à frente dos ombros.",
+			"Volta a criar tensão antes da repetição seguinte."
+		],
+		"cues": [
+			"Empurra com os calcanhares.",
+			"Barra na vertical.",
+			"Cotovelos debaixo da barra.",
+			"Abdominais contraídos.",
+			"Encolhe os ombros no bloqueio."
+		],
+		"mistakes": [
+			"Arquear demasiado a lombar.",
+			"Abrir muito os cotovelos.",
+			"Inclinar demasiado para trás.",
+			"Não bloquear por completo.",
+			"Pulsos dobrados para trás."
+		]
+	},
+	"barbell-romanian-deadlift": {
+		"description": "Dobradiça da anca com barra que trabalha isquiotibiais e glúteos para fortalecer a cadeia posterior e melhorar a mobilidade da anca; dá ênfase à descida controlada para ganhar massa muscular e melhorar a postura.",
+		"breathing": "Inspira ao descer a barra, contrai os abdominais e expira com força na subida.",
+		"safety": [
+			"Evita se tiveres dor lombar aguda.",
+			"Começa com pesos leves para dominar a técnica.",
+			"Usa as barras de segurança do rack com cargas pesadas.",
+			"Aquece os isquiotibiais e a anca.",
+			"Interrompe se sentires dor aguda."
+		],
+		"steps": [
+			"Leva a anca atrás para iniciar a descida, com a barra junto às coxas.",
+			"Desce a barra até meio da canela ou até sentires os isquiotibiais a esticar, com os joelhos ligeiramente fletidos.",
+			"Mantém a coluna neutra e os dorsais ativos durante todo o movimento.",
+			"Empurra a anca para a frente para subir e contrai os glúteos em cima.",
+			"Estende a anca por completo sem hiperestender a lombar."
+		],
+		"cues": [
+			"Dobra a anca, não os joelhos.",
+			"Barra a raspar nas pernas.",
+			"Peito para cima, costas direitas.",
+			"Contrai os glúteos para subir.",
+			"Abdominais sempre contraídos."
+		],
+		"mistakes": [
+			"Arredondar a lombar.",
+			"Fletir demasiado os joelhos.",
+			"Deixar a barra fugir para a frente.",
+			"Hiperestender em cima.",
+			"Subir com balanço."
+		]
+	},
+	"pull-up": {
+		"description": "Puxada vertical numa barra com o peso do corpo, que trabalha dorsais e bíceps para ganhar força e resistência na parte superior do corpo; costuma progredir-se com assistência ou com peso adicional.",
+		"breathing": "Inspira na descida e contrai os abdominais; expira ao subir.",
+		"safety": [
+			"Verifica se a barra está firme antes de usar.",
+			"Aquece os ombros e as costas.",
+			"Evita se tiveres dor aguda nos ombros ou nos cotovelos.",
+			"Progride aos poucos para evitar lesões por sobrecarga."
+		],
+		"steps": [
+			"Contrai os abdominais e baixa os ombros, afastando-os das orelhas.",
+			"Leva os cotovelos para baixo, junto ao corpo, com o peito à frente.",
+			"Puxa o corpo até o queixo passar a barra.",
+			"Contrai os músculos das costas em cima.",
+			"Desce devagar até os braços ficarem totalmente estendidos."
+		],
+		"cues": [
+			"Barra ao peito.",
+			"Cotovelos às ancas.",
+			"Ombros em baixo.",
+			"Abdominais contraídos, sem balanço."
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso.",
+			"Encolher os ombros.",
+			"Amplitude incompleta.",
+			"Puxar só com os braços, sem as costas."
+		]
+	},
+	"push-up": {
+		"description": "Exercício de empurrar na horizontal com o peso do corpo, que trabalha peito, ombros e tríceps para ganhar força na parte superior do corpo e estabilidade no tronco; costuma facilitar-se com inclinação para iniciantes ou fazer-se com peso para avançados.",
+		"breathing": "Inspira na descida e expira com força ao empurrar, com os abdominais contraídos em cada repetição.",
+		"safety": [
+			"Evita se tiveres uma lesão aguda no ombro, no cotovelo ou no pulso",
+			"Usa variantes mais fáceis se estiveres a começar",
+			"Interrompe se sentires dor nas articulações",
+			"Aquece os pulsos e os ombros",
+			"Progride aos poucos para evitar sobrecarga"
+		],
+		"steps": [
+			"Inspira e dobra os cotovelos para levar o peito em direção ao chão, com os cotovelos a 45 graus do tronco.",
+			"Mantém o corpo em linha reta, sem deixar a anca descair.",
+			"Expira e empurra com as palmas das mãos para estender os braços e voltar ao início.",
+			"Mantém os ombros para trás e os abdominais contraídos durante todo o movimento.",
+			"Em cima, não chegues a bloquear os cotovelos."
+		],
+		"cues": [
+			"Corpo como um bloco",
+			"Cotovelos junto ao corpo",
+			"Glúteos bem contraídos",
+			"Empurra o chão",
+			"Cabeça neutra, olhar para baixo"
+		],
+		"mistakes": [
+			"Anca a descair",
+			"Cotovelos muito abertos",
+			"Lombar arqueada",
+			"Amplitude incompleta",
+			"Tensão no pescoço"
+		]
+	},
+	"dumbbell-bicep-curl": {
+		"description": "O curl de bíceps com halteres isola o bíceps braquial para ganhar massa e força nos braços; de pé, com pega supinada, sobe os halteres até aos ombros sem mexer os cotovelos.",
+		"breathing": "Inspira na descida; expira ao subir os halteres. Mantém os abdominais contraídos o tempo todo.",
+		"safety": [
+			"Começa com pesos leves para dominar a técnica",
+			"Evita se tiveres dor aguda no cotovelo",
+			"Usa um espelho para verificar a técnica",
+			"Aquece primeiro os cotovelos e os ombros"
+		],
+		"steps": [
+			"Mantém a parte de cima dos braços parada e os cotovelos junto ao tronco.",
+			"Expira e sobe os halteres em direção aos ombros, dobrando os cotovelos.",
+			"Contrai os bíceps em cima e faz uma pausa curta.",
+			"Inspira e desce os halteres devagar até os braços ficarem totalmente estendidos.",
+			"Faz as repetições que quiseres, sempre com controlo."
+		],
+		"cues": [
+			"Cotovelos colados ao corpo",
+			"Contrai em cima",
+			"Controla a descida",
+			"Sem balanço",
+			"Palmas sempre para cima"
+		],
+		"mistakes": [
+			"Balançar o corpo para ganhar impulso",
+			"Levar os cotovelos para a frente",
+			"Deixar cair os pesos depressa",
+			"Não estender por completo em baixo",
+			"Encolher os ombros"
+		]
+	}
+}

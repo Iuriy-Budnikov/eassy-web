@@ -45,6 +45,12 @@ Machine and cable exercises rank well for every competitor.
 - An Exercise page is indexed if its popularityScore is ≥ 7 **or** its name or
   an alias has search volume in Ahrefs Keywords Explorer (one-off export). Every
   other Exercise page is `noindex` and left out of `sitemap.xml`.
+- Exercise images are the app's own, on white; they sit in a white card on the
+  black page rather than being cut out.
+- Exercise names, muscles and equipment use the app's own terms in each
+  language. The exercise text is translated in this repo from the app's
+  English (`src/lib/exercises/i18n/`), since the app has some fields in English
+  only and its translated steps are uneven.
 - Program pages link to the App Store. "Open in eassy" waits for a universal
   link in the app that imports a template (separate task in `sentiff`).
 - Strength scores come from published formulas only (Wilks, DOTS, IPF GL). There

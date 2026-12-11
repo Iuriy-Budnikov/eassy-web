@@ -6,6 +6,7 @@ import free from './parts/pt-free';
 import compare from './parts/pt-compare';
 import alternatives from './parts/pt-alternatives';
 import roundups from './parts/pt-roundups';
+import exercises from './parts/pt-exercises';
 
 /** The site's copy in European Portuguese (pt-PT), translated from en.ts (docs/translation.md). */
 const pt: Messages = {
@@ -16,6 +17,7 @@ const pt: Messages = {
 	compare,
 	alternatives,
 	roundups,
+	exercises,
 	common: {
 		download: 'Descarregar',
 		home: 'Início',

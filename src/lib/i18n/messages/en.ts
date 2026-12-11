@@ -5,6 +5,7 @@ import free from './parts/en-free';
 import compare from './parts/en-compare';
 import alternatives from './parts/en-alternatives';
 import roundups from './parts/en-roundups';
+import exercises from './parts/en-exercises';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -25,6 +26,7 @@ const en = {
 	compare,
 	alternatives,
 	roundups,
+	exercises,
 	common: {
 		download: 'Download',
 		home: 'Home',

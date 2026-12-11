@@ -1,0 +1,260 @@
+{
+	"barbell-deadlift": {
+		"description": "Bisagra de cadera con barra que implica a todo el cuerpo y trabaja glúteos, isquiotibiales, cuádriceps y espalda baja para ganar fuerza, masa muscular y potencia en la cadena posterior.",
+		"breathing": "Inspira hondo para tensar el core antes de tirar; aguanta el aire durante la subida y suéltalo arriba o mientras bajas con control.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja o hernias discales",
+			"Usa cinturón en las series pesadas para dar soporte al core",
+			"Calienta bien para evitar tirones",
+			"Para si notas un dolor punzante en la espalda o las rodillas",
+			"Consulta a un profesional si tienes antecedentes de lesiones"
+		],
+		"steps": [
+			"Tensa el core y empuja el suelo con los pies para iniciar el tirón.",
+			"Extiende rodillas y cadera a la vez, con la barra cerca de las espinillas.",
+			"Mantén la columna neutra mientras la cadera y los hombros suben juntos.",
+			"Bloquea cadera y rodillas arriba sin hiperextender la espalda.",
+			"Lleva la cadera atrás para bajar la barra y dobla las rodillas cuando la barra las haya pasado.",
+			"Baja con control y deja la barra en el suelo con suavidad."
+		],
+		"cues": [
+			"Barra sobre el medio pie",
+			"Tensa la barra antes de tirar",
+			"Empuja con los talones",
+			"La barra roza las piernas",
+			"Pecho arriba, cadera atrás",
+			"Bloquea sin echarte atrás"
+		],
+		"mistakes": [
+			"Redondear la espalda al tirar",
+			"Tirar con los brazos",
+			"La cadera sube más rápido que los hombros",
+			"La barra se separa del cuerpo",
+			"Hiperextender arriba",
+			"Rebotar la barra en el suelo"
+		]
+	},
+	"barbell-back-squat": {
+		"description": "Sentadilla con barra que trabaja cuádriceps, glúteos e isquiotibiales para ganar fuerza y potencia en el tren inferior; un ejercicio compuesto básico para el rendimiento deportivo general.",
+		"breathing": "Inspira hondo para tensar el core antes de bajar; suelta el aire con fuerza al subir.",
+		"safety": [
+			"Coloca las barras de seguridad por debajo de la profundidad de tu sentadilla",
+			"Empieza con poco peso hasta dominar la técnica",
+			"Evítalo si tienes una lesión aguda de rodilla o de espalda baja",
+			"Carga los discos por igual en los dos lados",
+			"Revisa el rack y la barra antes de usarlos"
+		],
+		"steps": [
+			"Tensa el core y baja llevando la cadera atrás mientras doblas las rodillas.",
+			"Baja hasta que los muslos queden paralelos al suelo o el pliegue de la cadera quede por debajo de las rodillas.",
+			"Empuja las rodillas hacia fuera, en línea con las puntas de los pies, durante toda la bajada.",
+			"Empuja con el medio pie para extender cadera y rodillas a la vez.",
+			"Aprieta los glúteos arriba sin arquear la zona lumbar.",
+			"Al terminar las repeticiones, avanza y deja la barra en el rack."
+		],
+		"cues": [
+			"Pecho arriba",
+			"Rodillas en línea con los pies",
+			"Empuja con los talones",
+			"Core bien tenso",
+			"Columna siempre neutra"
+		],
+		"mistakes": [
+			"Redondear la zona lumbar",
+			"Rodillas hacia dentro",
+			"Levantar los talones",
+			"No bajar lo suficiente",
+			"Arquear de más arriba"
+		]
+	},
+	"barbell-bench-press": {
+		"description": "Press horizontal compuesto para el tren superior, en banco plano y con barra, que trabaja pecho, tríceps y la parte delantera del hombro para ganar fuerza, potencia y masa muscular; un básico del powerlifting que se ajusta con el ancho de agarre y el tempo.",
+		"breathing": "Inspira en la fase excéntrica, mientras bajas, y tensa el core; suelta el aire con fuerza en la fase concéntrica, al empujar, sin perder la presión abdominal.",
+		"safety": [
+			"Coloca las barras de seguridad del rack justo por encima del pecho",
+			"Rodea siempre la barra con los pulgares",
+			"No uses el agarre suicida",
+			"Empieza con poco peso hasta dominar la técnica",
+			"No entrenes pesado sin alguien que te asista o sin barras de seguridad"
+		],
+		"steps": [
+			"Inspira hondo y tensa el core.",
+			"Baja la barra con control hasta la mitad del pecho, con los codos a 45–75 grados del torso.",
+			"Haz una pausa breve cuando la barra toque el pecho, sin rebotar.",
+			"Suelta el aire y empuja la barra hacia arriba en un ligero arco hacia la cabeza, apretando pecho y tríceps.",
+			"Extiende del todo los brazos sin hiperextender los codos.",
+			"Haz todas las repeticiones y deja la barra en los soportes."
+		],
+		"cues": [
+			"Escápulas abajo y atrás",
+			"Empuja el suelo con los pies",
+			"Codos cerrados a 45 grados",
+			"Empuja la barra con el pecho",
+			"Muñecas rectas"
+		],
+		"mistakes": [
+			"Abrir demasiado los codos",
+			"Rebotar la barra en el pecho",
+			"Despegar la cadera del banco",
+			"No retraer del todo las escápulas",
+			"Doblar las muñecas hacia atrás"
+		]
+	},
+	"barbell-overhead-press": {
+		"description": "Press vertical compuesto con barra que trabaja hombros y tríceps para ganar fuerza y estabilidad en el tren superior; se hace de pie, sacando la barra del rack, hasta extender del todo los brazos por encima de la cabeza.",
+		"breathing": "Inspira hondo para tensar el core abajo y suelta el aire con fuerza durante la fase concéntrica.",
+		"safety": [
+			"Coloca las barras de seguridad del rack a la altura de los hombros.",
+			"Evítalo si tienes un pinzamiento de hombro.",
+			"Mantén la columna neutra.",
+			"Calienta bien los hombros.",
+			"No dejes caer la barra por detrás de la cabeza."
+		],
+		"steps": [
+			"Tensa el core y empuja la barra en vertical por encima de la cabeza extendiendo los codos.",
+			"Mantén la cabeza neutra y deja pasar la barra por delante.",
+			"Bloquea del todo los brazos arriba, con la barra alineada sobre el medio pie.",
+			"Encoge los hombros arriba para ganar estabilidad.",
+			"Baja la barra con control a la posición de rack frontal.",
+			"Recupera la tensión antes de la siguiente repetición."
+		],
+		"cues": [
+			"Empuja con los talones.",
+			"Barra en vertical.",
+			"Codos bajo la barra.",
+			"Core tenso.",
+			"Encoge los hombros al bloquear."
+		],
+		"mistakes": [
+			"Arquear demasiado la zona lumbar.",
+			"Abrir mucho los codos.",
+			"Echarse demasiado atrás.",
+			"No bloquear del todo.",
+			"Doblar la muñeca hacia atrás."
+		]
+	},
+	"barbell-romanian-deadlift": {
+		"description": "Bisagra de cadera con barra que trabaja isquiotibiales y glúteos para fortalecer la cadena posterior y mejorar la movilidad de cadera; se centra en una bajada controlada para ganar músculo y mejorar la postura.",
+		"breathing": "Inspira mientras bajas la barra, tensa el core y suelta el aire con fuerza al subir.",
+		"safety": [
+			"Evítalo si tienes dolor agudo en la espalda baja.",
+			"Empieza con poco peso hasta dominar la técnica.",
+			"Usa las barras de seguridad del rack con cargas pesadas.",
+			"Calienta isquiotibiales y cadera.",
+			"Para si notas un dolor punzante."
+		],
+		"steps": [
+			"Lleva la cadera atrás para empezar a bajar, con la barra cerca de los muslos.",
+			"Baja la barra hasta media espinilla o hasta notar el estiramiento en los isquiotibiales, con las rodillas un poco flexionadas.",
+			"Mantén la columna neutra y los dorsales activados en todo momento.",
+			"Lleva la cadera adelante para subir y aprieta los glúteos arriba.",
+			"Extiende del todo la cadera sin hiperextender la zona lumbar."
+		],
+		"cues": [
+			"Bisagra de cadera, no de rodillas.",
+			"La barra roza las piernas.",
+			"Pecho arriba, espalda recta.",
+			"Aprieta glúteos para subir.",
+			"Core siempre tenso."
+		],
+		"mistakes": [
+			"Redondear la zona lumbar.",
+			"Doblar demasiado las rodillas.",
+			"Dejar que la barra se adelante.",
+			"Hiperextender arriba.",
+			"Subir con impulso."
+		]
+	},
+	"pull-up": {
+		"description": "Tirón vertical en barra con el peso corporal que trabaja dorsales y bíceps para ganar fuerza y resistencia en el tren superior; se suele progresar con asistencia o con lastre.",
+		"breathing": "Inspira al bajar y tensa el core; suelta el aire al subir.",
+		"safety": [
+			"Comprueba que la barra es estable antes de usarla.",
+			"Calienta hombros y espalda.",
+			"Evítalo si tienes dolor agudo de hombro o codo.",
+			"Progresa poco a poco para evitar lesiones por sobrecarga."
+		],
+		"steps": [
+			"Activa el core y baja los hombros, lejos de las orejas.",
+			"Lleva los codos hacia abajo y hacia los costados, guiando con el pecho.",
+			"Sube hasta que la barbilla pase la barra.",
+			"Aprieta los músculos de la espalda arriba.",
+			"Baja despacio hasta extender del todo los brazos."
+		],
+		"cues": [
+			"Lleva la barra al pecho.",
+			"Codos a la cadera.",
+			"Hombros abajo.",
+			"Core tenso, sin balanceo."
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso.",
+			"Encoger los hombros.",
+			"Recorrido incompleto.",
+			"Tirar solo con los brazos, sin la espalda."
+		]
+	},
+	"push-up": {
+		"description": "Empuje horizontal con el peso corporal que trabaja pecho, hombros y tríceps para ganar fuerza en el tren superior y estabilidad en el core; se suele hacer en inclinación para principiantes o con peso para avanzados.",
+		"breathing": "Inspira al bajar y suelta el aire con fuerza al empujar, tensando el core en cada repetición.",
+		"safety": [
+			"Evítalo si tienes una lesión aguda de hombro, codo o muñeca",
+			"Si eres principiante, usa variantes adaptadas",
+			"Para si te duelen las articulaciones",
+			"Calienta muñecas y hombros",
+			"Progresa poco a poco para evitar sobrecargas"
+		],
+		"steps": [
+			"Inspira y dobla los codos para bajar el pecho hacia el suelo, con los codos a 45 grados del torso.",
+			"Mantén el cuerpo en línea recta, sin que se hunda la cadera.",
+			"Suelta el aire y empuja con las palmas para extender los brazos y volver a la posición inicial.",
+			"Mantén las escápulas retraídas y el core tenso en todo momento.",
+			"No llegues a bloquear los codos arriba."
+		],
+		"cues": [
+			"Cuerpo como un bloque",
+			"Codos pegados",
+			"Glúteos apretados",
+			"Empuja el suelo",
+			"Cabeza neutra, mirada abajo"
+		],
+		"mistakes": [
+			"Cadera hundida",
+			"Codos muy abiertos",
+			"Zona lumbar arqueada",
+			"Recorrido incompleto",
+			"Tensión en el cuello"
+		]
+	},
+	"dumbbell-bicep-curl": {
+		"description": "El curl con mancuernas aísla el bíceps braquial para ganar tamaño y fuerza en los brazos; de pie y con agarre supino, sube las mancuernas hacia los hombros sin mover los codos.",
+		"breathing": "Inspira al bajar y suelta el aire al subir las mancuernas. Mantén el core tenso todo el tiempo.",
+		"safety": [
+			"Empieza con poco peso hasta dominar la técnica",
+			"Evítalo si tienes dolor agudo de codo",
+			"Usa un espejo para revisar la técnica",
+			"Calienta primero codos y hombros"
+		],
+		"steps": [
+			"Mantén los brazos fijos y los codos cerca del torso.",
+			"Suelta el aire y sube las mancuernas hacia los hombros doblando los codos.",
+			"Aprieta los bíceps arriba y haz una breve pausa.",
+			"Inspira y baja las mancuernas despacio hasta extender del todo los brazos.",
+			"Haz las repeticiones que quieras sin perder el control."
+		],
+		"cues": [
+			"Codos pegados al cuerpo",
+			"Aprieta arriba",
+			"Controla la bajada",
+			"Sin balanceos",
+			"Palmas siempre hacia arriba"
+		],
+		"mistakes": [
+			"Balancear el cuerpo para coger impulso",
+			"Adelantar los codos",
+			"Dejar caer las mancuernas",
+			"No extender del todo abajo",
+			"Encoger los hombros"
+		]
+	}
+}

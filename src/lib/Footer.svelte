@@ -39,6 +39,8 @@
 				<span aria-hidden="true">·</span>
 				<a href={href('/tools')}>{t.tools}</a>
 				<span aria-hidden="true">·</span>
+				<a href={href('/exercises')}>{m().exercises.hub.crumb}</a>
+				<span aria-hidden="true">·</span>
 				<a href={href('/compare')}>{m().compare.hub.crumb}</a>
 			</div>
 			<div class="row">

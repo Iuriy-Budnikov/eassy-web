@@ -1,0 +1,166 @@
+{
+	"muscles": {
+		"Abs": {
+			"en": "Abs",
+			"uk": "Прес",
+			"de": "Bauchmuskeln",
+			"es": "Abdominales",
+			"fr": "Abdominaux",
+			"pt": "Abdominais"
+		},
+		"Adductors": {
+			"en": "Adductors",
+			"uk": "Привідні м’язи",
+			"de": "Adduktoren",
+			"es": "Aductores",
+			"fr": "Adducteurs",
+			"pt": "Adutores"
+		},
+		"Biceps": {
+			"en": "Biceps",
+			"uk": "Біцепс",
+			"de": "Bizeps",
+			"es": "Bíceps",
+			"fr": "Biceps",
+			"pt": "Bíceps"
+		},
+		"Calves": {
+			"en": "Calves",
+			"uk": "Литки",
+			"de": "Waden",
+			"es": "Pantorrillas",
+			"fr": "Mollets",
+			"pt": "Gémeos"
+		},
+		"Chest": {
+			"en": "Chest",
+			"uk": "Грудні м’язи",
+			"de": "Brust",
+			"es": "Pecho",
+			"fr": "Poitrine",
+			"pt": "Peito"
+		},
+		"Forearms": {
+			"en": "Forearms",
+			"uk": "Передпліччя",
+			"de": "Unterarme",
+			"es": "Antebrazos",
+			"fr": "Avant-bras",
+			"pt": "Antebraços"
+		},
+		"Glutes": {
+			"en": "Glutes",
+			"uk": "Сідниці",
+			"de": "Gesäßmuskeln",
+			"es": "Glúteos",
+			"fr": "Fessiers",
+			"pt": "Glúteos"
+		},
+		"Hamstrings": {
+			"en": "Hamstrings",
+			"uk": "Задня поверхня стегна",
+			"de": "Beinbeuger",
+			"es": "Isquiotibiales",
+			"fr": "Ischio-jambiers",
+			"pt": "Isquiotibiais"
+		},
+		"Lats": {
+			"en": "Lats",
+			"uk": "Широкий м’яз спини",
+			"de": "Latissimus",
+			"es": "Dorsales",
+			"fr": "Dorsaux",
+			"pt": "Dorsais"
+		},
+		"Lower Back": {
+			"en": "Lower Back",
+			"uk": "Нижня частина спини",
+			"de": "Unterer Rücken",
+			"es": "Espalda Baja",
+			"fr": "Bas du dos",
+			"pt": "Lombar"
+		},
+		"Quads": {
+			"en": "Quads",
+			"uk": "Квадрицепс",
+			"de": "Quadrizeps",
+			"es": "Cuádriceps",
+			"fr": "Quadriceps",
+			"pt": "Quadríceps"
+		},
+		"Shoulders": {
+			"en": "Shoulders",
+			"uk": "Плечі",
+			"de": "Schultern",
+			"es": "Hombros",
+			"fr": "Épaules",
+			"pt": "Ombros"
+		},
+		"Traps": {
+			"en": "Traps",
+			"uk": "Трапецієвидний м’яз",
+			"de": "Trapezius",
+			"es": "Trapecios",
+			"fr": "Trapèzes",
+			"pt": "Trapézios"
+		},
+		"Triceps": {
+			"en": "Triceps",
+			"uk": "Трицепс",
+			"de": "Trizeps",
+			"es": "Tríceps",
+			"fr": "Triceps",
+			"pt": "Triceps"
+		}
+	},
+	"equipment": {
+		"Barbell": {
+			"en": "Barbell",
+			"uk": "Штанга",
+			"de": "Langhantel",
+			"es": "Barra",
+			"fr": "Barre",
+			"pt": "Barra"
+		},
+		"Dumbbells": {
+			"en": "Dumbbells",
+			"uk": "Гантелі",
+			"de": "Kurzhanteln",
+			"es": "Mancuernas",
+			"fr": "Haltères",
+			"pt": "Halteres"
+		},
+		"Flat Bench": {
+			"en": "Flat Bench",
+			"uk": "Горизонтальна лава",
+			"de": "Flachbank",
+			"es": "Banco plano",
+			"fr": "Banc plat",
+			"pt": "Banco Plano"
+		},
+		"Plates": {
+			"en": "Plates",
+			"uk": "Бліни",
+			"de": "Hantelscheiben",
+			"es": "Discos",
+			"fr": "Disques",
+			"pt": "Discos"
+		},
+		"Pull-Up Bar": {
+			"en": "Pull-Up Bar",
+			"uk": "Турнік",
+			"de": "Klimmzugstange",
+			"es": "Barra de dominadas",
+			"fr": "Barre de traction",
+			"pt": "Barra de Elevações"
+		},
+		"Squat Rack": {
+			"en": "Squat Rack",
+			"uk": "Стійки для присідань",
+			"de": "Kniebeugen-Rack",
+			"es": "Jaula de sentadillas",
+			"fr": "Rack de squat",
+			"pt": "Squat Rack"
+		}
+	}
+}

@@ -1,0 +1,1557 @@
+[
+	{
+		"id": "3b42ea33fa",
+		"slug": {
+			"en": "barbell-deadlift",
+			"uk": "stanova-tiaha-zi-shtanhoiu",
+			"de": "langhantel-kreuzheben",
+			"es": "peso-muerto-con-barra",
+			"fr": "souleve-de-terre-a-la-barre",
+			"pt": "peso-morto-com-barra"
+		},
+		"name": {
+			"en": "Barbell Deadlift",
+			"uk": "Станова тяга зі штангою",
+			"de": "Langhantel-Kreuzheben",
+			"fr": "Soulevé de terre à la barre",
+			"es": "Peso muerto con barra",
+			"pt": "Peso morto com barra"
+		},
+		"aliases": [
+			"Conventional Deadlift",
+			"Standard Deadlift",
+			"Powerlift Deadlift"
+		],
+		"popularity": 10,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Barbell"
+		],
+		"muscles": [
+			{
+				"muscle": "Glutes",
+				"activation": 9
+			},
+			{
+				"muscle": "Hamstrings",
+				"activation": 9
+			},
+			{
+				"muscle": "Lower Back",
+				"activation": 8
+			},
+			{
+				"muscle": "Quads",
+				"activation": 7
+			},
+			{
+				"muscle": "Lats",
+				"activation": 6
+			},
+			{
+				"muscle": "Traps",
+				"activation": 5
+			},
+			{
+				"muscle": "Abs",
+				"activation": 5
+			},
+			{
+				"muscle": "Forearms",
+				"activation": 4
+			},
+			{
+				"muscle": "Adductors",
+				"activation": 4
+			},
+			{
+				"muscle": "Calves",
+				"activation": 2
+			}
+		],
+		"reps": {
+			"min": 1,
+			"max": 5
+		},
+		"rest": {
+			"min": 180,
+			"max": 300
+		},
+		"description": "A full-body hip hinge movement using a barbell that targets the glutes, hamstrings, quads, and lower back to build strength, muscle mass, and posterior chain power.",
+		"breathing": "Inhale deeply to brace core before lift; hold breath during ascent and exhale at top or during controlled descent.",
+		"safety": [
+			"Avoid if acute lower back pain or herniated discs",
+			"Use belt for heavy sets to support core",
+			"Warm up thoroughly to prevent strains",
+			"Stop if sharp pain in back or knees",
+			"Consult professional with injury history"
+		],
+		"steps": {
+			"en": [
+				"Brace core and drive feet through floor to initiate lift.",
+				"Extend knees and hips simultaneously while keeping bar close to shins.",
+				"Maintain neutral spine as hips and shoulders rise together.",
+				"Lock out hips and knees at top without hyperextending back.",
+				"Hinge at hips to lower bar, bending knees once past them.",
+				"Control descent to place bar on floor gently."
+			],
+			"de": [
+				"Spanne deinen Core an und drücke deine Füße durch den Boden, um den Lift einzuleiten.",
+				"Strecke Knie und Hüften gleichzeitig, während du die Stange nah an den Schienbeinen hältst.",
+				"Halte eine neutrale Wirbelsäule, während Hüften und Schultern zusammen ansteigen.",
+				"Sperren Sie Hüften und Knie oben ab, ohne den Rücken zu überstrecken.",
+				"Kipp in den Hüften, um die Stange zu senken, beuge die Knie, sobald die Stange vorbei ist.",
+				"Kontrolliere die Abwärtsbewegung, um die Stange sanft auf dem Boden abzulegen."
+			],
+			"es": [
+				"Contrae abdominales e impulsa los pies hacia el piso para iniciar el levantamiento",
+				"Extiende rodillas y caderas simultáneamente manteniendo la barra cerca de las espinillas",
+				"Mantén la columna neutra mientras cadera y hombros suben juntos",
+				"Bloquea caderas y rodillas arriba sin hiperextender la espalda",
+				"Flexiona en la cadera para bajar la barra, doblando rodillas una vez pasadas",
+				"Controla el descenso para colocar la barra en el piso suavemente"
+			],
+			"fr": [
+				"Contractez le core et poussez les pieds au sol pour initier le mouvement.",
+				"Étendez les genoux et les hanches simultanément en gardant la barre près des tibias.",
+				"Maintenez une colonne neutre tandis que les hanches et les épaules montent ensemble.",
+				"Verrouillez les hanches et les genoux en haut sans hyperextendre le dos.",
+				"Basculez aux hanches pour abaisser la barre, fléchissez les genoux après l'avoir passée.",
+				"Contrôlez la descente pour poser la barre au sol doucement."
+			],
+			"uk": [
+				"Напруж кор й впір ногами в підлогу, щоб розпочати підйом",
+				"Розпрямляй коліна й стегна одночасно, тримаючи штангу близько до гомілок",
+				"Утримуй нейтральний стан хребта, коли стегна й плечі піднімаються разом",
+				"Замикай стегна й коліна у верхній точці без надмірного розгиббання спини",
+				"Обертайся у стегнах, щоб опустити штангу, згинаючи коліна після їх проходження",
+				"Контролюй спуск, щоб м'яко поставити штангу на підлогу"
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Bar over mid-foot",
+					"Pull slack out of bar",
+					"Drive through heels",
+					"Keep bar scraping legs",
+					"Chest up, hips back",
+					"Lock out without leaning back"
+				],
+				"commonMistakes": [
+					"Rounding back during lift",
+					"Pulling with arms",
+					"Hips rising faster than shoulders",
+					"Bar drifting away from body",
+					"Hyperextending at top",
+					"Bouncing bar off floor"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Stange über Mittelfuß",
+					"Slack aus der Stange ziehen",
+					"Durch Fersen drücken",
+					"Stange an Beinen halten",
+					"Brust oben, Hüften zurück",
+					"Sperren ohne nach hinten lehnen"
+				],
+				"commonMistakes": [
+					"Rücken während des Lifts abrunden",
+					"Mit Armen ziehen",
+					"Hüften steigen schneller als Schultern",
+					"Stange driftet vom Körper weg",
+					"Am oberen Ende überstrecken",
+					"Stange vom Boden abprallen lassen"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Barra sobre el medio pie",
+					"Retira la holgura de la barra",
+					"Impulsa por los talones",
+					"Mantén la barra rasando las piernas",
+					"Pecho arriba, caderas atrás",
+					"Bloquea sin inclinarte atrás"
+				],
+				"commonMistakes": [
+					"Redondear la espalda durante el levantamiento",
+					"Tirar con los brazos",
+					"Caderas suben más rápido que los hombros",
+					"La barra se aleja del cuerpo",
+					"Hiperextender en la parte superior",
+					"Rebotar la barra en el piso"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Barre au-dessus du milieu du pied",
+					"Retirez le jeu de la barre",
+					"Poussez par les talons",
+					"Gardez la barre qui racle les jambes",
+					"Poitrine vers le haut, hanches vers l'arrière",
+					"Verrouillez sans vous pencher en arrière"
+				],
+				"commonMistakes": [
+					"Arrondir le dos pendant le mouvement",
+					"Tirer avec les bras",
+					"Les hanches montent plus vite que les épaules",
+					"La barre s'éloigne du corps",
+					"Hyperextension en haut",
+					"Rebondir la barre au sol"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Штанга над центром стопи",
+					"Натягни люфт",
+					"Впір через п'ятки",
+					"Штанга скріб вдовж ніг",
+					"Груди вгору, стегна назад",
+					"Замикай без нахилу"
+				],
+				"commonMistakes": [
+					"Округлення спини під час підйому",
+					"Тяг за допомогою рук",
+					"Стегна піднімаються швидше, ніж плечі",
+					"Штанга відходить від тіла",
+					"Надмірне розгиббання у верхній точці",
+					"Відскок штанги від підлоги"
+				]
+			}
+		}
+	},
+	{
+		"id": "600096d089",
+		"slug": {
+			"en": "barbell-back-squat",
+			"uk": "prysidannia-za-spynoiu-zi-shtanhoiu",
+			"de": "langhantel-kniebeuge",
+			"es": "sentadilla-trasera-con-barra",
+			"fr": "squat-arriere-a-la-barre",
+			"pt": "agachamento-nas-costas-com-barra"
+		},
+		"name": {
+			"en": "Barbell Back Squat",
+			"uk": "Присідання за спиною зі штангою",
+			"de": "Langhantel-Kniebeuge",
+			"fr": "Squat arrière à la barre",
+			"es": "Sentadilla trasera con barra",
+			"pt": "Agachamento nas costas com barra"
+		},
+		"aliases": [
+			"Back Squat"
+		],
+		"popularity": 10,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Barbell",
+			"Squat Rack",
+			"Plates"
+		],
+		"muscles": [
+			{
+				"muscle": "Quads",
+				"activation": 9
+			},
+			{
+				"muscle": "Glutes",
+				"activation": 8
+			},
+			{
+				"muscle": "Hamstrings",
+				"activation": 6
+			},
+			{
+				"muscle": "Lower Back",
+				"activation": 5
+			},
+			{
+				"muscle": "Adductors",
+				"activation": 4
+			},
+			{
+				"muscle": "Abs",
+				"activation": 4
+			}
+		],
+		"reps": {
+			"min": 5,
+			"max": 12
+		},
+		"rest": {
+			"min": 120,
+			"max": 180
+		},
+		"description": "Barbell-loaded squat that targets quads, glutes, and hamstrings to build lower body strength and power; a foundational compound exercise for overall athletic performance.",
+		"breathing": "Inhale deeply to brace core before descending; exhale forcefully during ascent.",
+		"safety": [
+			"Use safety pins set below squat depth",
+			"Start with light weights to master form",
+			"Avoid if acute knee or lower back injury",
+			"Ensure even plate loading",
+			"Inspect rack and bar before use"
+		],
+		"steps": {
+			"en": [
+				"Brace your core and push hips back while bending knees to descend.",
+				"Lower until thighs are parallel to the floor or hip crease below knees.",
+				"Push knees out in line with toes throughout descent.",
+				"Drive through midfoot to extend hips and knees simultaneously.",
+				"Squeeze glutes at the top without arching lower back.",
+				"Walk forward to rerack the bar after reps."
+			],
+			"de": [
+				"Core anspannen, Hüfte zurück drücken, Knie beugen zum Abstieg",
+				"Senke bis Oberschenkel waagerecht oder Hüftfalte unter Knien",
+				"Knie gerade unter Zehen beim Abstieg halten",
+				"Durch Mittelfuß treiben, Hüfte und Knie gleichzeitig strecken",
+				"Oben Gesäß anspannen ohne unteren Rücken zu überstrecken",
+				"Nach Sätzen nach vorne gehen zur Stange zurückstellen"
+			],
+			"es": [
+				"Brinda el core y empuja las caderas atrás flexionando las rodillas al descender.",
+				"Desciende hasta que los muslos estén paralelos al piso o la cadera por debajo de las rodillas.",
+				"Empuja las rodillas hacia afuera alineadas con los dedos durante todo el descenso.",
+				"Impulsa por el metatarso para extender las caderas y rodillas simultáneamente.",
+				"Aprieta los glúteos arriba sin arquear la espalda baja.",
+				"Camina hacia adelante para guardar la barra en el rack después de las repeticiones."
+			],
+			"fr": [
+				"Gainagez le core et poussez les hanches en arrière en pliant les genoux pour descendre.",
+				"Descendez jusqu'à ce que les cuisses soient parallèles au sol ou la zone de la hanche sous les genoux.",
+				"Poussez les genoux vers l'extérieur, alignés avec les orteils, tout au long de la descente.",
+				"Appuyez sur l'avant du pied pour étendre les hanches et les genoux simultanément.",
+				"Serrez les fessiers au sommet sans cambrer le bas du dos.",
+				"Avancez pour remettre la barre en place après les répétitions."
+			],
+			"uk": [
+				"Напруж корпус, штовхай стегна назад, згинай коліна для спуску",
+				"Опускайся, поки стегна паралельні підлозі або нижче",
+				"Штовхай коліна назовні в лінії з пальцями ніг",
+				"Штовхай через п'ятки, розширюючи стегна й коліна одночасно",
+				"Стисни ягідиці вгорі без прогину спини",
+				"Йди вперед, щоб розташувати штангу"
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Chest up",
+					"Knees track toes",
+					"Push through heels",
+					"Brace core tight",
+					"Neutral spine always"
+				],
+				"commonMistakes": [
+					"Rounding lower back",
+					"Knees caving inward",
+					"Heels lifting off floor",
+					"Incomplete depth",
+					"Overarching at top"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Brust auf",
+					"Knie folgen Zehen",
+					"Durch Fersen drücken",
+					"Core fest anspannen",
+					"Wirbelsäule neutral"
+				],
+				"commonMistakes": [
+					"Unterer Rücken runden",
+					"Knie nach innen fallen",
+					"Fersen abheben",
+					"Nicht tiefe genug",
+					"Oben übergewölbt"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Pecho arriba",
+					"Rodillas alineadas",
+					"Empuja talones",
+					"Core brindado",
+					"Columna neutral"
+				],
+				"commonMistakes": [
+					"Espalda baja redondeada",
+					"Rodillas colapsando adentro",
+					"Talones despegándose del piso",
+					"Profundidad incompleta",
+					"Arqueo excesivo arriba"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Poitrine haute",
+					"Genoux alignés aux orteils",
+					"Appuyez sur les talons",
+					"Core bien gainagé",
+					"Colonne neutre"
+				],
+				"commonMistakes": [
+					"Arrondissement du bas du dos",
+					"Genoux qui rentrent vers l'intérieur",
+					"Talons qui se soulèvent du sol",
+					"Profondeur incomplète",
+					"Cambrage excessif au sommet"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Груди вгору",
+					"Коліна слідують пальцям",
+					"Штовхай через п'ятки",
+					"Корпус напружений",
+					"Хребет нейтральний"
+				],
+				"commonMistakes": [
+					"Скруглення спини",
+					"Коліна впадають",
+					"П'ятки відривають",
+					"Недостатня глибина",
+					"Надмірний прогин вгорі"
+				]
+			}
+		}
+	},
+	{
+		"id": "3d18d6eed2",
+		"slug": {
+			"en": "barbell-bench-press",
+			"uk": "zhym-lezhachy-zi-shtanhoiu",
+			"de": "langhantel-bankdruecken",
+			"es": "press-de-banca-con-barra",
+			"fr": "developpe-couche-a-la-barre",
+			"pt": "supino-com-barra"
+		},
+		"name": {
+			"en": "Barbell Bench Press",
+			"uk": "Жим лежачи зі штангою",
+			"de": "Langhantel-Bankdrücken",
+			"fr": "Développé couché à la barre",
+			"es": "Press de banca con barra",
+			"pt": "Supino com barra"
+		},
+		"aliases": [
+			"Bench Press",
+			"Flat Barbell Press"
+		],
+		"popularity": 10,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Barbell",
+			"Flat Bench",
+			"Plates"
+		],
+		"muscles": [
+			{
+				"muscle": "Chest",
+				"activation": 10
+			},
+			{
+				"muscle": "Triceps",
+				"activation": 7
+			},
+			{
+				"muscle": "Shoulders",
+				"activation": 6
+			},
+			{
+				"muscle": "Lats",
+				"activation": 4
+			},
+			{
+				"muscle": "Traps",
+				"activation": 4
+			},
+			{
+				"muscle": "Forearms",
+				"activation": 3
+			},
+			{
+				"muscle": "Abs",
+				"activation": 3
+			}
+		],
+		"reps": {
+			"min": 6,
+			"max": 12
+		},
+		"rest": {
+			"min": 120,
+			"max": 180
+		},
+		"description": "A compound upper-body horizontal press on a flat bench using a barbell that targets the chest, triceps, and front shoulders to build strength, power, and muscle mass; a powerlifting staple scaled by grip width and tempo.",
+		"breathing": "Inhale during the eccentric lowering phase and brace your core; exhale forcefully during the concentric press while maintaining intra-abdominal pressure.",
+		"safety": [
+			"Use power rack safeties set just above chest",
+			"Always wrap thumbs around bar",
+			"Avoid suicide grip",
+			"Start with light weights to master form",
+			"Do not train heavy without spotter or safeties"
+		],
+		"steps": {
+			"en": [
+				"Inhale deeply and brace your core.",
+				"Lower the bar controllably to your mid-chest, keeping elbows at 45-75 degrees from torso.",
+				"Pause briefly as bar touches chest without bouncing.",
+				"Exhale and drive the bar upward in a slight arc toward your head, pressing through your chest and triceps.",
+				"Fully extend arms without hyperextending elbows.",
+				"Repeat for reps, then rack the bar on supports."
+			],
+			"de": [
+				"Atme tief ein und stabilisiere deinen Core",
+				"Senke die Stange kontrolliert zur mittleren Brust, halte Ellbogen in 45–75 Grad zum Rumpf",
+				"Pausiere kurz, wenn die Stange Brust berührt, ohne zu prellen",
+				"Atme aus und treibe die Stange aufwärts in leichtem Bogen, drücke durch Brust und Trizeps",
+				"Strecke Arme vollständig, ohne Ellbogen zu überextendieren",
+				"Wiederhole für Wiederholungen, dann lagere die Stange auf den Stützen"
+			],
+			"es": [
+				"Inhala profundamente y braced el core.",
+				"Baja la barra de forma controlada hacia el pecho medio, manteniendo codos a 45-75 grados del torso.",
+				"Pausa brevemente mientras la barra toca el pecho sin rebotar.",
+				"Exhala e impulsa la barra hacia arriba en un ligero arco hacia tu cabeza, presionando a través del pecho y tríceps.",
+				"Extiende completamente los brazos sin hiperextender los codos.",
+				"Repite por reps, luego coloca la barra en los soportes."
+			],
+			"fr": [
+				"Inspirez profondément et gainrez le core.",
+				"Abaissez la barre de manière contrôlée vers le milieu de la poitrine, gardant les coudes à 45-75 degrés du buste.",
+				"Pausez brièvement au contact de la barre avec la poitrine sans rebondir.",
+				"Expirez et poussez la barre vers le haut dans un léger arc vers votre tête, en poussant par la poitrine et les triceps.",
+				"Étendez complètement les bras sans hyperextendre les coudes.",
+				"Répétez les répétitions, puis rangez la barre sur les supports."
+			],
+			"uk": [
+				"Глибоко вдихни та напряги кір",
+				"Контрольовано опусти штангу до середини грудей, тримаючи ліктів під 45-75 градусів від тулуба",
+				"Коротко зупинися, коли штанга торкається грудей, без відскоку",
+				"Видихни та штовхни штангу вверх легкою дугою до голови, тиснучи через грудь та тришепи",
+				"Повністю випрями руки без перерозгинання ліктів",
+				"Повтори повторення, потім помісти штангу на стійки"
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Pinch shoulder blades down and back",
+					"Drive feet into floor",
+					"Keep elbows tucked at 45 degrees",
+					"Push bar through your chest",
+					"Maintain straight wrists"
+				],
+				"commonMistakes": [
+					"Flaring elbows excessively",
+					"Bouncing bar off chest",
+					"Lifting hips off bench",
+					"Incomplete shoulder retraction",
+					"Hyperextending wrists"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Schulterblätter zusammenziehen und zurück",
+					"Füße in den Boden drücken",
+					"Ellbogen bei 45 Grad angelegt",
+					"Stange durch Brust drücken",
+					"Handgelenke gerade halten"
+				],
+				"commonMistakes": [
+					"Ellbogen zu stark auseinander",
+					"Stange von Brust abprellen",
+					"Hüften von Bank abheben",
+					"Unvollständiges Schulterblatt-Zurückziehen",
+					"Handgelenke überextendiert"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Aprieta los omóplatos hacia abajo y atrás",
+					"Impulsa los pies contra el piso",
+					"Codos metidos a 45 grados",
+					"Empuja la barra a través del pecho",
+					"Mantén muñecas rectas"
+				],
+				"commonMistakes": [
+					"Abrir los codos excesivamente",
+					"Rebotar la barra en el pecho",
+					"Levantar caderas del banco",
+					"Retracción de hombros incompleta",
+					"Hiperextender las muñecas"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Pincez les omoplates vers le bas et l'arrière",
+					"Poussez les pieds dans le sol",
+					"Gardez les coudes rentrés à 45 degrés",
+					"Poussez la barre par la poitrine",
+					"Maintenez les poignets droits"
+				],
+				"commonMistakes": [
+					"Coudes trop écartés",
+					"Rebondir la barre sur la poitrine",
+					"Soulever les hanches du banc",
+					"Rétraction d'épaule incomplète",
+					"Hyperextension des poignets"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Зведи лопатки вниз та назад",
+					"Тиск ногами в підлогу",
+					"Ліктів під 45 градусів",
+					"Штовхай штангу через груди",
+					"Прямі зап'ястя"
+				],
+				"commonMistakes": [
+					"Надмірне розведення ліктів",
+					"Відскік штанги від грудей",
+					"Піднімання стегон від лавки",
+					"Неповне зведення лопаток",
+					"Перерозгинання зап'ястя"
+				]
+			}
+		}
+	},
+	{
+		"id": "eaf0a3b121",
+		"slug": {
+			"en": "barbell-overhead-press",
+			"uk": "zhym-nad-holovoiu-zi-shtanhoiu",
+			"de": "langhantel-schulterdruecken",
+			"es": "press-militar-con-barra",
+			"fr": "developpe-militaire-a-la-barre",
+			"pt": "press-militar-com-barra"
+		},
+		"name": {
+			"en": "Barbell Overhead Press",
+			"uk": "Жим над головою зі штангою",
+			"de": "Langhantel-Schulterdrücken",
+			"fr": "Développé militaire à la barre",
+			"es": "Press militar con barra",
+			"pt": "Press militar com barra"
+		},
+		"aliases": [
+			"Barbell Shoulder Press",
+			"Strict Press",
+			"Military Press"
+		],
+		"popularity": 10,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Barbell",
+			"Squat Rack"
+		],
+		"muscles": [
+			{
+				"muscle": "Shoulders",
+				"activation": 10
+			},
+			{
+				"muscle": "Triceps",
+				"activation": 8
+			},
+			{
+				"muscle": "Traps",
+				"activation": 6
+			},
+			{
+				"muscle": "Abs",
+				"activation": 5
+			},
+			{
+				"muscle": "Lower Back",
+				"activation": 4
+			},
+			{
+				"muscle": "Chest",
+				"activation": 3
+			}
+		],
+		"reps": {
+			"min": 4,
+			"max": 12
+		},
+		"rest": {
+			"min": 90,
+			"max": 180
+		},
+		"description": "A compound vertical press using a barbell that targets the shoulders and triceps to build upper body strength and stability; performed standing from a rack with full arm extension overhead.",
+		"breathing": "Inhale deeply to brace core at bottom, exhale forcefully through concentric phase.",
+		"safety": [
+			"Use rack safeties at shoulder height.",
+			"Avoid if shoulder impingement present.",
+			"Maintain neutral spine.",
+			"Warm up shoulders thoroughly.",
+			"Do not drop bar behind head."
+		],
+		"steps": {
+			"en": [
+				"Brace core and drive bar straight overhead by extending elbows.",
+				"Keep head neutral, allowing bar to pass in front.",
+				"Fully lock out arms overhead with bar aligned over mid-foot.",
+				"Shrug shoulders up at top for stability.",
+				"Control bar back to front rack position.",
+				"Reset tension before next rep."
+			],
+			"de": [
+				"Spanne den Core an und drücke die Stange senkrecht über den Kopf, indem du die Ellbogen streckst.",
+				"Halte den Kopf neutral und lass die Stange nach vorne vorbeifahren.",
+				"Strecke die Arme vollständig über dem Kopf, die Stange über der Mittelfuß ausgerichtet.",
+				"Ziehe die Schultern oben nach oben für Stabilität.",
+				"Kontrolliere die Stange zurück zur vorderen Rack-Position.",
+				"Stelle die Spannung vor der nächsten Wiederholung her."
+			],
+			"es": [
+				"Refuerza la zona media e impulsa la barra recta hacia arriba extendiendo los codos.",
+				"Mantén la cabeza neutra, permitiendo que la barra pase al frente.",
+				"Bloquea completamente los brazos arriba con la barra alineada sobre el medio pie.",
+				"Encoge los hombros arriba en la parte superior para la estabilidad.",
+				"Controla la barra de vuelta a la posición de rack frontal.",
+				"Reinicia la tensión antes del siguiente rep."
+			],
+			"fr": [
+				"Contractez le core et poussez la barre droit au-dessus en étendant les coudes.",
+				"Gardez la tête neutre, permettez à la barre de passer devant.",
+				"Verrouillez complètement les bras au-dessus avec la barre alignée sur le milieu du pied.",
+				"Montez les épaules au sommet pour la stabilité.",
+				"Contrôlez la barre en retour à la position de porte-barre avant.",
+				"Réinitialisez la tension avant la prochaine répétition."
+			],
+			"uk": [
+				"Натягни кор і виштовхуй штангу прямо вверх, розпрямляючи ліктя.",
+				"Тримай голову нейтральною, дозволяючи штанзі проходити попереду.",
+				"Повністю заблокуй руки над головою, штанга вирівняна над серединою стопи.",
+				"Піднімай плечі у верхній точці для стабільності.",
+				"Контрольовано опускай штангу до позиції на плечах.",
+				"Скинь напругу перед наступним повтором."
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Drive through heels.",
+					"Vertical bar path.",
+					"Elbows under bar.",
+					"Core tight.",
+					"Shrug at lockout."
+				],
+				"commonMistakes": [
+					"Excessive lower back arch.",
+					"Flaring elbows wide.",
+					"Leaning back excessively.",
+					"Incomplete lockout.",
+					"Wrist bending back."
+				]
+			},
+			"de": {
+				"formCues": [
+					"Durch die Fersen drücken",
+					"Senkrechter Stangenverlauf",
+					"Ellbogen unter der Stange",
+					"Core angespannt",
+					"Schultern beim Lockout hochziehen"
+				],
+				"commonMistakes": [
+					"Zu starke Lendenwirbelsäulen-Wölbung",
+					"Ellbogen weit spreizen",
+					"Zu viel nach hinten lehnen",
+					"Unvollständiges Lockout",
+					"Handgelenk nach hinten beugen"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Impulsa a través de los talones",
+					"Trayectoria vertical de la barra",
+					"Codos bajo la barra",
+					"Zona media tensa",
+					"Encoge en el bloqueo"
+				],
+				"commonMistakes": [
+					"Arqueamiento excesivo de la espalda baja",
+					"Abrir los codos al lado",
+					"Inclinarse hacia atrás excesivamente",
+					"Bloqueo incompleto",
+					"Muñecas dobladas hacia atrás"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Poussez par les talons",
+					"Barre verticale",
+					"Coudes sous la barre",
+					"Core serré",
+					"Shrug au sommet"
+				],
+				"commonMistakes": [
+					"Cambrage excessif du bas du dos",
+					"Coudes qui s'écartent",
+					"Pencher excessivement vers l'arrière",
+					"Verrouillage incomplet",
+					"Poignet qui se plie en arrière"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Упір в п'ятки",
+					"Вертикальна траєкторія",
+					"Ліктя під штангою",
+					"Кор напнутий",
+					"Шраг у верхній точці"
+				],
+				"commonMistakes": [
+					"Надмірний прогиб спини",
+					"Розведення ліктів",
+					"Нахил корпусу назад",
+					"Неповний блокаут",
+					"Згинання зап'ястя"
+				]
+			}
+		}
+	},
+	{
+		"id": "8da4523e64",
+		"slug": {
+			"en": "barbell-romanian-deadlift",
+			"uk": "stanova-tiaha-rumunska-zi-shtanhoiu",
+			"de": "langhantel-rumaenisches-kreuzheben",
+			"es": "peso-muerto-rumano-con-barra",
+			"fr": "souleve-de-terre-roumain-a-la-barre",
+			"pt": "peso-morto-romeno-com-barra"
+		},
+		"name": {
+			"en": "Barbell Romanian Deadlift",
+			"uk": "Станова тяга румунська зі штангою",
+			"de": "Langhantel-Rumänisches Kreuzheben",
+			"fr": "Soulevé de terre roumain à la barre",
+			"es": "Peso muerto rumano con barra",
+			"pt": "Peso morto romeno com barra"
+		},
+		"aliases": [
+			"Romanian Deadlift",
+			"Barbell RDL",
+			"RDL"
+		],
+		"popularity": 9,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Barbell"
+		],
+		"muscles": [
+			{
+				"muscle": "Hamstrings",
+				"activation": 10
+			},
+			{
+				"muscle": "Glutes",
+				"activation": 8
+			},
+			{
+				"muscle": "Lower Back",
+				"activation": 8
+			},
+			{
+				"muscle": "Adductors",
+				"activation": 4
+			},
+			{
+				"muscle": "Abs",
+				"activation": 3
+			},
+			{
+				"muscle": "Lats",
+				"activation": 2
+			}
+		],
+		"reps": {
+			"min": 6,
+			"max": 12
+		},
+		"rest": {
+			"min": 90,
+			"max": 180
+		},
+		"description": "Barbell hip hinge that targets hamstrings and glutes to build posterior chain strength and improve hip mobility; emphasizes controlled eccentric lowering for muscle growth and posture.",
+		"breathing": "Inhale as you lower the bar, brace core, and exhale forcefully during the ascent.",
+		"safety": [
+			"Avoid if acute lower back pain.",
+			"Start with light weights to master form.",
+			"Use rack safeties for heavy loads.",
+			"Warm up hamstrings and hips.",
+			"Stop if sharp pain occurs."
+		],
+		"steps": {
+			"en": [
+				"Push hips back to initiate descent, keeping bar close to thighs.",
+				"Lower bar to mid-shin or hamstring stretch point with slight knee bend.",
+				"Maintain neutral spine and engaged lats throughout.",
+				"Drive hips forward to stand, squeezing glutes at top.",
+				"Extend hips fully without hyperextending lower back."
+			],
+			"de": [
+				"Schiebe die Hüften nach hinten um die Abwärtsbewegung einzuleiten, halte die Stange nah an den Oberschenkeln",
+				"Senke die Stange bis zur Schienbeinkante oder zum Hamstring-Dehnungspunkt bei leichtem Kniebeugen",
+				"Halte eine neutrale Wirbelsäule und aktive Lats während der gesamten Bewegung",
+				"Treibe die Hüften nach vorne zum Aufstehen, drücke die Gesäßmuskeln oben zusammen",
+				"Strecke die Hüften vollständig ohne Überstreckung des unteren Rückens"
+			],
+			"es": [
+				"Empuja las caderas hacia atrás para iniciar el descenso, manteniendo la barra cerca de los muslos.",
+				"Baja la barra hasta la mitad de la tibia o punto de estiramiento de isquiotibiales con una ligera flexión de rodillas.",
+				"Mantén la columna neutra y los dorsales comprometidos en todo momento.",
+				"Impulsa las caderas hacia adelante para pararte, apretando los glúteos en la parte superior.",
+				"Extiende las caderas completamente sin hiperextender la zona lumbar."
+			],
+			"fr": [
+				"Repoussez les hanches vers l'arrière pour amorcer la descente, en gardant la barre près des cuisses.",
+				"Abaissez la barre jusqu'à mi-tibia ou au point d'étirement des ischio-jambiers avec un léger fléchissement des genoux.",
+				"Maintenez une colonne vertébrale neutre et les dorsaux engagés tout au long.",
+				"Poussez les hanches vers l'avant pour vous redresser, en serrant les fessiers en haut.",
+				"Étendez complètement les hanches sans surextendre le bas du dos."
+			],
+			"uk": [
+				"Штовхни стегна назад, щоб почати спуск, утримуючи штангу близько до ніг.",
+				"Опусти штангу до середини гомілки або точки розтягування підколінних сухожилів з легким вигинанням коліна.",
+				"Утримуй нейтральний хребет й задіяні широчайші протягом руху.",
+				"Керуй стегнами вперед, щоб встати, стисни ягідиці вгорі.",
+				"Розпрями стегна повністю без гіперекстензії нижної спини."
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Hinge at hips, not knees.",
+					"Bar shaves legs.",
+					"Chest up, back flat.",
+					"Squeeze glutes to stand.",
+					"Core tight always."
+				],
+				"commonMistakes": [
+					"Rounding lower back.",
+					"Bending knees too much.",
+					"Letting bar drift forward.",
+					"Hyperextending at top.",
+					"Using momentum on ascent."
+				]
+			},
+			"de": {
+				"formCues": [
+					"Hinge in der Hüfte, nicht in den Knien",
+					"Stange streift Beine",
+					"Brust oben, Rücken flach",
+					"Gesäß zusammendrücken zum Aufstehen",
+					"Core immer angespannt"
+				],
+				"commonMistakes": [
+					"Rundrücken des unteren Rückens",
+					"Zu viel Kniebeugen",
+					"Stange nach vorne driften lassen",
+					"Überstreckung oben",
+					"Momentum im Aufstieg nutzen"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Bisagra en las caderas, no en las rodillas",
+					"Barra raspa las piernas",
+					"Pecho arriba, espalda plana",
+					"Aprieta los glúteos para ponerte de pie",
+					"Zona media tensa siempre"
+				],
+				"commonMistakes": [
+					"Redondeando la zona lumbar",
+					"Flexionando demasiado las rodillas",
+					"Dejando que la barra se desplace hacia adelante",
+					"Hiperextendiendo en la parte superior",
+					"Usando impulso en el ascenso"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Pivot aux hanches, pas aux genoux",
+					"Barre rase jambes",
+					"Poitrine haut, dos plat",
+					"Serrez les fessiers en haut",
+					"Gainage permanent"
+				],
+				"commonMistakes": [
+					"Arrondir le bas du dos",
+					"Trop fléchir les genoux",
+					"Laisser la barre s'écarter vers l'avant",
+					"Surétendre en haut",
+					"Utiliser l'élan à la montée"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Шарніруй в стегнах, не в колінах",
+					"Штанга голить ноги",
+					"Груди вгору, спина плоска",
+					"Стисни ягідиці при підйомі",
+					"Кор завжди напружений"
+				],
+				"commonMistakes": [
+					"Спина округляється",
+					"Надмірне вигинання колін",
+					"Штанга відходить вперед",
+					"Гіперекстензія вгорі",
+					"Використання імпульсу при підйомі"
+				]
+			}
+		}
+	},
+	{
+		"id": "9d5afd54cb",
+		"slug": {
+			"en": "pull-up",
+			"uk": "pidtiahuvannia",
+			"de": "klimmzug",
+			"es": "dominada",
+			"fr": "traction",
+			"pt": "elevacao-na-barra"
+		},
+		"name": {
+			"en": "Pull-Up",
+			"uk": "Підтягування",
+			"de": "Klimmzug",
+			"fr": "Traction",
+			"es": "Dominada",
+			"pt": "Elevação na barra"
+		},
+		"aliases": [
+			"Standard Pull-Up",
+			"Overhand Pull-Up",
+			"Bar Pull-Up"
+		],
+		"popularity": 10,
+		"difficulty": "Intermediate",
+		"equipment": [
+			"Pull-Up Bar"
+		],
+		"muscles": [
+			{
+				"muscle": "Lats",
+				"activation": 10
+			},
+			{
+				"muscle": "Biceps",
+				"activation": 7
+			},
+			{
+				"muscle": "Traps",
+				"activation": 6
+			},
+			{
+				"muscle": "Shoulders",
+				"activation": 5
+			},
+			{
+				"muscle": "Forearms",
+				"activation": 4
+			},
+			{
+				"muscle": "Abs",
+				"activation": 3
+			},
+			{
+				"muscle": "Lower Back",
+				"activation": 3
+			}
+		],
+		"reps": {
+			"min": 6,
+			"max": 12
+		},
+		"rest": {
+			"min": 60,
+			"max": 120
+		},
+		"description": "Bodyweight vertical pull on a bar that targets lats and biceps to build upper body strength and endurance; commonly progressed with assistance or added weight.",
+		"breathing": "Inhale during descent and brace core; exhale as you pull up.",
+		"safety": [
+			"Inspect bar for stability before use.",
+			"Warm up shoulders and back.",
+			"Avoid if acute shoulder or elbow pain.",
+			"Progress gradually to prevent overuse."
+		],
+		"steps": {
+			"en": [
+				"Engage core and pull shoulders down away from ears.",
+				"Drive elbows down to sides, leading with chest.",
+				"Pull body up until chin clears bar.",
+				"Squeeze back muscles at top.",
+				"Lower slowly to full arm extension."
+			],
+			"es": [
+				"Activa el core y baja los hombros lejos de las orejas",
+				"Impulsa los codos hacia abajo a los lados, liderando con el pecho",
+				"Jala tu cuerpo hacia arriba hasta que la barbilla supere la barra",
+				"Aprieta los músculos de la espalda en la parte superior",
+				"Baja lentamente hasta la extensión completa del brazo"
+			],
+			"de": [
+				"Core anspannen und Schultern von Ohren weg nach unten ziehen.",
+				"Ellbogen zu den Seiten nach unten treiben, mit Brust führen.",
+				"Körper nach oben ziehen, bis Kinn die Stange überragt.",
+				"Rückenmuskeln oben quetschen.",
+				"Langsam zur vollständigen Armstreckung senken."
+			],
+			"fr": [
+				"Engagez le core et tirez les épaules vers le bas, éloignées des oreilles.",
+				"Poussez les coudes vers le bas sur les côtés, en avant avec la poitrine.",
+				"Tirez le corps vers le haut jusqu'à ce que le menton passe au-dessus de la barre.",
+				"Contractez les muscles du dos en haut.",
+				"Abaissez lentement à l'extension complète des bras."
+			],
+			"uk": [
+				"Напруги кор та опусти плечі вниз, подалі від вух.",
+				"Спрямуй ліктями вниз до боків, ведучи грудьми.",
+				"Тягни тіло вгору, поки підборіддя не мине перекладину.",
+				"Стисни м'язи спини у верхній точці.",
+				"Опускайся повільно до повного розтягнення рук."
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Pull bar to chest.",
+					"Elbows to hips.",
+					"Shoulders depressed.",
+					"Core tight, no swing."
+				],
+				"commonMistakes": [
+					"Swinging body for momentum.",
+					"Shrugging shoulders up.",
+					"Incomplete range of motion.",
+					"Using arms only, not back."
+				]
+			},
+			"es": {
+				"formCues": [
+					"Jala barra al pecho",
+					"Codos a caderas",
+					"Hombros bajos",
+					"Core tenso, sin balanceo"
+				],
+				"commonMistakes": [
+					"Balancearse para obtener impulso",
+					"Encoger hombros hacia arriba",
+					"Rango incompleto de movimiento",
+					"Usar solo brazos, no espalda"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Stange zur Brust ziehen",
+					"Ellbogen zu Hüften",
+					"Schultern nach unten packen",
+					"Core tight, kein Schwung"
+				],
+				"commonMistakes": [
+					"Körper für Schwung schwingen",
+					"Schultern hochziehen",
+					"Unvollständiger Bewegungsbereich",
+					"Nur Arme nutzen, nicht Rücken"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Tirez la barre vers la poitrine.",
+					"Coudes vers les hanches.",
+					"Épaules déprimées.",
+					"Core serré, pas de balancement."
+				],
+				"commonMistakes": [
+					"Balancer le corps pour l'élan",
+					"Hausser les épaules",
+					"Amplitude incomplète",
+					"Utiliser uniquement les bras, pas le dos"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Тягни перекладину до грудей",
+					"Ліктями до стегон",
+					"Плечі опущені",
+					"Кор напружений, без гойдання"
+				],
+				"commonMistakes": [
+					"Гойдання тіла для імпульсу",
+					"Зиськ плечей вгору",
+					"Неповний діапазон руху",
+					"Використання лише рук, не спини"
+				]
+			}
+		}
+	},
+	{
+		"id": "0e1559233b",
+		"slug": {
+			"en": "push-up",
+			"uk": "vidzhymannia",
+			"de": "liegestuetze",
+			"es": "flexion",
+			"fr": "pompes",
+			"pt": "flexao"
+		},
+		"name": {
+			"en": "Push-Up",
+			"uk": "Віджимання",
+			"de": "Liegestütze",
+			"fr": "Pompes",
+			"es": "Flexión",
+			"pt": "Flexão"
+		},
+		"aliases": [
+			"Standard Push-Up",
+			"High Plank Push-Up",
+			"Floor Push-Up"
+		],
+		"popularity": 10,
+		"difficulty": "Beginner",
+		"equipment": [],
+		"muscles": [
+			{
+				"muscle": "Chest",
+				"activation": 10
+			},
+			{
+				"muscle": "Shoulders",
+				"activation": 7
+			},
+			{
+				"muscle": "Triceps",
+				"activation": 7
+			},
+			{
+				"muscle": "Abs",
+				"activation": 4
+			},
+			{
+				"muscle": "Glutes",
+				"activation": 4
+			}
+		],
+		"reps": {
+			"min": 8,
+			"max": 20
+		},
+		"rest": {
+			"min": 30,
+			"max": 60
+		},
+		"description": "A bodyweight horizontal push that targets the chest, shoulders, and triceps to build upper body strength and core stability; commonly scaled with inclines for beginners or weights for advanced.",
+		"breathing": "Inhale during the lowering phase and exhale forcefully as you push up, bracing core on every rep.",
+		"safety": [
+			"Avoid if acute shoulder, elbow, or wrist injury",
+			"Use modifications for beginners",
+			"Stop if pain in joints",
+			"Warm up wrists and shoulders",
+			"Progress gradually to avoid strain"
+		],
+		"steps": {
+			"en": [
+				"Inhale and bend elbows to lower chest toward floor, keeping elbows at 45 degrees to torso.",
+				"Maintain straight body line with no hip sag.",
+				"Exhale and push through palms to extend arms and return to start.",
+				"Keep shoulders retracted and core tight throughout.",
+				"Stop short of elbow lockout at top."
+			],
+			"de": [
+				"Atme ein und beuge die Ellbogen, senke die Brust zum Boden, halte Ellbogen 45 Grad zum Rumpf.",
+				"Halte eine gerade Körperlinie ohne Hüftabsenkung.",
+				"Atme aus und drücke durch die Handflächen, strecke die Arme und kehre zur Ausgangsposition zurück.",
+				"Halte die Schultern eingezogen und den Core angespannt.",
+				"Stoppe kurz vor Ellbogenverriegelung oben."
+			],
+			"es": [
+				"Inhala y dobla los codos para bajar el pecho hacia el suelo, manteniendo los codos a 45 grados del torso.",
+				"Mantén una línea corporal recta sin hundimiento de caderas.",
+				"Exhala e impulsa a través de las palmas para extender los brazos y volver al inicio.",
+				"Mantén los hombros retraídos y el core apretado en todo momento.",
+				"Detente antes de bloquear completamente los codos en la parte superior."
+			],
+			"fr": [
+				"Inspirez et pliez les coudes pour abaisser la poitrine vers le sol, coudes à 45 degrés.",
+				"Maintenez une ligne de corps droite, pas d'affaissement des hanches.",
+				"Expirez et poussez par les paumes pour étendre les bras et revenir au départ.",
+				"Gardez les épaules rétractées et le cœur serré tout au long.",
+				"Arrêtez-vous avant le verrouillage complet des coudes au sommet."
+			],
+			"uk": [
+				"Вдихніть, згинайте ліктьми, грудь до підлоги, ліктьми 45 градусів",
+				"Утримуйте пряму лінію тіла без прогину стегна",
+				"Видихніть, штовхайте долонями, розпрямляйте руки",
+				"Плечі назад, кор включений",
+				"Не замикайте ліктьми вгорі"
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Body as one unit",
+					"Elbows tucked in",
+					"Squeeze glutes tight",
+					"Push ground away",
+					"Head neutral gaze down"
+				],
+				"commonMistakes": [
+					"Sagging hips",
+					"Flaring elbows wide",
+					"Arched lower back",
+					"Incomplete range",
+					"Neck strain"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Körper als eine Einheit",
+					"Ellbogen eingezogen",
+					"Gesäß fest anspannen",
+					"Boden wegschieben",
+					"Kopf neutral, Blick unten"
+				],
+				"commonMistakes": [
+					"Durchhängende Hüften",
+					"Ellbogen spreizen sich ab",
+					"Wölbung des unteren Rückens",
+					"Unvollständiger Bewegungsumfang",
+					"Nackenverspannung"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Cuerpo como una unidad",
+					"Codos metidos",
+					"Aprieta glúteos fuerte",
+					"Empuja suelo hacia lejos",
+					"Cabeza neutral, mira abajo"
+				],
+				"commonMistakes": [
+					"Caderas hundidas",
+					"Codos abiertos hacia lados",
+					"Espalda baja arqueada",
+					"Rango incompleto",
+					"Tensión en cuello"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Corps comme une seule unité",
+					"Coudes rentrés",
+					"Contractez fort les fessiers",
+					"Poussez le sol loin",
+					"Regard neutre vers le bas"
+				],
+				"commonMistakes": [
+					"Affaissement des hanches",
+					"Coudes qui s'écartent largement",
+					"Bas du dos cambré",
+					"Amplitude incomplète",
+					"Tension du cou"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Тіло як одне ціле",
+					"Ліктьми до тіла",
+					"Сідниці максимально",
+					"Штовхайте землю",
+					"Голова нейтральна, погляд вниз"
+				],
+				"commonMistakes": [
+					"Прогин стегна",
+					"Ліктьми в сторони",
+					"Прогин нижної спини",
+					"Неповний діапазон",
+					"Напруга шиї"
+				]
+			}
+		}
+	},
+	{
+		"id": "9b49394027",
+		"slug": {
+			"en": "dumbbell-bicep-curl",
+			"uk": "zghynannia-z-hantelliu",
+			"de": "kurzhantel-curl",
+			"es": "curl-con-mancuernas",
+			"fr": "curl-aux-halteres",
+			"pt": "curl-de-biceps-com-halteres"
+		},
+		"name": {
+			"en": "Dumbbell Bicep Curl",
+			"uk": "Згинання з гантеллю",
+			"de": "Kurzhantel-Curl",
+			"fr": "Curl aux haltères",
+			"es": "Curl con mancuernas",
+			"pt": "Curl de bíceps com halteres"
+		},
+		"aliases": [
+			"Standing Dumbbell Curl",
+			"DB Bicep Curl",
+			"Alternating Bicep Curl",
+			"Seated Dumbbell Curl"
+		],
+		"popularity": 10,
+		"difficulty": "Beginner",
+		"equipment": [
+			"Dumbbells"
+		],
+		"muscles": [
+			{
+				"muscle": "Biceps",
+				"activation": 10
+			},
+			{
+				"muscle": "Forearms",
+				"activation": 5
+			},
+			{
+				"muscle": "Shoulders",
+				"activation": 3
+			}
+		],
+		"reps": {
+			"min": 8,
+			"max": 15
+		},
+		"rest": {
+			"min": 60,
+			"max": 90
+		},
+		"description": "Dumbbell bicep curl isolates the biceps brachii for arm hypertrophy and strength; stand with supinated grip and curl weights to shoulders while keeping elbows fixed.",
+		"breathing": "Inhale during the lowering phase; exhale as you curl the weights up. Brace core throughout.",
+		"safety": [
+			"Start with light weights to master form",
+			"Avoid if acute elbow pain present",
+			"Use mirror to check form",
+			"Warm up elbows and shoulders first"
+		],
+		"steps": {
+			"en": [
+				"Keep upper arms stationary and elbows close to torso.",
+				"Exhale and curl dumbbells toward shoulders by bending elbows.",
+				"Squeeze biceps at top and pause briefly.",
+				"Inhale and lower dumbbells slowly to full arm extension.",
+				"Repeat for desired reps, maintaining control."
+			],
+			"de": [
+				"Halte Oberarme still und Ellbogen nah am Rumpf.",
+				"Atme aus und krümme die Hanteln zu den Schultern, indem du die Ellbogen beugst.",
+				"Drücke die Bizeps oben zusammen und pausiere kurz.",
+				"Atme ein und senke die Hanteln langsam zur vollständigen Armstreckung.",
+				"Wiederhole für die gewünschte Anzahl, die Kontrolle bewahrend."
+			],
+			"es": [
+				"Mantén los brazos superiores inmóviles y los codos cerca del torso",
+				"Exhala y flexiona las mancuernas hacia los hombros doblando los codos",
+				"Aprieta los bíceps en la cima y pausa brevemente",
+				"Inhala y baja las mancuernas lentamente a extensión total de brazo",
+				"Repite las repeticiones deseadas, manteniendo control"
+			],
+			"fr": [
+				"Gardez les bras supérieurs immobiles et les coudes proches du torse.",
+				"Expirez et fléchissez les haltères vers les épaules en pliant les coudes.",
+				"Serrez les biceps en haut et pausez brièvement.",
+				"Inspirez et abaissez les haltères lentement à l'extension complète des bras.",
+				"Répétez pour le nombre de répétitions désiré, en maintenant le contrôle."
+			],
+			"uk": [
+				"Тримайте верхні руки нерухомими з ліктями близько до корпусу.",
+				"Видихніть та загорніть гантелі до плечей, згинаючи лікті.",
+				"Стисніть бічепси вгорі й ненадовго затримайтеся.",
+				"Вдихніть та повільно опустіть гантелі на повне розширення рук.",
+				"Повторіть потрібну кількість повторень, зберігаючи контроль."
+			]
+		},
+		"tips": {
+			"en": {
+				"formCues": [
+					"Elbows pinned to sides",
+					"Squeeze at the top",
+					"Control the descent",
+					"No swinging",
+					"Palms up throughout"
+				],
+				"commonMistakes": [
+					"Swinging body for momentum",
+					"Flaring elbows forward",
+					"Dropping weights quickly",
+					"Incomplete range at bottom",
+					"Shrugging shoulders"
+				]
+			},
+			"de": {
+				"formCues": [
+					"Ellbogen am Körper",
+					"Oben zusammendrücken",
+					"Senken kontrollieren",
+					"Kein Schwingen",
+					"Handflächen oben"
+				],
+				"commonMistakes": [
+					"Körperschwung für Schwung",
+					"Ellbogen nach vorn spreizen",
+					"Gewichte schnell fallen lassen",
+					"Unvollständige Spanne unten",
+					"Schultern hochziehen"
+				]
+			},
+			"es": {
+				"formCues": [
+					"Codos pegados a los lados",
+					"Aprieta en la cima",
+					"Controla el descenso",
+					"Sin balanceo",
+					"Palmas hacia arriba todo el tiempo"
+				],
+				"commonMistakes": [
+					"Balancear cuerpo para impulso",
+					"Codos hacia adelante",
+					"Soltar rápidamente los pesos",
+					"Rango incompleto abajo",
+					"Encoger los hombros"
+				]
+			},
+			"fr": {
+				"formCues": [
+					"Coudes plaqués aux côtés",
+					"Serrez en haut",
+					"Maîtrisez la descente",
+					"Pas de balancement",
+					"Paumes vers le haut du début à la fin"
+				],
+				"commonMistakes": [
+					"Balancer le corps pour l'élan",
+					"Coudes qui s'écartent vers l'avant",
+					"Laisser tomber les poids rapidement",
+					"Amplitude incomplète en bas",
+					"Hausser les épaules"
+				]
+			},
+			"uk": {
+				"formCues": [
+					"Лікті притиснуті до боків",
+					"Стисни вгорі",
+					"Контрольований спуск",
+					"Без коливання",
+					"Долоні вгору"
+				],
+				"commonMistakes": [
+					"Коливання тіла для інерції",
+					"Розведення ліктів вперед",
+					"Швидке падіння ваги",
+					"Неповний діапазон внизу",
+					"Підіймання плечей"
+				]
+			}
+		}
+	}
+]

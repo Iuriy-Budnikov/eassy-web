@@ -1,0 +1,66 @@
+{
+	"barbell-deadlift": {
+		"en": "barbell-deadlift",
+		"uk": "stanova-tiaha-zi-shtanhoiu",
+		"de": "langhantel-kreuzheben",
+		"es": "peso-muerto-con-barra",
+		"fr": "souleve-de-terre-a-la-barre",
+		"pt": "peso-morto-com-barra"
+	},
+	"barbell-back-squat": {
+		"en": "barbell-back-squat",
+		"uk": "prysidannia-za-spynoiu-zi-shtanhoiu",
+		"de": "langhantel-kniebeuge",
+		"es": "sentadilla-trasera-con-barra",
+		"fr": "squat-arriere-a-la-barre",
+		"pt": "agachamento-nas-costas-com-barra"
+	},
+	"barbell-bench-press": {
+		"en": "barbell-bench-press",
+		"uk": "zhym-lezhachy-zi-shtanhoiu",
+		"de": "langhantel-bankdruecken",
+		"es": "press-de-banca-con-barra",
+		"fr": "developpe-couche-a-la-barre",
+		"pt": "supino-com-barra"
+	},
+	"barbell-overhead-press": {
+		"en": "barbell-overhead-press",
+		"uk": "zhym-nad-holovoiu-zi-shtanhoiu",
+		"de": "langhantel-schulterdruecken",
+		"es": "press-militar-con-barra",
+		"fr": "developpe-militaire-a-la-barre",
+		"pt": "press-militar-com-barra"
+	},
+	"barbell-romanian-deadlift": {
+		"en": "barbell-romanian-deadlift",
+		"uk": "stanova-tiaha-rumunska-zi-shtanhoiu",
+		"de": "langhantel-rumaenisches-kreuzheben",
+		"es": "peso-muerto-rumano-con-barra",
+		"fr": "souleve-de-terre-roumain-a-la-barre",
+		"pt": "peso-morto-romeno-com-barra"
+	},
+	"pull-up": {
+		"en": "pull-up",
+		"uk": "pidtiahuvannia",
+		"de": "klimmzug",
+		"es": "dominada",
+		"fr": "traction",
+		"pt": "elevacao-na-barra"
+	},
+	"push-up": {
+		"en": "push-up",
+		"uk": "vidzhymannia",
+		"de": "liegestuetze",
+		"es": "flexion",
+		"fr": "pompes",
+		"pt": "flexao"
+	},
+	"dumbbell-bicep-curl": {
+		"en": "dumbbell-bicep-curl",
+		"uk": "zghynannia-z-hantelliu",
+		"de": "kurzhantel-curl",
+		"es": "curl-con-mancuernas",
+		"fr": "curl-aux-halteres",
+		"pt": "curl-de-biceps-com-halteres"
+	}
+}

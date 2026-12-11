@@ -1,4 +1,5 @@
 import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/ids';
+import EXERCISE_SLUGS from '../exercises/data/slugs.json';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -204,6 +205,26 @@ const ROUNDUPS: Record<RoundupId, Record<Exclude<Lang, 'en'>, string>> = {
 	}
 };
 for (const id of ROUNDUP_IDS) SLUGS[`/best/${id}`] = ROUNDUPS[id];
+
+// The Exercise library: the /exercises/ hub and an Exercise page per
+// exercise, slugged from the app's own name for it in each language
+// (scripts/sync-exercises.mjs).
+const EXERCISES: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/vpravy',
+	de: '/uebungen',
+	es: '/ejercicios',
+	fr: '/exercices',
+	pt: '/exercicios'
+};
+SLUGS['/exercises'] = EXERCISES;
+for (const [en, slug] of Object.entries(EXERCISE_SLUGS)) {
+	SLUGS[`/exercises/${en}`] = Object.fromEntries(
+		Object.entries(EXERCISES).map(([lang, prefix]) => [
+			lang,
+			`${prefix}/${slug[lang as Exclude<Lang, 'en'>]}`
+		])
+	) as Record<Exclude<Lang, 'en'>, string>;
+}
 
 /** Every page, by its English path. */
 export const PAGE_KEYS = Object.keys(SLUGS);
