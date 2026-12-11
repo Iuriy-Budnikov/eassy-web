@@ -2,7 +2,7 @@
 	import { fill, href, m, num } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
-	import { image, type Exercise } from '.';
+	import { image, MUSCLES, musclePath, type Exercise, type Muscle } from '.';
 
 	/**
 	 * An Exercise page (docs/seo-sitemap.md, Phase 2): one exercise from the
@@ -16,6 +16,10 @@
 	const t = $derived(m().exercises);
 	const path = $derived(href(`/exercises/${e.slug}`));
 	const main = $derived(e.muscles[0]?.name);
+	/** The main muscle's hub, where it has one in this language. */
+	const hub = $derived(
+		e.indexed && MUSCLES.includes(e.main as Muscle) ? href(musclePath(e.main as Muscle)) : null
+	);
 
 	/** A rest range in minutes when it's whole minutes, otherwise seconds. */
 	function rest(r: { min: number; max: number }): string {
@@ -69,7 +73,9 @@
 				{#if main}
 					<div>
 						<dt>{t.facts.muscle}</dt>
-						<dd>{main}</dd>
+						<dd>
+							{#if hub}<a class="hub" href={hub}>{main}</a>{:else}{main}{/if}
+						</dd>
 					</div>
 				{/if}
 				<div>
@@ -219,6 +225,17 @@
 		margin: var(--space-4) 0 0;
 		font-size: var(--font-size-150);
 		color: var(--fg);
+	}
+
+	.hub {
+		color: var(--fg);
+		text-decoration: underline;
+		text-decoration-color: var(--fg-3);
+		text-underline-offset: 0.2em;
+	}
+
+	.hub:hover {
+		text-decoration-color: var(--lime-ink);
 	}
 
 	.block {

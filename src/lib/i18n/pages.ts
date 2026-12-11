@@ -232,6 +232,24 @@ for (const en of EXERCISE_SLUGS.english) {
 	NOINDEX.add(`/exercises/${en}`);
 }
 
+// A Muscle hub per muscle, under the same prefix, slugged from the app's name
+// for the muscle in each language.
+const MUSCLE: Record<Exclude<Lang, 'en'>, string> = {
+	uk: '/miaz',
+	de: '/muskel',
+	es: '/musculo',
+	fr: '/muscle',
+	pt: '/musculo'
+};
+for (const [en, ...slugs] of Object.values(EXERCISE_SLUGS.muscles)) {
+	SLUGS[`/exercises/muscle/${en}`] = Object.fromEntries(
+		EXERCISE_SLUGS.languages.map((lang, i) => [
+			lang,
+			`${EXERCISES[lang as Exclude<Lang, 'en'>]}${MUSCLE[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
+		])
+	);
+}
+
 /** Whether a page is indexed and listed in `sitemap.xml`. */
 export const indexed = (key: string) => !NOINDEX.has(key);
 

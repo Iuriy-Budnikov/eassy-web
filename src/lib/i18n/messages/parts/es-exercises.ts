@@ -40,5 +40,36 @@ export default {
 	mistakes: 'Errores frecuentes',
 	breathing: 'Respiración',
 	safety: 'Seguridad',
+	muscle: {
+		/** The /exercises/ hub's list of Muscle hubs. */
+		by: 'Por músculo',
+		meta: {
+			title: '{title}: cómo hacer cada uno — eassy',
+			description:
+				'{title} de la biblioteca de ejercicios de eassy, los más populares primero: cómo hacer cada uno, qué músculos trabaja y qué errores evitar.'
+		},
+		lead: 'Los ejercicios que más trabajan este músculo, los más populares primero. Cada uno con su técnica, los músculos que trabaja y los errores que evitar.',
+		more: 'Más ejercicios para este músculo',
+		/** Each Muscle hub's heading, by the app's muscle name. */
+		titles: {
+			Chest: 'Ejercicios de pecho',
+			Shoulders: 'Ejercicios de hombro',
+			Biceps: 'Ejercicios de bíceps',
+			Triceps: 'Ejercicios de tríceps',
+			Forearms: 'Ejercicios de antebrazo',
+			Lats: 'Ejercicios de dorsales',
+			Traps: 'Ejercicios de trapecio',
+			'Lower Back': 'Ejercicios de espalda baja',
+			Abs: 'Ejercicios de abdominales',
+			Obliques: 'Ejercicios de oblicuos',
+			Glutes: 'Ejercicios de glúteos',
+			Quads: 'Ejercicios de cuádriceps',
+			Hamstrings: 'Ejercicios de isquiotibiales',
+			Adductors: 'Ejercicios de aductores',
+			Abductors: 'Ejercicios de abductores',
+			'Hip Flexors': 'Ejercicios de flexores de cadera',
+			Calves: 'Ejercicios de gemelos'
+		}
+	},
 	all: 'Todos los ejercicios'
 };

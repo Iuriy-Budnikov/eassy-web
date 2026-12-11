@@ -40,5 +40,36 @@ export default {
 	mistakes: 'Typische Fehler',
 	breathing: 'Atmung',
 	safety: 'Sicherheit',
+	muscle: {
+		/** The /exercises/ hub's list of Muscle hubs. */
+		by: 'Nach Muskel',
+		meta: {
+			title: '{title}: So führst du jede richtig aus — eassy',
+			description:
+				'{title} aus der Übungsbibliothek von eassy, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.'
+		},
+		lead: 'Die Übungen, die diesen Muskel am stärksten fordern, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
+		more: 'Weitere Übungen für diesen Muskel',
+		/** Each Muscle hub's heading, by the app's muscle name. */
+		titles: {
+			Chest: 'Brustübungen',
+			Shoulders: 'Schulterübungen',
+			Biceps: 'Bizepsübungen',
+			Triceps: 'Trizepsübungen',
+			Forearms: 'Unterarmübungen',
+			Lats: 'Latissimus-Übungen',
+			Traps: 'Trapezius-Übungen',
+			'Lower Back': 'Übungen für den unteren Rücken',
+			Abs: 'Bauchmuskelübungen',
+			Obliques: 'Übungen für die schrägen Bauchmuskeln',
+			Glutes: 'Übungen für die Gesäßmuskeln',
+			Quads: 'Quadrizeps-Übungen',
+			Hamstrings: 'Beinbeuger-Übungen',
+			Adductors: 'Adduktoren-Übungen',
+			Abductors: 'Abduktoren-Übungen',
+			'Hip Flexors': 'Hüftbeuger-Übungen',
+			Calves: 'Wadenübungen'
+		}
+	},
 	all: 'Alle Übungen'
 };

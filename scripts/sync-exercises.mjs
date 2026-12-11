@@ -12,7 +12,8 @@
  *   with only the fields the pages use, and a slug per Site language made
  *   from the app's own exercise name (Ukrainian transliterated, KMU 2010;
  *   docs/adr/0003-language-url-scheme.md);
- * - src/lib/exercises/data/slugs.json — each exercise's slug per language;
+ * - src/lib/exercises/data/slugs.json — each exercise's and Muscle hub's slug
+ *   per language;
  * - src/lib/exercises/data/terms.json — the app's names for muscles and
  *   equipment in each language;
  * - static/media/exercises/<slug>-{480,960}.webp — each image re-encoded,
@@ -98,7 +99,8 @@ const UK = {
 const UK_START = { є: 'ye', ї: 'yi', й: 'y', ю: 'yu', я: 'ya' };
 
 function transliterate(text) {
-	const lower = text.toLowerCase().replace(/зг/g, 'zgh');
+	// The apostrophe isn't written, and я after it isn't word-initial: м’яз → miaz.
+	const lower = text.toLowerCase().replace(/['’]/g, '').replace(/зг/g, 'zgh');
 	let out = '';
 	for (let i = 0; i < lower.length; i++) {
 		const c = lower[i];
@@ -212,7 +214,15 @@ writeFileSync(
 		indexed: Object.fromEntries(
 			exercises.filter((e) => e.indexed).map((e) => [e.slug.en, LANGS.map((l) => e.slug[l])])
 		),
-		english: exercises.filter((e) => !e.indexed).map((e) => e.slug.en)
+		english: exercises.filter((e) => !e.indexed).map((e) => e.slug.en),
+		// A Muscle hub for each muscle that's the main one of an indexed
+		// exercise, slugged from the app's name for it.
+		muscles: Object.fromEntries(
+			[...new Set(exercises.filter((e) => e.indexed).map((e) => e.muscles[0]?.muscle))]
+				.filter(Boolean)
+				.sort()
+				.map((m) => [m, [slugify(m), ...LANGS.map((l) => slugFor(terms.muscles[m][l], l))]])
+		)
 	}) + '\n'
 );
 

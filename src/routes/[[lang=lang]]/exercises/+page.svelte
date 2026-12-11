@@ -1,17 +1,22 @@
 <script lang="ts">
-	import { image } from '$lib/exercises';
+	import ExerciseGrid from '$lib/exercises/ExerciseGrid.svelte';
+	import { MUSCLES, musclePath } from '$lib/exercises';
 	import { href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
 	/*
-	 * The /exercises/ hub: every Exercise page, most popular first, as a
-	 * card with the app's image, the exercise's name and its main muscle.
+	 * The /exercises/ hub: the Muscle hubs, then every indexed Exercise page,
+	 * most popular first, as a card with the app's image, the exercise's
+	 * name and its main muscle.
 	 */
 	let { data } = $props();
 
 	const t = $derived(m().exercises);
 	const items = $derived(data.items.map((e) => ({ ...e, path: href(`/exercises/${e.slug}`) })));
+	const muscles = $derived(
+		MUSCLES.map((muscle) => ({ path: href(musclePath(muscle)), title: t.muscle.titles[muscle] }))
+	);
 
 	const jsonLd = $derived([
 		{
@@ -44,26 +49,16 @@
 		<p class="lead">{t.hub.lead}</p>
 	</header>
 
-	<ul class="grid">
-		{#each items as e (e.slug)}
-			<li>
-				<a href={e.path}>
-					<span class="card">
-						<img
-							src={image(e.slug, 480)}
-							alt=""
-							width="480"
-							height="480"
-							loading="lazy"
-							decoding="async"
-						/>
-					</span>
-					<span class="name">{e.name}</span>
-					{#if e.muscle}<span class="muscle">{e.muscle}</span>{/if}
-				</a>
-			</li>
-		{/each}
-	</ul>
+	<nav class="muscles" aria-labelledby="muscles-title">
+		<h2 class="h-section" id="muscles-title">{t.muscle.by}</h2>
+		<ul>
+			{#each muscles as muscle (muscle.path)}
+				<li><a href={muscle.path}>{muscle.title}</a></li>
+			{/each}
+		</ul>
+	</nav>
+
+	<ExerciseGrid {items} />
 </SearchPage>
 
 <style>
@@ -81,57 +76,37 @@
 		max-width: 40rem;
 	}
 
-	.grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
-		gap: clamp(1.5rem, 3vw, 2.5rem) var(--space-20);
+	.muscles {
 		max-width: 64rem;
-		margin: 0 auto;
+		margin: 0 auto clamp(3rem, 6vw, 4.5rem);
+	}
+
+	.muscles .h-section {
+		margin: 0 0 var(--space-20);
+		font-size: clamp(1.5rem, 2.5vw, 2rem);
+	}
+
+	.muscles ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-8);
+		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 
-	a {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-8);
+	.muscles a {
+		display: block;
+		padding: 0.45em 1em;
+		border-radius: var(--radius-round);
+		background: var(--surface);
 		color: var(--fg);
+		font-size: var(--font-size-150);
 		text-decoration: none;
 	}
 
-	.card {
-		display: block;
-		overflow: hidden;
-		margin-bottom: var(--space-8);
-		border-radius: var(--radius-card, 1.5rem);
-		background: #fff;
-	}
-
-	.card img {
-		display: block;
-		width: 100%;
-		height: auto;
-		transition: transform 0.4s ease;
-	}
-
-	a:hover .card img {
-		transform: scale(1.03);
-	}
-
-	.name {
-		font-family: var(--font-display);
-		font-size: var(--font-size-200, 1.25rem);
-		font-weight: var(--weight-bold);
-		letter-spacing: -0.01em;
-	}
-
-	a:hover .name {
-		text-decoration: underline;
-		text-underline-offset: 0.15em;
-	}
-
-	.muscle {
-		font-size: var(--font-size-100);
-		color: var(--fg-muted);
+	.muscles a:hover {
+		background: var(--lime-ink);
+		color: #000;
 	}
 </style>

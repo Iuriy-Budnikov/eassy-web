@@ -40,5 +40,36 @@ export default {
 	mistakes: 'Erreurs fréquentes',
 	breathing: 'Respiration',
 	safety: 'Sécurité',
+	muscle: {
+		/** The /exercises/ hub's list of Muscle hubs. */
+		by: 'Par muscle',
+		meta: {
+			title: '{title} : comment faire chacun — eassy',
+			description:
+				'{title} tirés de la bibliothèque d’exercices d’eassy, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.'
+		},
+		lead: 'Les exercices qui sollicitent le plus ce muscle, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
+		more: 'Plus d’exercices pour ce muscle',
+		/** Each Muscle hub's heading, by the app's muscle name. */
+		titles: {
+			Chest: 'Exercices pour la poitrine',
+			Shoulders: 'Exercices pour les épaules',
+			Biceps: 'Exercices pour les biceps',
+			Triceps: 'Exercices pour les triceps',
+			Forearms: 'Exercices pour les avant-bras',
+			Lats: 'Exercices pour les dorsaux',
+			Traps: 'Exercices pour les trapèzes',
+			'Lower Back': 'Exercices pour le bas du dos',
+			Abs: 'Exercices pour les abdominaux',
+			Obliques: 'Exercices pour les obliques',
+			Glutes: 'Exercices pour les fessiers',
+			Quads: 'Exercices pour les quadriceps',
+			Hamstrings: 'Exercices pour les ischio-jambiers',
+			Adductors: 'Exercices pour les adducteurs',
+			Abductors: 'Exercices pour les abducteurs',
+			'Hip Flexors': 'Exercices pour les fléchisseurs de la hanche',
+			Calves: 'Exercices pour les mollets'
+		}
+	},
 	all: 'Tous les exercices'
 };

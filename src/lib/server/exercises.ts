@@ -105,6 +105,7 @@ function view(e: Raw, lang: Lang): Exercise {
 		difficulty: e.difficulty,
 		equipment: e.equipment.map((q) => term('equipment', q, lang)),
 		muscles: e.muscles.map((m) => ({ name: term('muscles', m.muscle, lang), activation: m.activation })),
+		main: e.muscles[0]?.muscle ?? null,
 		reps: e.reps,
 		rest: e.rest,
 		steps: notes(steps),
@@ -136,3 +137,17 @@ export function exercises(lang: Lang): Exercise[] {
 		.sort((a, b) => b.popularity - a.popularity);
 }
 
+
+/**
+ * A Muscle hub: the exercises whose main muscle it is, most popular first —
+ * the indexed ones in the page's language, and in English the rest too.
+ */
+export function muscleHub(muscle: string, lang: Lang): { indexed: Exercise[]; english: Exercise[] } {
+	const mine = EXERCISES.filter((e) => e.muscles[0]?.muscle === muscle).sort(
+		(a, b) => b.popularity - a.popularity
+	);
+	return {
+		indexed: mine.filter((e) => e.indexed).map((e) => view(e, lang)),
+		english: lang === 'en' ? mine.filter((e) => !e.indexed).map((e) => view(e, 'en')) : []
+	};
+}

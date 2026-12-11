@@ -1,8 +1,40 @@
+import SLUGS from './data/slugs.json';
+
 /**
  * The Exercise library (docs/seo-sitemap.md, Phase 2): what pages and
  * components share. The data itself is read on the server only, in
  * $lib/server/exercises.ts.
  */
+
+/** The muscles with a Muscle hub, by the app's name, in anatomical order. */
+export const MUSCLES = [
+	'Chest',
+	'Shoulders',
+	'Biceps',
+	'Triceps',
+	'Forearms',
+	'Lats',
+	'Traps',
+	'Lower Back',
+	'Abs',
+	'Obliques',
+	'Glutes',
+	'Quads',
+	'Hamstrings',
+	'Adductors',
+	'Abductors',
+	'Hip Flexors',
+	'Calves'
+].filter((m) => m in SLUGS.muscles) as Muscle[];
+
+export type Muscle = keyof typeof SLUGS.muscles;
+
+/** A Muscle hub's English path: `musclePath('Lower Back')` → `/exercises/muscle/lower-back`. */
+export const musclePath = (m: Muscle) => `/exercises/muscle/${SLUGS.muscles[m][0]}`;
+
+/** The muscle a Muscle hub's English slug names. */
+export const muscleBySlug = (slug: string): Muscle | undefined =>
+	(Object.keys(SLUGS.muscles) as Muscle[]).find((m) => SLUGS.muscles[m][0] === slug);
 
 /** One exercise as a page shows it, in one language. */
 export interface Exercise {
@@ -16,6 +48,8 @@ export interface Exercise {
 	difficulty: string | null;
 	equipment: string[];
 	muscles: { name: string; activation: number }[];
+	/** The app's name for the main muscle, which has a Muscle hub when indexed. */
+	main: string | null;
 	reps: { min: number; max: number } | null;
 	rest: { min: number; max: number } | null;
 	steps: string[];
