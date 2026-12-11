@@ -1,4 +1,5 @@
 <script lang="ts">
+	import TermLinks from '$lib/glossary/TermLinks.svelte';
 	import { fill, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
@@ -50,6 +51,15 @@
 			</li>
 		{/each}
 	</ul>
+	<TermLinks
+		terms={[
+			{ id: 'rpe', label: 'RPE' },
+			{ id: 'rir', label: 'RIR' },
+			{ id: 'wilks-score', label: 'Wilks' },
+			{ id: 'dots-score', label: 'DOTS' },
+			{ id: 'ipf-gl-points', label: 'IPF GL' }
+		]}
+	/>
 </SearchPage>
 
 <style>

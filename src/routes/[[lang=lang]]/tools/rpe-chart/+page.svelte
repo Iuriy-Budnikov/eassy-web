@@ -6,6 +6,7 @@
 	import { ONE_REP_MAX_PATH } from '$lib/tools/lifts';
 	import { RPE_CHART_PATH } from '$lib/tools/rpe';
 	import RpeChart from '$lib/tools/RpeChart.svelte';
+	import TermLinks from '$lib/glossary/TermLinks.svelte';
 	import ToolInApp from '$lib/tools/ToolInApp.svelte';
 
 	/*
@@ -97,6 +98,12 @@
 	</section>
 
 	<ToolInApp title={t.app.title}>{@html t.app.text}</ToolInApp>
+	<TermLinks
+		terms={[
+			{ id: 'rpe', label: 'RPE' },
+			{ id: 'rir', label: 'RIR' }
+		]}
+	/>
 </SearchPage>
 
 <style>

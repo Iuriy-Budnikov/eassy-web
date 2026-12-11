@@ -6,6 +6,7 @@ import compare from './parts/en-compare';
 import alternatives from './parts/en-alternatives';
 import roundups from './parts/en-roundups';
 import exercises from './parts/en-exercises';
+import glossary from './parts/en-glossary';
 
 /**
  * The site's copy in English, the source every other Site language is
@@ -27,6 +28,7 @@ const en = {
 	alternatives,
 	roundups,
 	exercises,
+	glossary,
 	common: {
 		download: 'Download',
 		home: 'Home',

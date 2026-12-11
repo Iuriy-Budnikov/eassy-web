@@ -1,0 +1,402 @@
+{
+	"one-rep-max": {
+		"term": "One rep max (1RM)",
+		"short": "The heaviest weight you can lift for one full repetition with good form.",
+		"body": [
+			"Your one rep max, or 1RM, is the most weight you can lift once on a given exercise, through the full range of motion. Programs often set training weights as a percentage of it, such as five sets at 75%.",
+			"Testing a true max is hard on the body, so most lifters estimate it from a lighter set. The Epley formula (Epley, 1985) multiplies the weight by 1 + reps ÷ 30. eassy works out an estimated max for every exercise this way from the sets you log."
+		],
+		"related": ["rpe", "rir", "working-set", "powerlifting-total"],
+		"links": ["tool:oneRepMax", "tool:rpe", "exercise:barbell-bench-press"]
+	},
+	"rpe": {
+		"term": "RPE (rating of perceived exertion)",
+		"short": "A 1–10 rating of how hard a set or a session felt.",
+		"body": [
+			"In lifting, RPE usually rates a single set by how many more reps you could have done: RPE 10 means none, RPE 9 one more, RPE 8 two more. This reps-in-reserve scale was described for resistance training by Zourdos and colleagues (2016) and Helms and colleagues (2016).",
+			"The same word is used for rating a whole workout once it’s over, called session RPE. In eassy you rate your effort after each strength workout, and that rating times the workout’s minutes is its training load."
+		],
+		"related": ["rir", "muscular-failure", "training-load", "one-rep-max"],
+		"links": ["tool:rpe", "feature:balance"]
+	},
+	"rir": {
+		"term": "RIR (reps in reserve)",
+		"short": "How many more reps you could have done when you ended a set.",
+		"body": [
+			"Reps in reserve counts the reps left in the tank at the end of a set. Two RIR means you stopped two reps short of failure. It is the other side of the lifting RPE scale: RPE 8 is 2 RIR.",
+			"Training a set to a set RIR lets you control how hard you push without going to failure every time. Helms and colleagues (2016) described using RIR to set loads in resistance training."
+		],
+		"related": ["rpe", "muscular-failure", "working-set"],
+		"links": ["tool:rpe"]
+	},
+	"progressive-overload": {
+		"term": "Progressive overload",
+		"short": "Making training a little harder over time, so the body keeps adapting.",
+		"body": [
+			"Progressive overload means asking more of your muscles as they adapt: more weight, more reps, more sets or harder variations. Without it, a workout you can already do stops being a reason to get stronger.",
+			"The idea goes back to Thomas DeLorme’s progressive resistance exercise in the 1940s. In eassy, Smart Progression applies it for you, setting your next weights and reps from what you actually lifted."
+		],
+		"related": ["linear-progression", "double-progression", "deload", "training-volume"],
+		"links": ["feature:progression"]
+	},
+	"deload": {
+		"term": "Deload",
+		"short": "A planned short stretch of easier training to let fatigue clear.",
+		"body": [
+			"A deload is a planned period, often a week, where you cut back on volume, weight or both. The aim is to let accumulated fatigue fade while keeping the habit and the skill of the lifts.",
+			"Some programs schedule deloads every few weeks; others take one when progress stalls or recovery signs drop. eassy’s Training Readiness and Training Balance show when recent training has asked a lot of you."
+		],
+		"related": ["periodization", "mesocycle", "training-load", "hrv"],
+		"links": ["feature:readiness", "feature:balance"]
+	},
+	"hrv": {
+		"term": "HRV (heart rate variability)",
+		"short": "The variation in time between heartbeats, used as a sign of recovery.",
+		"body": [
+			"Your heart doesn’t beat like a metronome: the gap between beats changes slightly from one beat to the next. Heart rate variability measures that change. Apple Watch records it as SDNN, in milliseconds, and saves it to Apple Health.",
+			"HRV varies a lot from person to person, so it means most against your own normal. A reading well below your usual can follow poor sleep, illness or hard training. eassy’s Training Readiness compares your HRV with your own last 28 days."
+		],
+		"related": ["resting-heart-rate", "deload", "training-load"],
+		"links": ["feature:readiness"]
+	},
+	"resting-heart-rate": {
+		"term": "Resting heart rate",
+		"short": "Your heart rate when you’re fully at rest, in beats per minute.",
+		"body": [
+			"Resting heart rate is how fast your heart beats when you’re calm and still. Apple Watch estimates it through the day and saves it to Apple Health.",
+			"Like HRV, it’s most useful against your own baseline: a resting heart rate clearly above your usual can come with fatigue, stress or illness. It is one of the four signals eassy’s Training Readiness scores."
+		],
+		"related": ["hrv", "training-load"],
+		"links": ["feature:readiness"]
+	},
+	"acute-chronic-workload-ratio": {
+		"term": "Acute:chronic workload ratio (ACWR)",
+		"short": "Your recent training load divided by the load you’ve built up over a longer period.",
+		"body": [
+			"The acute:chronic workload ratio compares what you’ve done lately, the acute load, with what your body is used to, the chronic load. A ratio near 1 means you’re training about as much as usual; well above 1 means a sharp ramp-up.",
+			"Gabbett (2016) linked sharp spikes in this ratio with higher injury risk in team sports, with a ratio of about 0.8 to 1.3 as the range where risk was lowest. eassy’s Training Balance uses a 7-day acute and a 42-day chronic load, recent days counting more."
+		],
+		"related": ["training-load", "deload", "periodization"],
+		"links": ["feature:balance"]
+	},
+	"training-load": {
+		"term": "Training load",
+		"short": "How much stress a workout puts on your body, as one number.",
+		"body": [
+			"Training load turns a workout into a number you can add up over days and weeks. For lifting, a common measure is session RPE: the session’s minutes times how hard it felt on a 1–10 scale (Foster and colleagues, 2001).",
+			"eassy scores strength workouts this way and cardio by the minutes spent in each heart-rate zone. Training Balance and Training Readiness both read it."
+		],
+		"related": ["acute-chronic-workload-ratio", "rpe", "training-volume"],
+		"links": ["feature:balance", "feature:readiness"]
+	},
+	"training-volume": {
+		"term": "Training volume",
+		"short": "How much work you do: sets, reps and weight added up.",
+		"body": [
+			"Volume can be counted as tonnage (sets × reps × weight) or as the number of hard sets you do for a muscle each week. Both say how much work you put in, not how hard each set was.",
+			"More volume tends to build more muscle up to a point, so lifters raise it gradually and cut it during a deload."
+		],
+		"related": ["progressive-overload", "hypertrophy", "working-set", "deload"],
+		"links": []
+	},
+	"hypertrophy": {
+		"term": "Hypertrophy",
+		"short": "Muscle growth: an increase in the size of muscle fibres.",
+		"body": [
+			"Hypertrophy is the growth of muscle that comes from training it hard and recovering. It is the main goal of bodybuilding and one goal of most gym programs.",
+			"Muscle grows across a wide range of reps when sets are taken close to failure. A meta-analysis by Schoenfeld and colleagues (2017) found similar growth from heavy and light loads, while heavy loads built more maximal strength."
+		],
+		"related": ["training-volume", "rep-range", "muscular-failure", "time-under-tension"],
+		"links": ["page:/exercises"]
+	},
+	"compound-exercise": {
+		"term": "Compound exercise",
+		"short": "An exercise that moves more than one joint and works several muscles at once.",
+		"body": [
+			"Compound exercises move several joints together: a squat bends the hips, knees and ankles; a bench press the shoulders and elbows. They let you lift the most weight and train a lot of muscle in one movement.",
+			"Most programs build around a few compound lifts and add isolation work after them."
+		],
+		"related": ["isolation-exercise", "accessory-exercise", "powerlifting-total"],
+		"links": ["exercise:barbell-back-squat", "exercise:barbell-deadlift", "exercise:barbell-bench-press"]
+	},
+	"isolation-exercise": {
+		"term": "Isolation exercise",
+		"short": "An exercise that moves one joint to target one muscle.",
+		"body": [
+			"Isolation exercises move a single joint, like the elbow in a biceps curl or the knee in a leg extension. They put the work on one muscle, which is useful for bringing up a weak point or adding volume without tiring the whole body.",
+			"They usually come after the compound lifts in a workout and progress in smaller steps."
+		],
+		"related": ["compound-exercise", "accessory-exercise"],
+		"links": ["exercise:dumbbell-bicep-curl"]
+	},
+	"superset": {
+		"term": "Superset",
+		"short": "Two exercises done back to back with no rest between them.",
+		"body": [
+			"In a superset you do a set of one exercise and go straight to a set of another, then rest. Pairing opposing muscles, like a row with a press, lets one rest while the other works.",
+			"Supersets save time and raise the pace of a workout; they also leave less recovery between sets, so the weights may need to come down."
+		],
+		"related": ["drop-set", "working-set"],
+		"links": []
+	},
+	"drop-set": {
+		"term": "Drop set",
+		"short": "A set continued with a lighter weight straight after reaching near failure.",
+		"body": [
+			"In a drop set you take a set close to failure, reduce the weight and keep going without resting, sometimes more than once. It packs a lot of hard reps into a short time.",
+			"Drop sets are tiring, so they’re usually kept to the last set of an exercise."
+		],
+		"related": ["superset", "muscular-failure", "hypertrophy"],
+		"links": []
+	},
+	"amrap": {
+		"term": "AMRAP (as many reps as possible)",
+		"short": "A set where you do as many good reps as you can.",
+		"body": [
+			"An AMRAP set has no fixed rep target: you keep going until you can’t do another rep with good form. The number you reach shows how strong you are that day.",
+			"Programs such as 5/3/1 use an AMRAP last set to push progress and to estimate a new max from the reps done."
+		],
+		"related": ["muscular-failure", "one-rep-max", "rep-range"],
+		"links": ["tool:oneRepMax"]
+	},
+	"tempo": {
+		"term": "Tempo",
+		"short": "How fast you move through each part of a rep, written as numbers.",
+		"body": [
+			"Tempo is written as seconds for each phase of a rep. In 3-0-1, you lower for three seconds, don’t pause, and lift in one second. Some programs add a fourth number for a pause at the top.",
+			"Slowing the lowering phase makes a weight harder and keeps you in control. Nearly every exercise in eassy’s library comes with a suggested tempo."
+		],
+		"related": ["eccentric", "concentric", "time-under-tension"],
+		"links": []
+	},
+	"time-under-tension": {
+		"term": "Time under tension",
+		"short": "How long a muscle works during a set.",
+		"body": [
+			"Time under tension is the total time a muscle is under load in a set, from the first rep to the last. Ten reps at a 3-0-1 tempo take about 40 seconds.",
+			"It’s one way to make a set harder without adding weight, though how hard the set is matters more than the seconds alone."
+		],
+		"related": ["tempo", "hypertrophy", "eccentric"],
+		"links": []
+	},
+	"muscular-failure": {
+		"term": "Muscular failure",
+		"short": "The point in a set where you can’t complete another rep with good form.",
+		"body": [
+			"You reach failure when the next rep won’t go up, or only goes up by breaking form. It is RPE 10, zero reps in reserve.",
+			"Sets don’t need to reach failure to build muscle or strength; stopping a rep or two short keeps most of the benefit with less fatigue, which is why many programs set an RPE or RIR target instead."
+		],
+		"related": ["rir", "rpe", "amrap", "drop-set"],
+		"links": ["tool:rpe"]
+	},
+	"rep-range": {
+		"term": "Rep range",
+		"short": "The number of reps per set a program asks for, such as 8–12.",
+		"body": [
+			"A rep range sets the target reps for each set. Low ranges of 1–5 suit maximal strength, middle ranges suit muscle growth, and higher ones build muscular endurance, though growth happens across a wide range.",
+			"Each exercise in eassy’s library has a suggested rep range, and double progression works inside one."
+		],
+		"related": ["double-progression", "hypertrophy", "working-set"],
+		"links": ["page:/exercises"]
+	},
+	"working-set": {
+		"term": "Working set",
+		"short": "A set at your training weight, the ones that count, after the warm-up.",
+		"body": [
+			"Working sets are the sets a program prescribes at its target weight and reps. Warm-up sets come before them and don’t count toward the workout’s volume.",
+			"When people talk about sets per week for a muscle, they mean working sets."
+		],
+		"related": ["warm-up-set", "back-off-set", "training-volume"],
+		"links": ["tool:warmUp"]
+	},
+	"warm-up-set": {
+		"term": "Warm-up set",
+		"short": "A lighter set before your working sets to prepare for the weight.",
+		"body": [
+			"Warm-up sets ramp from a light weight up towards your working weight, with fewer reps as the weight climbs. They warm the muscles, rehearse the movement and let you check how the weight feels.",
+			"They should leave you ready, not tired, so they stay well short of failure."
+		],
+		"related": ["working-set", "back-off-set"],
+		"links": ["tool:warmUp", "tool:plates"]
+	},
+	"back-off-set": {
+		"term": "Back-off set",
+		"short": "A lighter set after your heaviest set of the day.",
+		"body": [
+			"After a heavy top set, back-off sets drop the weight, often by a set percentage, to add more practice and volume without the stress of the heaviest load.",
+			"Programs such as GZCLP and many powerlifting templates use a top set followed by back-off sets."
+		],
+		"related": ["working-set", "training-volume", "one-rep-max"],
+		"links": []
+	},
+	"periodization": {
+		"term": "Periodization",
+		"short": "Planning how training changes over weeks and months.",
+		"body": [
+			"Periodization organises training into phases that change volume and intensity on purpose, so you can build up, peak and recover. Linear models move steadily from lighter to heavier; undulating ones change the load from session to session; block models focus on one quality at a time.",
+			"Its building blocks are the macrocycle, mesocycle and microcycle."
+		],
+		"related": ["mesocycle", "deload", "linear-progression", "acute-chronic-workload-ratio"],
+		"links": []
+	},
+	"linear-progression": {
+		"term": "Linear progression",
+		"short": "Adding a small, fixed amount of weight every session or week.",
+		"body": [
+			"With linear progression you add the same small step each time, as long as you completed the last session. It is the fastest way for beginners to get stronger, and programs like 5×5 are built on it.",
+			"It slows down as you get stronger: once you miss reps session after session, most lifters move to double progression or a periodized plan."
+		],
+		"related": ["progressive-overload", "double-progression", "periodization"],
+		"links": ["feature:progression"]
+	},
+	"double-progression": {
+		"term": "Double progression",
+		"short": "Adding reps until you reach the top of a range, then adding weight.",
+		"body": [
+			"Double progression works within a rep range, say 8–12. Keep the weight until you can do 12 reps on every set, then add weight and start back at 8.",
+			"It suits exercises where the smallest weight jump is large compared with the load, like dumbbells. eassy’s Smart Progression builds reps before weight on dumbbell compound lifts for this reason."
+		],
+		"related": ["rep-range", "linear-progression", "progressive-overload"],
+		"links": ["feature:progression"]
+	},
+	"mesocycle": {
+		"term": "Mesocycle",
+		"short": "A training block of a few weeks with one focus.",
+		"body": [
+			"A mesocycle is a block of training, typically several weeks long, built around one goal such as volume or strength. It is made of microcycles, usually a week each, and several mesocycles make up a macrocycle.",
+			"Many mesocycles end with a deload week before the next block starts."
+		],
+		"related": ["periodization", "deload"],
+		"links": []
+	},
+	"training-split": {
+		"term": "Training split",
+		"short": "How you divide muscles or movements across the workouts of a week.",
+		"body": [
+			"A split decides what each workout trains. Full-body workouts train everything each time; upper/lower and push/pull/legs divide the body across days; a bro split gives each muscle group its own day.",
+			"The right split is mostly the one that fits how many days you can train."
+		],
+		"related": ["full-body-workout", "push-pull-legs"],
+		"links": []
+	},
+	"full-body-workout": {
+		"term": "Full-body workout",
+		"short": "A workout that trains every major muscle group in one session.",
+		"body": [
+			"A full-body workout covers the legs, the push and pull muscles of the upper body and the core in the same session, usually with a few compound lifts.",
+			"Done two or three times a week, it trains each muscle often, which makes it a common choice for beginners and busy lifters."
+		],
+		"related": ["training-split", "compound-exercise", "push-pull-legs"],
+		"links": []
+	},
+	"push-pull-legs": {
+		"term": "Push/pull/legs (PPL)",
+		"short": "A split with one day for pushing muscles, one for pulling and one for legs.",
+		"body": [
+			"Push days train the chest, shoulders and triceps; pull days the back and biceps; leg days the quads, hamstrings, glutes and calves. Each muscle gets a full session.",
+			"Run once a week it takes three days; run twice, six."
+		],
+		"related": ["training-split", "full-body-workout"],
+		"links": []
+	},
+	"wilks-score": {
+		"term": "Wilks score",
+		"short": "A powerlifting total adjusted for bodyweight and sex, by Robert Wilks.",
+		"body": [
+			"The Wilks score multiplies your total by a coefficient that gets smaller as bodyweight rises, so lifters of different sizes can be compared. It was the IPF’s scoring formula until the end of 2018.",
+			"Wilks revised it in 2020 as Wilks2, with new coefficients and a 600-point scale, so its scores run higher and the two can’t be mixed."
+		],
+		"related": ["dots-score", "ipf-gl-points", "powerlifting-total"],
+		"links": ["tool:wilks"]
+	},
+	"dots-score": {
+		"term": "DOTS score",
+		"short": "A bodyweight-adjusted powerlifting score from the German federation BVDK.",
+		"body": [
+			"DOTS (Dynamic Objective Team Scoring) scores a total by sex and bodyweight on the same 500-point scale as the original Wilks. Tim Konertz devised it for the German federation BVDK after the IPF moved away from Wilks.",
+			"It is fitted to recent results and is the score OpenPowerlifting shows beside every meet."
+		],
+		"related": ["wilks-score", "ipf-gl-points", "powerlifting-total"],
+		"links": ["tool:dots"]
+	},
+	"ipf-gl-points": {
+		"term": "IPF GL points",
+		"short": "The International Powerlifting Federation’s score for ranking lifters across bodyweights.",
+		"body": [
+			"IPF GL points are what the IPF has used to pick best lifters since 2020, after Wilks until 2018 and IPF Points in 2019. They have separate coefficients for men and women, classic and equipped lifting, and the full total or bench press only.",
+			"Classic means raw lifting with a belt, knee sleeves and wrist wraps; equipped allows supportive suits and shirts."
+		],
+		"related": ["wilks-score", "dots-score", "powerlifting-total"],
+		"links": ["tool:ipfGl"]
+	},
+	"powerlifting-total": {
+		"term": "Powerlifting total",
+		"short": "The sum of your best squat, bench press and deadlift.",
+		"body": [
+			"In a powerlifting meet you get three attempts at each lift, and your total is your best successful squat, bench press and deadlift added together.",
+			"Totals are compared across bodyweights with scores such as Wilks, DOTS and IPF GL."
+		],
+		"related": ["one-rep-max", "wilks-score", "dots-score", "ipf-gl-points"],
+		"links": ["exercise:barbell-back-squat", "exercise:barbell-bench-press", "exercise:barbell-deadlift"]
+	},
+	"accessory-exercise": {
+		"term": "Accessory exercise",
+		"short": "An exercise added to support the main lifts or train a weak point.",
+		"body": [
+			"Accessory exercises come after a workout’s main lifts. They build the muscles those lifts depend on, add volume, or fix a weak link, like rows for a stronger bench press or hamstring curls for the deadlift.",
+			"They are often isolation exercises done for more reps."
+		],
+		"related": ["compound-exercise", "isolation-exercise", "training-volume"],
+		"links": ["page:/exercises"]
+	},
+	"range-of-motion": {
+		"term": "Range of motion",
+		"short": "How far a joint moves during a rep, from start to finish.",
+		"body": [
+			"Range of motion is the distance a movement covers: how deep a squat goes, how far the bar travels in a press. A full range of motion trains the muscle through its whole length.",
+			"Each exercise in eassy’s library describes its range of motion, and cutting it short is one of the common mistakes listed."
+		],
+		"related": ["eccentric", "concentric", "tempo"],
+		"links": ["page:/exercises"]
+	},
+	"eccentric": {
+		"term": "Eccentric",
+		"short": "The phase of a rep where the muscle lengthens under load, usually the lowering.",
+		"body": [
+			"In the eccentric phase the muscle works while it lengthens: lowering into a squat, bringing the bar down to your chest. You are stronger in this phase than in the lift itself.",
+			"Controlling the eccentric is a common cue, and slowing it down is the usual way to change a lift’s tempo."
+		],
+		"related": ["concentric", "isometric", "tempo"],
+		"links": []
+	},
+	"concentric": {
+		"term": "Concentric",
+		"short": "The phase of a rep where the muscle shortens, usually the lift itself.",
+		"body": [
+			"In the concentric phase the muscle shortens as it moves the weight: standing up from a squat, pressing the bar off your chest. It is the part of the rep where a lift usually fails.",
+			"It is the last number but one in a tempo like 3-0-1-0, and is often done as fast as control allows."
+		],
+		"related": ["eccentric", "isometric", "tempo"],
+		"links": []
+	},
+	"isometric": {
+		"term": "Isometric",
+		"short": "Muscle work that holds a position without the joint moving.",
+		"body": [
+			"In an isometric contraction the muscle works but doesn’t change length, as in a plank, a wall sit or a pause at the bottom of a squat.",
+			"Isometric holds train strength at a position and are often used for the core and in rehabilitation."
+		],
+		"related": ["eccentric", "concentric"],
+		"links": []
+	},
+	"doms": {
+		"term": "DOMS (delayed onset muscle soreness)",
+		"short": "The muscle soreness that peaks a day or two after unfamiliar or hard training.",
+		"body": [
+			"DOMS is the stiff, tender feeling in muscles after training they aren’t used to, especially eccentric work. It typically peaks between 24 and 72 hours after the session (Cheung, Hume and Maxwell, 2003).",
+			"Soreness isn’t a measure of a good workout, and it fades as you get used to a program. Severe pain or swelling that doesn’t ease is a reason to stop and get checked."
+		],
+		"related": ["eccentric", "deload", "progressive-overload"],
+		"links": []
+	}
+}

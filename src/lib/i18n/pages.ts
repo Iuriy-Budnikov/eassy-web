@@ -1,6 +1,8 @@
 import { ALTERNATIVES, COMPARED, ROUNDUP_IDS, type RoundupId } from '../compare/ids';
 import EXERCISE_SLUGS from '../exercises/data/slugs.json';
 import { EQUIPMENT_PREFIX, GROUPS, GROUP_SLUGS } from '../exercises/equipment';
+import { GLOSSARY } from '../glossary';
+import GLOSSARY_SLUGS from '../glossary/slugs.json';
 import { LANGS, PREFIXED, type Lang } from './languages';
 
 /**
@@ -257,6 +259,18 @@ for (const group of GROUPS) {
 		Object.entries(GROUP_SLUGS[group]).map(([lang, slug]) => [
 			lang,
 			`${EXERCISES[lang as Exclude<Lang, 'en'>]}${EQUIPMENT_PREFIX[lang as Exclude<Lang, 'en'>]}/${slug}`
+		])
+	);
+}
+
+// The glossary: the hub and a Term page per term, slugged from its name in
+// each language (scripts/glossary-slugs.mjs).
+SLUGS['/glossary'] = GLOSSARY;
+for (const [id, slugs] of Object.entries(GLOSSARY_SLUGS.terms)) {
+	SLUGS[`/glossary/${id}`] = Object.fromEntries(
+		GLOSSARY_SLUGS.languages.map((lang, i) => [
+			lang,
+			`${GLOSSARY[lang as Exclude<Lang, 'en'>]}/${slugs[i]}`
 		])
 	);
 }

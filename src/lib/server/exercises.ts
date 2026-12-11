@@ -195,3 +195,9 @@ export function similar(slug: string, lang: Lang, count = 6): { slug: string; na
 function own(e: Raw, lang: Lang): string {
 	return ours(e.slug.en, lang)?.name ?? e.name[lang] ?? e.name.en;
 }
+
+/** An exercise's name in a language, or undefined if it has no page there. */
+export function exerciseName(slug: string, lang: Lang): string | undefined {
+	const e = EXERCISES.find((x) => x.slug.en === slug);
+	return e && inLanguage(e, lang) ? own(e, lang) : undefined;
+}

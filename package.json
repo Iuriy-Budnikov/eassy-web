@@ -14,7 +14,8 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"build:hero-watch": "node scripts/build-hero-watch.mjs",
 		"build:tile-phone": "node scripts/build-tile-phone.mjs",
-		"sync:exercises": "node scripts/sync-exercises.mjs"
+		"sync:exercises": "node scripts/sync-exercises.mjs",
+		"glossary:slugs": "node scripts/glossary-slugs.mjs"
 	},
 	"devDependencies": {
 		"@gltf-transform/core": "^4.5.1",

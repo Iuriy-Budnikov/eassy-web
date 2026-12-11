@@ -1,0 +1,362 @@
+{
+	"one-rep-max": {
+		"slug": "1rm",
+		"term": "1RM (répétition maximale)",
+		"short": "La charge la plus lourde que tu peux soulever sur une répétition complète, avec une bonne technique.",
+		"body": [
+			"Ton 1RM, ou répétition maximale, est la charge la plus lourde que tu peux soulever une fois sur un exercice donné, en amplitude complète. Les programmes donnent souvent les charges en pourcentage de ce max, par exemple cinq séries à 75 %.",
+			"Tester un vrai max est éprouvant pour le corps : la plupart des pratiquants l’estiment donc à partir d’une série plus légère. La formule d’Epley (Epley, 1985) multiplie la charge par 1 + répétitions ÷ 30. C’est ainsi qu’eassy calcule un max estimé pour chaque exercice, à partir des séries que tu enregistres."
+		]
+	},
+	"rpe": {
+		"slug": "rpe",
+		"term": "RPE (perception de l’effort)",
+		"short": "Une note de 1 à 10 sur la difficulté ressentie d’une série ou d’une séance.",
+		"body": [
+			"En musculation, le RPE note généralement une série selon le nombre de répétitions que tu aurais encore pu faire : RPE 10, aucune ; RPE 9, une de plus ; RPE 8, deux de plus. Cette échelle fondée sur les répétitions en réserve a été décrite pour l’entraînement en résistance par Zourdos et ses collègues (2016) et par Helms et ses collègues (2016).",
+			"Le même terme sert à noter une séance entière une fois terminée : on parle alors de RPE de séance. Dans eassy, tu notes ton effort après chaque séance de musculation, et cette note multipliée par la durée de la séance en minutes donne sa charge d’entraînement."
+		]
+	},
+	"rir": {
+		"slug": "rir",
+		"term": "RIR (répétitions en réserve)",
+		"short": "Le nombre de répétitions que tu aurais encore pu faire au moment d’arrêter la série.",
+		"body": [
+			"Les répétitions en réserve sont celles qu’il te reste sous le pied à la fin d’une série. 2 RIR veut dire que tu t’es arrêté deux répétitions avant l’échec. C’est l’envers de l’échelle RPE en musculation : RPE 8 correspond à 2 RIR.",
+			"Viser un RIR précis sur chaque série permet de doser l’effort sans aller à l’échec à chaque fois. Helms et ses collègues (2016) ont décrit l’usage du RIR pour fixer les charges en entraînement en résistance."
+		]
+	},
+	"progressive-overload": {
+		"slug": "surcharge-progressive",
+		"term": "Surcharge progressive",
+		"short": "Rendre l’entraînement un peu plus difficile au fil du temps, pour que le corps continue de s’adapter.",
+		"body": [
+			"La surcharge progressive consiste à en demander davantage à tes muscles à mesure qu’ils s’adaptent : plus de charge, de répétitions, de séries ou des variantes plus dures. Sans elle, une séance que tu maîtrises déjà ne te pousse plus à gagner en force.",
+			"L’idée remonte à l’exercice en résistance progressive de Thomas DeLorme, dans les années 1940. Dans eassy, la progression intelligente l’applique pour toi, en fixant tes prochaines charges et répétitions d’après ce que tu as réellement soulevé."
+		]
+	},
+	"deload": {
+		"slug": "deload",
+		"term": "Deload (décharge)",
+		"short": "Une courte période d’entraînement allégé, prévue pour laisser la fatigue se dissiper.",
+		"body": [
+			"Un deload est une période prévue, souvent d’une semaine, pendant laquelle tu réduis le volume, la charge ou les deux. Le but est de laisser retomber la fatigue accumulée tout en gardant l’habitude et la technique des mouvements.",
+			"Certains programmes placent un deload toutes les quelques semaines ; d’autres en prévoient un quand la progression stagne ou que les signes de récupération baissent. Dans eassy, la forme d’entraînement et l’équilibre d’entraînement montrent quand tes dernières séances t’ont beaucoup demandé."
+		]
+	},
+	"hrv": {
+		"slug": "vfc",
+		"term": "VFC (variabilité de la fréquence cardiaque)",
+		"short": "La variation du temps entre deux battements cardiaques, utilisée comme indicateur de récupération.",
+		"body": [
+			"Ton cœur ne bat pas comme un métronome : l’intervalle entre deux battements varie légèrement d’un battement à l’autre. La variabilité de la fréquence cardiaque mesure cette variation. L’Apple Watch l’enregistre sous forme de SDNN, en millisecondes, et l’envoie dans Apple Santé.",
+			"La VFC varie beaucoup d’une personne à l’autre : elle a surtout du sens comparée à ta propre normale. Une valeur bien en dessous de l’habitude peut suivre une mauvaise nuit, une maladie ou un entraînement difficile. La forme d’entraînement d’eassy compare ta VFC à tes propres 28 derniers jours."
+		]
+	},
+	"resting-heart-rate": {
+		"slug": "frequence-cardiaque-repos",
+		"term": "Fréquence cardiaque au repos",
+		"short": "Ta fréquence cardiaque quand tu es complètement au repos, en battements par minute.",
+		"body": [
+			"La fréquence cardiaque au repos est la vitesse à laquelle ton cœur bat quand tu es calme et immobile. L’Apple Watch l’estime au cours de la journée et l’envoie dans Apple Santé.",
+			"Comme la VFC, elle est surtout utile comparée à ta propre référence : une fréquence au repos nettement plus élevée que d’habitude peut accompagner la fatigue, le stress ou une maladie. C’est l’un des quatre signaux notés par la forme d’entraînement d’eassy."
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "ratio-aigu-chronique",
+		"term": "Ratio de charge aigu:chronique (ACWR)",
+		"short": "Ta charge d’entraînement récente divisée par la charge accumulée sur une période plus longue.",
+		"body": [
+			"Le ratio de charge aigu:chronique compare ce que tu as fait récemment, la charge aiguë, à ce à quoi ton corps est habitué, la charge chronique. Un ratio proche de 1 veut dire que tu t’entraînes à peu près autant que d’habitude ; nettement au-dessus de 1, c’est une forte montée en charge.",
+			"Gabbett (2016) a associé les pics brusques de ce ratio à un risque de blessure plus élevé dans les sports collectifs, le risque étant le plus faible entre 0,8 et 1,3 environ. L’équilibre d’entraînement d’eassy utilise une charge aiguë sur 7 jours et une charge chronique sur 42 jours, les jours récents comptant davantage."
+		]
+	},
+	"training-load": {
+		"slug": "charge-entrainement",
+		"term": "Charge d’entraînement",
+		"short": "Le stress qu’une séance impose à ton corps, résumé en un seul chiffre.",
+		"body": [
+			"La charge d’entraînement transforme une séance en un chiffre que tu peux additionner sur des jours et des semaines. En musculation, une mesure courante est le RPE de séance : la durée de la séance en minutes multipliée par la difficulté ressentie, sur une échelle de 1 à 10 (Foster et ses collègues, 2001).",
+			"eassy note ainsi les séances de musculation, et le cardio d’après les minutes passées dans chaque zone de fréquence cardiaque. L’équilibre d’entraînement et la forme d’entraînement s’appuient tous deux sur cette charge."
+		]
+	},
+	"training-volume": {
+		"slug": "volume-entrainement",
+		"term": "Volume d’entraînement",
+		"short": "La quantité de travail fournie : séries, répétitions et charge additionnées.",
+		"body": [
+			"Le volume peut se compter en tonnage (séries × répétitions × charge) ou en nombre de séries difficiles par muscle et par semaine. Les deux disent combien de travail tu fournis, pas à quel point chaque série était dure.",
+			"Plus de volume fait en général gagner plus de muscle, jusqu’à un certain point : on l’augmente donc progressivement, et on le réduit pendant un deload."
+		]
+	},
+	"hypertrophy": {
+		"slug": "hypertrophie",
+		"term": "Hypertrophie",
+		"short": "La prise de muscle : l’augmentation de la taille des fibres musculaires.",
+		"body": [
+			"L’hypertrophie est la croissance musculaire qui vient d’un entraînement exigeant suivi d’une bonne récupération. C’est l’objectif principal du bodybuilding et l’un des objectifs de la plupart des programmes en salle.",
+			"Le muscle grossit sur une large plage de répétitions, du moment que les séries sont menées près de l’échec. Une méta-analyse de Schoenfeld et ses collègues (2017) a trouvé une croissance similaire avec des charges lourdes et légères, les charges lourdes développant davantage la force maximale."
+		]
+	},
+	"compound-exercise": {
+		"slug": "exercice-polyarticulaire",
+		"term": "Exercice polyarticulaire",
+		"short": "Un exercice qui mobilise plusieurs articulations et fait travailler plusieurs muscles à la fois.",
+		"body": [
+			"Les exercices polyarticulaires font bouger plusieurs articulations ensemble : le squat plie les hanches, les genoux et les chevilles ; le développé couché, les épaules et les coudes. Ce sont eux qui permettent de soulever le plus lourd et de solliciter beaucoup de muscles en un seul mouvement.",
+			"La plupart des programmes s’articulent autour de quelques exercices polyarticulaires et ajoutent ensuite du travail d’isolation."
+		]
+	},
+	"isolation-exercise": {
+		"slug": "exercice-isolation",
+		"term": "Exercice d’isolation",
+		"short": "Un exercice qui mobilise une seule articulation pour cibler un muscle.",
+		"body": [
+			"Les exercices d’isolation ne font bouger qu’une articulation, comme le coude dans un curl biceps ou le genou dans un leg extension. Ils concentrent le travail sur un seul muscle, ce qui est utile pour rattraper un point faible ou ajouter du volume sans fatiguer tout le corps.",
+			"Ils viennent en général après les exercices polyarticulaires dans la séance et progressent par plus petits paliers."
+		]
+	},
+	"superset": {
+		"slug": "superset",
+		"term": "Superset",
+		"short": "Deux exercices enchaînés sans repos entre les deux.",
+		"body": [
+			"Dans un superset, tu fais une série d’un exercice et tu passes directement à une série d’un autre, puis tu te reposes. Associer des muscles opposés, comme un rowing et un développé, permet à l’un de récupérer pendant que l’autre travaille.",
+			"Les supersets font gagner du temps et accélèrent le rythme de la séance ; ils laissent aussi moins de récupération entre les séries, ce qui peut obliger à baisser les charges."
+		]
+	},
+	"drop-set": {
+		"slug": "serie-degressive",
+		"term": "Série dégressive (drop set)",
+		"short": "Une série poursuivie avec une charge plus légère juste après avoir frôlé l’échec.",
+		"body": [
+			"Dans une série dégressive, tu mènes une série près de l’échec, tu baisses la charge et tu continues sans repos, parfois plusieurs fois de suite. Elle concentre beaucoup de répétitions difficiles en peu de temps.",
+			"Les séries dégressives sont épuisantes : on les réserve en général à la dernière série d’un exercice."
+		]
+	},
+	"amrap": {
+		"slug": "amrap",
+		"term": "AMRAP (autant de répétitions que possible)",
+		"short": "Une série où tu fais autant de bonnes répétitions que tu peux.",
+		"body": [
+			"Une série AMRAP n’a pas d’objectif de répétitions fixe : tu continues jusqu’à ne plus pouvoir faire une répétition propre. Le nombre atteint montre ta force du jour.",
+			"Des programmes comme le 5/3/1 terminent par une série AMRAP pour pousser la progression et estimer un nouveau max à partir des répétitions faites."
+		]
+	},
+	"tempo": {
+		"slug": "tempo",
+		"term": "Tempo",
+		"short": "La vitesse de chaque phase d’une répétition, notée en chiffres.",
+		"body": [
+			"Le tempo indique en secondes la durée de chaque phase d’une répétition. En 3-0-1, tu descends en trois secondes, sans pause, et tu remontes en une seconde. Certains programmes ajoutent un quatrième chiffre pour une pause en haut.",
+			"Ralentir la descente rend une charge plus difficile et t’oblige à la contrôler. Presque tous les exercices de la bibliothèque d’eassy sont accompagnés d’un tempo conseillé."
+		]
+	},
+	"time-under-tension": {
+		"slug": "temps-sous-tension",
+		"term": "Temps sous tension",
+		"short": "La durée pendant laquelle un muscle travaille au cours d’une série.",
+		"body": [
+			"Le temps sous tension est la durée totale pendant laquelle un muscle est sous charge dans une série, de la première à la dernière répétition. Dix répétitions au tempo 3-0-1 prennent environ 40 secondes.",
+			"C’est un moyen de rendre une série plus dure sans ajouter de charge, même si la difficulté de la série compte plus que le nombre de secondes."
+		]
+	},
+	"muscular-failure": {
+		"slug": "echec-musculaire",
+		"term": "Échec musculaire",
+		"short": "Le moment d’une série où tu ne peux plus faire une répétition de plus avec une bonne technique.",
+		"body": [
+			"Tu atteins l’échec quand la répétition suivante ne monte pas, ou ne monte qu’en sacrifiant la technique. C’est RPE 10, zéro répétition en réserve.",
+			"Pas besoin d’aller à l’échec pour gagner du muscle ou de la force : s’arrêter une ou deux répétitions avant garde l’essentiel du bénéfice avec moins de fatigue. C’est pourquoi beaucoup de programmes fixent plutôt un objectif de RPE ou de RIR."
+		]
+	},
+	"rep-range": {
+		"slug": "fourchette-repetitions",
+		"term": "Fourchette de répétitions",
+		"short": "Le nombre de répétitions par série demandé par un programme, par exemple 8 à 12.",
+		"body": [
+			"Une fourchette de répétitions fixe l’objectif de répétitions de chaque série. Les fourchettes basses, de 1 à 5, conviennent à la force maximale, les moyennes à la prise de muscle et les hautes à l’endurance musculaire, même si le muscle grossit sur une large plage.",
+			"Chaque exercice de la bibliothèque d’eassy a une fourchette de répétitions conseillée, et la double progression se fait à l’intérieur de l’une d’elles."
+		]
+	},
+	"working-set": {
+		"slug": "serie-de-travail",
+		"term": "Série de travail",
+		"short": "Une série à ta charge d’entraînement, celles qui comptent, après l’échauffement.",
+		"body": [
+			"Les séries de travail sont celles qu’un programme prescrit à sa charge et à son nombre de répétitions cibles. Les séries d’échauffement viennent avant et ne comptent pas dans le volume de la séance.",
+			"Quand on parle de séries par semaine pour un muscle, il s’agit des séries de travail."
+		]
+	},
+	"warm-up-set": {
+		"slug": "serie-echauffement",
+		"term": "Série d’échauffement",
+		"short": "Une série plus légère avant tes séries de travail, pour te préparer à la charge.",
+		"body": [
+			"Les séries d’échauffement montent d’une charge légère vers ta charge de travail, avec moins de répétitions à mesure que le poids augmente. Elles réchauffent les muscles, répètent le mouvement et te permettent de sentir la charge.",
+			"Elles doivent te laisser prêt, pas fatigué : elles restent donc loin de l’échec."
+		]
+	},
+	"back-off-set": {
+		"slug": "back-off-set",
+		"term": "Back-off set",
+		"short": "Une série plus légère après ta série la plus lourde du jour.",
+		"body": [
+			"Après une top set lourde, les back-off sets baissent la charge, souvent d’un pourcentage fixe, pour ajouter de la pratique et du volume sans le stress de la charge maximale.",
+			"Des programmes comme GZCLP et de nombreux programmes de force athlétique enchaînent une top set et des back-off sets."
+		]
+	},
+	"periodization": {
+		"slug": "periodisation",
+		"term": "Périodisation",
+		"short": "La planification de l’évolution de l’entraînement sur des semaines et des mois.",
+		"body": [
+			"La périodisation organise l’entraînement en phases qui font varier volontairement le volume et l’intensité, pour monter en puissance, atteindre un pic et récupérer. Les modèles linéaires passent progressivement du plus léger au plus lourd ; les modèles ondulatoires changent la charge d’une séance à l’autre ; les modèles par blocs travaillent une qualité à la fois.",
+			"Elle s’articule autour du macrocycle, du mésocycle et du microcycle."
+		]
+	},
+	"linear-progression": {
+		"slug": "progression-lineaire",
+		"term": "Progression linéaire",
+		"short": "Ajouter une petite quantité fixe de charge à chaque séance ou chaque semaine.",
+		"body": [
+			"En progression linéaire, tu ajoutes le même petit palier à chaque fois, tant que tu as réussi la séance précédente. C’est le moyen le plus rapide pour un débutant de gagner en force, et des programmes comme le 5×5 reposent dessus.",
+			"Elle ralentit à mesure que tu deviens plus fort : quand tu rates des répétitions séance après séance, la plupart des pratiquants passent à la double progression ou à un plan périodisé."
+		]
+	},
+	"double-progression": {
+		"slug": "double-progression",
+		"term": "Double progression",
+		"short": "Ajouter des répétitions jusqu’au haut de la fourchette, puis ajouter de la charge.",
+		"body": [
+			"La double progression se fait dans une fourchette de répétitions, par exemple 8 à 12. Garde la même charge jusqu’à réussir 12 répétitions sur toutes les séries, puis augmente la charge et repars à 8.",
+			"Elle convient aux exercices où le plus petit palier de charge est grand par rapport au poids soulevé, comme avec les haltères. C’est pour cette raison que la progression intelligente d’eassy fait monter les répétitions avant la charge sur les exercices polyarticulaires aux haltères."
+		]
+	},
+	"mesocycle": {
+		"slug": "mesocycle",
+		"term": "Mésocycle",
+		"short": "Un bloc d’entraînement de quelques semaines centré sur un objectif.",
+		"body": [
+			"Un mésocycle est un bloc d’entraînement, généralement de plusieurs semaines, construit autour d’un objectif comme le volume ou la force. Il se compose de microcycles, d’une semaine en général, et plusieurs mésocycles forment un macrocycle.",
+			"Beaucoup de mésocycles se terminent par une semaine de deload avant le bloc suivant."
+		]
+	},
+	"training-split": {
+		"slug": "split",
+		"term": "Split d’entraînement",
+		"short": "La façon de répartir les muscles ou les mouvements entre les séances de la semaine.",
+		"body": [
+			"Le split détermine ce que travaille chaque séance. En full body, tout le corps est travaillé à chaque fois ; le haut/bas et le push/pull/legs répartissent le corps sur plusieurs jours ; le split classique consacre un jour à chaque groupe musculaire.",
+			"Le bon split, c’est surtout celui qui correspond au nombre de jours où tu peux t’entraîner."
+		]
+	},
+	"full-body-workout": {
+		"slug": "full-body",
+		"term": "Full body",
+		"short": "Une séance qui fait travailler tous les grands groupes musculaires.",
+		"body": [
+			"Une séance full body couvre les jambes, les muscles de poussée et de tirage du haut du corps et la sangle abdominale, en général avec quelques exercices polyarticulaires.",
+			"À raison de deux ou trois séances par semaine, chaque muscle est sollicité souvent, ce qui en fait un choix courant pour les débutants et ceux qui ont peu de temps."
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"term": "Push/pull/legs (PPL)",
+		"short": "Un split avec un jour pour les muscles de poussée, un pour ceux de tirage et un pour les jambes.",
+		"body": [
+			"Les jours push travaillent la poitrine, les épaules et les triceps ; les jours pull, le dos et les biceps ; les jours legs, les quadriceps, les ischio-jambiers, les fessiers et les mollets. Chaque muscle a droit à une séance complète.",
+			"Fait une fois par semaine, il prend trois jours ; deux fois, six."
+		]
+	},
+	"wilks-score": {
+		"slug": "score-wilks",
+		"term": "Score Wilks",
+		"short": "Un total de force athlétique ajusté au poids de corps et au sexe, conçu par Robert Wilks.",
+		"body": [
+			"Le score Wilks multiplie ton total par un coefficient qui diminue quand le poids de corps augmente, pour comparer des athlètes de gabarits différents. C’était la formule de classement de l’IPF jusqu’à fin 2018.",
+			"Wilks l’a révisé en 2020 sous le nom de Wilks2, avec de nouveaux coefficients et une échelle de 600 points : ses scores sont plus élevés et on ne peut pas mélanger les deux."
+		]
+	},
+	"dots-score": {
+		"slug": "score-dots",
+		"term": "Score DOTS",
+		"short": "Un score de force athlétique ajusté au poids de corps, issu de la fédération allemande BVDK.",
+		"body": [
+			"Le DOTS (Dynamic Objective Team Scoring) note un total selon le sexe et le poids de corps, sur la même échelle de 500 points que le Wilks d’origine. Tim Konertz l’a conçu pour la fédération allemande BVDK après l’abandon du Wilks par l’IPF.",
+			"Il est calé sur des résultats récents, et c’est le score qu’OpenPowerlifting affiche pour chaque compétition."
+		]
+	},
+	"ipf-gl-points": {
+		"slug": "points-ipf-gl",
+		"term": "Points IPF GL",
+		"short": "Le score de la Fédération internationale de force athlétique pour classer les athlètes de tous les poids de corps.",
+		"body": [
+			"Les points IPF GL servent à l’IPF à désigner les meilleurs athlètes depuis 2020, après le Wilks jusqu’en 2018 et les IPF Points en 2019. Ils ont des coefficients distincts pour les hommes et les femmes, pour le classique et l’équipé, et pour le total complet ou le développé couché seul.",
+			"Le classique, c’est soulever en raw avec ceinture, genouillères et bandes de poignets ; l’équipé autorise les combinaisons et maillots de soutien."
+		]
+	},
+	"powerlifting-total": {
+		"slug": "total-force-athletique",
+		"term": "Total en force athlétique",
+		"short": "La somme de tes meilleurs squat, développé couché et soulevé de terre.",
+		"body": [
+			"En compétition de force athlétique, tu as trois essais par mouvement, et ton total est la somme de tes meilleurs squat, développé couché et soulevé de terre réussis.",
+			"On compare les totaux entre poids de corps avec des scores comme le Wilks, le DOTS et l’IPF GL."
+		]
+	},
+	"accessory-exercise": {
+		"slug": "exercice-accessoire",
+		"term": "Exercice accessoire",
+		"short": "Un exercice ajouté pour soutenir les mouvements principaux ou travailler un point faible.",
+		"body": [
+			"Les exercices accessoires viennent après les mouvements principaux de la séance. Ils renforcent les muscles dont ces mouvements dépendent, ajoutent du volume ou corrigent un maillon faible, comme le rowing pour un développé couché plus solide ou le leg curl pour le soulevé de terre.",
+			"Ce sont souvent des exercices d’isolation faits sur plus de répétitions."
+		]
+	},
+	"range-of-motion": {
+		"slug": "amplitude-de-mouvement",
+		"term": "Amplitude de mouvement",
+		"short": "La course d’une articulation pendant une répétition, du début à la fin.",
+		"body": [
+			"L’amplitude de mouvement est la distance parcourue par un mouvement : la profondeur d’un squat, la course de la barre dans un développé. Une amplitude complète fait travailler le muscle sur toute sa longueur.",
+			"Chaque exercice de la bibliothèque d’eassy décrit son amplitude de mouvement, et la réduire fait partie des erreurs fréquentes indiquées."
+		]
+	},
+	"eccentric": {
+		"slug": "excentrique",
+		"term": "Phase excentrique",
+		"short": "La phase d’une répétition où le muscle s’allonge sous charge, en général la descente.",
+		"body": [
+			"Pendant la phase excentrique, le muscle travaille en s’allongeant : la descente du squat, la barre qui descend vers la poitrine. Tu es plus fort dans cette phase que dans la montée.",
+			"Contrôler l’excentrique est une consigne courante, et la ralentir est la façon habituelle de modifier le tempo d’un mouvement."
+		]
+	},
+	"concentric": {
+		"slug": "concentrique",
+		"term": "Phase concentrique",
+		"short": "La phase d’une répétition où le muscle se raccourcit, en général la montée.",
+		"body": [
+			"Pendant la phase concentrique, le muscle se raccourcit en déplaçant la charge : remonter d’un squat, pousser la barre depuis la poitrine. C’est la partie de la répétition où l’on échoue le plus souvent.",
+			"C’est l’avant-dernier chiffre d’un tempo comme 3-0-1-0, et on la fait souvent aussi vite que le contrôle le permet."
+		]
+	},
+	"isometric": {
+		"slug": "isometrique",
+		"term": "Contraction isométrique",
+		"short": "Un travail musculaire qui maintient une position sans que l’articulation bouge.",
+		"body": [
+			"Dans une contraction isométrique, le muscle travaille sans changer de longueur, comme dans la planche, la chaise contre le mur ou une pause en bas du squat.",
+			"Les maintiens isométriques développent la force dans une position donnée et servent souvent pour la sangle abdominale et en rééducation."
+		]
+	},
+	"doms": {
+		"slug": "courbatures",
+		"term": "Courbatures (DOMS)",
+		"short": "Les douleurs musculaires qui culminent un ou deux jours après un entraînement inhabituel ou difficile.",
+		"body": [
+			"Les courbatures, ou DOMS, sont cette sensation de raideur et de sensibilité dans des muscles qui ne sont pas habitués à l’effort demandé, surtout après un travail excentrique. Elles culminent généralement entre 24 et 72 heures après la séance (Cheung, Hume et Maxwell, 2003).",
+			"Les courbatures ne mesurent pas la qualité d’une séance, et elles s’estompent à mesure que tu t’habitues à un programme. Une douleur vive ou un gonflement qui ne passe pas est une raison d’arrêter et de consulter."
+		]
+	}
+}

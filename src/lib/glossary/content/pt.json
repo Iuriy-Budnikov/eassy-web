@@ -1,0 +1,362 @@
+{
+	"one-rep-max": {
+		"slug": "repeticao-maxima",
+		"term": "Repetição máxima (1RM)",
+		"short": "O máximo que consegues levantar numa repetição completa, com boa técnica.",
+		"body": [
+			"A tua repetição máxima, ou 1RM, é o peso máximo que consegues levantar uma vez num exercício, com a amplitude completa. Os programas definem muitas vezes as cargas de treino como percentagem dela, por exemplo cinco séries a 75%.",
+			"Testar um máximo real é duro para o corpo, por isso a maioria estima-o a partir de uma série mais leve. A fórmula de Epley (Epley, 1985) multiplica o peso por 1 + repetições ÷ 30. É assim que a eassy calcula um máximo estimado para cada exercício, a partir das séries que registas."
+		]
+	},
+	"rpe": {
+		"slug": "rpe",
+		"term": "RPE (esforço percebido)",
+		"short": "Uma nota de 1 a 10 para quão dura foi uma série ou uma sessão.",
+		"body": [
+			"No treino de força, o RPE costuma avaliar uma só série pelas repetições que ainda conseguias fazer: RPE 10 quer dizer nenhuma, RPE 9 mais uma, RPE 8 mais duas. Esta escala de repetições em reserva foi descrita para o treino de força por Zourdos e colegas (2016) e por Helms e colegas (2016).",
+			"O mesmo termo serve para avaliar um treino inteiro depois de acabar, o chamado RPE da sessão. Na eassy indicas o esforço no fim de cada treino de força, e esse valor multiplicado pelos minutos do treino é a sua carga de treino."
+		]
+	},
+	"rir": {
+		"slug": "rir",
+		"term": "RIR (repetições em reserva)",
+		"short": "Quantas repetições ainda conseguias fazer quando terminaste a série.",
+		"body": [
+			"As repetições em reserva contam as repetições que ainda tinhas no fim de uma série. RIR 2 quer dizer que paraste a duas repetições da falha. É o outro lado da escala RPE do treino de força: RPE 8 é RIR 2.",
+			"Levar cada série até um RIR definido permite-te controlar quanto puxas sem ir à falha todas as vezes. Helms e colegas (2016) descreveram o uso do RIR para definir cargas no treino de força."
+		]
+	},
+	"progressive-overload": {
+		"slug": "sobrecarga-progressiva",
+		"term": "Sobrecarga progressiva",
+		"short": "Tornar o treino um pouco mais difícil ao longo do tempo, para o corpo continuar a adaptar-se.",
+		"body": [
+			"Sobrecarga progressiva é pedir mais aos músculos à medida que se adaptam: mais peso, mais repetições, mais séries ou variantes mais difíceis. Sem ela, um treino que já consegues fazer deixa de ser motivo para ficares mais forte.",
+			"A ideia remonta ao treino de resistência progressiva de Thomas DeLorme, na década de 1940. Na eassy, a Progressão Inteligente aplica-a por ti e define os teus próximos pesos e repetições a partir do que levantaste de facto."
+		]
+	},
+	"deload": {
+		"slug": "deload",
+		"term": "Deload",
+		"short": "Um período curto e planeado de treino mais leve, para a fadiga se dissipar.",
+		"body": [
+			"Um deload é um período planeado, muitas vezes de uma semana, em que reduzes o volume, o peso ou ambos. O objetivo é deixar desaparecer a fadiga acumulada sem perder o hábito nem a técnica dos exercícios.",
+			"Alguns programas marcam um deload a cada poucas semanas; outros fazem-no quando o progresso estagna ou os sinais de recuperação descem. A prontidão de treino e o equilíbrio de treino da eassy mostram quando o treino recente te exigiu muito."
+		]
+	},
+	"hrv": {
+		"slug": "vfc-hrv",
+		"term": "VFC (variabilidade da frequência cardíaca)",
+		"short": "A variação do tempo entre batimentos cardíacos, usada como sinal de recuperação.",
+		"body": [
+			"O coração não bate como um metrónomo: o intervalo entre batimentos muda ligeiramente de um para o seguinte. A variabilidade da frequência cardíaca mede essa variação. O Apple Watch regista-a como SDNN, em milissegundos, e guarda-a no Apple Health.",
+			"A VFC varia muito de pessoa para pessoa, por isso diz mais quando comparada com o teu próprio normal. Um valor bem abaixo do habitual pode surgir depois de dormir mal, de uma doença ou de treino duro. A prontidão de treino da eassy compara a tua VFC com os teus próprios últimos 28 dias."
+		]
+	},
+	"resting-heart-rate": {
+		"slug": "frequencia-cardiaca-repouso",
+		"term": "Frequência cardíaca em repouso",
+		"short": "A tua frequência cardíaca quando estás totalmente em repouso, em batimentos por minuto.",
+		"body": [
+			"A frequência cardíaca em repouso é o ritmo a que o coração bate quando estás calmo e parado. O Apple Watch estima-a ao longo do dia e guarda-a no Apple Health.",
+			"Tal como a VFC, é mais útil comparada com a tua própria base: uma frequência cardíaca em repouso claramente acima do habitual pode vir com fadiga, stress ou doença. É um dos quatro sinais que a prontidão de treino da eassy avalia."
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "racio-agudo-cronico",
+		"term": "Rácio agudo:crónico de carga (ACWR)",
+		"short": "A tua carga de treino recente dividida pela carga que acumulaste ao longo de um período mais longo.",
+		"body": [
+			"O rácio agudo:crónico de carga compara o que fizeste ultimamente, a carga aguda, com aquilo a que o teu corpo está habituado, a carga crónica. Um rácio perto de 1 quer dizer que estás a treinar mais ou menos o habitual; bem acima de 1, que a carga subiu de repente.",
+			"Gabbett (2016) associou picos bruscos neste rácio a um risco de lesão mais alto em desportos coletivos, com o risco mais baixo num rácio entre cerca de 0,8 e 1,3. O equilíbrio de treino da eassy usa uma carga aguda de 7 dias e uma crónica de 42, com os dias mais recentes a contar mais."
+		]
+	},
+	"training-load": {
+		"slug": "carga-de-treino",
+		"term": "Carga de treino",
+		"short": "Quanto stress um treino põe no corpo, num só número.",
+		"body": [
+			"A carga de treino transforma um treino num número que podes somar ao longo de dias e semanas. No treino de força, uma medida comum é o RPE da sessão: os minutos da sessão multiplicados por quão dura foi, numa escala de 1 a 10 (Foster e colegas, 2001).",
+			"A eassy avalia assim os treinos de força, e o cardio pelos minutos passados em cada zona de frequência cardíaca. Tanto o equilíbrio de treino como a prontidão de treino partem dela."
+		]
+	},
+	"training-volume": {
+		"slug": "volume-de-treino",
+		"term": "Volume de treino",
+		"short": "Quanto trabalho fazes: séries, repetições e peso somados.",
+		"body": [
+			"O volume pode contar-se como tonelagem (séries × repetições × peso) ou como o número de séries duras que fazes por semana para um músculo. As duas medidas dizem quanto trabalho fizeste, não quão dura foi cada série.",
+			"Mais volume tende a dar mais músculo até certo ponto, por isso aumenta-se aos poucos e reduz-se durante um deload."
+		]
+	},
+	"hypertrophy": {
+		"slug": "hipertrofia",
+		"term": "Hipertrofia",
+		"short": "Crescimento muscular: o aumento do tamanho das fibras musculares.",
+		"body": [
+			"A hipertrofia é o crescimento do músculo que resulta de o treinar a sério e recuperar. É o principal objetivo do culturismo e um dos objetivos da maioria dos programas de ginásio.",
+			"O músculo cresce numa grande variedade de repetições quando as séries são levadas perto da falha. Uma meta-análise de Schoenfeld e colegas (2017) encontrou um crescimento semelhante com cargas pesadas e leves, embora as pesadas tenham dado mais força máxima."
+		]
+	},
+	"compound-exercise": {
+		"slug": "exercicio-composto",
+		"term": "Exercício composto",
+		"short": "Um exercício que move mais do que uma articulação e trabalha vários músculos ao mesmo tempo.",
+		"body": [
+			"Os exercícios compostos movem várias articulações em conjunto: o agachamento dobra a anca, os joelhos e os tornozelos; o supino, os ombros e os cotovelos. Permitem levantar mais peso e trabalhar muito músculo num só movimento.",
+			"A maioria dos programas assenta em poucos exercícios compostos e junta-lhes trabalho de isolamento a seguir."
+		]
+	},
+	"isolation-exercise": {
+		"slug": "exercicio-de-isolamento",
+		"term": "Exercício de isolamento",
+		"short": "Um exercício que move uma só articulação para trabalhar um músculo.",
+		"body": [
+			"Os exercícios de isolamento movem uma única articulação, como o cotovelo no curl de bíceps ou o joelho na extensão de pernas. Concentram o trabalho num músculo, o que ajuda a corrigir um ponto fraco ou a juntar volume sem cansar o corpo todo.",
+			"Costumam vir depois dos compostos num treino e progridem em passos mais pequenos."
+		]
+	},
+	"superset": {
+		"slug": "superset",
+		"term": "Superset",
+		"short": "Dois exercícios feitos seguidos, sem descanso entre eles.",
+		"body": [
+			"Num superset fazes uma série de um exercício e passas logo a uma série de outro, e só depois descansas. Juntar músculos opostos, como uma remada com um supino, deixa um descansar enquanto o outro trabalha.",
+			"Os supersets poupam tempo e aceleram o ritmo do treino; também deixam menos recuperação entre séries, por isso pode ser preciso baixar os pesos."
+		]
+	},
+	"drop-set": {
+		"slug": "drop-set",
+		"term": "Drop set",
+		"short": "Uma série que continua com menos peso logo depois de chegar perto da falha.",
+		"body": [
+			"Num drop set levas uma série perto da falha, reduzes o peso e continuas sem descansar, às vezes mais do que uma vez. Junta muitas repetições duras em pouco tempo.",
+			"Os drop sets são cansativos, por isso costumam ficar para a última série de um exercício."
+		]
+	},
+	"amrap": {
+		"slug": "amrap",
+		"term": "AMRAP (o máximo de repetições possível)",
+		"short": "Uma série em que fazes tantas repetições boas quanto consegues.",
+		"body": [
+			"Uma série AMRAP não tem um número fixo de repetições: continuas até já não conseguires fazer mais uma com boa técnica. O número a que chegas mostra quão forte estás nesse dia.",
+			"Programas como o 5/3/1 usam uma última série AMRAP para puxar pelo progresso e estimar um novo máximo a partir das repetições feitas."
+		]
+	},
+	"tempo": {
+		"slug": "cadencia",
+		"term": "Cadência",
+		"short": "A velocidade com que fazes cada fase de uma repetição, escrita em números.",
+		"body": [
+			"A cadência escreve-se em segundos para cada fase da repetição. Em 3-0-1, desces em três segundos, não fazes pausa e sobes num segundo. Alguns programas juntam um quarto número para uma pausa em cima.",
+			"Abrandar a descida torna um peso mais difícil e dá-te mais controlo. Quase todos os exercícios da biblioteca da eassy têm uma cadência sugerida."
+		]
+	},
+	"time-under-tension": {
+		"slug": "tempo-sob-tensao",
+		"term": "Tempo sob tensão",
+		"short": "Quanto tempo um músculo trabalha durante uma série.",
+		"body": [
+			"O tempo sob tensão é o tempo total que um músculo passa sob carga numa série, da primeira à última repetição. Dez repetições com cadência 3-0-1 demoram cerca de 40 segundos.",
+			"É uma forma de tornar uma série mais difícil sem pôr mais peso, embora conte mais a dureza da série do que os segundos por si só."
+		]
+	},
+	"muscular-failure": {
+		"slug": "falha-muscular",
+		"term": "Falha muscular",
+		"short": "O ponto de uma série em que já não consegues completar mais uma repetição com boa técnica.",
+		"body": [
+			"Chegas à falha quando a repetição seguinte não sobe, ou só sobe com a técnica a desfazer-se. É RPE 10, zero repetições em reserva.",
+			"As séries não precisam de chegar à falha para ganhar músculo ou força; parar a uma ou duas repetições mantém quase todo o benefício com menos fadiga, e é por isso que muitos programas definem antes um objetivo de RPE ou RIR."
+		]
+	},
+	"rep-range": {
+		"slug": "intervalo-de-repeticoes",
+		"term": "Intervalo de repetições",
+		"short": "O número de repetições por série que um programa pede, por exemplo de 8 a 12.",
+		"body": [
+			"Um intervalo de repetições define as repetições-alvo de cada série. Os intervalos baixos, de 1 a 5, servem a força máxima, os intermédios o crescimento muscular e os mais altos a resistência muscular, embora o músculo cresça num leque largo de repetições.",
+			"Cada exercício da biblioteca da eassy tem um intervalo de repetições sugerido, e a dupla progressão funciona dentro de um."
+		]
+	},
+	"working-set": {
+		"slug": "serie-de-trabalho",
+		"term": "Série de trabalho",
+		"short": "Uma série com o teu peso de treino, das que contam, depois do aquecimento.",
+		"body": [
+			"As séries de trabalho são as que um programa prescreve com o peso e as repetições-alvo. As séries de aquecimento vêm antes e não contam para o volume do treino.",
+			"Quando se fala de séries por semana para um músculo, fala-se de séries de trabalho."
+		]
+	},
+	"warm-up-set": {
+		"slug": "serie-de-aquecimento",
+		"term": "Série de aquecimento",
+		"short": "Uma série mais leve antes das séries de trabalho, para te preparares para o peso.",
+		"body": [
+			"As séries de aquecimento sobem de um peso leve até perto do peso de trabalho, com menos repetições à medida que o peso aumenta. Aquecem os músculos, ensaiam o movimento e deixam-te sentir como está o peso.",
+			"Devem deixar-te pronto, não cansado, por isso ficam bem longe da falha."
+		]
+	},
+	"back-off-set": {
+		"slug": "serie-de-back-off",
+		"term": "Série de back-off",
+		"short": "Uma série mais leve depois da tua série mais pesada do dia.",
+		"body": [
+			"Depois de uma série de topo pesada, as séries de back-off baixam o peso, muitas vezes numa percentagem fixa, para juntar mais prática e volume sem o stress da carga mais pesada.",
+			"Programas como o GZCLP e muitos modelos de powerlifting usam uma série de topo seguida de séries de back-off."
+		]
+	},
+	"periodization": {
+		"slug": "periodizacao",
+		"term": "Periodização",
+		"short": "Planear como o treino muda ao longo de semanas e meses.",
+		"body": [
+			"A periodização organiza o treino em fases que mudam o volume e a intensidade de propósito, para poderes construir, atingir o pico e recuperar. Os modelos lineares passam aos poucos do mais leve para o mais pesado; os ondulatórios mudam a carga de sessão para sessão; os modelos por blocos concentram-se numa qualidade de cada vez.",
+			"As suas peças são o macrociclo, o mesociclo e o microciclo."
+		]
+	},
+	"linear-progression": {
+		"slug": "progressao-linear",
+		"term": "Progressão linear",
+		"short": "Acrescentar uma pequena quantidade fixa de peso a cada sessão ou semana.",
+		"body": [
+			"Na progressão linear acrescentas o mesmo pequeno salto de cada vez, desde que tenhas completado a sessão anterior. É a forma mais rápida de um iniciante ficar mais forte, e programas como o 5×5 assentam nela.",
+			"Abranda à medida que ficas mais forte: quando começas a falhar repetições sessão após sessão, a maioria passa para a dupla progressão ou para um plano periodizado."
+		]
+	},
+	"double-progression": {
+		"slug": "dupla-progressao",
+		"term": "Dupla progressão",
+		"short": "Acrescentar repetições até chegar ao topo de um intervalo e só depois acrescentar peso.",
+		"body": [
+			"A dupla progressão funciona dentro de um intervalo de repetições, por exemplo de 8 a 12. Mantém o peso até conseguires fazer 12 repetições em todas as séries; depois sobe o peso e recomeça nas 8.",
+			"Serve bem os exercícios em que o salto de peso mais pequeno é grande face à carga, como os de halteres. É por isso que a Progressão Inteligente da eassy aumenta as repetições antes do peso nos compostos com halteres."
+		]
+	},
+	"mesocycle": {
+		"slug": "mesociclo",
+		"term": "Mesociclo",
+		"short": "Um bloco de treino de algumas semanas com um só foco.",
+		"body": [
+			"Um mesociclo é um bloco de treino, normalmente de várias semanas, construído à volta de um objetivo, como o volume ou a força. É feito de microciclos, em geral de uma semana cada, e vários mesociclos formam um macrociclo.",
+			"Muitos mesociclos terminam com uma semana de deload antes de começar o bloco seguinte."
+		]
+	},
+	"training-split": {
+		"slug": "divisao-de-treino",
+		"term": "Divisão de treino",
+		"short": "Como distribuis os músculos ou os movimentos pelos treinos da semana.",
+		"body": [
+			"A divisão decide o que cada treino trabalha. Os treinos de corpo inteiro trabalham tudo de cada vez; superior/inferior e push/pull/legs dividem o corpo por dias; um bro split dá a cada grupo muscular o seu próprio dia.",
+			"A divisão certa é, sobretudo, a que encaixa nos dias que tens para treinar."
+		]
+	},
+	"full-body-workout": {
+		"slug": "treino-corpo-inteiro",
+		"term": "Treino de corpo inteiro",
+		"short": "Um treino que trabalha todos os grandes grupos musculares numa só sessão.",
+		"body": [
+			"Um treino de corpo inteiro trabalha as pernas, os músculos de empurrar e de puxar da parte superior do corpo e o core na mesma sessão, normalmente com alguns exercícios compostos.",
+			"Feito duas ou três vezes por semana, trabalha cada músculo com frequência, por isso é uma escolha comum para iniciantes e para quem tem pouco tempo."
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"term": "Push/pull/legs (PPL)",
+		"short": "Uma divisão com um dia para os músculos de empurrar, um para os de puxar e um para as pernas.",
+		"body": [
+			"Os dias de empurrar trabalham peito, ombros e tríceps; os de puxar, costas e bíceps; os de pernas, quadríceps, isquiotibiais, glúteos e gémeos. Cada músculo tem uma sessão inteira.",
+			"Feita uma vez por semana, ocupa três dias; duas vezes, seis."
+		]
+	},
+	"wilks-score": {
+		"slug": "pontuacao-wilks",
+		"term": "Pontuação Wilks",
+		"short": "Um total de powerlifting ajustado ao peso corporal e ao sexo, criado por Robert Wilks.",
+		"body": [
+			"A pontuação Wilks multiplica o teu total por um coeficiente que diminui à medida que o peso corporal sobe, para se poderem comparar atletas de tamanhos diferentes. Foi a fórmula de pontuação da IPF até ao fim de 2018.",
+			"Wilks reviu-a em 2020 como Wilks2, com novos coeficientes e uma escala de 600 pontos, por isso dá valores mais altos e as duas não se podem misturar."
+		]
+	},
+	"dots-score": {
+		"slug": "pontuacao-dots",
+		"term": "Pontuação DOTS",
+		"short": "Uma pontuação de powerlifting ajustada ao peso corporal, da federação alemã BVDK.",
+		"body": [
+			"A DOTS (Dynamic Objective Team Scoring) pontua um total pelo sexo e pelo peso corporal, na mesma escala de 500 pontos da Wilks original. Tim Konertz criou-a para a federação alemã BVDK depois de a IPF ter abandonado a Wilks.",
+			"Está ajustada a resultados recentes e é a pontuação que o OpenPowerlifting mostra ao lado de cada competição."
+		]
+	},
+	"ipf-gl-points": {
+		"slug": "pontos-ipf-gl",
+		"term": "Pontos IPF GL",
+		"short": "A pontuação da International Powerlifting Federation para classificar atletas de diferentes pesos corporais.",
+		"body": [
+			"Os pontos IPF GL são o que a IPF usa desde 2020 para escolher os melhores atletas, depois da Wilks até 2018 e dos IPF Points em 2019. Têm coeficientes separados para homens e mulheres, para clássico e equipado, e para o total completo ou só o supino.",
+			"Clássico quer dizer levantar sem equipamento de suporte, com cinto, joelheiras e ligaduras de pulso; equipado permite fatos e camisolas de suporte."
+		]
+	},
+	"powerlifting-total": {
+		"slug": "total-de-powerlifting",
+		"term": "Total de powerlifting",
+		"short": "A soma do teu melhor agachamento, supino e peso morto.",
+		"body": [
+			"Numa competição de powerlifting tens três tentativas em cada levantamento, e o teu total é a soma do teu melhor agachamento, supino e peso morto válidos.",
+			"Os totais comparam-se entre pesos corporais com pontuações como Wilks, DOTS e IPF GL."
+		]
+	},
+	"accessory-exercise": {
+		"slug": "exercicio-acessorio",
+		"term": "Exercício acessório",
+		"short": "Um exercício que se junta para apoiar os levantamentos principais ou trabalhar um ponto fraco.",
+		"body": [
+			"Os exercícios acessórios vêm depois dos levantamentos principais do treino. Desenvolvem os músculos de que esses levantamentos dependem, juntam volume ou corrigem um elo fraco, como remadas para um supino mais forte ou curl femoral para o peso morto.",
+			"Muitas vezes são exercícios de isolamento feitos com mais repetições."
+		]
+	},
+	"range-of-motion": {
+		"slug": "amplitude-de-movimento",
+		"term": "Amplitude de movimento",
+		"short": "Quanto uma articulação se move durante uma repetição, do início ao fim.",
+		"body": [
+			"A amplitude de movimento é a distância que um movimento percorre: até onde desce um agachamento, quanto a barra viaja num supino. Uma amplitude completa trabalha o músculo em todo o seu comprimento.",
+			"Cada exercício da biblioteca da eassy descreve a sua amplitude de movimento, e encurtá-la é um dos erros comuns da lista."
+		]
+	},
+	"eccentric": {
+		"slug": "fase-excentrica",
+		"term": "Fase excêntrica",
+		"short": "A fase da repetição em que o músculo se alonga sob carga, normalmente a descida.",
+		"body": [
+			"Na fase excêntrica o músculo trabalha enquanto se alonga: ao descer no agachamento, ao baixar a barra até ao peito. És mais forte nesta fase do que na subida.",
+			"Controlar a excêntrica é uma indicação comum, e abrandá-la é a forma habitual de mudar a cadência de um exercício."
+		]
+	},
+	"concentric": {
+		"slug": "fase-concentrica",
+		"term": "Fase concêntrica",
+		"short": "A fase da repetição em que o músculo encurta, normalmente a subida.",
+		"body": [
+			"Na fase concêntrica o músculo encurta enquanto move o peso: ao subir do agachamento, ao empurrar a barra do peito. É a parte da repetição em que um levantamento costuma falhar.",
+			"É o penúltimo número de uma cadência como 3-0-1-0, e costuma fazer-se tão depressa quanto o controlo permite."
+		]
+	},
+	"isometric": {
+		"slug": "contracao-isometrica",
+		"term": "Contração isométrica",
+		"short": "Trabalho muscular que mantém uma posição sem a articulação se mover.",
+		"body": [
+			"Numa contração isométrica o músculo trabalha mas não muda de comprimento, como numa prancha, numa cadeira na parede ou numa pausa no fundo do agachamento.",
+			"Os exercícios isométricos treinam a força numa posição e usam-se muito para o core e na reabilitação."
+		]
+	},
+	"doms": {
+		"slug": "doms",
+		"term": "DOMS (dor muscular de início tardio)",
+		"short": "A dor muscular que atinge o pico um ou dois dias depois de um treino novo ou duro.",
+		"body": [
+			"A DOMS é aquela rigidez e sensibilidade nos músculos depois de um treino a que não estão habituados, sobretudo trabalho excêntrico. Costuma atingir o pico entre 24 e 72 horas depois da sessão (Cheung, Hume e Maxwell, 2003).",
+			"As dores não medem se o treino foi bom, e passam à medida que te habituas a um programa. Uma dor forte ou um inchaço que não alivia são motivo para parar e ir ao médico."
+		]
+	}
+}

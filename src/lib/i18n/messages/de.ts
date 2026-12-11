@@ -7,6 +7,7 @@ import compare from './parts/de-compare';
 import alternatives from './parts/de-alternatives';
 import roundups from './parts/de-roundups';
 import exercises from './parts/de-exercises';
+import glossary from './parts/de-glossary';
 
 /** The site's copy in German, translated from en.ts (docs/translation.md). */
 const de: Messages = {
@@ -18,6 +19,7 @@ const de: Messages = {
 	alternatives,
 	roundups,
 	exercises,
+	glossary,
 	common: {
 		download: 'Laden',
 		home: 'Startseite',

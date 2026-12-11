@@ -1,0 +1,21 @@
+/**
+ * The glossary's own copy: the hub and the
+ * Term page labels. Part of `en`, as `glossary`. The terms are data, in
+ * $lib/glossary/content.
+ */
+export default {
+	hub: {
+		crumb: 'Glossary',
+		title: 'Strength training glossary: terms explained — eassy',
+		description:
+			'Plain definitions of strength training terms, from 1RM, RPE and RIR to progressive overload, deload, HRV and the acute:chronic workload ratio.',
+		heading: 'The glossary.',
+		lead: 'The words lifters use, in plain language, and how eassy uses the ideas behind them.'
+	},
+	meta: {
+		title: '{term}: what it means — eassy'
+	},
+	seeAlso: 'Where to use it',
+	related: 'Related terms',
+	all: 'All terms'
+};

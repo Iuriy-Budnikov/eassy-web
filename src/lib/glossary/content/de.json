@@ -1,0 +1,362 @@
+{
+	"one-rep-max": {
+		"slug": "one-rep-max",
+		"term": "One Rep Max (1RM)",
+		"short": "Das höchste Gewicht, das du für eine vollständige, saubere Wiederholung schaffst.",
+		"body": [
+			"Dein One Rep Max, kurz 1RM, ist das meiste Gewicht, das du bei einer Übung einmal über den vollen Bewegungsumfang bewegen kannst. Trainingspläne geben Arbeitsgewichte oft in Prozent davon vor, etwa fünf Sätze mit 75 %.",
+			"Ein echtes Maximum zu testen belastet den Körper stark, deshalb schätzen es die meisten aus einem leichteren Satz. Die Epley-Formel (Epley, 1985) multipliziert das Gewicht mit 1 + Wiederholungen ÷ 30. So berechnet eassy aus deinen erfassten Sätzen für jede Übung ein geschätztes Maximum."
+		]
+	},
+	"rpe": {
+		"slug": "rpe",
+		"term": "RPE (subjektives Belastungsempfinden)",
+		"short": "Eine Bewertung von 1 bis 10, wie schwer sich ein Satz oder eine Einheit angefühlt hat.",
+		"body": [
+			"Im Krafttraining bewertet RPE meist einen einzelnen Satz danach, wie viele Wiederholungen noch drin gewesen wären: RPE 10 heißt keine, RPE 9 eine, RPE 8 zwei. Diese Skala nach Wiederholungen in Reserve haben Zourdos und Kollegen (2016) sowie Helms und Kollegen (2016) für das Krafttraining beschrieben.",
+			"Dasselbe Wort steht auch für die Bewertung eines ganzen Trainings nach dessen Ende, die Session-RPE. In eassy bewertest du nach jedem Krafttraining deine Anstrengung, und diese Bewertung mal die Minuten des Trainings ergibt seine Trainingsbelastung."
+		]
+	},
+	"rir": {
+		"slug": "rir",
+		"term": "RIR (Wiederholungen in Reserve)",
+		"short": "Wie viele Wiederholungen du noch geschafft hättest, als du den Satz beendet hast.",
+		"body": [
+			"Wiederholungen in Reserve zählen, was am Ende eines Satzes noch im Tank war. RIR 2 heißt, du hast zwei Wiederholungen vor dem Muskelversagen aufgehört. Es ist die Kehrseite der RPE-Skala im Krafttraining: RPE 8 ist RIR 2.",
+			"Trainierst du jeden Satz bis zu einem festen RIR, steuerst du, wie hart du gehst, ohne jedes Mal bis zum Versagen zu trainieren. Helms und Kollegen (2016) haben beschrieben, wie man mit RIR die Last im Krafttraining festlegt."
+		]
+	},
+	"progressive-overload": {
+		"slug": "progressive-overload",
+		"term": "Progressive Overload",
+		"short": "Das Training mit der Zeit etwas schwerer machen, damit sich der Körper weiter anpasst.",
+		"body": [
+			"Progressive Overload heißt, deinen Muskeln mehr abzuverlangen, während sie sich anpassen: mehr Gewicht, mehr Wiederholungen, mehr Sätze oder schwerere Varianten. Ohne das gibt dir ein Training, das du schon schaffst, keinen Grund mehr, stärker zu werden.",
+			"Die Idee geht auf das Progressive Resistance Exercise von Thomas DeLorme in den 1940er-Jahren zurück. In eassy übernimmt das Smart Progression für dich und legt deine nächsten Gewichte und Wiederholungen nach dem fest, was du tatsächlich gehoben hast."
+		]
+	},
+	"deload": {
+		"slug": "deload",
+		"term": "Deload",
+		"short": "Eine geplante kurze Phase mit leichterem Training, in der Ermüdung abklingen kann.",
+		"body": [
+			"Ein Deload ist ein geplanter Zeitraum, oft eine Woche, in dem du Volumen, Gewicht oder beides zurückfährst. Angesammelte Ermüdung soll abklingen, während Gewohnheit und Technik der Übungen erhalten bleiben.",
+			"Manche Pläne sehen alle paar Wochen einen Deload vor, andere legen einen ein, wenn der Fortschritt stockt oder die Erholungswerte sinken. Die Trainingsbereitschaft und die Trainingsbalance von eassy zeigen, wann dir dein Training zuletzt viel abverlangt hat."
+		]
+	},
+	"hrv": {
+		"slug": "hrv",
+		"term": "HRV (Herzfrequenzvariabilität)",
+		"short": "Die Schwankung der Zeit zwischen zwei Herzschlägen, ein Zeichen für Erholung.",
+		"body": [
+			"Dein Herz schlägt nicht wie ein Metronom: Der Abstand zwischen zwei Schlägen ändert sich von Schlag zu Schlag ein wenig. Die Herzfrequenzvariabilität misst diese Änderung. Die Apple Watch erfasst sie als SDNN in Millisekunden und speichert sie in Apple Health.",
+			"Die HRV ist von Mensch zu Mensch sehr verschieden, aussagekräftig ist sie also vor allem im Vergleich mit deinem eigenen Normalwert. Ein Wert deutlich unter deinem üblichen kann auf schlechten Schlaf, Krankheit oder hartes Training folgen. Die Trainingsbereitschaft von eassy vergleicht deine HRV mit deinen eigenen letzten 28 Tagen."
+		]
+	},
+	"resting-heart-rate": {
+		"slug": "ruhepuls",
+		"term": "Ruhepuls",
+		"short": "Deine Herzfrequenz in völliger Ruhe, in Schlägen pro Minute.",
+		"body": [
+			"Der Ruhepuls gibt an, wie schnell dein Herz schlägt, wenn du ruhig bist und dich nicht bewegst. Die Apple Watch schätzt ihn über den Tag und speichert ihn in Apple Health.",
+			"Wie die HRV sagt er am meisten im Vergleich mit deinem eigenen Normalwert: Ein Ruhepuls klar über deinem üblichen kann mit Ermüdung, Stress oder Krankheit einhergehen. Er ist eines der vier Signale, die die Trainingsbereitschaft von eassy bewertet."
+		]
+	},
+	"acute-chronic-workload-ratio": {
+		"slug": "acwr",
+		"term": "Acute:Chronic Workload Ratio (ACWR)",
+		"short": "Deine jüngste Trainingsbelastung geteilt durch die, die du über einen längeren Zeitraum aufgebaut hast.",
+		"body": [
+			"Die Acute:Chronic Workload Ratio vergleicht, was du zuletzt gemacht hast, die akute Belastung, mit dem, woran dein Körper gewöhnt ist, der chronischen Belastung. Ein Verhältnis nahe 1 heißt, du trainierst etwa so viel wie sonst; deutlich über 1 heißt, du steigerst sprunghaft.",
+			"Gabbett (2016) brachte starke Sprünge dieses Verhältnisses in Mannschaftssportarten mit einem höheren Verletzungsrisiko in Verbindung; am niedrigsten war das Risiko bei etwa 0,8 bis 1,3. Die Trainingsbalance von eassy nutzt eine akute Belastung über 7 Tage und eine chronische über 42 Tage, wobei jüngere Tage stärker zählen."
+		]
+	},
+	"training-load": {
+		"slug": "trainingsbelastung",
+		"term": "Trainingsbelastung",
+		"short": "Wie stark ein Training deinen Körper beansprucht, in einer Zahl.",
+		"body": [
+			"Die Trainingsbelastung macht aus einem Training eine Zahl, die du über Tage und Wochen zusammenzählen kannst. Im Krafttraining ist die Session-RPE ein gängiges Maß: die Minuten der Einheit mal die Anstrengung auf einer Skala von 1 bis 10 (Foster und Kollegen, 2001).",
+			"eassy bewertet Krafttrainings auf diese Weise und Ausdauertrainings nach den Minuten in jeder Herzfrequenzzone. Trainingsbalance und Trainingsbereitschaft greifen beide darauf zurück."
+		]
+	},
+	"training-volume": {
+		"slug": "trainingsvolumen",
+		"term": "Trainingsvolumen",
+		"short": "Wie viel Arbeit du leistest: Sätze, Wiederholungen und Gewicht zusammengerechnet.",
+		"body": [
+			"Volumen lässt sich als Tonnage zählen (Sätze × Wiederholungen × Gewicht) oder als Zahl der harten Sätze pro Muskel und Woche. Beides sagt, wie viel Arbeit du leistest, nicht wie hart jeder Satz war.",
+			"Mehr Volumen baut bis zu einem gewissen Punkt meist mehr Muskeln auf. Deshalb steigern es die meisten nach und nach und fahren es im Deload zurück."
+		]
+	},
+	"hypertrophy": {
+		"slug": "hypertrophie",
+		"term": "Hypertrophie",
+		"short": "Muskelwachstum: Die Muskelfasern werden dicker.",
+		"body": [
+			"Hypertrophie ist das Muskelwachstum, das entsteht, wenn du einen Muskel hart trainierst und dich erholst. Sie ist das Hauptziel im Bodybuilding und eines der Ziele der meisten Trainingspläne im Gym.",
+			"Muskeln wachsen über einen breiten Wiederholungsbereich, wenn die Sätze nah ans Muskelversagen gehen. Eine Metaanalyse von Schoenfeld und Kollegen (2017) fand ähnliches Wachstum mit schweren und leichten Lasten, während schwere Lasten mehr Maximalkraft aufbauten."
+		]
+	},
+	"compound-exercise": {
+		"slug": "grunduebung",
+		"term": "Grundübung",
+		"short": "Eine Übung, die mehr als ein Gelenk bewegt und mehrere Muskeln gleichzeitig trainiert.",
+		"body": [
+			"Grundübungen bewegen mehrere Gelenke zusammen: Bei der Kniebeuge beugen sich Hüfte, Knie und Sprunggelenke, beim Bankdrücken Schultern und Ellbogen. Mit ihnen bewegst du das meiste Gewicht und trainierst viel Muskulatur in einer Bewegung.",
+			"Die meisten Trainingspläne bauen auf wenigen Grundübungen auf und ergänzen danach Isolationsübungen."
+		]
+	},
+	"isolation-exercise": {
+		"slug": "isolationsuebung",
+		"term": "Isolationsübung",
+		"short": "Eine Übung, die ein Gelenk bewegt und gezielt einen Muskel trainiert.",
+		"body": [
+			"Isolationsübungen bewegen nur ein Gelenk, etwa den Ellbogen beim Bizepscurl oder das Knie beim Beinstrecken. Die Arbeit liegt auf einem Muskel. Das hilft, eine Schwachstelle aufzuholen oder Volumen zu ergänzen, ohne den ganzen Körper zu ermüden.",
+			"Im Training kommen sie meist nach den Grundübungen und werden in kleineren Schritten gesteigert."
+		]
+	},
+	"superset": {
+		"slug": "supersatz",
+		"term": "Supersatz",
+		"short": "Zwei Übungen direkt hintereinander, ohne Pause dazwischen.",
+		"body": [
+			"Beim Supersatz machst du einen Satz einer Übung, gehst direkt zu einem Satz einer anderen über und pausierst erst dann. Kombinierst du Gegenspieler, etwa Rudern mit Drücken, ruht der eine Muskel, während der andere arbeitet.",
+			"Supersätze sparen Zeit und erhöhen das Tempo des Trainings. Zwischen den Sätzen bleibt aber weniger Erholung, die Gewichte müssen also unter Umständen runter."
+		]
+	},
+	"drop-set": {
+		"slug": "dropsatz",
+		"term": "Dropsatz",
+		"short": "Ein Satz, der kurz vor dem Muskelversagen direkt mit weniger Gewicht weitergeht.",
+		"body": [
+			"Beim Dropsatz gehst du mit einem Satz nah ans Muskelversagen, verringerst das Gewicht und machst ohne Pause weiter, manchmal mehr als einmal. So packst du viele harte Wiederholungen in kurze Zeit.",
+			"Dropsätze sind ermüdend, deshalb bleiben sie meist dem letzten Satz einer Übung vorbehalten."
+		]
+	},
+	"amrap": {
+		"slug": "amrap",
+		"term": "AMRAP (so viele Wiederholungen wie möglich)",
+		"short": "Ein Satz, in dem du so viele saubere Wiederholungen machst, wie du schaffst.",
+		"body": [
+			"Ein AMRAP-Satz hat keine feste Wiederholungszahl: Du machst weiter, bis keine saubere Wiederholung mehr geht. Die Zahl, die du erreichst, zeigt, wie stark du an diesem Tag bist.",
+			"Pläne wie 5/3/1 setzen einen AMRAP-Satz ans Ende, um Fortschritt zu erzwingen und aus den geschafften Wiederholungen ein neues Maximum zu schätzen."
+		]
+	},
+	"tempo": {
+		"slug": "tempo",
+		"term": "Tempo",
+		"short": "Wie schnell du die einzelnen Phasen einer Wiederholung ausführst, in Zahlen angegeben.",
+		"body": [
+			"Das Tempo gibt für jede Phase einer Wiederholung Sekunden an. Bei 3-0-1 senkst du in drei Sekunden ab, pausierst nicht und hebst in einer Sekunde. Manche Pläne ergänzen eine vierte Zahl für eine Pause oben.",
+			"Ein langsameres Absenken macht ein Gewicht schwerer und hält dich unter Kontrolle. Fast jede Übung in der Übungsbibliothek von eassy hat ein empfohlenes Tempo."
+		]
+	},
+	"time-under-tension": {
+		"slug": "time-under-tension",
+		"term": "Time under Tension",
+		"short": "Wie lange ein Muskel während eines Satzes arbeitet.",
+		"body": [
+			"Time under Tension ist die gesamte Zeit, die ein Muskel in einem Satz unter Last steht, von der ersten bis zur letzten Wiederholung. Zehn Wiederholungen im Tempo 3-0-1 dauern etwa 40 Sekunden.",
+			"So lässt sich ein Satz schwerer machen, ohne Gewicht aufzulegen. Wie hart der Satz ist, zählt aber mehr als die Sekunden allein."
+		]
+	},
+	"muscular-failure": {
+		"slug": "muskelversagen",
+		"term": "Muskelversagen",
+		"short": "Der Punkt im Satz, an dem du keine weitere saubere Wiederholung mehr schaffst.",
+		"body": [
+			"Muskelversagen ist erreicht, wenn die nächste Wiederholung nicht mehr hochgeht oder nur noch mit unsauberer Technik. Das ist RPE 10, null Wiederholungen in Reserve.",
+			"Für Muskelaufbau oder Kraft muss ein Satz nicht bis zum Versagen gehen. Hörst du ein, zwei Wiederholungen vorher auf, bleibt der Großteil des Effekts bei weniger Ermüdung. Deshalb geben viele Pläne stattdessen ein Ziel-RPE oder einen Ziel-RIR vor."
+		]
+	},
+	"rep-range": {
+		"slug": "wiederholungsbereich",
+		"term": "Wiederholungsbereich",
+		"short": "Die Wiederholungen pro Satz, die ein Plan vorgibt, etwa 8–12.",
+		"body": [
+			"Ein Wiederholungsbereich legt die Ziel-Wiederholungen für jeden Satz fest. Niedrige Bereiche von 1–5 passen zur Maximalkraft, mittlere zum Muskelaufbau, höhere zur Kraftausdauer, auch wenn Muskeln über einen breiten Bereich wachsen.",
+			"Jede Übung in der Übungsbibliothek von eassy hat einen empfohlenen Wiederholungsbereich, und die doppelte Progression arbeitet innerhalb eines solchen."
+		]
+	},
+	"working-set": {
+		"slug": "arbeitssatz",
+		"term": "Arbeitssatz",
+		"short": "Ein Satz mit deinem Trainingsgewicht nach dem Aufwärmen, einer von denen, die zählen.",
+		"body": [
+			"Arbeitssätze sind die Sätze, die ein Plan mit seinem Zielgewicht und seinen Ziel-Wiederholungen vorgibt. Aufwärmsätze kommen davor und zählen nicht zum Volumen des Trainings.",
+			"Wenn von Sätzen pro Muskel und Woche die Rede ist, sind Arbeitssätze gemeint."
+		]
+	},
+	"warm-up-set": {
+		"slug": "aufwaermsatz",
+		"term": "Aufwärmsatz",
+		"short": "Ein leichterer Satz vor den Arbeitssätzen, der dich auf das Gewicht vorbereitet.",
+		"body": [
+			"Aufwärmsätze steigern sich von einem leichten Gewicht bis an dein Arbeitsgewicht heran, mit weniger Wiederholungen, je schwerer es wird. Sie wärmen die Muskeln auf, schleifen den Bewegungsablauf ein und zeigen dir, wie sich das Gewicht anfühlt.",
+			"Danach solltest du bereit sein, nicht müde. Deshalb bleiben sie weit vom Muskelversagen entfernt."
+		]
+	},
+	"back-off-set": {
+		"slug": "back-off-satz",
+		"term": "Back-off-Satz",
+		"short": "Ein leichterer Satz nach deinem schwersten Satz des Tages.",
+		"body": [
+			"Nach einem schweren Top-Satz gehst du in den Back-off-Sätzen mit dem Gewicht runter, oft um einen festen Prozentsatz. So kommen Übung und Volumen dazu, ohne die Belastung der schwersten Last.",
+			"Pläne wie GZCLP und viele Vorlagen im Kraftdreikampf setzen auf einen Top-Satz mit anschließenden Back-off-Sätzen."
+		]
+	},
+	"periodization": {
+		"slug": "periodisierung",
+		"term": "Periodisierung",
+		"short": "Planen, wie sich das Training über Wochen und Monate verändert.",
+		"body": [
+			"Periodisierung gliedert das Training in Phasen, in denen sich Volumen und Intensität gezielt ändern, damit du aufbauen, eine Spitzenform erreichen und dich erholen kannst. Lineare Modelle gehen stetig von leichter zu schwerer; wellenförmige ändern die Last von Einheit zu Einheit; Blockmodelle konzentrieren sich auf eine Fähigkeit nach der anderen.",
+			"Ihre Bausteine sind Makrozyklus, Mesozyklus und Mikrozyklus."
+		]
+	},
+	"linear-progression": {
+		"slug": "lineare-progression",
+		"term": "Lineare Progression",
+		"short": "In jeder Einheit oder jeder Woche eine kleine, feste Menge Gewicht dazulegen.",
+		"body": [
+			"Bei der linearen Progression legst du jedes Mal denselben kleinen Schritt drauf, solange du die letzte Einheit geschafft hast. Für Anfänger ist das der schnellste Weg zu mehr Kraft, und Pläne wie 5×5 bauen darauf auf.",
+			"Je stärker du wirst, desto langsamer geht es: Verpasst du Einheit für Einheit Wiederholungen, steigen die meisten auf doppelte Progression oder einen periodisierten Plan um."
+		]
+	},
+	"double-progression": {
+		"slug": "doppelte-progression",
+		"term": "Doppelte Progression",
+		"short": "Erst Wiederholungen bis zum oberen Ende eines Bereichs steigern, dann Gewicht.",
+		"body": [
+			"Die doppelte Progression arbeitet in einem Wiederholungsbereich, zum Beispiel 8–12. Du bleibst beim Gewicht, bis du in jedem Satz 12 Wiederholungen schaffst, legst dann Gewicht drauf und fängst wieder bei 8 an.",
+			"Sie passt zu Übungen, bei denen der kleinste Gewichtssprung im Verhältnis zur Last groß ist, etwa mit Kurzhanteln. Deshalb steigert Smart Progression von eassy bei Grundübungen mit Kurzhanteln erst die Wiederholungen und dann das Gewicht."
+		]
+	},
+	"mesocycle": {
+		"slug": "mesozyklus",
+		"term": "Mesozyklus",
+		"short": "Ein Trainingsblock von einigen Wochen mit einem Schwerpunkt.",
+		"body": [
+			"Ein Mesozyklus ist ein Trainingsblock, meist mehrere Wochen lang, der auf ein Ziel wie Volumen oder Kraft ausgerichtet ist. Er besteht aus Mikrozyklen von meist je einer Woche, und mehrere Mesozyklen bilden einen Makrozyklus.",
+			"Viele Mesozyklen enden mit einer Deload-Woche, bevor der nächste Block beginnt."
+		]
+	},
+	"training-split": {
+		"slug": "trainingssplit",
+		"term": "Trainingssplit",
+		"short": "Wie du Muskeln oder Bewegungen auf die Trainings einer Woche verteilst.",
+		"body": [
+			"Der Split legt fest, was jedes Training trainiert. Ganzkörpertrainings nehmen jedes Mal alles dran; Oberkörper/Unterkörper und Push/Pull/Legs verteilen den Körper auf mehrere Tage; beim Bro-Split bekommt jede Muskelgruppe ihren eigenen Tag.",
+			"Der richtige Split ist meist der, der zu der Zahl der Tage passt, an denen du trainieren kannst."
+		]
+	},
+	"full-body-workout": {
+		"slug": "ganzkoerpertraining",
+		"term": "Ganzkörpertraining",
+		"short": "Ein Training, das jede große Muskelgruppe in einer Einheit trainiert.",
+		"body": [
+			"Ein Ganzkörpertraining deckt in derselben Einheit Beine, die drückenden und ziehenden Muskeln des Oberkörpers und den Core ab, meist mit einigen Grundübungen.",
+			"Zwei- oder dreimal pro Woche trainiert es jeden Muskel häufig. Deshalb ist es bei Anfängern und allen mit wenig Zeit beliebt."
+		]
+	},
+	"push-pull-legs": {
+		"slug": "push-pull-legs",
+		"term": "Push/Pull/Legs (PPL)",
+		"short": "Ein Split mit einem Tag für die drückenden Muskeln, einem für die ziehenden und einem für die Beine.",
+		"body": [
+			"Am Push-Tag trainierst du Brust, Schultern und Trizeps, am Pull-Tag Rücken und Bizeps, am Beintag Quadrizeps, Beinbeuger, Gesäßmuskeln und Waden. Jeder Muskel bekommt eine ganze Einheit.",
+			"Einmal pro Woche durchlaufen braucht er drei Tage, zweimal sechs."
+		]
+	},
+	"wilks-score": {
+		"slug": "wilks-punkte",
+		"term": "Wilks-Punkte",
+		"short": "Ein Total im Kraftdreikampf, umgerechnet nach Körpergewicht und Geschlecht, von Robert Wilks.",
+		"body": [
+			"Die Wilks-Formel multipliziert dein Total mit einem Koeffizienten, der mit steigendem Körpergewicht kleiner wird, damit sich Athleten unterschiedlicher Größe vergleichen lassen. Bis Ende 2018 war sie die Wertungsformel der IPF.",
+			"2020 hat Wilks sie als Wilks2 überarbeitet, mit neuen Koeffizienten und einer Skala von 600 Punkten. Die Werte fallen daher höher aus, und die beiden lassen sich nicht mischen."
+		]
+	},
+	"dots-score": {
+		"slug": "dots-punkte",
+		"term": "DOTS-Punkte",
+		"short": "Eine Wertung im Kraftdreikampf, die das Körpergewicht ausgleicht, vom deutschen Verband BVDK.",
+		"body": [
+			"DOTS (Dynamic Objective Team Scoring) bewertet ein Total nach Geschlecht und Körpergewicht auf derselben Skala von 500 Punkten wie die ursprüngliche Wilks-Formel. Tim Konertz hat sie für den deutschen Verband BVDK entwickelt, nachdem sich die IPF von Wilks abgewandt hatte.",
+			"Sie ist an aktuelle Ergebnisse angepasst, und OpenPowerlifting zeigt sie neben jedem Wettkampf an."
+		]
+	},
+	"ipf-gl-points": {
+		"slug": "ipf-gl-punkte",
+		"term": "IPF-GL-Punkte",
+		"short": "Die Wertung der International Powerlifting Federation, um Athleten über alle Gewichtsklassen hinweg zu vergleichen.",
+		"body": [
+			"Mit IPF-GL-Punkten ermittelt die IPF seit 2020 ihre Best Lifter, nach Wilks bis 2018 und den IPF Points 2019. Es gibt eigene Koeffizienten für Männer und Frauen, Classic und Equipped sowie für den ganzen Kraftdreikampf oder nur Bankdrücken.",
+			"Classic heißt raw, mit Gürtel, Kniebandagen und Handgelenkbandagen; Equipped erlaubt stützende Anzüge und Bankdrückshirts."
+		]
+	},
+	"powerlifting-total": {
+		"slug": "kraftdreikampf-total",
+		"term": "Total im Kraftdreikampf",
+		"short": "Die Summe deiner besten Kniebeuge, deines besten Bankdrückens und Kreuzhebens.",
+		"body": [
+			"Bei einem Wettkampf im Kraftdreikampf hast du drei Versuche pro Disziplin, und dein Total ist die Summe deiner besten gültigen Versuche in Kniebeuge, Bankdrücken und Kreuzheben.",
+			"Über die Gewichtsklassen hinweg vergleicht man Totals mit Wertungen wie Wilks, DOTS und IPF GL."
+		]
+	},
+	"accessory-exercise": {
+		"slug": "assistenzuebung",
+		"term": "Assistenzübung",
+		"short": "Eine zusätzliche Übung, die die Hauptübungen unterstützt oder eine Schwachstelle trainiert.",
+		"body": [
+			"Assistenzübungen kommen nach den Hauptübungen eines Trainings. Sie stärken die Muskeln, auf die diese Übungen angewiesen sind, ergänzen Volumen oder beheben ein schwaches Glied, etwa Rudern für ein stärkeres Bankdrücken oder Beincurls fürs Kreuzheben.",
+			"Oft sind es Isolationsübungen mit mehr Wiederholungen."
+		]
+	},
+	"range-of-motion": {
+		"slug": "bewegungsumfang",
+		"term": "Bewegungsumfang",
+		"short": "Wie weit sich ein Gelenk während einer Wiederholung bewegt, vom Anfang bis zum Ende.",
+		"body": [
+			"Der Bewegungsumfang ist die Strecke, die eine Bewegung zurücklegt: wie tief eine Kniebeuge geht, wie weit die Stange beim Drücken wandert. Ein voller Bewegungsumfang trainiert den Muskel über seine ganze Länge.",
+			"Jede Übung in der Übungsbibliothek von eassy beschreibt ihren Bewegungsumfang, und ihn zu verkürzen steht bei den häufigen Fehlern."
+		]
+	},
+	"eccentric": {
+		"slug": "exzentrische-phase",
+		"term": "Exzentrische Phase",
+		"short": "Die Phase einer Wiederholung, in der sich der Muskel unter Last verlängert, meist das Absenken.",
+		"body": [
+			"In der exzentrischen Phase arbeitet der Muskel, während er sich verlängert: beim Absenken in die Kniebeuge oder wenn du die Stange zur Brust führst. In dieser Phase bist du stärker als beim Heben selbst.",
+			"Die exzentrische Phase zu kontrollieren ist ein häufiger Hinweis, und sie zu verlangsamen ist der übliche Weg, das Tempo einer Übung zu ändern."
+		]
+	},
+	"concentric": {
+		"slug": "konzentrische-phase",
+		"term": "Konzentrische Phase",
+		"short": "Die Phase einer Wiederholung, in der sich der Muskel verkürzt, meist das Heben selbst.",
+		"body": [
+			"In der konzentrischen Phase verkürzt sich der Muskel, während er das Gewicht bewegt: beim Aufstehen aus der Kniebeuge oder wenn du die Stange von der Brust drückst. In diesem Teil der Wiederholung scheitert ein Versuch meistens.",
+			"Bei einem Tempo wie 3-0-1-0 ist es die vorletzte Zahl, und oft wird sie so schnell ausgeführt, wie es die Kontrolle zulässt."
+		]
+	},
+	"isometric": {
+		"slug": "isometrisches-training",
+		"term": "Isometrisches Training",
+		"short": "Muskelarbeit, die eine Position hält, ohne dass sich das Gelenk bewegt.",
+		"body": [
+			"Bei einer isometrischen Kontraktion arbeitet der Muskel, ohne seine Länge zu ändern, etwa beim Plank, beim Wandsitzen oder bei einer Pause unten in der Kniebeuge.",
+			"Isometrisches Halten trainiert Kraft in einer bestimmten Position und wird oft für den Core und in der Rehabilitation eingesetzt."
+		]
+	},
+	"doms": {
+		"slug": "muskelkater",
+		"term": "Muskelkater (DOMS)",
+		"short": "Der Muskelschmerz, der ein bis zwei Tage nach ungewohntem oder hartem Training am stärksten ist.",
+		"body": [
+			"Muskelkater ist das steife, druckempfindliche Gefühl in Muskeln nach einem Training, das sie nicht gewohnt sind, vor allem nach exzentrischer Arbeit. Am stärksten ist er meist 24 bis 72 Stunden nach der Einheit (Cheung, Hume und Maxwell, 2003).",
+			"Muskelkater ist kein Maßstab für ein gutes Training, und er lässt nach, sobald du dich an einen Plan gewöhnt hast. Starke Schmerzen oder eine Schwellung, die nicht abklingt, sind ein Grund, aufzuhören und dich untersuchen zu lassen."
+		]
+	}
+}
