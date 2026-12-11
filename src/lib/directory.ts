@@ -2,6 +2,7 @@ import { APP_STORE_URL } from '$lib';
 import { COMPARED, COMPETITOR_NAMES, ROUNDUP_IDS } from '$lib/compare/ids';
 import { FEATURES } from '$lib/features';
 import { fill, has, href, localise, lookup, m, type Lang } from '$lib/i18n';
+import type { Crumb } from '$lib/search/site';
 import { TOOLS } from '$lib/tools';
 
 export type DirectoryLink = { name: string; path: string; reload?: boolean; store?: boolean };
@@ -70,4 +71,25 @@ export function languageHref(pathname: string, l: Lang): string {
 /** Remembered so the homepage stops redirecting by browser language. */
 export function chooseLanguage(chosen: string) {
 	document.cookie = `eassy_lang=${chosen}; Path=/; Max-Age=31536000; SameSite=Lax; Secure`;
+}
+
+/**
+ * The crumbs after the logo, in the header and the footer: SearchPage's own
+ * (without the homepage, which the logo stands for), or this page's name for
+ * the pages one level down that have no crumbs of their own.
+ */
+export function trail(pathname: string, crumbs?: Crumb[]): Crumb[] {
+	if (crumbs) return crumbs.slice(1);
+	const c = m();
+	const t = c.common.footer;
+	const key = lookup(pathname)?.key ?? '/';
+	const names: Record<string, string> = {
+		'/apple-watch': t.watch,
+		'/free-workout-tracker': c.free.name,
+		'/support': t.support,
+		'/privacy-policy': t.privacy,
+		'/terms-and-conditions': t.terms,
+		...Object.fromEntries(FEATURES.map((f) => [f.path, c.features[f.id].name]))
+	};
+	return key in names ? [{ name: names[key], path: href(key) }] : [];
 }

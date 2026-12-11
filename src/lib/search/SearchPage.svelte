@@ -14,7 +14,7 @@
 
 	/**
 	 * The shell every Search page (GLOSSARY.md) sits in: the site header,
-	 * breadcrumbs, the Section nav floating at the foot of the screen where it has one, the page,
+	 * breadcrumbs (in the header), the Section nav floating at the foot of the screen where it has one, the page,
 	 * a closing call to download, and the footer, with
 	 * the head tags a Search page needs (title, description, canonical, Open
 	 * Graph, and JSON-LD — the page's own plus a BreadcrumbList built from
@@ -94,23 +94,9 @@
 </svelte:head>
 
 <div class="shell" data-sveltekit-reload={reload ? '' : undefined}>
-<SiteHeader />
+<SiteHeader {crumbs} />
 
 <div class="page">
-	<nav class="crumbs" aria-label={m().common.breadcrumb}>
-		<ol>
-			{#each crumbs as crumb, i (crumb.path)}
-				<li>
-					{#if i < crumbs.length - 1}
-						<a href={crumb.path}>{crumb.name}</a>
-					{:else}
-						<span aria-current="page">{crumb.name}</span>
-					{/if}
-				</li>
-			{/each}
-		</ol>
-	</nav>
-
 	<main>
 		{@render children()}
 	</main>
@@ -139,37 +125,10 @@
 
 	/* As wide as the homepage's sections; each page sets its own measure. */
 	.page {
+		box-sizing: border-box;
 		max-width: var(--width-page);
 		margin-inline: auto;
 		padding: var(--space-24) var(--gutter) 0;
-	}
-
-	.crumbs ol {
-		display: flex;
-		flex-wrap: wrap;
-		gap: var(--space-8);
-		margin: 0;
-		padding: 0;
-		list-style: none;
-		font-size: var(--font-size-100);
-		color: var(--fg-muted);
-	}
-
-	.crumbs li + li::before {
-		content: '›';
-		margin-inline-end: var(--space-8);
-		color: var(--fg-3);
-	}
-
-	.crumbs a {
-		color: var(--fg-muted);
-		text-decoration: none;
-	}
-
-	.crumbs a:hover {
-		color: var(--fg);
-		text-decoration: underline;
-		text-underline-offset: 0.15em;
 	}
 
 	main {

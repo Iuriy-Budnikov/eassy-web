@@ -2,16 +2,26 @@
 	import mark from '$lib/assets/eassy-mark.svg';
 	import { APP_STORE_URL } from '$lib';
 	import { captureAppStoreClick } from '$lib/analytics';
+	import { page } from '$app/state';
+	import { trail } from '$lib/directory';
 	import { href, m } from '$lib/i18n';
+	import type { Crumb } from '$lib/search/site';
 	import SiteMenu from '$lib/SiteMenu.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 
 	/**
 	 * The site header, after Flatstudio's: a floating rounded panel with the
-	 * product name on the left, and the download button and the menu button
-	 * that opens the Site menu on the right. Under it the page fades and blurs
+	 * product name on the left with the page's breadcrumbs after it as a grey
+	 * path (/Programs /5×5), and the download button and the menu button that
+	 * opens the Site menu on the right. Under it the page fades and blurs
 	 * progressively, rather than stopping at a hard edge.
+	 *
+	 * `crumbs` is SearchPage's, from the homepage to this page; the logo
+	 * stands for the homepage.
 	 */
+	let { crumbs }: { crumbs?: Crumb[] } = $props();
+
+	const path = $derived(trail(page.url.pathname, crumbs));
 </script>
 
 <header class="topbar">
@@ -23,6 +33,22 @@
 			<img src={mark} alt="" width="59" height="12" />
 			<span>eassy</span>
 		</a>
+
+		{#if path.length}
+			<nav class="crumbs" aria-label={m().common.breadcrumb}>
+				<ol>
+					{#each path as crumb, i (crumb.path)}
+						<li class:current={i === path.length - 1}>
+							{#if i < path.length - 1}
+								<a href={crumb.path}>/{crumb.name}</a>
+							{:else}
+								<span aria-current="page">/{crumb.name}</span>
+							{/if}
+						</li>
+					{/each}
+				</ol>
+			</nav>
+		{/if}
 
 		<a class="btn btn-primary btn-xs cta" href={APP_STORE_URL} onclick={() => captureAppStoreClick('header')}
 			><Roll text={m().common.download} /></a
@@ -119,7 +145,7 @@
 		display: inline-flex;
 		align-items: baseline;
 		gap: var(--space-8);
-		margin-inline-end: auto;
+		flex: none;
 		font-size: 1.3125rem;
 		font-weight: var(--weight-semibold);
 		letter-spacing: -0.02em;
@@ -132,6 +158,94 @@
 	.wordmark img {
 		width: auto;
 		height: 12px;
+	}
+
+	/* Flatstudio's path after the logo: grey, a link lighting up on hover,
+	   the current page last and cut short when it's long. */
+	.crumbs {
+		flex: 1;
+		min-width: 0;
+		margin-inline-end: var(--space-8);
+	}
+
+	.crumbs ol {
+		display: flex;
+		align-items: baseline;
+		gap: var(--space-8);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: 1.3125rem;
+		font-weight: var(--weight-semibold);
+		letter-spacing: -0.02em;
+		color: var(--fg-muted);
+		white-space: nowrap;
+	}
+
+	.crumbs li {
+		flex: none;
+	}
+
+	.crumbs li.current {
+		flex: 0 1 auto;
+		min-width: 0;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	.crumbs a {
+		color: inherit;
+		text-decoration: none;
+		transition: color var(--duration-hover);
+	}
+
+	.crumbs a:hover {
+		color: var(--fg);
+	}
+
+	.crumbs a:focus-visible {
+		outline: 2px solid var(--lime-ink);
+		outline-offset: 3px;
+	}
+
+	/* No crumbs: the logo still pushes the buttons to the right. */
+	.wordmark:not(:has(+ .crumbs)) {
+		margin-inline-end: auto;
+	}
+
+	/* A phone: the section only; a small phone: the logo alone. */
+	@media (max-width: 47.9375rem) {
+		.crumbs li.current:not(:first-child) {
+			display: none;
+		}
+
+		.crumbs ol {
+			font-size: var(--font-size-300);
+		}
+	}
+
+	@media (max-width: 26rem) {
+		.crumbs {
+			display: none;
+		}
+
+		.wordmark {
+			margin-inline-end: auto;
+		}
+
+		.topbar-inner {
+			padding-inline-start: var(--space-12);
+		}
+
+		.cta {
+			padding-inline: 0.625rem;
+		}
+	}
+
+	/* The buttons keep their size; the crumbs give way first. */
+	.cta,
+	.menu {
+		flex: none;
 	}
 
 	.menu {

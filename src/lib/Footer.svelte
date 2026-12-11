@@ -3,9 +3,8 @@
 	import { captureAppStoreClick } from '$lib/analytics';
 	import mark from '$lib/assets/eassy-mark.svg';
 	import { reopenConsent } from '$lib/consent.svelte';
-	import { chooseLanguage, directory, languageHref } from '$lib/directory';
-	import { FEATURES } from '$lib/features';
-	import { LANGS, LANGUAGES, href, lang, lookup, m } from '$lib/i18n';
+	import { chooseLanguage, directory, languageHref, trail } from '$lib/directory';
+	import { LANGS, LANGUAGES, href, lang, m } from '$lib/i18n';
 	import type { Crumb } from '$lib/search/site';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
@@ -18,26 +17,12 @@
 	 * the others. The directory's columns fold into rows on a narrow screen.
 	 *
 	 * `crumbs` runs from the homepage to this page, as SearchPage has them;
-	 * the other pages one level down are named here.
+	 * the other pages one level down are named by `trail` (directory.ts).
 	 */
 	let { crumbs }: { crumbs?: Crumb[] } = $props();
 
 	const t = $derived(m().common.footer);
-	const key = $derived(lookup(page.url.pathname)?.key ?? '/');
-
-	/** The crumbs after the logo: SearchPage's, or this page's own name. */
-	const trail = $derived.by((): Crumb[] => {
-		if (crumbs) return crumbs.slice(1);
-		const names: Record<string, string> = {
-			'/apple-watch': t.watch,
-			'/free-workout-tracker': m().free.name,
-			'/support': t.support,
-			'/privacy-policy': t.privacy,
-			'/terms-and-conditions': t.terms,
-			...Object.fromEntries(FEATURES.map((f) => [f.path, m().features[f.id].name]))
-		};
-		return key in names ? [{ name: names[key], path: href(key) }] : [];
-	});
+	const crumbTrail = $derived(trail(page.url.pathname, crumbs));
 
 	const columns = $derived(directory());
 
@@ -55,9 +40,9 @@
 						<span>eassy</span>
 					</a>
 				</li>
-				{#each trail as crumb, i (crumb.path)}
+				{#each crumbTrail as crumb, i (crumb.path)}
 					<li>
-						{#if i < trail.length - 1}
+						{#if i < crumbTrail.length - 1}
 							<a href={crumb.path}>{crumb.name}</a>
 						{:else}
 							<span aria-current="page">{crumb.name}</span>
