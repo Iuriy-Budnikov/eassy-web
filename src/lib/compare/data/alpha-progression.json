@@ -45,7 +45,7 @@
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "App Store label: purchases and identifiers are used to track you; fitness data, purchases, email, identifiers and usage data are linked to you",
+      "value": "Data Used to Track You: Purchases, Identifiers. Data Linked to You: Usage Data, Purchases, Identifiers, Health & Fitness, Contact Info, User Content",
       "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
       "checked": "2026-12-11"
     },
@@ -89,7 +89,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "App Store privacy label lists Purchases and Identifiers as data used to track you",
+      "value": "The App Store lists Purchases and Identifiers under “Data Used to Track You”",
       "source": "https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793",
       "checked": "2026-12-11"
     },

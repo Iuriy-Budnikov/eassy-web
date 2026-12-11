@@ -45,7 +45,7 @@
       "checked": "2026-12-11"
     },
     "privacy": {
-      "value": "App Store label: usage data is used to track you; health and fitness, contact info, identifiers, usage, diagnostics and user content are linked to you",
+      "value": "Data Used to Track You: Usage Data. Data Linked to You: Usage Data, Health & Fitness, Contact Info, User Content, Identifiers, Diagnostics",
       "source": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
       "checked": "2026-12-11"
     },
@@ -89,7 +89,7 @@
       "checked": "2026-12-11"
     },
     {
-      "value": "App Store privacy label lists usage data as used to track you, and health, contact and identifier data as linked to you",
+      "value": "The App Store lists Usage Data under “Data Used to Track You”",
       "source": "https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543",
       "checked": "2026-12-11"
     },
