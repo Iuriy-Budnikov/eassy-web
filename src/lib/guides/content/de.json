@@ -462,5 +462,249 @@
 				"a": "Selten. Wenn du es aus deinen normalen Sätzen schätzt, verfolgst du deine Kraft jede Woche, ohne den Preis eines Maximalversuchs."
 			}
 		]
+	},
+	"workout-split": {
+		"slug": "trainingssplit",
+		"title": "Den passenden Trainingssplit wählen",
+		"description": "Welcher Trainingssplit zu drei, vier, fünf oder sechs Tagen pro Woche passt: Ganzkörper, Oberkörper/Unterkörper, Push/Pull/Legs und Splits nach Muskelgruppen, und was die Forschung dazu sagt, wie oft du jeden Muskel trainieren solltest.",
+		"lead": "Ein Trainingssplit legt fest, wie du dein Training über die Woche verteilst. Der beste ist der, der zu den Tagen passt, an denen du wirklich trainieren kannst, jedem Muskel genug Sätze gibt und dich erholt ins nächste Training gehen lässt.",
+		"sections": [
+			{
+				"heading": "Fang bei deinen Tagen an",
+				"paragraphs": [
+					"Zähl die Tage, an denen du in den meisten Wochen trainieren kannst, nicht die, an denen du gern würdest. Ein Split für sechs Tage bricht zusammen, wenn du nur auf vier kommst, während ein Dreitageplan, den du jede Woche durchziehst, dich weiter voranbringt."
+				]
+			},
+			{
+				"heading": "Die gängigen Splits",
+				"paragraphs": [
+					"Die meisten Programme nutzen eine von wenigen Aufteilungen:"
+				],
+				"list": [
+					"3 Tage: in jeder Einheit Ganzkörper oder einmal pro Woche Push/Pull/Legs.",
+					"4 Tage: zweimal Oberkörper/Unterkörper oder je ein Tag für Brust, Rücken, Beine und Schultern.",
+					"5 Tage: Push/Pull/Legs plus Oberkörper/Unterkörper oder ein klassischer Split nach Muskelgruppen mit einem Armtag.",
+					"6 Tage: zweimal Push/Pull/Legs oder zweimal Brust und Rücken, Schultern und Arme, Beine (der Arnold-Split)."
+				]
+			},
+			{
+				"heading": "Wie oft du jeden Muskel trainierst",
+				"paragraphs": [
+					"Eine Metaanalyse von Schoenfeld und Kollegen aus dem Jahr 2016 ergab, dass ein Muskel bei mindestens zwei Trainings pro Woche mehr wächst als bei einem, wenn die Gesamtarbeit nicht angeglichen war. Bei gleicher Zahl an Wochensätzen spielte die Frequenz in späteren Studien eine viel kleinere Rolle: Den Großteil macht die Zahl der harten Sätze pro Muskel und Woche aus.",
+					"Ein Split, der jeden Muskel zweimal pro Woche trainiert, ist daher ein vernünftiger Standard. Ein Split nach Muskelgruppen, der jeden Muskel nur einmal pro Woche trifft, kann aber genauso gut funktionieren, wenn er jedem Muskel genug Sätze gibt."
+				]
+			},
+			{
+				"heading": "Der passende Split für dein Niveau",
+				"paragraphs": [
+					"Einsteiger kommen mit Ganzkörper- oder Oberkörper/Unterkörper-Plänen am schnellsten voran, weil sie die Hauptübungen oft üben. Fortgeschrittene, die mehr Volumen pro Muskel wollen, wechseln meist zu Push/Pull/Legs oder zu Splits nach Muskelgruppen. Was du auch wählst: Gib ihm mindestens zwei, drei Monate, bevor du urteilst."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"eassy hat mehr als 1.100 Trainingsvorlagen. Du kannst also jeden dieser Splits starten, ohne ihn selbst aufzubauen, oder deinen eigenen erstellen. Die Trainingsbalance zeigt dann, ob deine Wochenbelastung schneller steigt, als dein Körper es gewohnt ist. Genau das ist das übliche Risiko, wenn du Trainingstage dazunimmst."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Was ist der beste Trainingssplit?", "a": "Der, den du jede Woche durchziehen kannst. Für die meisten heißt das Ganzkörper oder Oberkörper/Unterkörper an drei oder vier Tagen oder Push/Pull/Legs an sechs." },
+			{ "q": "Reicht es, jeden Muskel einmal pro Woche zu trainieren?", "a": "Kann es, wenn jede Einheit dem Muskel genug harte Sätze gibt. Mit zwei Trainings pro Woche lassen sich diese Sätze leichter verteilen und auf hoher Qualität halten." },
+			{ "q": "Wie lange sollte ich bei einem Split bleiben?", "a": "Mindestens zwei bis drei Monate. Wer alle paar Wochen wechselt, sieht kaum, ob er vorankommt." }
+		]
+	},
+	"periodization": {
+		"slug": "periodisierung",
+		"title": "Periodisierung: dein Training in Blöcken planen",
+		"description": "Was Periodisierung ist, worin sich lineare, Block- und wellenförmige Pläne unterscheiden, was die Forschung zu Kraft und Muskelaufbau sagt und wie du sie nutzt, ohne dein Training zu verkomplizieren.",
+		"lead": "Periodisierung heißt, zu planen, wie sich dein Training über Wochen und Monate verändert, statt in jeder Einheit dasselbe zu machen. Sie ordnet schwere und leichte Phasen, Phasen mit viel und mit wenig Volumen so an, dass du weiter vorankommst und dich rechtzeitig erholst.",
+		"sections": [
+			{
+				"heading": "Warum überhaupt planen",
+				"paragraphs": [
+					"Immer dasselbe Training funktioniert irgendwann nicht mehr: Der Körper passt sich an, und der Fortschritt stockt. Periodisierung variiert Last und Volumen gezielt, damit die Ermüdung aus harten Phasen in leichteren abklingt und die nächste Phase auf einem höheren Niveau beginnt."
+				]
+			},
+			{
+				"heading": "Die wichtigsten Modelle",
+				"paragraphs": [
+					"Die meisten Pläne gehören zu einer von wenigen Familien:"
+				],
+				"list": [
+					"Linear: Über mehrere Wochen steigen die Gewichte und sinken die Wiederholungen, von leichterer Arbeit mit mehr Wiederholungen hin zu schweren Sätzen.",
+					"Block: ein paar Wochen mit Fokus auf eine Eigenschaft, etwa erst Volumen, dann Kraft, dann das Peaking für einen Test oder Wettkampf.",
+					"Wellenförmig: Wiederholungen und Gewichte ändern sich von Einheit zu Einheit oder von Woche zu Woche, etwa mit einem schweren, einem leichten und einem mittleren Tag in derselben Woche."
+				]
+			},
+			{
+				"heading": "Was die Forschung sagt",
+				"paragraphs": [
+					"Eine Metaanalyse von Williams und Kollegen aus dem Jahr 2017 ergab, dass periodisierte Programme größere Zuwächse an Maximalkraft brachten als nicht periodisierte. Für den Muskelaufbau fand eine Metaanalyse von Moesgaard und Kollegen aus dem Jahr 2022 keinen klaren Unterschied, wenn das Gesamtvolumen gleich war. Planung hilft vor allem der Kraft; für die Muskelmasse zählt mehr, genug harte Sätze zu machen, als wie du sie anordnest."
+				]
+			},
+			{
+				"heading": "Einfach bleiben",
+				"paragraphs": [
+					"Du brauchst keine Tabelle wie ein Coach. Viele beliebte Programme haben die Periodisierung schon eingebaut: 5/3/1 wechselt durch Wochen mit Fünfern, Dreiern und einem Topsatz, die Texas Method hat schwere, leichte und Rekordtage, und eine Deload-Woche alle ein, zwei Monate ist eine einfache Form geplanter Variation."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"Smart Progression legt deine nächsten Gewichte und Wiederholungen nach dem fest, was du tatsächlich gehoben hast. Die schrittweise Steigerung von Woche zu Woche erledigt sich so von selbst. Trainingsbereitschaft und Trainingsbalance zeigen, wann die Erholung hinterherhinkt, und genau dann zahlt sich eine geplante leichtere Woche aus."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Brauchen Einsteiger Periodisierung?", "a": "Kaum. Einsteiger kommen voran, indem sie fast jede Einheit Gewicht draufpacken, und das ist schon ein einfacher linearer Plan. Geplante Phasen werden wichtiger, sobald der wöchentliche Fortschritt nachlässt." },
+			{ "q": "Was ist ein Mesozyklus?", "a": "Ein Trainingsblock von meist drei bis sechs Wochen mit einem Ziel, der oft mit einem Deload vor dem nächsten Block endet." },
+			{ "q": "Welches Modell ist das beste?", "a": "Für die Kraft scheint jede geplante Variation besser zu sein als keine, und kein Modell gewinnt eindeutig. Nimm das, das zu deinem Zeitplan und deinem Ziel passt." }
+		]
+	},
+	"rest-between-sets": {
+		"slug": "satzpause",
+		"title": "Satzpause: wie lange zwischen den Sätzen?",
+		"description": "Wie lange du zwischen den Sätzen für Kraft, Muskelaufbau und Ausdauer pausierst, was Studien zu kurzen und langen Pausen zeigen und wann kürzere Pausen sinnvoll sind.",
+		"lead": "Die Pause zwischen den Sätzen entscheidet, wie viel du im nächsten Satz schaffst. Ist sie zu kurz, brechen deine Wiederholungen ein; ist sie lang genug, zählt jeder Satz. Für die meiste Arbeit an Kraft und Muskeln heißt das bei großen Übungen ein paar Minuten oder mehr.",
+		"sections": [
+			{
+				"heading": "Warum die Pause zählt",
+				"paragraphs": [
+					"In einem harten Satz verbrauchen deine Muskeln ihre schnellen Energiespeicher, und die Ermüdung steigt. Die Pause lässt das meiste davon wieder abklingen, sodass der nächste Satz bei Gewicht und Wiederholungen nah am letzten liegen kann. Kürzt du sie ab, schaffst du insgesamt weniger Arbeit."
+				]
+			},
+			{
+				"heading": "Was die Forschung sagt",
+				"paragraphs": [
+					"In einer Studie von Schoenfeld und Kollegen aus dem Jahr 2016 legten trainierte Männer, die drei Minuten zwischen den Sätzen pausierten, mehr an Kraft und Muskelmasse zu als die mit einer Minute Pause, bei denselben Übungen und Sätzen. Ein Review von Grgic und Kollegen aus dem Jahr 2018 kam zu dem Ergebnis, dass für die Kraft Pausen von zwei Minuten oder mehr im Allgemeinen besser funktionieren als kürzere."
+				]
+			},
+			{
+				"heading": "Pausenzeiten für die Praxis",
+				"paragraphs": [
+					"Als Ausgangspunkt:"
+				],
+				"list": [
+					"Schwere Grundübungen (Kniebeugen, Bankdrücken, Kreuzheben) für Kraft: 3 bis 5 Minuten.",
+					"Grundübungen für den Muskelaufbau: 2 bis 3 Minuten.",
+					"Isolationsübungen wie Curls oder Seitheben: 1 bis 2 Minuten.",
+					"Aufwärmsätze: so lange, wie das Beladen der Stange dauert."
+				]
+			},
+			{
+				"heading": "Wann kürzere Pausen sinnvoll sind",
+				"paragraphs": [
+					"Kurze Pausen sparen Zeit und treiben den Puls hoch. Das hilft, wenn die Zeit knapp ist oder das Ziel Fitness statt maximaler Kraft heißt. Bei Supersätzen aus Übungen für verschiedene Muskeln ruht ein Muskel, während der andere arbeitet: Du sparst Zeit, ohne bei einem der beiden die Pause zu kürzen."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"Auf der Apple Watch startet der Pausen-Timer, sobald du einen Satz erfasst, direkt neben deiner Herzfrequenz. So siehst du, wann du erholt bist, statt zu raten. Für die Tage, an denen du Zeit sparen willst, können Vorlagen Supersätze enthalten."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Reichen 60 Sekunden Pause?", "a": "Bei Isolationsübungen oft ja. Bei schweren Kniebeugen, Drückübungen und Kreuzheben kostet dich eine Minute meist Wiederholungen im nächsten Satz." },
+			{ "q": "Macht eine längere Pause das Training weniger effektiv?", "a": "Nein. Das Training dauert länger, aber jeder Satz ist schwerer oder hat mehr Wiederholungen, und genau das bringt Kraft und Muskeln." },
+			{ "q": "Sollte ich länger pausieren, wenn ich müde bin?", "a": "Ja. Pausier, bis du dich bereit fühlst, den letzten Satz mit sauberer Technik zu wiederholen; wie lange das dauert, ist jeden Tag anders." }
+		]
+	},
+	"rep-ranges": {
+		"slug": "wiederholungen-muskelaufbau",
+		"title": "Wie viele Wiederholungen für Muskelaufbau und Kraft?",
+		"description": "Wie viele Wiederholungen pro Satz du für Muskelaufbau, Kraft oder Ausdauer machst, warum Sätze mit 5 bis 30 Wiederholungen alle Muskeln aufbauen, wenn sie nah ans Muskelversagen gehen, und wie du deinen Wiederholungsbereich wählst.",
+		"lead": "Für den Muskelaufbau zählt die Zahl der Wiederholungen weniger als lange gedacht: Leichte und schwere Sätze funktionieren beide, wenn sie nah ans Muskelversagen gehen. Für maximale Kraft sind schwerere Sätze mit weniger Wiederholungen am besten.",
+		"sections": [
+			{
+				"heading": "Die alte Faustregel",
+				"paragraphs": [
+					"Der klassische Rat teilt Wiederholungen in Zonen ein: 1 bis 5 für Kraft, 8 bis 12 für Muskelaufbau und 15 oder mehr für Ausdauer. Die Richtung stimmt, aber die Forschung seither zeigt, dass die Grenzen zwischen den Zonen viel fließender sind."
+				]
+			},
+			{
+				"heading": "Was die Forschung sagt",
+				"paragraphs": [
+					"Eine Metaanalyse von Schoenfeld und Kollegen aus dem Jahr 2017 verglich Training mit leichten und mit schweren Lasten. Beide bauten ähnlich viel Muskulatur auf, wenn die Sätze nah ans Muskelversagen gingen, während schwere Lasten mehr Maximalkraft brachten. Ein Review derselben Gruppe von 2021 kam zu dem Schluss, dass Muskeln über eine große Spanne an Lasten wachsen, ab etwa 30 % deines One Rep Max aufwärts."
+				]
+			},
+			{
+				"heading": "Deinen Wiederholungsbereich wählen",
+				"paragraphs": [
+					"Richtwerte für die Praxis:"
+				],
+				"list": [
+					"Für Kraft: der Großteil der Arbeit mit 1 bis 6 Wiederholungen bei den Hauptübungen.",
+					"Für Muskelaufbau: irgendwo zwischen etwa 6 und 30 Wiederholungen, solange die letzten Wiederholungen hart sind.",
+					"Weniger Wiederholungen bei großen Grundübungen, mehr bei Isolationsübungen, bei denen schwere Gewichte unhandlich sind.",
+					"Lass bei den meisten Sätzen ein bis drei Wiederholungen in Reserve, statt dich jedes Mal bis zum Muskelversagen zu quälen."
+				]
+			},
+			{
+				"heading": "Warum Bereiche helfen",
+				"paragraphs": [
+					"Mit einem Bereich wie 8 bis 12 wird Fortschritt einfach: Steigere bei gleichem Gewicht die Wiederholungen, bis du in jedem Satz das obere Ende erreichst, dann erhöh das Gewicht. Das ist doppelte Progression, und sie funktioniert bei fast jeder Übung."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"Smart Progression schaut, was du beim letzten Mal gehoben hast, und setzt dein nächstes Ziel: mehr Wiederholungen oder mehr Gewicht, wenn du sie dir verdient hast. Deine geschätzten One Rep Max zeigen, ob schwerere Arbeit mit weniger Wiederholungen deine Kraft voranbringt."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Sind 8 bis 12 Wiederholungen am besten für den Muskelaufbau?", "a": "Der Bereich ist praktisch, aber nicht magisch. Sätze mit 5 oder 25 Wiederholungen bauen ähnlich viel Muskulatur auf, wenn sie nah am Muskelversagen enden." },
+			{ "q": "Brauche ich schwere Gewichte, um stark zu werden?", "a": "Für maximale Kraft ja. Schwer heben ist eine Fertigkeit, und Sätze mit 1 bis 6 Wiederholungen üben sie auf eine Weise, wie es leichte Sätze nicht tun." },
+			{ "q": "Wie nah ans Muskelversagen sollte ich gehen?", "a": "Die meisten Sätze sollten mit ein bis drei Wiederholungen im Tank enden. Jeden Satz bis zum Muskelversagen zu treiben, bringt zusätzliche Ermüdung, aber kaum mehr Wachstum." }
+		]
+	},
+	"supersets": {
+		"slug": "supersaetze",
+		"title": "Supersätze: was sie sind und wie du sie einsetzt",
+		"description": "Was Supersätze sind, die wichtigsten Arten (Gegenspieler, gleicher Muskel, Ober- und Unterkörper), was die Forschung zur Zeitersparnis sagt und wie du sie in dein Training einbaust.",
+		"lead": "Ein Supersatz besteht aus zwei Übungen direkt nacheinander, mit wenig oder gar keiner Pause dazwischen, danach folgt eine Pause vor der nächsten Runde. Richtig gemacht, verkürzen Supersätze das Training, ohne an der Arbeit zu sparen.",
+		"sections": [
+			{
+				"heading": "Arten von Supersätzen",
+				"paragraphs": [
+					"Die Kombination bestimmt, was ein Supersatz bewirkt:"
+				],
+				"list": [
+					"Gegenspieler: eine Drück- und eine Zugübung, etwa Bankdrücken und Rudern oder Curls und Trizepsdrücken am Kabel. Ein Muskel ruht, während der andere arbeitet.",
+					"Ober- und Unterkörper: eine Drückübung mit Ausfallschritten oder Beincurls, so verteilt sich die Ermüdung auf den ganzen Körper.",
+					"Gleicher Muskel: zwei Übungen für einen Muskel, etwa erst Drücken, dann Fliegende. Härter, und meist dazu da, dem Muskel zum Schluss den Rest zu geben."
+				]
+			},
+			{
+				"heading": "Was die Forschung sagt",
+				"paragraphs": [
+					"In einer Studie von Weakley und Kollegen aus dem Jahr 2017 dauerten dieselben Übungen als Supersätze deutlich kürzer als in klassischen Sätzen, bei höherer Trainingsintensität pro Minute und höherer empfundener Anstrengung. Die Gesamtarbeit blieb gleich; sie war nur in weniger Minuten gepackt."
+				]
+			},
+			{
+				"heading": "So setzt du sie ein",
+				"paragraphs": [
+					"Supersätze eignen sich am besten für Hilfsübungen und für Paare, die sich weder Muskeln noch Geräte streitig machen. Die schwersten Übungen wie Kniebeugen und Kreuzheben machst du weiter als normale Sätze mit voller Pause, denn da zählt jede Wiederholung."
+				]
+			},
+			{
+				"heading": "Typische Fehler",
+				"paragraphs": [
+					"Wer zwei Übungen kombiniert, die ungewollt denselben Muskel ermüden, etwa Rudern und Curls, verliert bei der zweiten Wiederholungen. Und liegen die beiden Übungen an entgegengesetzten Enden eines vollen Studios, wird aus der Zeitersparnis Warterei."
+				]
+			},
+			{
+				"heading": "So hilft eassy",
+				"paragraphs": [
+					"Du kannst Supersätze in deine eigenen Vorlagen einbauen und bei jedem Training wiederverwenden. Auf der Apple Watch startet der Pausen-Timer, sobald du einen Satz erfasst, so hältst du die Pausen zwischen den Runden ehrlich ein."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Sind Supersätze gut für den Muskelaufbau?", "a": "Ja, solange die Zahl der harten Sätze gleich bleibt. Von sich aus bauen sie nicht mehr Muskeln auf; sie bringen dieselbe Arbeit in weniger Zeit unter." },
+			{ "q": "Wie lange sollte ich nach einem Supersatz pausieren?", "a": "Etwa so lange wie nach einem normalen Satz der schwereren Übung, oft eineinhalb bis drei Minuten." },
+			{ "q": "Was ist der Unterschied zwischen einem Supersatz und einem Dropsatz?", "a": "Ein Supersatz kombiniert zwei verschiedene Übungen. Bei einem Dropsatz machst du nach dem Muskelversagen sofort mit derselben Übung und leichterem Gewicht weiter." }
+		]
 	}
 }

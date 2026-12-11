@@ -329,5 +329,135 @@
 				"a": "Il peut, mais un débutant progresse en général plus vite en full body ou en haut/bas, qui font pratiquer les mouvements principaux plus souvent."
 			}
 		]
+	},
+	"arnold-split": {
+		"slug": "split-arnold",
+		"title": "Le split Arnold",
+		"description": "Le split sur six jours d’Arnold Schwarzenegger : pectoraux et dos, épaules et bras, puis jambes, chacun travaillé deux fois par semaine avec beaucoup de volume, détaillé jour par jour.",
+		"lead": "Le split qu’Arnold Schwarzenegger présente dans son encyclopédie du bodybuilding : pectoraux et dos ensemble, épaules et bras ensemble, jambes à part, chacun deux fois par semaine. C’est beaucoup de travail, pensé pour la masse musculaire plus que pour la force.",
+		"schedule": "Six séances par semaine : pectoraux et dos, épaules et bras, jambes, puis les trois mêmes une deuxième fois, avec un jour de repos. Les muscles opposés partagent la même séance, ce qui permet d’enchaîner pectoraux et dos.",
+		"days": [
+			{ "name": "Pectoraux et dos" },
+			{ "name": "Épaules et bras" },
+			{ "name": "Jambes" }
+		],
+		"progression": [
+			"Utilise la double progression : quand tu atteins le haut de la fourchette de répétitions sur toutes les séries, ajoute le plus petit palier de charge et repars du bas de la fourchette.",
+			"Le volume est élevé. Si tu as encore des courbatures à la séance suivante pour les mêmes muscles, retire une série par exercice plutôt que de sauter des jours."
+		],
+		"faq": [
+			{ "q": "Le split Arnold convient-il aux débutants ?", "a": "Pas comme premier programme. Il travaille chaque muscle deux fois par semaine avec beaucoup de séries, ce qui convient à ceux qui récupèrent déjà bien. Un débutant progresse mieux en full body ou en haut/bas." },
+			{ "q": "Est-ce que je peux le faire sur moins de jours ?", "a": "Oui. Fais chacune des trois séances une fois par semaine, avec des jours de repos entre elles, et tu obtiens un split sur trois jours. Chaque muscle est alors travaillé une fois par semaine." },
+			{ "q": "Où placer les abdos ?", "a": "Arnold travaillait les abdos presque tous les jours. Quelques séries de crunchs ou de relevés de jambes à la fin de deux ou trois séances suffisent pour la plupart des gens." }
+		]
+	},
+	"phul": {
+		"slug": "phul",
+		"title": "PHUL : power hypertrophy upper lower",
+		"description": "PHUL, le programme sur quatre jours de Brandon Campbell : chaque semaine, un jour haut et un jour bas lourds pour la force, et un jour haut et un jour bas plus légers pour le muscle.",
+		"lead": "PHUL, pour power hypertrophy upper lower, travaille le haut et le bas du corps deux fois par semaine : une fois lourd, avec peu de répétitions pour la force, et une fois plus léger, avec plus de répétitions pour le muscle. Il convient à ceux qui veulent les deux.",
+		"schedule": "Quatre séances par semaine : force haut du corps, force bas du corps, un jour de repos, hypertrophie haut du corps, hypertrophie bas du corps, puis deux jours de repos.",
+		"days": [
+			{ "name": "Force haut du corps" },
+			{ "name": "Force bas du corps" },
+			{ "name": "Hypertrophie haut du corps" },
+			{ "name": "Hypertrophie bas du corps" }
+		],
+		"progression": [
+			"Les jours de force, ajoute de la charge sur les deux premiers mouvements dès que tu atteins le haut de la fourchette de 3 à 5 répétitions sur toutes les séries.",
+			"Les jours d’hypertrophie, utilise la double progression : atteins le haut de la fourchette sur toutes les séries, puis ajoute le plus petit palier de charge."
+		],
+		"faq": [
+			{ "q": "Quelle différence entre le PHUL et un split haut/bas classique ?", "a": "Chaque moitié du corps a dans la semaine un jour lourd et un jour plus léger, à plus de répétitions : le programme vise donc la force et le muscle en même temps." },
+			{ "q": "Un débutant peut-il suivre le PHUL ?", "a": "Un débutant qui maîtrise déjà les mouvements principaux le peut, mais un programme plus simple qui ajoute de la charge à chaque séance fait en général gagner de la force plus vite les premiers mois." },
+			{ "q": "Est-ce que je peux ajouter un cinquième jour ?", "a": "Tu peux ajouter une courte séance de bras ou de cardio, mais le programme est construit autour de quatre jours, avec de la récupération entre eux." }
+		]
+	},
+	"nsuns": {
+		"slug": "nsuns",
+		"title": "nSuns 5/3/1 LP",
+		"description": "nSuns 5/3/1 LP, une version à gros volume du 5/3/1 née sur Reddit : cinq séances avec un mouvement principal sur neuf séries et un second sur huit, et un training max qui monte chaque semaine.",
+		"lead": "nSuns est un programme à gros volume basé sur le 5/3/1 de Jim Wendler, qui progresse chaque semaine et non chaque mois. Chaque séance associe un mouvement principal sur neuf séries à un mouvement proche sur huit, et le nombre de répétitions faites sur une série à fond décide de la charge à ajouter.",
+		"schedule": "Cinq séances par semaine, avec une version sur quatre ou six jours. Chaque séance commence par un mouvement principal (neuf séries en pourcentage de ton training max, dont une avec autant de répétitions que possible), puis un second mouvement sur huit séries, puis un peu d’assistance.",
+		"days": [
+			{ "name": "Jour 1 : développé couché et développé militaire" },
+			{ "name": "Jour 2 : squat et soulevé de terre sumo" },
+			{ "name": "Jour 3 : développé militaire et développé incliné" },
+			{ "name": "Jour 4 : soulevé de terre et squat avant" },
+			{ "name": "Jour 5 : développé couché et développé couché prise serrée" }
+		],
+		"progression": [
+			"Toutes les charges sont un pourcentage de ton training max, qui vaut 90 % de ton 1RM. Le mouvement principal monte jusqu’à une série à 95 % de ce training max, avec autant de répétitions que possible, puis redescend.",
+			"Augmente le training max chaque semaine selon les répétitions faites sur cette série : 0 à 1 répétition, aucun changement ; 2 à 3, +2,5 kg (5 lb) ; 4 à 5, +2,5 à 5 kg (5 à 10 lb) ; 6 ou plus, +5 à 7,5 kg (10 à 15 lb)."
+		],
+		"faq": [
+			{ "q": "nSuns convient-il aux débutants ?", "a": "Il donne le meilleur de lui-même une fois qu’un programme débutant simple ne fait plus progresser. Neuf séries d’un mouvement principal, c’est beaucoup de volume pour quelqu’un qui apprend encore les mouvements." },
+			{ "q": "Combien de temps durent les séances ?", "a": "Souvent 75 à 90 minutes, surtout à cause des 17 séries des deux premiers mouvements. Si tu manques de temps, fais court sur l’assistance." },
+			{ "q": "Et si je ne progresse plus ?", "a": "Baisse le training max d’environ 10 % et remonte progressivement, ou passe à un programme plus lent comme le 5/3/1 d’origine." }
+		]
+	},
+	"4-day-split": {
+		"slug": "programme-4-jours",
+		"title": "Programme de musculation sur 4 jours",
+		"description": "Un programme de musculation sur quatre jours pour prendre du muscle : pectoraux et triceps, dos et biceps, jambes, puis épaules et bras, avec les exercices, les séries et les répétitions de chaque séance.",
+		"lead": "Un split sur quatre jours donne à chaque grand groupe musculaire sa propre séance : pectoraux avec triceps, dos avec biceps, jambes, puis épaules. Il tient en quatre jours de salle par semaine et permet de mettre beaucoup de séries sur chaque muscle.",
+		"schedule": "Quatre séances par semaine, par exemple lundi, mardi, jeudi et vendredi, avec des jours de repos intercalés. Chaque muscle est travaillé dur une fois par semaine, et les bras ont un peu de travail en plus le jour des épaules.",
+		"days": [
+			{ "name": "Pectoraux et triceps" },
+			{ "name": "Dos et biceps" },
+			{ "name": "Jambes" },
+			{ "name": "Épaules et bras" }
+		],
+		"progression": [
+			"Utilise la double progression sur chaque exercice : garde la même charge jusqu’à atteindre le haut de la fourchette sur toutes les séries, puis ajoute le plus petit palier et repars du bas.",
+			"Toutes les six à huit semaines, fais une semaine plus facile avec environ moitié moins de séries pour laisser retomber la fatigue."
+		],
+		"faq": [
+			{ "q": "Un split sur 4 jours, c’est mieux qu’un haut/bas ?", "a": "Pas mieux, différent. Le haut/bas travaille chaque muscle deux fois par semaine ; ce split une seule fois, avec plus de séries par séance. Pour la prise de muscle, le nombre total de séries par muscle et par semaine compte plus que le split choisi." },
+			{ "q": "Quels jours m’entraîner ?", "a": "N’importe lesquels, tant que tu prends au moins un jour de repos après deux jours d’entraînement d’affilée, par exemple lundi, mardi, jeudi et vendredi." },
+			{ "q": "Où placer les abdos ?", "a": "Ajoute deux ou trois séries d’un exercice d’abdos à la fin de deux séances, peu importe lesquelles." }
+		]
+	},
+	"texas-method": {
+		"slug": "texas-method",
+		"title": "La Texas Method",
+		"description": "La Texas Method, l’étape classique après un programme débutant : un jour de volume, un jour léger et un jour d’intensité chaque semaine, avec de nouveaux records sur cinq répétitions le vendredi.",
+		"lead": "La Texas Method est un programme à progression hebdomadaire pour ceux dont les gains de débutant ralentissent. Le lundi, cinq séries de cinq accumulent la fatigue, le mercredi est léger, et le vendredi transforme ce travail en nouveau record sur une série de cinq.",
+		"schedule": "Trois séances par semaine. Le lundi est le jour de volume, le mercredi le jour léger de récupération et le vendredi le jour d’intensité. Le développé couché et le développé militaire alternent, une semaine chacun.",
+		"days": [
+			{ "name": "Lundi : volume" },
+			{ "name": "Mercredi : léger" },
+			{ "name": "Vendredi : intensité" }
+		],
+		"progression": [
+			"Sur chaque mouvement, essaie de battre de 2,5 kg (5 lb) chaque semaine ta série de cinq du vendredi. Les séries du lundi se font à environ 90 % de cette charge.",
+			"Quand le vendredi stagne deux semaines de suite, passe pendant quelques semaines à des séries de trois ou de deux le vendredi avant de revenir aux séries de cinq."
+		],
+		"faq": [
+			{ "q": "Quand commencer la Texas Method ?", "a": "Quand ajouter de la charge à chaque séance sur un programme débutant comme Starting Strength ou le 5×5 ne marche plus, même après avoir baissé la charge pour repartir." },
+			{ "q": "Le jour de volume du lundi doit-il vraiment être aussi dur ?", "a": "Oui. Cinq séries de cinq à 90 % sont faites pour te fatiguer ; le mercredi léger et le repos avant le vendredi permettent à ce travail de se traduire en nouveau record." },
+			{ "q": "Est-ce que je peux ajouter des exercices d’assistance ?", "a": "Quelques-uns, comme des curls ou des tractions, mais reste léger. Tout le programme repose sur une bonne récupération avant le vendredi." }
+		]
+	},
+	"madcow-5x5": {
+		"slug": "madcow-5x5",
+		"title": "Madcow 5×5",
+		"description": "Madcow 5×5, une version intermédiaire du 5×5 de Bill Starr : trois séances par semaine avec des séries qui montent en charge, une nouvelle série record le vendredi et environ 2,5 % de charge en plus chaque semaine.",
+		"lead": "Madcow 5×5 est une progression hebdomadaire basée sur le 5×5 que Bill Starr avait conçu pour les joueurs de football américain. Les séries montent en charge jusqu’à une seule série lourde, le lundi est lourd, le mercredi léger, et le vendredi est le jour du record.",
+		"schedule": "Trois séances par semaine, par exemple lundi, mercredi et vendredi. Chaque série prend environ 12,5 % de charge de plus que la précédente jusqu’à la série lourde, si bien que seule la dernière est vraiment lourde.",
+		"days": [
+			{ "name": "Lundi : lourd" },
+			{ "name": "Mercredi : léger" },
+			{ "name": "Vendredi : records" }
+		],
+		"progression": [
+			"Cette semaine, la série lourde du lundi reprend la charge de la série de trois du vendredi précédent, et la série de trois du vendredi se fait environ 2,5 % au-dessus de celle du lundi. Cela fait à peu près 2,5 % de plus chaque semaine.",
+			"Commence les séries lourdes environ deux semaines en dessous de tes records actuels : les premières semaines paraissent faciles, et les records viennent plus tard."
+		],
+		"faq": [
+			{ "q": "À qui s’adresse le Madcow 5×5 ?", "a": "À ceux qui sortent d’un programme débutant comme le StrongLifts 5×5 et n’arrivent plus à ajouter de la charge à chaque séance." },
+			{ "q": "Pourquoi les séries montent-elles en charge ?", "a": "Les séries plus légères servent d’échauffement et d’entraînement technique, si bien qu’une seule série par jour est proche de ta limite. Les hausses de chaque semaine sont ainsi plus faciles à encaisser." },
+			{ "q": "Combien de temps dure le programme ?", "a": "Beaucoup le suivent 8 à 12 semaines, puis font une semaine de deload et recommencent avec des séries lourdes un peu plus basses." }
+		]
 	}
 }

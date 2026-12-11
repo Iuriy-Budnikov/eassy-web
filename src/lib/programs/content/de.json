@@ -329,5 +329,135 @@
 				"a": "Können sie, aber Einsteiger kommen meist schneller voran mit Ganzkörper- oder Oberkörper/Unterkörper-Plänen, bei denen sie die Hauptübungen öfter üben."
 			}
 		]
+	},
+	"arnold-split": {
+		"slug": "arnold-split",
+		"title": "Der Arnold-Split",
+		"description": "Arnold Schwarzeneggers Sechs-Tage-Split: Brust und Rücken, Schultern und Arme, dann Beine, jede Muskelgruppe zweimal pro Woche mit viel Volumen, Tag für Tag aufgeschlüsselt.",
+		"lead": "Diesen Split hat Arnold Schwarzenegger in seiner Bodybuilding-Enzyklopädie beschrieben: Brust und Rücken zusammen, Schultern und Arme zusammen, Beine für sich, alles zweimal pro Woche. Das ist viel Arbeit, ausgelegt auf Muskelmasse, nicht auf Kraft.",
+		"schedule": "Sechs Trainings pro Woche: Brust und Rücken, Schultern und Arme, Beine, dann dieselben drei noch einmal, dazu ein Ruhetag. Gegenspieler teilen sich einen Tag, sodass du Brust und Rücken im direkten Wechsel trainieren kannst.",
+		"days": [
+			{ "name": "Brust und Rücken" },
+			{ "name": "Schultern und Arme" },
+			{ "name": "Beine" }
+		],
+		"progression": [
+			"Arbeite mit doppelter Progression: Erreichst du in jedem Satz das obere Ende des Wiederholungsbereichs, leg die kleinste Gewichtsstufe drauf und fang wieder am unteren Ende an.",
+			"Das Volumen ist hoch. Hast du bei der nächsten Einheit für dieselben Muskeln noch Muskelkater, streich bei jeder Übung einen Satz, statt Tage auszulassen."
+		],
+		"faq": [
+			{ "q": "Ist der Arnold-Split gut für Einsteiger?", "a": "Nicht als erstes Programm. Er trainiert jeden Muskel zweimal pro Woche mit vielen Sätzen, und das passt zu Trainierenden, die sich schon gut erholen. Einsteiger fahren mit einem Ganzkörper- oder Oberkörper/Unterkörper-Plan besser." },
+			{ "q": "Kann ich ihn an weniger Tagen machen?", "a": "Ja. Mach jeden der drei Tage einmal pro Woche, mit Ruhetagen dazwischen, dann hast du einen Dreier-Split. Jeder Muskel wird dann einmal pro Woche trainiert." },
+			{ "q": "Wo kommt der Bauch hin?", "a": "Arnold hat den Bauch fast jeden Tag trainiert. Ein paar Sätze Crunches oder Beinheben am Ende von zwei oder drei beliebigen Einheiten reichen den meisten." }
+		]
+	},
+	"phul": {
+		"slug": "phul",
+		"title": "PHUL: Power Hypertrophy Upper Lower",
+		"description": "PHUL, das Vier-Tage-Programm von Brandon Campbell: jede Woche ein schwerer Oberkörper- und Unterkörpertag für Kraft und ein leichterer für Muskelaufbau.",
+		"lead": "PHUL, kurz für Power Hypertrophy Upper Lower, trainiert Ober- und Unterkörper je zweimal pro Woche: einmal schwer, mit wenigen Wiederholungen für Kraft, einmal leichter, mit mehr Wiederholungen für Muskelmasse. Das passt zu allen, die beides wollen.",
+		"schedule": "Vier Trainings pro Woche: Oberkörper Power, Unterkörper Power, ein Ruhetag, Oberkörper Hypertrophie, Unterkörper Hypertrophie, dann zwei freie Tage.",
+		"days": [
+			{ "name": "Oberkörper Power" },
+			{ "name": "Unterkörper Power" },
+			{ "name": "Oberkörper Hypertrophie" },
+			{ "name": "Unterkörper Hypertrophie" }
+		],
+		"progression": [
+			"An den Power-Tagen legst du bei den ersten beiden Übungen Gewicht drauf, sobald du in jedem Satz das obere Ende des Bereichs von 3–5 Wiederholungen schaffst.",
+			"An den Hypertrophie-Tagen arbeitest du mit doppelter Progression: erst in jedem Satz das obere Ende des Wiederholungsbereichs erreichen, dann die kleinste Gewichtsstufe draufpacken."
+		],
+		"faq": [
+			{ "q": "Was unterscheidet PHUL von einem normalen Oberkörper/Unterkörper-Split?", "a": "Jede Körperhälfte bekommt pro Woche einen schweren Tag und einen leichteren mit mehr Wiederholungen. So zielt das Programm gleichzeitig auf Kraft und Muskelaufbau." },
+			{ "q": "Kann ich PHUL als Einsteiger machen?", "a": "Wenn du die Hauptübungen schon beherrschst, ja. In den ersten Monaten wirst du mit einem einfacheren Programm, das in jeder Einheit Gewicht draufpackt, aber meist schneller stärker." },
+			{ "q": "Kann ich einen fünften Tag dazunehmen?", "a": "Du kannst eine kurze Einheit für die Arme oder für die Kondition ergänzen, das Programm ist aber auf vier Tage mit Erholung dazwischen ausgelegt." }
+		]
+	},
+	"nsuns": {
+		"slug": "nsuns",
+		"title": "nSuns 5/3/1 LP",
+		"description": "nSuns 5/3/1 LP, eine 5/3/1-Variante mit viel Volumen von Reddit: an fünf Tagen je eine Hauptübung über neun Sätze und eine zweite über acht, und das Trainingsmax steigt jede Woche.",
+		"lead": "nSuns ist ein Programm mit hohem Volumen auf Basis von Jim Wendlers 5/3/1, das jede Woche steigert statt jeden Monat. Jeder Tag kombiniert eine Hauptübung mit neun Sätzen und eine verwandte Übung mit acht, und wie viele Wiederholungen du in einem Satz bis zum Limit schaffst, entscheidet, wie viel Gewicht dazukommt.",
+		"schedule": "Fünf Trainings pro Woche, alternativ in einer Version mit vier oder sechs Tagen. Jeder Tag beginnt mit einer Hauptübung (neun Sätze in Prozent deines Trainingsmax, einer davon mit so vielen Wiederholungen wie möglich), dann folgen eine zweite Übung über acht Sätze und etwas Hilfsarbeit.",
+		"days": [
+			{ "name": "Tag 1: Bankdrücken und Schulterdrücken" },
+			{ "name": "Tag 2: Kniebeugen und Sumo-Kreuzheben" },
+			{ "name": "Tag 3: Schulterdrücken und Schrägbankdrücken" },
+			{ "name": "Tag 4: Kreuzheben und Frontkniebeugen" },
+			{ "name": "Tag 5: Bankdrücken und enges Bankdrücken" }
+		],
+		"progression": [
+			"Alle Gewichte sind Prozentsätze deines Trainingsmax, also von 90 % deines One Rep Max. Die Hauptübung steigt bis zu einem Satz mit 95 % davon, in dem du so viele Wiederholungen wie möglich machst, und geht danach wieder herunter.",
+			"Erhöh das Trainingsmax jede Woche je nach Wiederholungen in diesem Satz: 0–1 Wiederholungen, keine Änderung; 2–3 Wiederholungen, +2,5 kg (5 lb); 4–5 Wiederholungen, +2,5–5 kg (5–10 lb); 6 oder mehr, +5–7,5 kg (10–15 lb)."
+		],
+		"faq": [
+			{ "q": "Ist nSuns gut für Einsteiger?", "a": "Am besten funktioniert es, wenn ein einfaches Einsteigerprogramm nicht mehr vorangeht. Neun Sätze einer Hauptübung sind viel Volumen für jemanden, der die Bewegungen noch lernt." },
+			{ "q": "Wie lange dauern die Trainings?", "a": "Oft 75 bis 90 Minuten, vor allem wegen der 17 Sätze der ersten beiden Übungen. Halte die Hilfsübungen kurz, wenn die Zeit knapp ist." },
+			{ "q": "Was, wenn ich nicht mehr vorankomme?", "a": "Senk das Trainingsmax um etwa 10 % und arbeite dich wieder hoch, oder steig auf ein langsameres Programm wie das ursprüngliche 5/3/1 um." }
+		]
+	},
+	"4-day-split": {
+		"slug": "4er-split",
+		"title": "4er-Split: Trainingsplan für vier Tage",
+		"description": "Ein 4er-Split für den Muskelaufbau: Brust und Trizeps, Rücken und Bizeps, Beine sowie Schultern mit Armen, jeweils mit Übungen, Sätzen und Wiederholungen.",
+		"lead": "Bei einem 4er-Split bekommt jede große Muskelgruppe ihren eigenen Tag: Brust mit Trizeps, Rücken mit Bizeps, Beine, dann Schultern. Er passt zu vier Trainingstagen pro Woche und lässt Platz für viele Sätze pro Muskel.",
+		"schedule": "Vier Trainings pro Woche, zum Beispiel Montag, Dienstag, Donnerstag und Freitag, mit den Ruhetagen dazwischen. Jeder Muskel wird einmal pro Woche hart trainiert, und die Arme bekommen am Schultertag noch etwas Extraarbeit.",
+		"days": [
+			{ "name": "Brust und Trizeps" },
+			{ "name": "Rücken und Bizeps" },
+			{ "name": "Beine" },
+			{ "name": "Schultern und Arme" }
+		],
+		"progression": [
+			"Arbeite bei jeder Übung mit doppelter Progression: Bleib beim Gewicht, bis du in allen Sätzen das obere Ende des Wiederholungsbereichs erreichst, dann leg die kleinste Stufe drauf und fang wieder unten an.",
+			"Alle sechs bis acht Wochen kommt eine leichtere Woche mit etwa der Hälfte der Sätze, damit die Ermüdung abklingt."
+		],
+		"faq": [
+			{ "q": "Ist ein 4er-Split besser als Oberkörper/Unterkörper?", "a": "Nicht besser, anders. Oberkörper/Unterkörper trainiert jeden Muskel zweimal pro Woche, dieser Split einmal, dafür mit mehr Sätzen pro Einheit. Für den Muskelaufbau zählt die Zahl der Sätze pro Muskel und Woche mehr als die Wahl des Splits." },
+			{ "q": "An welchen Tagen soll ich trainieren?", "a": "An vier beliebigen, solange nach zwei Trainingstagen am Stück mindestens ein Ruhetag kommt, etwa Montag, Dienstag, Donnerstag und Freitag." },
+			{ "q": "Wo kommt der Bauch hin?", "a": "Häng am Ende von zwei beliebigen Einheiten zwei oder drei Sätze einer Bauchübung an." }
+		]
+	},
+	"texas-method": {
+		"slug": "texas-method",
+		"title": "Die Texas Method",
+		"description": "Die Texas Method, der klassische nächste Schritt nach einem Einsteigerprogramm: pro Woche ein Volumentag, ein leichter Tag und ein Intensitätstag, mit neuen Fünfer-Rekorden am Freitag.",
+		"lead": "Die Texas Method ist ein Wochenprogramm für alle, deren Fortschritte als Einsteiger nachgelassen haben. Der Montag setzt mit fünf Sätzen à fünf den Reiz, der Mittwoch ist leicht, und am Freitag wird aus dieser Arbeit ein neuer bester Fünfersatz.",
+		"schedule": "Drei Trainings pro Woche. Montag ist der Volumentag, Mittwoch der leichte Erholungstag und Freitag der Intensitätstag. Bankdrücken und Schulterdrücken wechseln sich wochenweise ab.",
+		"days": [
+			{ "name": "Montag: Volumen" },
+			{ "name": "Mittwoch: leicht" },
+			{ "name": "Freitag: Intensität" }
+		],
+		"progression": [
+			"Versuch, den Fünfersatz vom Freitag bei jeder Übung jede Woche um 2,5 kg (5 lb) zu überbieten. Die Sätze am Montag laufen mit etwa 90 % dieses Gewichts.",
+			"Stockt der Freitag zwei Wochen hintereinander, mach dort ein paar Wochen lang Dreier oder Zweier, bevor du zu den Fünfern zurückkehrst."
+		],
+		"faq": [
+			{ "q": "Wann sollte ich mit der Texas Method anfangen?", "a": "Wenn es bei einem Einsteigerprogramm wie Starting Strength oder 5×5 auch nach dem Zurücksetzen nicht mehr klappt, in jeder Einheit Gewicht draufzulegen." },
+			{ "q": "Soll der Volumentag am Montag wirklich so hart sein?", "a": "Ja. Fünf Sätze à fünf mit 90 % sollen dich ermüden; der leichte Mittwoch und die Pause vor dem Freitag sorgen dafür, dass sich diese Arbeit in einem neuen Rekord zeigt." },
+			{ "q": "Kann ich Hilfsübungen dazunehmen?", "a": "Ein paar, etwa Curls oder Klimmzüge im Untergriff, aber halte sie leicht. Das Programm steht und fällt damit, dass du bis Freitag erholt bist." }
+		]
+	},
+	"madcow-5x5": {
+		"slug": "madcow-5x5",
+		"title": "Madcow 5×5",
+		"description": "Madcow 5×5, eine Version von Bill Starrs 5×5 für Fortgeschrittene: drei Tage pro Woche mit ansteigenden Sätzen, einem neuen Topsatz am Freitag und etwa 2,5 % mehr Gewicht pro Woche.",
+		"lead": "Madcow 5×5 ist eine wöchentliche Progression auf Basis von Bill Starrs 5×5 für Footballspieler. Die Sätze steigen im Gewicht bis zu einem Topsatz an, Montag ist schwer, Mittwoch leicht, und am Freitag fällt ein neuer Rekord.",
+		"schedule": "Drei Trainings pro Woche, etwa Montag, Mittwoch und Freitag. Von Satz zu Satz steigt das Gewicht um etwa 12,5 % bis zum Topsatz, sodass nur der letzte Satz schwer ist.",
+		"days": [
+			{ "name": "Montag: schwer" },
+			{ "name": "Mittwoch: leicht" },
+			{ "name": "Freitag: neue Bestwerte" }
+		],
+		"progression": [
+			"Der Topsatz am Montag ist diese Woche der Dreier vom letzten Freitag, und der Dreier am Freitag liegt etwa 2,5 % über dem Montag. So kommen pro Woche rund 2,5 % dazu.",
+			"Setz die Topsätze zu Beginn ein paar Wochen unter deinen aktuellen Bestwerten an, damit sich die ersten Wochen leicht anfühlen und die Rekorde erst später kommen."
+		],
+		"faq": [
+			{ "q": "Für wen ist Madcow 5×5?", "a": "Für alle, die von einem Einsteigerprogramm wie StrongLifts 5×5 kommen und nicht mehr in jeder Einheit Gewicht draufpacken können." },
+			{ "q": "Warum steigen die Sätze an?", "a": "Die leichteren Sätze dienen als Aufwärmen und Übung, sodass pro Tag nur ein Satz nah an deiner Grenze liegt. Von den wöchentlichen Steigerungen erholst du dich so leichter." },
+			{ "q": "Wie lange läuft das Programm?", "a": "Viele machen es 8 bis 12 Wochen, legen dann eine Deload-Woche ein und fangen mit etwas niedrigeren Topsätzen neu an." }
+		]
 	}
 }

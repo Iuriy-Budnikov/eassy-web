@@ -329,5 +329,135 @@
 				"a": "Puede, pero quien empieza suele progresar más rápido con rutinas full body o torso/pierna, que practican más a menudo los ejercicios principales."
 			}
 		]
+	},
+	"arnold-split": {
+		"slug": "rutina-arnold",
+		"title": "La rutina Arnold",
+		"description": "La rutina de seis días de Arnold Schwarzenegger: pecho y espalda, hombros y brazos, y pierna, cada bloque dos veces por semana y con mucho volumen, día a día.",
+		"lead": "La rutina que Arnold Schwarzenegger presentó en su enciclopedia del culturismo: pecho y espalda juntos, hombros y brazos juntos y la pierna aparte, todo dos veces por semana. Es mucho trabajo, pensado para ganar músculo más que fuerza.",
+		"schedule": "Seis días por semana: pecho y espalda, hombros y brazos, pierna, y otra vez los tres, con un día de descanso. Los músculos opuestos comparten día, así que puedes entrenar pecho y espalda uno detrás de otro.",
+		"days": [
+			{ "name": "Pecho y espalda" },
+			{ "name": "Hombros y brazos" },
+			{ "name": "Pierna" }
+		],
+		"progression": [
+			"Usa la doble progresión: cuando llegues al tope del rango de repeticiones en todas las series, sube el peso lo mínimo y vuelve a empezar por la parte baja del rango.",
+			"El volumen es alto. Si en la siguiente sesión de los mismos músculos todavía tienes agujetas, quita una serie de cada ejercicio en lugar de saltarte días."
+		],
+		"faq": [
+			{ "q": "¿Sirve la rutina Arnold para principiantes?", "a": "No como primer programa. Trabaja cada músculo dos veces por semana con muchas series, algo que va bien a quien ya se recupera bien. A un principiante le va mejor una full body o una torso/pierna." },
+			{ "q": "¿Puedo hacerla con menos días?", "a": "Sí. Haz cada uno de los tres días una vez por semana, con días de descanso entre medias, y tendrás una rutina de tres días. Así cada músculo se trabaja una vez por semana." },
+			{ "q": "¿Dónde meto el abdomen?", "a": "Arnold entrenaba el abdomen casi a diario. A la mayoría le basta con unas series de crunch o elevaciones de piernas al final de dos o tres sesiones cualesquiera." }
+		]
+	},
+	"phul": {
+		"slug": "phul",
+		"title": "PHUL: power hypertrophy upper lower",
+		"description": "PHUL, el programa de cuatro días de Brandon Campbell: cada semana, un día pesado de torso y otro de pierna para la fuerza, y uno más ligero de cada para el músculo.",
+		"lead": "PHUL, siglas de power hypertrophy upper lower, trabaja torso y pierna dos veces por semana: una vez pesado, con pocas repeticiones para la fuerza, y otra más ligero, con más repeticiones para el músculo. Es para quien quiere las dos cosas.",
+		"schedule": "Cuatro días por semana: torso de fuerza, pierna de fuerza, un día de descanso, torso de hipertrofia, pierna de hipertrofia y dos días libres.",
+		"days": [
+			{ "name": "Torso: fuerza" },
+			{ "name": "Pierna: fuerza" },
+			{ "name": "Torso: hipertrofia" },
+			{ "name": "Pierna: hipertrofia" }
+		],
+		"progression": [
+			"En los días de fuerza, sube el peso de los dos primeros ejercicios cuando llegues al tope del rango de 3–5 en todas las series.",
+			"En los días de hipertrofia, usa la doble progresión: llega al tope del rango de repeticiones en todas las series y luego sube el peso lo mínimo."
+		],
+		"faq": [
+			{ "q": "¿En qué se diferencia PHUL de una rutina torso/pierna normal?", "a": "Cada mitad del cuerpo tiene a la semana un día pesado y otro más ligero y con más repeticiones, así que el programa busca fuerza y músculo a la vez." },
+			{ "q": "¿Puede un principiante hacer PHUL?", "a": "Si ya domina los ejercicios principales, sí, pero en los primeros meses un programa más sencillo que sube el peso en cada sesión suele dar fuerza más rápido." },
+			{ "q": "¿Puedo añadir un quinto día?", "a": "Puedes añadir una sesión corta de brazos o de acondicionamiento, pero el programa está pensado para cuatro días con recuperación entre ellos." }
+		]
+	},
+	"nsuns": {
+		"slug": "nsuns",
+		"title": "nSuns 5/3/1 LP",
+		"description": "nSuns 5/3/1 LP, una versión de 5/3/1 con mucho volumen salida de Reddit: un ejercicio principal a nueve series y otro a ocho en cada uno de los cinco días, y el máximo de entrenamiento sube cada semana.",
+		"lead": "nSuns es un programa de mucho volumen basado en el 5/3/1 de Jim Wendler que progresa cada semana, no cada mes. Cada día junta un ejercicio principal a nueve series con otro relacionado a ocho, y las repeticiones que sacas en una serie a tope deciden cuánto peso sumas.",
+		"schedule": "Cinco días por semana, con versiones de cuatro y de seis días. Cada día empieza con un ejercicio principal (nueve series en porcentajes de tu máximo de entrenamiento, una de ellas a todas las repeticiones que puedas), sigue con un segundo ejercicio a ocho series y termina con algo de accesorios.",
+		"days": [
+			{ "name": "Día 1: banca y press militar" },
+			{ "name": "Día 2: sentadilla y peso muerto sumo" },
+			{ "name": "Día 3: press militar y banca inclinada" },
+			{ "name": "Día 4: peso muerto y sentadilla frontal" },
+			{ "name": "Día 5: banca y banca con agarre cerrado" }
+		],
+		"progression": [
+			"Todos los pesos son un porcentaje de tu máximo de entrenamiento, que es el 90 % de tu 1RM. El ejercicio principal sube hasta una serie al 95 % de ese máximo, a todas las repeticiones que puedas, y luego vuelve a bajar.",
+			"Sube el máximo de entrenamiento cada semana según las repeticiones que hayas sacado en esa serie: 0–1 repeticiones, sin cambios; 2–3 repeticiones, +2,5 kg (5 lb); 4–5 repeticiones, +2,5–5 kg (5–10 lb); 6 o más, +5–7,5 kg (10–15 lb)."
+		],
+		"faq": [
+			{ "q": "¿Sirve nSuns para principiantes?", "a": "Funciona mejor cuando un programa sencillo de principiante ha dejado de dar progreso. Nueve series de un ejercicio principal es mucho volumen para alguien que todavía está aprendiendo los movimientos." },
+			{ "q": "¿Cuánto duran las sesiones?", "a": "A menudo de 75 a 90 minutos, sobre todo por las 17 series de los dos primeros ejercicios. Si vas justo de tiempo, recorta los accesorios." },
+			{ "q": "¿Y si dejo de progresar?", "a": "Baja el máximo de entrenamiento un 10 % más o menos y vuelve a subir, o pasa a un programa más lento, como el 5/3/1 original." }
+		]
+	},
+	"4-day-split": {
+		"slug": "rutina-4-dias",
+		"title": "Rutina de 4 días",
+		"description": "Una rutina de cuatro días para ganar músculo: pecho y tríceps, espalda y bíceps, pierna, y hombros con brazos, cada día con sus ejercicios, series y repeticiones.",
+		"lead": "Una rutina de cuatro días da a cada grupo muscular grande su propio día: pecho con tríceps, espalda con bíceps, pierna y, por último, hombros. Encaja en cuatro días de gimnasio a la semana y te deja meter muchas series a cada músculo.",
+		"schedule": "Cuatro días por semana, por ejemplo lunes, martes, jueves y viernes, con los descansos entre medias. Cada músculo se trabaja a fondo una vez por semana, y los brazos reciben algo de trabajo extra el día de hombros.",
+		"days": [
+			{ "name": "Pecho y tríceps" },
+			{ "name": "Espalda y bíceps" },
+			{ "name": "Pierna" },
+			{ "name": "Hombros y brazos" }
+		],
+		"progression": [
+			"Usa la doble progresión en todos los ejercicios: mantén el peso hasta llegar al tope del rango de repeticiones en todas las series, y entonces súbelo lo mínimo y vuelve a empezar por abajo.",
+			"Cada seis u ocho semanas, haz una semana más suave, con más o menos la mitad de series, para que se disipe la fatiga."
+		],
+		"faq": [
+			{ "q": "¿Es mejor una rutina de 4 días que una torso/pierna?", "a": "Ni mejor ni peor, distinta. La torso/pierna trabaja cada músculo dos veces por semana; esta, una, con más series por sesión. Para ganar músculo importa más el total de series semanales por músculo que la rutina que elijas." },
+			{ "q": "¿Qué días debería entrenar?", "a": "Cuatro cualesquiera que dejen al menos un día de descanso después de dos días seguidos de entrenamiento, como lunes, martes, jueves y viernes." },
+			{ "q": "¿Dónde meto el abdomen?", "a": "Añade dos o tres series de un ejercicio de abdomen al final de dos sesiones, las que quieras." }
+		]
+	},
+	"texas-method": {
+		"slug": "texas-method",
+		"title": "El Texas Method",
+		"description": "El Texas Method, el paso clásico después de un programa de principiante: cada semana, un día de volumen, uno ligero y uno de intensidad, con nuevos récords a cinco repeticiones el viernes.",
+		"lead": "El Texas Method es un programa semanal para quien ya no progresa tan rápido como al principio. El lunes acumula estrés con cinco series de cinco, el miércoles es ligero y el viernes convierte ese trabajo en un nuevo récord en una serie de cinco.",
+		"schedule": "Tres días por semana. El lunes es el día de volumen, el miércoles el día ligero de recuperación y el viernes el de intensidad. El press de banca y el press militar se alternan, una semana cada uno.",
+		"days": [
+			{ "name": "Lunes: volumen" },
+			{ "name": "Miércoles: ligero" },
+			{ "name": "Viernes: intensidad" }
+		],
+		"progression": [
+			"Intenta batir cada semana en 2,5 kg (5 lb) la serie de cinco del viernes de cada ejercicio. Las series del lunes van más o menos al 90 % de ese peso.",
+			"Cuando el viernes se estanque dos semanas seguidas, prueba unas semanas con series de tres o de dos el viernes antes de volver a las de cinco."
+		],
+		"faq": [
+			{ "q": "¿Cuándo debería empezar el Texas Method?", "a": "Cuando subir peso en cada sesión con un programa de principiante como Starting Strength o el 5×5 ha dejado de funcionar, incluso después de bajar el peso y volver a subir." },
+			{ "q": "¿Tiene que ser tan duro el día de volumen del lunes?", "a": "Sí. Cinco series de cinco al 90 % están pensadas para dejarte cansado; el miércoles ligero y el descanso antes del viernes hacen que ese trabajo se convierta en un nuevo récord." },
+			{ "q": "¿Puedo añadir accesorios?", "a": "Algunos, como curl o dominadas supinas, pero que sean ligeros. El programa depende de llegar recuperado al viernes." }
+		]
+	},
+	"madcow-5x5": {
+		"slug": "madcow-5x5",
+		"title": "Madcow 5×5",
+		"description": "Madcow 5×5, una versión para intermedios del 5×5 de Bill Starr: tres días por semana de series que van subiendo de peso, una nueva serie tope el viernes y alrededor de un 2,5 % más de peso cada semana.",
+		"lead": "Madcow 5×5 es una progresión semanal basada en el 5×5 que Bill Starr creó para jugadores de fútbol americano. Las series suben de peso hasta una serie tope, el lunes es pesado, el miércoles ligero y el viernes marca un nuevo récord.",
+		"schedule": "Tres días por semana, como lunes, miércoles y viernes. Cada serie sube alrededor de un 12,5 % de peso hacia la serie tope, así que solo la última es pesada.",
+		"days": [
+			{ "name": "Lunes: pesado" },
+			{ "name": "Miércoles: ligero" },
+			{ "name": "Viernes: récords" }
+		],
+		"progression": [
+			"La serie tope del lunes de esta semana es la serie de tres del viernes pasado, y la serie de tres del viernes va alrededor de un 2,5 % por encima del lunes. Eso suma más o menos un 2,5 % cada semana.",
+			"Empieza las series tope un par de semanas por debajo de tus mejores marcas actuales, para que las primeras semanas sean fáciles y los récords lleguen después."
+		],
+		"faq": [
+			{ "q": "¿Para quién es Madcow 5×5?", "a": "Para quien viene de un programa de principiante como StrongLifts 5×5 y ya no puede subir peso en cada sesión." },
+			{ "q": "¿Por qué las series van subiendo de peso?", "a": "Las series más ligeras sirven de calentamiento y de práctica, así que solo una serie al día se acerca a tu límite. Eso hace más fácil recuperarse de las subidas semanales." },
+			{ "q": "¿Cuánto dura?", "a": "Muchos lo siguen de 8 a 12 semanas, luego hacen una semana de descarga y vuelven a empezar con series tope algo más bajas." }
+		]
 	}
 }

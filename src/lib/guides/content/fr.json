@@ -462,5 +462,249 @@
 				"a": "Rarement. L’estimer à partir de tes séries habituelles te permet de suivre ta force chaque semaine sans payer le prix d’une tentative maximale."
 			}
 		]
+	},
+	"workout-split": {
+		"slug": "split-musculation",
+		"title": "Comment choisir son split de musculation",
+		"description": "Comment choisir un split pour trois, quatre, cinq ou six jours par semaine : full body, haut/bas, push/pull/legs ou un groupe musculaire par jour, et ce que dit la recherche sur la fréquence d’entraînement de chaque muscle.",
+		"lead": "Un split, c’est la façon de répartir ton entraînement sur la semaine. Le meilleur est celui qui colle aux jours où tu peux vraiment t’entraîner, donne assez de séries à chaque muscle et te laisse récupéré pour la séance suivante.",
+		"sections": [
+			{
+				"heading": "Pars de tes jours disponibles",
+				"paragraphs": [
+					"Compte les jours où tu peux t’entraîner la plupart des semaines, pas ceux que tu voudrais. Un split prévu pour six jours s’effondre quand tu n’en fais que quatre, alors qu’un programme sur trois jours suivi chaque semaine te fait continuer à progresser."
+				]
+			},
+			{
+				"heading": "Les splits courants",
+				"paragraphs": [
+					"La plupart des programmes reposent sur une poignée de schémas :"
+				],
+				"list": [
+					"3 jours : full body à chaque séance, ou push/pull/legs une fois par semaine.",
+					"4 jours : haut/bas deux fois par semaine, ou un jour chacun pour les pectoraux, le dos, les jambes et les épaules.",
+					"5 jours : push/pull/legs plus haut/bas, ou un split classique par groupe musculaire avec un jour pour les bras.",
+					"6 jours : push/pull/legs deux fois, ou pectoraux et dos, épaules et bras, jambes, deux fois (le split Arnold)."
+				]
+			},
+			{
+				"heading": "À quelle fréquence travailler chaque muscle",
+				"paragraphs": [
+					"Une méta-analyse de 2016 de Schoenfeld et ses collègues a montré que travailler un muscle au moins deux fois par semaine donnait plus de prise de muscle qu’une seule fois, quand le volume total n’était pas égalisé. À nombre de séries hebdomadaires égal, des études plus récentes ont trouvé que la fréquence compte beaucoup moins : c’est le nombre de séries difficiles par muscle et par semaine qui fait l’essentiel.",
+					"Un split qui travaille chaque muscle deux fois par semaine est donc un bon choix par défaut, mais un split par groupe musculaire, une fois par semaine, peut marcher tout aussi bien s’il donne assez de séries à chaque muscle."
+				]
+			},
+			{
+				"heading": "Adapter le split à ton niveau",
+				"paragraphs": [
+					"Les débutants progressent le plus vite en full body ou en haut/bas, qui font pratiquer souvent les mouvements principaux. Les pratiquants intermédiaires qui veulent plus de volume par muscle passent en général au push/pull/legs ou à un split par groupe musculaire. Quel que soit ton choix, suis-le au moins deux ou trois mois avant de le juger."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"eassy propose plus de 1 100 modèles de séances : tu peux démarrer n’importe lequel de ces splits sans partir de zéro, ou créer le tien. L’équilibre d’entraînement montre ensuite si ta charge hebdomadaire augmente plus vite que ce à quoi ton corps est habitué, le risque habituel quand on ajoute des jours d’entraînement."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Quel est le meilleur split ?", "a": "Celui que tu peux suivre chaque semaine. Pour la plupart des gens, c’est du full body ou du haut/bas sur trois ou quatre jours, ou du push/pull/legs sur six." },
+			{ "q": "Travailler chaque muscle une fois par semaine, est-ce suffisant ?", "a": "Ça peut l’être, si chaque séance donne au muscle assez de séries difficiles. Deux fois par semaine, il est plus facile de répartir ces séries et de garder leur qualité." },
+			{ "q": "Combien de temps garder le même split ?", "a": "Au moins deux à trois mois. En changeant toutes les quelques semaines, difficile de voir si tu progresses." }
+		]
+	},
+	"periodization": {
+		"slug": "periodisation-musculation",
+		"title": "La périodisation : planifier ton entraînement par blocs",
+		"description": "Ce qu’est la périodisation, ce qui distingue les modèles linéaire, par blocs et ondulatoire, ce que dit la recherche sur la force et le muscle, et comment l’appliquer sans compliquer ton entraînement.",
+		"lead": "Périodiser, c’est planifier l’évolution de ton entraînement sur des semaines et des mois au lieu de faire la même chose à chaque séance. On organise les phases lourdes et légères, à gros et à faible volume, pour continuer à progresser et récupérer à temps.",
+		"sections": [
+			{
+				"heading": "Pourquoi planifier",
+				"paragraphs": [
+					"Refaire indéfiniment la même séance finit par ne plus marcher : le corps s’adapte et la progression stagne. La périodisation fait varier volontairement la charge et le volume, pour que la fatigue accumulée pendant les phases dures retombe pendant les plus faciles et que la phase suivante parte d’un niveau plus élevé."
+				]
+			},
+			{
+				"heading": "Les principaux modèles",
+				"paragraphs": [
+					"La plupart des plans entrent dans quelques grandes familles :"
+				],
+				"list": [
+					"Linéaire : les charges montent et les répétitions baissent sur plusieurs semaines, d’un travail plus léger à plus de répétitions vers des séries lourdes.",
+					"Par blocs : quelques semaines centrées sur une qualité, comme le volume, puis la force, puis un pic de forme pour un test ou une compétition.",
+					"Ondulatoire : les répétitions et les charges changent d’une séance ou d’une semaine à l’autre, par exemple avec un jour lourd, un jour léger et un jour moyen dans la même semaine."
+				]
+			},
+			{
+				"heading": "Ce que dit la recherche",
+				"paragraphs": [
+					"Une méta-analyse de 2017 de Williams et ses collègues a montré que les programmes périodisés donnaient de plus grands gains de force maximale que les programmes non périodisés. Pour la prise de muscle, une méta-analyse de 2022 de Moesgaard et ses collègues n’a pas trouvé de différence nette à volume total égal. La planification aide surtout la force ; pour la masse musculaire, faire assez de séries difficiles compte plus que la façon de les organiser."
+				]
+			},
+			{
+				"heading": "Rester simple",
+				"paragraphs": [
+					"Pas besoin d’un tableur de coach. Beaucoup de programmes connus intègrent déjà la périodisation : le 5/3/1 enchaîne une semaine de cinq, une de trois et une avec une série au maximum, la Texas Method a ses jours lourd, léger et record, et une semaine de deload tous les un ou deux mois est une forme simple de variation planifiée."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"La progression intelligente fixe tes prochaines charges et répétitions d’après ce que tu as réellement soulevé, si bien que la progression d’une semaine à l’autre se fait toute seule. La forme d’entraînement et l’équilibre d’entraînement montrent quand la récupération ne suit plus : c’est là qu’une semaine plus légère prévue à l’avance porte ses fruits."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Les débutants ont-ils besoin de périodisation ?", "a": "Pas vraiment. Un débutant progresse en ajoutant de la charge presque à chaque séance, ce qui est déjà un plan linéaire simple. Les phases planifiées comptent davantage quand la progression d’une semaine à l’autre ralentit." },
+			{ "q": "Qu’est-ce qu’un mésocycle ?", "a": "Un bloc d’entraînement, en général de trois à six semaines, centré sur un objectif, qui se termine souvent par un deload avant le bloc suivant." },
+			{ "q": "Quel modèle est le meilleur ?", "a": "Pour la force, n’importe quelle variation planifiée semble faire mieux que pas de variation du tout, et aucun modèle ne s’impose nettement. Choisis celui qui colle à ton emploi du temps et à ton objectif." }
+		]
+	},
+	"rest-between-sets": {
+		"slug": "temps-de-repos-entre-series",
+		"title": "Combien de temps se reposer entre les séries",
+		"description": "Combien de temps te reposer entre les séries pour la force, la prise de muscle et l’endurance, ce que montre la recherche sur les repos courts et longs, et quand un repos plus court se justifie.",
+		"lead": "Le repos entre les séries décide de ce que tu pourras soulever sur la suivante. Trop court, tes répétitions chutent ; suffisant, chaque série compte. Pour l’essentiel du travail de force et de muscle, ça veut dire deux minutes ou plus sur les gros mouvements.",
+		"sections": [
+			{
+				"heading": "Pourquoi le repos compte",
+				"paragraphs": [
+					"Pendant une série difficile, tes muscles épuisent leurs réserves d’énergie rapide et accumulent de la fatigue. Le repos permet d’en récupérer l’essentiel, pour que la série suivante soit proche de la précédente en charge et en répétitions. Raccourcis-le, et tu fais moins de travail au total."
+				]
+			},
+			{
+				"heading": "Ce que dit la recherche",
+				"paragraphs": [
+					"Dans une étude de 2016 de Schoenfeld et ses collègues, des hommes entraînés qui se reposaient trois minutes entre les séries ont gagné plus de force et plus de muscle que ceux qui se reposaient une minute, avec les mêmes exercices et les mêmes séries. Une revue de 2018 de Grgic et ses collègues a conclu que, pour la force, un repos de deux minutes ou plus marche en général mieux qu’un repos plus court."
+				]
+			},
+			{
+				"heading": "Des temps de repos concrets",
+				"paragraphs": [
+					"Pour commencer :"
+				],
+				"list": [
+					"Gros polyarticulaires lourds (squat, développé couché, soulevé de terre) pour la force : 3 à 5 minutes.",
+					"Polyarticulaires pour la prise de muscle : 2 à 3 minutes.",
+					"Exercices d’isolation comme les curls ou les élévations latérales : 1 à 2 minutes.",
+					"Séries d’échauffement : le temps de charger la barre."
+				]
+			},
+			{
+				"heading": "Quand un repos plus court se justifie",
+				"paragraphs": [
+					"Un repos court fait gagner du temps et fait monter ta fréquence cardiaque, ce qui est utile quand tu manques de temps ou que tu cherches la condition physique plutôt que la force maximale. Les supersets d’exercices pour des muscles différents laissent un muscle se reposer pendant que l’autre travaille : tu gagnes du temps sans écourter le repos ni de l’un ni de l’autre."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"Sur l’Apple Watch, le minuteur de repos démarre dès que tu enregistres une série, à côté de ta fréquence cardiaque, pour que tu voies quand tu as récupéré au lieu de deviner. Les modèles peuvent inclure des supersets pour les jours où tu veux gagner du temps."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "60 secondes de repos, est-ce suffisant ?", "a": "Pour les exercices d’isolation, souvent oui. Pour les squats, développés et soulevés de terre lourds, une minute te coûte en général des répétitions sur la série suivante." },
+			{ "q": "Un repos plus long rend-il la séance moins efficace ?", "a": "Non. La séance dure plus longtemps, mais chaque série est plus lourde ou compte plus de répétitions, et c’est ce qui fait progresser en force et en muscle." },
+			{ "q": "Faut-il se reposer plus longtemps quand on est fatigué ?", "a": "Oui. Repose-toi jusqu’à te sentir prêt à refaire la dernière série avec une bonne technique ; le temps nécessaire varie d’un jour à l’autre." }
+		]
+	},
+	"rep-ranges": {
+		"slug": "nombre-de-repetitions",
+		"title": "Combien de répétitions pour prendre du muscle et de la force",
+		"description": "Combien de répétitions par série pour prendre du muscle, de la force ou de l’endurance, pourquoi des séries de 5 à 30 répétitions font toutes progresser le muscle quand elles vont près de l’échec, et comment choisir ta fourchette.",
+		"lead": "Pour la prise de muscle, le nombre de répétitions compte moins qu’on ne le pensait : séries légères et lourdes marchent toutes les deux quand elles vont près de l’échec. Pour la force maximale, des séries plus lourdes avec moins de répétitions restent le meilleur choix.",
+		"sections": [
+			{
+				"heading": "L’ancienne idée",
+				"paragraphs": [
+					"Le conseil classique découpe les répétitions en zones : 1 à 5 pour la force, 8 à 12 pour le muscle et 15 ou plus pour l’endurance. Ces zones vont dans le bon sens, mais la recherche a depuis montré que les frontières entre elles sont bien plus floues."
+				]
+			},
+			{
+				"heading": "Ce que dit la recherche",
+				"paragraphs": [
+					"Une méta-analyse de 2017 de Schoenfeld et ses collègues a comparé l’entraînement à charges légères et à charges lourdes. Les deux ont fait prendre autant de muscle quand les séries allaient près de l’échec, mais les charges lourdes ont donné plus de force maximale. Une revue de 2021 de la même équipe a conclu que le muscle se développe sur une large plage de charges, à partir d’environ 30 % de ton 1RM."
+				]
+			},
+			{
+				"heading": "Choisir ta fourchette de répétitions",
+				"paragraphs": [
+					"Quelques repères :"
+				],
+				"list": [
+					"Pour la force : l’essentiel du travail entre 1 et 6 répétitions sur les mouvements principaux.",
+					"Pour le muscle : n’importe où entre 6 et 30 répétitions environ, tant que les dernières sont dures.",
+					"Fais moins de répétitions sur les gros polyarticulaires et plus sur les exercices d’isolation, où les charges lourdes sont peu pratiques.",
+					"Garde une à trois répétitions en réserve sur la plupart des séries au lieu d’aller à l’échec à chaque fois."
+				]
+			},
+			{
+				"heading": "L’intérêt d’une fourchette",
+				"paragraphs": [
+					"Travailler dans une fourchette, comme 8 à 12, rend la progression simple : ajoute des répétitions à la même charge jusqu’à atteindre le haut sur toutes les séries, puis ajoute de la charge. C’est la double progression, et elle marche sur presque tous les exercices."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"La progression intelligente reprend ce que tu as soulevé la dernière fois et fixe ton prochain objectif, en ajoutant des répétitions ou de la charge quand tu l’as mérité. Tes 1RM estimés montrent si le travail plus lourd, à moins de répétitions, fait monter ta force."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "8 à 12 répétitions, est-ce le mieux pour prendre du muscle ?", "a": "C’est une fourchette pratique, pas magique. Des séries de 5 ou de 25 font prendre autant de muscle quand elles se terminent près de l’échec." },
+			{ "q": "Faut-il soulever lourd pour devenir fort ?", "a": "Oui, pour la force maximale. Soulever lourd est une compétence, et les séries de 1 à 6 l’entraînent comme les séries légères ne le font pas." },
+			{ "q": "Jusqu’où aller vers l’échec ?", "a": "La plupart des séries devraient se finir avec une à trois répétitions encore en réserve. Aller à l’échec sur chaque série ajoute de la fatigue sans beaucoup plus de prise de muscle." }
+		]
+	},
+	"supersets": {
+		"slug": "supersets",
+		"title": "Les supersets : ce que c’est et comment les utiliser",
+		"description": "Ce que sont les supersets, leurs principaux types (muscles opposés, même muscle, haut et bas du corps), ce que dit la recherche sur le gain de temps, et comment les intégrer à ta séance.",
+		"lead": "Un superset, ce sont deux exercices enchaînés avec peu ou pas de repos entre les deux, puis une pause avant le tour suivant. Bien faits, les supersets raccourcissent la séance sans réduire le travail.",
+		"sections": [
+			{
+				"heading": "Les types de superset",
+				"paragraphs": [
+					"Selon les exercices associés, le superset n’a pas le même effet :"
+				],
+				"list": [
+					"Muscles opposés : une poussée et un tirage, comme développé couché et rowing, ou curls et extensions triceps à la poulie. Un muscle se repose pendant que l’autre travaille.",
+					"Haut et bas du corps : un développé avec une fente ou un leg curl, ce qui répartit la fatigue sur tout le corps.",
+					"Même muscle : deux exercices pour un seul muscle, comme un développé puis un écarté. Plus dur, et en général utilisé pour finir un muscle."
+				]
+			},
+			{
+				"heading": "Ce que dit la recherche",
+				"paragraphs": [
+					"Dans une étude de 2017 de Weakley et ses collègues, les mêmes exercices faits en supersets prenaient beaucoup moins de temps qu’en séries classiques, avec une intensité d’entraînement par minute plus élevée et un effort ressenti plus grand. Le travail total était le même ; il était simplement tassé en moins de minutes."
+				]
+			},
+			{
+				"heading": "Comment les utiliser",
+				"paragraphs": [
+					"Les supersets marchent le mieux sur les exercices d’assistance et sur les paires qui ne sollicitent ni les mêmes muscles ni le même matériel. Garde les mouvements les plus lourds, comme le squat et le soulevé de terre, en séries classiques avec un repos complet, là où chaque répétition compte."
+				]
+			},
+			{
+				"heading": "Les erreurs courantes",
+				"paragraphs": [
+					"Associer sans le vouloir deux exercices qui fatiguent le même muscle, comme le rowing et les curls, te coûte des répétitions sur le second. Choisir deux exercices aux deux bouts d’une salle bondée transforme un gain de temps en attente."
+				]
+			},
+			{
+				"heading": "Comment eassy t’aide",
+				"paragraphs": [
+					"Tu peux intégrer des supersets à tes propres modèles et les réutiliser à chaque séance. Sur l’Apple Watch, le minuteur de repos démarre dès que tu enregistres une série : pas moyen de tricher sur le repos entre les tours."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Les supersets sont-ils efficaces pour prendre du muscle ?", "a": "Oui, tant que le nombre total de séries difficiles reste le même. Ils ne font pas prendre plus de muscle en eux-mêmes ; ils permettent de caser le même travail en moins de temps." },
+			{ "q": "Combien de temps se reposer après un superset ?", "a": "À peu près autant qu’après une série normale de l’exercice le plus dur, souvent une minute et demie à trois minutes." },
+			{ "q": "Quelle différence entre un superset et une série dégressive ?", "a": "Un superset associe deux exercices différents. Une série dégressive prolonge un même exercice avec une charge plus légère, juste après avoir atteint l’échec." }
+		]
 	}
 }

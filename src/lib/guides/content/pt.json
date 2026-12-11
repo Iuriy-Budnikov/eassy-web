@@ -462,5 +462,249 @@
 				"a": "Raramente. Estimá-lo a partir das tuas séries habituais deixa-te acompanhar a força todas as semanas sem o custo de uma tentativa máxima."
 			}
 		]
+	},
+	"workout-split": {
+		"slug": "divisao-de-treino",
+		"title": "Como escolher a divisão de treino",
+		"description": "Como escolher uma divisão de treino para três, quatro, cinco ou seis dias por semana: corpo inteiro, superior/inferior, push/pull/legs e divisões por grupo muscular, e o que diz a investigação sobre quantas vezes treinar cada músculo.",
+		"lead": "A divisão de treino é a forma como repartes o treino pela semana. A melhor é a que cabe nos dias em que consegues mesmo treinar, dá a cada músculo séries suficientes e te deixa recuperado para a sessão seguinte.",
+		"sections": [
+			{
+				"heading": "Começa pelos teus dias",
+				"paragraphs": [
+					"Conta os dias em que consegues treinar na maioria das semanas, não os dias em que gostarias. Uma divisão pensada para seis dias desfaz-se quando só vais quatro, enquanto um plano de três dias cumprido todas as semanas te mantém a progredir."
+				]
+			},
+			{
+				"heading": "As divisões mais comuns",
+				"paragraphs": [
+					"A maioria dos programas usa uma de poucas estruturas:"
+				],
+				"list": [
+					"3 dias: corpo inteiro em cada sessão, ou push/pull/legs uma vez por semana.",
+					"4 dias: superior/inferior duas vezes por semana, ou peito, costas, pernas e ombros, um dia cada.",
+					"5 dias: push/pull/legs mais superior/inferior, ou uma divisão clássica por grupo muscular com um dia para braços.",
+					"6 dias: push/pull/legs duas vezes, ou peito e costas, ombros e braços e pernas, duas vezes (o Arnold split)."
+				]
+			},
+			{
+				"heading": "Quantas vezes treinar cada músculo",
+				"paragraphs": [
+					"Uma meta-análise de 2016 de Schoenfeld e colegas concluiu que treinar um músculo pelo menos duas vezes por semana dava mais crescimento do que uma vez, quando o trabalho total não era igualado. Com as mesmas séries semanais, estudos posteriores viram que a frequência conta muito menos: é o número de séries duras por músculo e por semana que faz a maior parte do trabalho.",
+					"Por isso, treinar cada músculo duas vezes por semana é uma boa escolha de partida, mas uma divisão por grupo muscular, uma vez por semana, pode resultar igualmente bem se der a cada músculo séries suficientes."
+				]
+			},
+			{
+				"heading": "Adaptar a divisão ao teu nível",
+				"paragraphs": [
+					"Quem está a começar progride mais depressa com planos de corpo inteiro ou superior/inferior, que praticam muitas vezes os exercícios principais. Quem já está num nível intermédio e quer mais volume por músculo costuma passar para push/pull/legs ou para divisões por grupo muscular. Escolhas o que escolheres, mantém-na pelo menos dois ou três meses antes de tirar conclusões."
+				]
+			},
+			{
+				"heading": "Como a eassy ajuda",
+				"paragraphs": [
+					"A eassy tem mais de 1100 modelos de treino, por isso podes começar qualquer uma destas divisões sem a montar do zero, ou criar a tua. Depois, o equilíbrio de treino mostra se a tua carga semanal está a subir mais depressa do que o corpo está habituado, que é o risco habitual quando acrescentas dias de treino."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Qual é a melhor divisão de treino?", "a": "A que consegues cumprir todas as semanas. Para a maioria, isso quer dizer corpo inteiro ou superior/inferior em três ou quatro dias, ou push/pull/legs em seis." },
+			{ "q": "Treinar cada músculo uma vez por semana chega?", "a": "Pode chegar, se cada sessão der ao músculo séries duras suficientes. Duas vezes por semana facilita repartir essas séries e manter a qualidade alta." },
+			{ "q": "Durante quanto tempo devo manter uma divisão?", "a": "Pelo menos dois a três meses. Mudar a cada poucas semanas torna difícil perceber se estás a progredir." }
+		]
+	},
+	"periodization": {
+		"slug": "periodizacao",
+		"title": "Periodização: planear o treino por blocos",
+		"description": "O que é a periodização, em que diferem os planos lineares, por blocos e ondulados, o que diz a investigação sobre força e massa muscular e como a usar sem complicar o treino.",
+		"lead": "Periodizar é planear como o treino muda ao longo de semanas e meses, em vez de fazeres o mesmo em todas as sessões. Organiza as fases pesadas e leves, de muito e de pouco volume, para continuares a progredir e recuperares a tempo.",
+		"sections": [
+			{
+				"heading": "Porquê planear",
+				"paragraphs": [
+					"Fazer o mesmo treino para sempre deixa de resultar: o corpo adapta-se e o progresso estagna. A periodização varia a carga e o volume de propósito, para que a fadiga acumulada nas fases duras se dissipe nas mais fáceis e a fase seguinte comece de um nível mais alto."
+				]
+			},
+			{
+				"heading": "Os principais modelos",
+				"paragraphs": [
+					"A maioria dos planos cabe numa de poucas famílias:"
+				],
+				"list": [
+					"Linear: o peso sobe e as repetições descem ao longo de várias semanas, do trabalho mais leve e com mais repetições até às séries pesadas.",
+					"Por blocos: algumas semanas focadas numa só qualidade, como o volume, depois a força e, por fim, o pico para um teste ou uma competição.",
+					"Ondulado: as repetições e os pesos mudam de sessão para sessão ou de semana para semana, por exemplo com dias pesados, leves e médios na mesma semana."
+				]
+			},
+			{
+				"heading": "O que diz a investigação",
+				"paragraphs": [
+					"Uma meta-análise de 2017 de Williams e colegas concluiu que os programas periodizados davam maiores ganhos de força máxima do que os não periodizados. Na hipertrofia, uma meta-análise de 2022 de Moesgaard e colegas não encontrou uma diferença clara quando o volume total era o mesmo. Planear ajuda sobretudo a força; para o tamanho, fazer séries duras suficientes conta mais do que a forma como as organizas."
+				]
+			},
+			{
+				"heading": "Sem complicar",
+				"paragraphs": [
+					"Não precisas da folha de cálculo de um treinador. Muitos programas populares já trazem a periodização incorporada: o 5/3/1 passa por semanas de séries de cinco, de três e de uma série de topo, o Texas Method tem dias pesados, leves e de recorde, e uma semana de deload a cada um ou dois meses é uma forma simples de variação planeada."
+				]
+			},
+			{
+				"heading": "Como a eassy ajuda",
+				"paragraphs": [
+					"A Progressão Inteligente define os teus próximos pesos e repetições a partir do que levantaste de facto, por isso a parte gradual de um plano, de semana para semana, acontece sozinha. A prontidão de treino e o equilíbrio de treino mostram quando a recuperação está a ficar para trás, que é quando uma semana mais leve planeada compensa."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "Os iniciantes precisam de periodização?", "a": "Pouco. Quem está a começar progride acrescentando peso em quase todas as sessões, o que já é um plano linear simples. As fases planeadas importam mais quando o progresso semanal abranda." },
+			{ "q": "O que é um mesociclo?", "a": "Um bloco de treino, normalmente de três a seis semanas, com um só objetivo, que muitas vezes acaba num deload antes do bloco seguinte." },
+			{ "q": "Qual é o melhor modelo?", "a": "Para a força, qualquer variação planeada parece ser melhor do que nenhuma, e nenhum modelo ganha claramente. Escolhe o que se ajusta ao teu horário e ao teu objetivo." }
+		]
+	},
+	"rest-between-sets": {
+		"slug": "descanso-entre-series",
+		"title": "Quanto tempo descansar entre séries",
+		"description": "Quanto tempo descansar entre séries para força, massa muscular e resistência, o que mostra a investigação sobre descansos curtos e longos e quando faz sentido descansar menos.",
+		"lead": "O descanso entre séries decide quanto consegues levantar na seguinte. Pouco demais e as repetições caem; o suficiente e cada série conta. Para a maior parte do trabalho de força e de massa muscular, isso quer dizer uns dois minutos ou mais nos exercícios grandes.",
+		"sections": [
+			{
+				"heading": "Porque é que o descanso importa",
+				"paragraphs": [
+					"Durante uma série dura, os músculos gastam as reservas de energia rápida e acumulam fadiga. O descanso deixa recuperar a maior parte disso, para que a série seguinte fique perto da anterior em peso e repetições. Se o encurtares, fazes menos trabalho no total."
+				]
+			},
+			{
+				"heading": "O que diz a investigação",
+				"paragraphs": [
+					"Num estudo de 2016 de Schoenfeld e colegas, homens treinados que descansavam três minutos entre séries ganharam mais força e mais músculo do que os que descansavam um minuto, com os mesmos exercícios e séries. Uma revisão de 2018 de Grgic e colegas concluiu que, para a força, descansos de dois minutos ou mais resultam em geral melhor do que descansos curtos."
+				]
+			},
+			{
+				"heading": "Tempos de descanso na prática",
+				"paragraphs": [
+					"Como ponto de partida:"
+				],
+				"list": [
+					"Compostos pesados (agachamento, supino, peso morto) para força: 3 a 5 minutos.",
+					"Compostos para massa muscular: 2 a 3 minutos.",
+					"Exercícios de isolamento, como curls ou elevações laterais: 1 a 2 minutos.",
+					"Séries de aquecimento: o tempo de carregar a barra."
+				]
+			},
+			{
+				"heading": "Quando faz sentido descansar menos",
+				"paragraphs": [
+					"Descansos curtos poupam tempo e sobem a frequência cardíaca, o que dá jeito quando o tempo aperta ou o objetivo é a condição física e não a força máxima. As superséries de exercícios para músculos diferentes deixam um músculo descansar enquanto trabalhas outro, por isso poupas tempo sem cortar o descanso de nenhum."
+				]
+			},
+			{
+				"heading": "Como a eassy ajuda",
+				"paragraphs": [
+					"No Apple Watch, o temporizador de descanso arranca assim que registas uma série, ao lado da tua frequência cardíaca, para veres quando recuperaste em vez de adivinhar. Os modelos podem incluir superséries para os dias em que queres poupar tempo."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "60 segundos de descanso chegam?", "a": "Nos exercícios de isolamento, muitas vezes sim. Nos compostos pesados, como agachamentos, press e pesos mortos, um minuto costuma custar-te repetições na série seguinte." },
+			{ "q": "Descansar mais torna o treino menos eficaz?", "a": "Não. Torna o treino mais longo, mas cada série é mais pesada ou tem mais repetições, e é isso que traz ganhos de força e de músculo." },
+			{ "q": "Devo descansar mais quando estou cansado?", "a": "Sim. Descansa até te sentires pronto para repetir a última série com boa técnica; o tempo que isso leva muda de dia para dia." }
+		]
+	},
+	"rep-ranges": {
+		"slug": "quantas-repeticoes",
+		"title": "Quantas repetições fazer para ganhar músculo e força",
+		"description": "Quantas repetições por série fazer para ganhar músculo, força ou resistência, porque é que séries de 5 a 30 fazem todas crescer o músculo quando levadas perto da falha e como escolher um intervalo de repetições.",
+		"lead": "Para a hipertrofia, o número de repetições conta menos do que se pensava: séries leves e pesadas resultam ambas quando são levadas perto da falha. Para a força máxima, séries mais pesadas com menos repetições resultam melhor.",
+		"sections": [
+			{
+				"heading": "A ideia antiga",
+				"paragraphs": [
+					"O conselho clássico divide as repetições em zonas: 1 a 5 para a força, 8 a 12 para o músculo e 15 ou mais para a resistência. As zonas apontam na direção certa, mas a investigação feita desde então mostra que as fronteiras entre elas são bem menos rígidas."
+				]
+			},
+			{
+				"heading": "O que diz a investigação",
+				"paragraphs": [
+					"Uma meta-análise de 2017 de Schoenfeld e colegas comparou o treino com cargas baixas e altas. Ambos deram ganhos de músculo semelhantes quando as séries chegavam perto da falha, mas as cargas pesadas deram mais força máxima. Uma revisão de 2021 do mesmo grupo concluiu que o músculo cresce numa grande variedade de cargas, a partir de cerca de 30 % da tua repetição máxima."
+				]
+			},
+			{
+				"heading": "Escolher o teu intervalo de repetições",
+				"paragraphs": [
+					"Orientações práticas:"
+				],
+				"list": [
+					"Para a força: a maior parte do trabalho entre 1 e 6 repetições nos exercícios principais.",
+					"Para o músculo: algures entre cerca de 6 e 30 repetições, desde que as últimas custem.",
+					"Usa menos repetições nos grandes compostos e mais nos exercícios de isolamento, onde as cargas pesadas são pouco práticas.",
+					"Deixa uma a três repetições em reserva na maioria das séries, em vez de ires à falha todas as vezes."
+				]
+			},
+			{
+				"heading": "Porque é que os intervalos ajudam",
+				"paragraphs": [
+					"Trabalhar num intervalo, como 8 a 12, simplifica o progresso: acrescenta repetições com o mesmo peso até chegares ao topo em todas as séries e depois sobe o peso. Isto é a dupla progressão, e funciona em quase todos os exercícios."
+				]
+			},
+			{
+				"heading": "Como a eassy ajuda",
+				"paragraphs": [
+					"A Progressão Inteligente lê o que levantaste da última vez e define o próximo objetivo, acrescentando repetições ou peso quando o mereceste. As tuas estimativas de repetição máxima mostram se o trabalho mais pesado, com menos repetições, está a fazer subir a tua força."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "8 a 12 repetições é o melhor para a hipertrofia?", "a": "É um intervalo prático, não mágico. Séries de 5 ou de 25 dão ganhos de músculo semelhantes quando acabam perto da falha." },
+			{ "q": "Preciso de pesos pesados para ficar forte?", "a": "Sim, para a força máxima. Levantar pesado é uma competência, e as séries de 1 a 6 treinam-na de uma forma que as séries leves não treinam." },
+			{ "q": "Quão perto da falha devo ir?", "a": "A maioria das séries deve acabar com uma a três repetições no depósito. Ir até à falha em todas as séries acrescenta fadiga sem grande crescimento extra." }
+		]
+	},
+	"supersets": {
+		"slug": "superseries",
+		"title": "Superséries: o que são e como as usar",
+		"description": "O que são superséries, os principais tipos (músculos opostos, mesmo músculo e superior com inferior), o que diz a investigação sobre poupar tempo e como as incluir num treino.",
+		"lead": "Uma supersérie é um par de exercícios feitos seguidos, com pouco ou nenhum descanso entre eles, e depois um descanso antes da volta seguinte. Bem feitas, as superséries encurtam o treino sem cortar o trabalho.",
+		"sections": [
+			{
+				"heading": "Tipos de supersérie",
+				"paragraphs": [
+					"O par escolhido muda o que a supersérie faz:"
+				],
+				"list": [
+					"Músculos opostos: um exercício de empurrar e um de puxar, como supino e remada, ou curls e extensões de tríceps na polia. Um músculo descansa enquanto o outro trabalha.",
+					"Parte superior e inferior: um press com um afundo ou um curl femoral, o que reparte a fadiga pelo corpo todo.",
+					"Mesmo músculo: dois exercícios para um só músculo, como um press e depois umas aberturas. Mais duro, e usado normalmente para acabar um músculo."
+				]
+			},
+			{
+				"heading": "O que diz a investigação",
+				"paragraphs": [
+					"Num estudo de 2017 de Weakley e colegas, os mesmos exercícios feitos em supersérie levaram muito menos tempo do que em séries tradicionais, com uma intensidade de treino por minuto mais alta e mais esforço percebido. O trabalho total foi o mesmo; só coube em menos minutos."
+				]
+			},
+			{
+				"heading": "Como as usar",
+				"paragraphs": [
+					"As superséries resultam melhor nos exercícios acessórios e em pares que não disputam os mesmos músculos nem o mesmo equipamento. Deixa os exercícios mais pesados, como o agachamento e o peso morto, em séries normais com o descanso completo, onde cada repetição conta."
+				]
+			},
+			{
+				"heading": "Erros comuns",
+				"paragraphs": [
+					"Juntar sem querer dois exercícios que cansam o mesmo músculo, como remada e curls, custa-te repetições no segundo. Escolher exercícios em pontas opostas de um ginásio cheio transforma uma forma de poupar tempo numa espera."
+				]
+			},
+			{
+				"heading": "Como a eassy ajuda",
+				"paragraphs": [
+					"Podes montar superséries nos teus modelos e reutilizá-las sempre que treinas. No Apple Watch, o temporizador de descanso arranca assim que registas uma série, para não esticares o descanso entre voltas."
+				]
+			}
+		],
+		"faq": [
+			{ "q": "As superséries são boas para ganhar músculo?", "a": "Sim, desde que o número total de séries duras se mantenha. Não dão mais músculo por si só; permitem fazer o mesmo trabalho em menos tempo." },
+			{ "q": "Quanto tempo devo descansar depois de uma supersérie?", "a": "Mais ou menos o que descansarias depois de uma série normal do exercício mais duro, muitas vezes entre um minuto e meio e três minutos." },
+			{ "q": "Qual é a diferença entre uma supersérie e um drop set?", "a": "Uma supersérie junta dois exercícios diferentes. Um drop set continua o mesmo exercício com menos peso logo depois de chegares à falha." }
+		]
 	}
 }

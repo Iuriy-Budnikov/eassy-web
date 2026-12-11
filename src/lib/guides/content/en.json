@@ -576,5 +576,325 @@
 				"a": "Rarely. Estimating it from your regular sets lets you follow your strength every week without the cost of a max attempt."
 			}
 		]
+	},
+	"workout-split": {
+		"title": "How to choose a workout split",
+		"description": "How to pick a workout split for three, four, five or six days a week: full body, upper/lower, push/pull/legs and body-part splits, and what the research says about how often to train each muscle.",
+		"lead": "A workout split is how you divide your training across the week. The best one is the one that fits the days you can actually train, lets each muscle get enough sets, and leaves you recovered for the next session.",
+		"sections": [
+			{
+				"heading": "Start with your days",
+				"paragraphs": [
+					"Count the days you can train most weeks, not the days you’d like to. A split built for six days falls apart when you only make four, while a three-day plan done every week keeps you progressing."
+				]
+			},
+			{
+				"heading": "The common splits",
+				"paragraphs": [
+					"Most programs use one of a handful of layouts:"
+				],
+				"list": [
+					"3 days: full body each session, or push/pull/legs once a week.",
+					"4 days: upper/lower twice a week, or one day each for chest, back, legs and shoulders.",
+					"5 days: push/pull/legs plus upper/lower, or a classic body-part split with a day for arms.",
+					"6 days: push/pull/legs twice, or chest and back, shoulders and arms, legs twice (the Arnold split)."
+				]
+			},
+			{
+				"heading": "How often to train each muscle",
+				"paragraphs": [
+					"A 2016 meta-analysis by Schoenfeld and colleagues found that training a muscle at least twice a week led to more growth than once a week when the total work wasn’t matched. When weekly sets are the same, later studies found frequency matters much less: the number of hard sets per muscle per week does most of the work.",
+					"So a split that trains each muscle twice a week is a sensible default, but a once-a-week body-part split can work just as well if it gives each muscle enough sets."
+				]
+			},
+			{
+				"heading": "Matching the split to your level",
+				"paragraphs": [
+					"Beginners progress fastest on full-body or upper/lower plans, which practise the main lifts often. Intermediate lifters who want more volume per muscle tend to move to push/pull/legs or body-part splits. Whatever you choose, run it for at least two or three months before judging it."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"eassy has more than 1,100 workout templates, so you can start any of these splits without building it from scratch, or build your own. Training Balance then shows whether your weekly load is rising faster than your body is used to, which is the usual risk when you add training days."
+				]
+			}
+		],
+		"sources": [
+			"Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. <em>Sports Med</em>. 2016;46(11):1689–1697.",
+			"Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass: a systematic review and meta-analysis. <em>J Sports Sci</em>. 2017;35(11):1073–1082."
+		],
+		"terms": [
+			"training-split",
+			"full-body-workout",
+			"push-pull-legs",
+			"training-volume"
+		],
+		"links": [
+			"program:full-body-3-day",
+			"program:upper-lower",
+			"program:push-pull-legs",
+			"program:4-day-split",
+			"program:pplul",
+			"program:bro-split",
+			"program:arnold-split",
+			"feature:balance"
+		],
+		"faq": [
+			{ "q": "What is the best workout split?", "a": "The one you can follow every week. For most people that means full body or upper/lower on three or four days, or push/pull/legs on six." },
+			{ "q": "Is training each muscle once a week enough?", "a": "It can be, if each session gives the muscle enough hard sets. Twice a week makes it easier to spread those sets out and keep their quality high." },
+			{ "q": "How long should I stick with a split?", "a": "At least two to three months. Switching every few weeks makes it hard to see whether you’re progressing." }
+		]
+	},
+	"periodization": {
+		"title": "Periodization: planning your training in blocks",
+		"description": "What periodization is, how linear, block and undulating plans differ, what the research says about strength and muscle, and how to use it without overcomplicating your training.",
+		"lead": "Periodization means planning how your training changes over weeks and months, instead of doing the same thing every session. It organises the heavy and light, high-volume and low-volume phases so you keep progressing and recover in time.",
+		"sections": [
+			{
+				"heading": "Why plan at all",
+				"paragraphs": [
+					"Doing the same workout forever stops working: the body adapts and progress stalls. Periodization varies the load and volume on purpose, so that fatigue built in hard phases clears in easier ones and the next phase starts from a higher level."
+				]
+			},
+			{
+				"heading": "The main models",
+				"paragraphs": [
+					"Most plans fall into a few families:"
+				],
+				"list": [
+					"Linear: weights go up and reps go down over several weeks, from lighter, higher-rep work towards heavy sets.",
+					"Block: a few weeks focused on one quality, such as volume, then strength, then peaking for a test or competition.",
+					"Undulating: the reps and weights change from session to session or week to week, such as heavy, light and medium days in the same week."
+				]
+			},
+			{
+				"heading": "What the research says",
+				"paragraphs": [
+					"A 2017 meta-analysis by Williams and colleagues found that periodized programs produced larger gains in maximal strength than non-periodized ones. For muscle growth, a 2022 meta-analysis by Moesgaard and colleagues found no clear difference when total volume was the same. Planning helps strength most; for size, doing enough hard sets matters more than how you arrange them."
+				]
+			},
+			{
+				"heading": "Keeping it simple",
+				"paragraphs": [
+					"You don’t need a coach’s spreadsheet. Many popular programs already have periodization built in: 5/3/1 cycles through weeks of fives, threes and a top set, the Texas Method has heavy, light and record days, and a deload week every month or two is a simple form of planned variation."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"Smart Progression sets your next weights and reps from what you actually lifted, so the gradual, week-to-week part of a plan happens on its own. Training Readiness and Training Balance show when recovery is lagging, which is when a planned lighter week pays off."
+				]
+			}
+		],
+		"sources": [
+			"Williams TD, Tolusso DV, Fedewa MV, Esco MR. Comparison of periodized and non-periodized resistance training on maximal strength: a meta-analysis. <em>Sports Med</em>. 2017;47(10):2083–2100.",
+			"Moesgaard L, Beck MM, Christiansen L, Aagaard P, Lundbye-Jensen J. Effects of periodization on strength and muscle hypertrophy in volume-equated resistance training programs: a systematic review and meta-analysis. <em>Sports Med</em>. 2022;52(7):1647–1666."
+		],
+		"terms": [
+			"periodization",
+			"mesocycle",
+			"linear-progression",
+			"deload"
+		],
+		"links": [
+			"program:5-3-1",
+			"program:texas-method",
+			"feature:progression",
+			"feature:readiness",
+			"feature:balance"
+		],
+		"faq": [
+			{ "q": "Do beginners need periodization?", "a": "Not much. Beginners progress by adding weight almost every session, which is a simple linear plan. Planned phases matter more once weekly progress slows." },
+			{ "q": "What is a mesocycle?", "a": "A block of training, usually three to six weeks, aimed at one goal, often ending with a deload before the next block." },
+			{ "q": "Which model is best?", "a": "For strength, any planned variation seems to beat none, and no single model clearly wins. Pick the one that fits your schedule and goal." }
+		]
+	},
+	"rest-between-sets": {
+		"title": "How long to rest between sets",
+		"description": "How long to rest between sets for strength, muscle growth and endurance, what the research shows about short and long rest, and when shorter rest makes sense.",
+		"lead": "Rest between sets decides how much you can lift on the next one. Too little and your reps drop; enough and every set counts. For most strength and muscle work, that means a couple of minutes or more on big lifts.",
+		"sections": [
+			{
+				"heading": "Why rest matters",
+				"paragraphs": [
+					"During a hard set your muscles use up fast energy stores and build up fatigue. Rest lets most of that recover, so the next set can be close to the last in weight and reps. Cut it short and you do less total work."
+				]
+			},
+			{
+				"heading": "What the research says",
+				"paragraphs": [
+					"In a 2016 study by Schoenfeld and colleagues, trained men who rested three minutes between sets gained more strength and more muscle than those who rested one minute, doing the same exercises and sets. A 2018 review by Grgic and colleagues found that for strength, rest of two minutes or more generally works better than shorter rest."
+				]
+			},
+			{
+				"heading": "Practical rest times",
+				"paragraphs": [
+					"As a starting point:"
+				],
+				"list": [
+					"Heavy compound lifts (squat, bench, deadlift) for strength: 3 to 5 minutes.",
+					"Compound lifts for muscle growth: 2 to 3 minutes.",
+					"Isolation exercises such as curls or lateral raises: 1 to 2 minutes.",
+					"Warm-up sets: as long as it takes to load the bar."
+				]
+			},
+			{
+				"heading": "When shorter rest makes sense",
+				"paragraphs": [
+					"Short rest saves time and raises your heart rate, which is useful when time is tight or the goal is fitness rather than maximum strength. Supersets of exercises for different muscles let you rest one muscle while working another, so you save time without cutting rest for either."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"On Apple Watch the rest timer starts the moment you log a set, next to your heart rate, so you can see when you’ve recovered instead of guessing. Templates can include supersets for the days you want to save time."
+				]
+			}
+		],
+		"sources": [
+			"Schoenfeld BJ, Pope ZK, Benik FM, et al. Longer interset rest periods enhance muscle strength and hypertrophy in resistance-trained men. <em>J Strength Cond Res</em>. 2016;30(7):1805–1812.",
+			"Grgic J, Schoenfeld BJ, Skrepnik M, Davies TB, Mikulic P. Effects of rest interval duration in resistance training on measures of muscular strength: a systematic review. <em>Sports Med</em>. 2018;48(1):137–151."
+		],
+		"terms": [
+			"working-set",
+			"superset",
+			"compound-exercise",
+			"isolation-exercise"
+		],
+		"links": [
+			"page:/apple-watch",
+			"tool:warmUp",
+			"feature:readiness"
+		],
+		"faq": [
+			{ "q": "Is 60 seconds of rest enough?", "a": "For isolation exercises, often yes. For heavy squats, presses and deadlifts, one minute usually costs you reps on the next set." },
+			{ "q": "Does longer rest make a workout less effective?", "a": "No. It makes the workout longer, but each set is heavier or has more reps, which is what drives strength and muscle gains." },
+			{ "q": "Should I rest longer when I’m tired?", "a": "Yes. Rest until you feel ready to repeat the last set with good form; the time it takes varies from day to day." }
+		]
+	},
+	"rep-ranges": {
+		"title": "How many reps to build muscle and strength",
+		"description": "How many reps per set to build muscle, strength or endurance, why sets of 5 to 30 can all grow muscle when taken close to failure, and how to choose a rep range.",
+		"lead": "For muscle growth, the number of reps matters less than once thought: light and heavy sets both work when they’re taken close to failure. For maximum strength, heavier sets with fewer reps work best.",
+		"sections": [
+			{
+				"heading": "The old idea",
+				"paragraphs": [
+					"The classic advice splits reps into zones: 1 to 5 for strength, 8 to 12 for muscle and 15 or more for endurance. The zones point in the right direction, but research since then shows the lines between them are much softer."
+				]
+			},
+			{
+				"heading": "What the research says",
+				"paragraphs": [
+					"A 2017 meta-analysis by Schoenfeld and colleagues compared low-load and high-load training. Both built similar amounts of muscle when sets went close to failure, while heavy loads built more maximal strength. A 2021 review by the same group concluded that muscle grows across a wide range of loads, from about 30% of your one rep max upwards."
+				]
+			},
+			{
+				"heading": "Choosing your rep range",
+				"paragraphs": [
+					"Practical guidelines:"
+				],
+				"list": [
+					"For strength: most work at 1 to 6 reps on the main lifts.",
+					"For muscle: anywhere from about 6 to 30 reps, as long as the last reps are hard.",
+					"Use lower reps on big compound lifts and higher reps on isolation exercises, where heavy loads are awkward.",
+					"Leave one to three reps in reserve on most sets rather than grinding to failure every time."
+				]
+			},
+			{
+				"heading": "Why ranges help",
+				"paragraphs": [
+					"Working in a range, such as 8 to 12, makes progress simple: add reps at the same weight until you reach the top on every set, then add weight. This is double progression, and it works for almost any exercise."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"Smart Progression reads what you lifted last time and sets your next target, adding reps or weight when you’ve earned it. Your one rep max estimates show whether heavier, lower-rep work is moving your strength."
+				]
+			}
+		],
+		"sources": [
+			"Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. <em>J Strength Cond Res</em>. 2017;31(12):3508–3523.",
+			"Schoenfeld BJ, Grgic J, Van Every DW, Plotkin DL. Loading recommendations for muscle strength, hypertrophy, and local endurance: a re-examination of the repetition continuum. <em>Sports</em>. 2021;9(2):32."
+		],
+		"terms": [
+			"rep-range",
+			"hypertrophy",
+			"double-progression",
+			"muscular-failure"
+		],
+		"links": [
+			"feature:progression",
+			"tool:oneRepMax",
+			"tool:rpe"
+		],
+		"faq": [
+			{ "q": "Is 8 to 12 reps best for muscle growth?", "a": "It’s a convenient range, not a magic one. Sets of 5 or 25 build similar muscle when they end close to failure." },
+			{ "q": "Do I need heavy weights to get strong?", "a": "Yes, for maximum strength. Lifting heavy is a skill, and sets of 1 to 6 practise it in a way that light sets don’t." },
+			{ "q": "How close to failure should I go?", "a": "Most sets should end with one to three reps left in the tank. Going all the way to failure on every set adds fatigue without much extra growth." }
+		]
+	},
+	"supersets": {
+		"title": "Supersets: what they are and how to use them",
+		"description": "What supersets are, the main types (antagonist, same-muscle and upper/lower pairs), what the research says about saving time, and how to build them into a workout.",
+		"lead": "A superset is two exercises done back to back with little or no rest between them, then a rest before the next round. Done well, supersets cut workout time without cutting the work.",
+		"sections": [
+			{
+				"heading": "Types of superset",
+				"paragraphs": [
+					"The pairing changes what a superset does:"
+				],
+				"list": [
+					"Opposing muscles: a push and a pull, such as bench press and rows, or curls and triceps pushdowns. One muscle rests while the other works.",
+					"Upper and lower body: a press with a lunge or a leg curl, which spreads the fatigue across the whole body.",
+					"Same muscle: two exercises for one muscle, such as a press then a fly. Harder, and usually used to finish a muscle off."
+				]
+			},
+			{
+				"heading": "What the research says",
+				"paragraphs": [
+					"In a 2017 study by Weakley and colleagues, the same exercises done as supersets took much less time than traditional sets, with a higher training intensity per minute and more perceived effort. The total work was the same; it was simply packed into fewer minutes."
+				]
+			},
+			{
+				"heading": "How to use them",
+				"paragraphs": [
+					"Supersets work best for accessory exercises and for pairs that don’t compete for the same muscles or the same equipment. Keep the heaviest lifts, like squats and deadlifts, as straight sets with full rest, where every rep counts."
+				]
+			},
+			{
+				"heading": "Common mistakes",
+				"paragraphs": [
+					"Pairing two exercises that tire the same muscle by accident, such as rows and curls, costs you reps on the second. Choosing exercises at opposite ends of a busy gym turns a time-saver into a wait."
+				]
+			},
+			{
+				"heading": "How eassy helps",
+				"paragraphs": [
+					"You can build supersets into your own templates and reuse them whenever you train. On Apple Watch the rest timer starts as soon as you log a set, so you can keep your rest between rounds honest."
+				]
+			}
+		],
+		"sources": [
+			"Weakley JJS, Till K, Read DB, et al. The effects of traditional, superset, and tri-set resistance training structures on perceived intensity and physiological responses. <em>Eur J Appl Physiol</em>. 2017;117(9):1877–1889."
+		],
+		"terms": [
+			"superset",
+			"drop-set",
+			"isolation-exercise",
+			"accessory-exercise"
+		],
+		"links": [
+			"page:/free-workout-tracker",
+			"program:push-pull-legs",
+			"program:4-day-split"
+		],
+		"faq": [
+			{ "q": "Are supersets good for building muscle?", "a": "Yes, as long as the total number of hard sets stays the same. They don’t build more muscle on their own; they let you fit the same work into less time." },
+			{ "q": "How long should I rest after a superset?", "a": "About as long as you’d rest after a normal set of the harder exercise, often one and a half to three minutes." },
+			{ "q": "What is the difference between a superset and a drop set?", "a": "A superset pairs two different exercises. A drop set continues one exercise at a lighter weight straight after reaching failure." }
+		]
 	}
 }
