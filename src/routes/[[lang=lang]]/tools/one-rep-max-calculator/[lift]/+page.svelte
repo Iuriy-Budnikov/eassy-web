@@ -85,7 +85,7 @@
 			</ol>
 			<p class="more">{@html m().oneRepMax.variant.more.replace('{href}', href(ONE_REP_MAX_PATH))}</p>
 			<p class="more">
-				<a class="link" href={href(`/exercises/${LIFT_EXERCISES[lift.slug]}`)}>{m().exercises.form}</a>
+				<a class="link" href={href(`/exercises/${LIFT_EXERCISES[lift.slug]}`)} data-sveltekit-reload>{m().exercises.form}</a>
 			</p>
 		</div>
 	</section>

@@ -101,6 +101,7 @@
 		{ name: fill(t.link, { name: e.name }), path }
 	]}
 	{jsonLd}
+	reload
 	placement="exercise-alternatives"
 >
 	<article>

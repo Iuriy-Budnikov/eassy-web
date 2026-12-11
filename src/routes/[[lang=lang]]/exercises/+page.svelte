@@ -47,6 +47,7 @@
 		{ name: t.hub.crumb, path: href('/exercises') }
 	]}
 	{jsonLd}
+	reload
 	placement="exercises-hub"
 >
 	<header class="hero">

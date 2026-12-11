@@ -68,6 +68,7 @@
 		{ name: title, path }
 	]}
 	{jsonLd}
+	reload
 	{placement}
 >
 	<header class="hero">

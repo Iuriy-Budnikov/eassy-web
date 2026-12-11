@@ -42,13 +42,13 @@
 				<span aria-hidden="true">·</span>
 				<a href={href('/tools')}>{t.tools}</a>
 				<span aria-hidden="true">·</span>
-				<a href={href('/exercises')}>{m().exercises.hub.crumb}</a>
+				<a href={href('/exercises')} data-sveltekit-reload>{m().exercises.hub.crumb}</a>
 				<span aria-hidden="true">·</span>
-				<a href={href('/programs')}>{m().programs.hub.crumb}</a>
+				<a href={href('/programs')} data-sveltekit-reload>{m().programs.hub.crumb}</a>
 				<span aria-hidden="true">·</span>
-				<a href={href('/guides')}>{m().guides.hub.crumb}</a>
+				<a href={href('/guides')} data-sveltekit-reload>{m().guides.hub.crumb}</a>
 				<span aria-hidden="true">·</span>
-				<a href={href('/glossary')}>{m().glossary.hub.crumb}</a>
+				<a href={href('/glossary')} data-sveltekit-reload>{m().glossary.hub.crumb}</a>
 				<span aria-hidden="true">·</span>
 				<a href={href('/compare')}>{m().compare.hub.crumb}</a>
 			</div>

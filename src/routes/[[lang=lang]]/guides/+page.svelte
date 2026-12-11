@@ -33,6 +33,7 @@
 		{ name: t.hub.crumb, path: href('/guides') }
 	]}
 	{jsonLd}
+	reload
 	placement="guides-hub"
 >
 	<header class="hero">

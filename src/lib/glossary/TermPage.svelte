@@ -39,6 +39,7 @@
 		{ name: t.term, path }
 	]}
 	{jsonLd}
+	reload
 	placement="glossary-term"
 >
 	<article>

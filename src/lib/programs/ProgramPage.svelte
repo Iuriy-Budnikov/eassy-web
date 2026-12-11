@@ -48,6 +48,7 @@
 		{ name: p.title, path }
 	]}
 	{jsonLd}
+	reload
 	placement="program"
 >
 	<header class="hero">

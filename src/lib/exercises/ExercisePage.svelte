@@ -128,6 +128,7 @@
 		{ name: e.name, path }
 	]}
 	{jsonLd}
+	reload
 	index={e.indexed}
 	placement="exercise"
 >

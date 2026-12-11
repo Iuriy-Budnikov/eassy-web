@@ -22,6 +22,7 @@
 		crumbs,
 		jsonLd = [],
 		index = true,
+		reload = false,
 		placement,
 		children
 	}: {
@@ -32,6 +33,12 @@
 		jsonLd?: object[];
 		/** False for a page kept out of search (an unindexed exercise). */
 		index?: boolean;
+		/**
+		 * Every link on the page is a full page load: for the pages whose data
+		 * comes from a server load, which ship without __data.json
+		 * (scripts/strip-page-data.mjs).
+		 */
+		reload?: boolean;
 		/** App Store click placement for analytics, e.g. "tool-1rm". */
 		placement: string;
 		children: Snippet;
@@ -78,6 +85,7 @@
 	{@html `<script type="application/ld+json">${ldJson}<\/script>`}
 </svelte:head>
 
+<div class="shell" data-sveltekit-reload={reload ? '' : undefined}>
 <SiteHeader />
 
 <div class="page">
@@ -108,8 +116,13 @@
 </div>
 
 <Footer />
+</div>
 
 <style>
+	.shell {
+		display: contents;
+	}
+
 	/* As wide as the homepage's sections; each page sets its own measure. */
 	.page {
 		max-width: var(--width-page);

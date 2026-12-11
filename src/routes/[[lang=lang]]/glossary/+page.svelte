@@ -33,6 +33,7 @@
 		{ name: g.hub.crumb, path: href('/glossary') }
 	]}
 	{jsonLd}
+	reload
 	placement="glossary-hub"
 >
 	<header class="hero">

@@ -52,6 +52,7 @@
 		{ name: g.title, path }
 	]}
 	{jsonLd}
+	reload
 	placement="guide"
 >
 	<article>

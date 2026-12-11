@@ -10,7 +10,7 @@
 	let { terms }: { terms: { id: string; label: string }[] } = $props();
 </script>
 
-<p class="terms">
+<p class="terms" data-sveltekit-reload>
 	<a href={href('/glossary')}>{m().glossary.hub.crumb}</a>:
 	{#each terms as t, i (t.id)}
 		{#if i}<span aria-hidden="true"> · </span>{/if}<a href={href(termPath(t.id))}>{t.label}</a>
