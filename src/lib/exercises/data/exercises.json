@@ -558,10 +558,6 @@
 			{
 				"muscle": "Obliques",
 				"activation": 5
-			},
-			{
-				"muscle": "Abs",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -4170,10 +4166,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 7
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 5
 			}
 		],
 		"reps": {
@@ -4803,10 +4795,6 @@
 			{
 				"muscle": "Calves",
 				"activation": 10
-			},
-			{
-				"muscle": "Calves",
-				"activation": 4
 			},
 			{
 				"muscle": "Hamstrings",
@@ -11750,10 +11738,6 @@
 			{
 				"muscle": "Obliques",
 				"activation": 5
-			},
-			{
-				"muscle": "Abs",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -12089,10 +12073,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Traps",
@@ -13093,10 +13073,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
 				"muscle": "Chest",
 				"activation": 4
 			},
@@ -13915,10 +13891,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 8
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 5
 			},
 			{
 				"muscle": "Shoulders",
@@ -14754,10 +14726,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Traps",
@@ -15964,10 +15932,6 @@
 			{
 				"muscle": "Biceps",
 				"activation": 10
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 7
 			},
 			{
 				"muscle": "Forearms",
@@ -21416,10 +21380,6 @@
 			{
 				"muscle": "Hip Flexors",
 				"activation": 5
-			},
-			{
-				"muscle": "Abs",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -27985,10 +27945,6 @@
 			{
 				"muscle": "Biceps",
 				"activation": 7
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -31438,10 +31394,6 @@
 			{
 				"muscle": "Obliques",
 				"activation": 6
-			},
-			{
-				"muscle": "Abs",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -31608,10 +31560,6 @@
 			{
 				"muscle": "Chest",
 				"activation": 6
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Traps",
@@ -34038,10 +33986,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 4
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			}
@@ -35160,10 +35104,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 3
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 2
 			}
 		],
 		"reps": {
@@ -35725,10 +35665,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 6
 			},
 			{
 				"muscle": "Traps",
@@ -36764,10 +36700,6 @@
 			{
 				"muscle": "Triceps",
 				"activation": 6
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Forearms",
@@ -38392,10 +38324,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 7
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			}
@@ -39577,10 +39505,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			}
@@ -39836,14 +39760,6 @@
 			{
 				"muscle": "Biceps",
 				"activation": 9
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 7
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 6
 			},
 			{
 				"muscle": "Forearms",
@@ -45857,10 +45773,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 4
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 3
 			}
 		],
 		"reps": {
@@ -46550,10 +46462,6 @@
 			{
 				"muscle": "Abductors",
 				"activation": 7
-			},
-			{
-				"muscle": "Glutes",
-				"activation": 5
 			},
 			{
 				"muscle": "Abs",
@@ -50634,10 +50542,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			},
@@ -51733,10 +51637,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 6
 			},
 			{
 				"muscle": "Traps",
@@ -55612,10 +55512,6 @@
 				"activation": 8
 			},
 			{
-				"muscle": "Glutes",
-				"activation": 5
-			},
-			{
 				"muscle": "Abs",
 				"activation": 3
 			}
@@ -55879,16 +55775,8 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 3
 			},
 			{
 				"muscle": "Abs",
@@ -56241,10 +56129,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 8
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -58207,10 +58091,6 @@
 			{
 				"muscle": "Glutes",
 				"activation": 10
-			},
-			{
-				"muscle": "Glutes",
-				"activation": 6
 			},
 			{
 				"muscle": "Abs",
@@ -64433,14 +64313,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 4
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 3
-			},
-			{
 				"muscle": "Traps",
 				"activation": 2
 			}
@@ -66731,10 +66603,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Traps",
-				"activation": 7
-			},
-			{
 				"muscle": "Shoulders",
 				"activation": 4
 			}
@@ -66904,10 +66772,6 @@
 			{
 				"muscle": "Hip Flexors",
 				"activation": 4
-			},
-			{
-				"muscle": "Glutes",
-				"activation": 3
 			}
 		],
 		"reps": {
@@ -79739,10 +79603,6 @@
 			{
 				"muscle": "Calves",
 				"activation": 10
-			},
-			{
-				"muscle": "Calves",
-				"activation": 7
 			}
 		],
 		"reps": {
@@ -81644,10 +81504,6 @@
 			},
 			{
 				"muscle": "Abs",
-				"activation": 4
-			},
-			{
-				"muscle": "Glutes",
 				"activation": 4
 			},
 			{
@@ -86022,10 +85878,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			},
@@ -87721,10 +87573,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
 				"muscle": "Chest",
 				"activation": 4
 			},
@@ -88767,10 +88615,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			},
@@ -88935,10 +88779,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Traps",
@@ -90508,10 +90348,6 @@
 			{
 				"muscle": "Triceps",
 				"activation": 6
-			},
-			{
-				"muscle": "Chest",
-				"activation": 5
 			},
 			{
 				"muscle": "Biceps",
@@ -93237,10 +93073,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Glutes",
-				"activation": 6
-			},
-			{
 				"muscle": "Abs",
 				"activation": 4
 			},
@@ -93860,10 +93692,6 @@
 				"activation": 7
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
 				"muscle": "Triceps",
 				"activation": 4
 			}
@@ -94156,10 +93984,6 @@
 			{
 				"muscle": "Triceps",
 				"activation": 9
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 7
 			},
 			{
 				"muscle": "Chest",
@@ -96937,10 +96761,6 @@
 			{
 				"muscle": "Abs",
 				"activation": 3
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 2
 			}
 		],
 		"reps": {
@@ -98123,10 +97943,6 @@
 			{
 				"muscle": "Biceps",
 				"activation": 8
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 5
 			}
 		],
 		"reps": {
@@ -98195,10 +98011,6 @@
 			{
 				"muscle": "Calves",
 				"activation": 10
-			},
-			{
-				"muscle": "Calves",
-				"activation": 6
 			}
 		],
 		"reps": {
@@ -98829,10 +98641,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 7
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Lower Back",
@@ -116347,10 +116155,6 @@
 				"activation": 4
 			},
 			{
-				"muscle": "Abs",
-				"activation": 3
-			},
-			{
 				"muscle": "Lower Back",
 				"activation": 2
 			}
@@ -116933,10 +116737,6 @@
 			{
 				"muscle": "Abs",
 				"activation": 6
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Obliques",
@@ -123112,10 +122912,6 @@
 				"activation": 6
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
 				"muscle": "Biceps",
 				"activation": 3
 			}
@@ -125520,10 +125316,6 @@
 			{
 				"muscle": "Chest",
 				"activation": 5
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -127150,10 +126942,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 4
 			},
@@ -127590,10 +127378,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 4
-			},
-			{
-				"muscle": "Traps",
-				"activation": 3
 			}
 		],
 		"reps": {
@@ -127844,10 +127628,6 @@
 			{
 				"muscle": "Triceps",
 				"activation": 7
-			},
-			{
-				"muscle": "Chest",
-				"activation": 5
 			},
 			{
 				"muscle": "Abs",
@@ -128457,10 +128237,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			},
 			{
 				"muscle": "Traps",
@@ -130023,14 +129799,6 @@
 				"activation": 10
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 5
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 4
-			},
-			{
 				"muscle": "Traps",
 				"activation": 3
 			},
@@ -130283,10 +130051,6 @@
 			{
 				"muscle": "Lats",
 				"activation": 7
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 6
 			},
 			{
 				"muscle": "Lower Back",
@@ -130973,10 +130737,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 10
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 8
 			},
 			{
 				"muscle": "Triceps",
@@ -133397,10 +133157,6 @@
 				"activation": 3
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 3
-			},
-			{
 				"muscle": "Biceps",
 				"activation": 2
 			}
@@ -135085,10 +134841,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 10
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -136591,10 +136343,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 8
-			},
-			{
-				"muscle": "Traps",
-				"activation": 6
 			},
 			{
 				"muscle": "Biceps",
@@ -140432,10 +140180,6 @@
 				"activation": 9
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 6
-			},
-			{
 				"muscle": "Traps",
 				"activation": 5
 			},
@@ -141607,10 +141351,6 @@
 			{
 				"muscle": "Lats",
 				"activation": 4
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 3
 			}
 		],
 		"reps": {
@@ -141700,10 +141440,6 @@
 			{
 				"muscle": "Shoulders",
 				"activation": 7
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 6
 			},
 			{
 				"muscle": "Forearms",
@@ -142164,10 +141900,6 @@
 				"activation": 6
 			},
 			{
-				"muscle": "Abs",
-				"activation": 5
-			},
-			{
 				"muscle": "Shoulders",
 				"activation": 4
 			}
@@ -142402,14 +142134,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 9
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 5
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -151689,14 +151413,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 8
-			},
-			{
-				"muscle": "Biceps",
-				"activation": 6
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 4
 			}
 		],
 		"reps": {
@@ -151930,10 +151646,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 10
-			},
-			{
-				"muscle": "Traps",
-				"activation": 7
 			},
 			{
 				"muscle": "Shoulders",
@@ -153078,10 +152790,6 @@
 			{
 				"muscle": "Traps",
 				"activation": 9
-			},
-			{
-				"muscle": "Traps",
-				"activation": 6
 			},
 			{
 				"muscle": "Lats",
@@ -155022,10 +154730,6 @@
 				"activation": 9
 			},
 			{
-				"muscle": "Shoulders",
-				"activation": 7
-			},
-			{
 				"muscle": "Forearms",
 				"activation": 4
 			},
@@ -156590,10 +156294,6 @@
 			{
 				"muscle": "Triceps",
 				"activation": 6
-			},
-			{
-				"muscle": "Shoulders",
-				"activation": 5
 			}
 		],
 		"reps": {
@@ -158563,10 +158263,6 @@
 			{
 				"muscle": "Forearms",
 				"activation": 10
-			},
-			{
-				"muscle": "Forearms",
-				"activation": 4
 			}
 		],
 		"reps": {

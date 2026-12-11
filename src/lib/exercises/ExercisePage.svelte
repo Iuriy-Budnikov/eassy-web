@@ -204,7 +204,7 @@
 		<h2 class="h-section" id="muscles-title">{t.muscles}</h2>
 		<p class="note">{t.musclesLead}</p>
 		<ul class="muscles">
-			{#each e.muscles as muscle (muscle.name)}
+			{#each e.muscles as muscle, i (i)}
 				<li>
 					<span class="muscle">{muscle.name}</span>
 					<span class="bar" aria-hidden="true"

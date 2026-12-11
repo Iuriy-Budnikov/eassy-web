@@ -190,7 +190,14 @@ const exercises = chosen.map((e) => {
 		difficulty: e.difficulty?.[0] ?? null,
 		goals: e.goals ?? [],
 		equipment: e.equipment,
-		muscles: e.muscleBreakdown,
+		// The app lists some muscles twice (Crunch: Abs, Obliques, Abs); keep
+		// each once, where it first appears, at its highest activation.
+		muscles: e.muscleBreakdown.reduce((kept, m) => {
+			const seen = kept.find((k) => k.muscle === m.muscle);
+			if (seen) seen.activation = Math.max(seen.activation, m.activation);
+			else kept.push({ ...m });
+			return kept;
+		}, []),
 		reps: e.repRange ?? null,
 		rest: e.restBetweenSets ?? null,
 		// The app's English; the site's own translations are in ../i18n.
