@@ -5,6 +5,7 @@
 	import AppCard from './AppCard.svelte';
 	import {
 		ALTERNATIVES,
+		datedDescription,
 		app,
 		lastChecked,
 		listKey,
@@ -59,7 +60,7 @@
 
 <SearchPage
 	title={fill(t.meta.title, { name })}
-	description={fill(t.meta.description, { name, date })}
+	description={datedDescription(t.meta.description, { name, date })}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: tc.hub.crumb, path: href('/compare') },

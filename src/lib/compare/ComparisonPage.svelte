@@ -4,6 +4,7 @@
 	import { absolute } from '$lib/search/site';
 	import {
 		ALTERNATIVES,
+		datedDescription,
 		app,
 		longDate,
 		factKey,
@@ -58,7 +59,7 @@
 
 <SearchPage
 	title={fill(t.meta.title, { name })}
-	description={fill(t.meta.description, { name, date })}
+	description={datedDescription(t.meta.description, { name, date })}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: t.hub.crumb, path: href('/compare') },

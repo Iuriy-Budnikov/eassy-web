@@ -3,7 +3,7 @@
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 	import AppCard from './AppCard.svelte';
-	import { app, lastChecked, longDate, ROUNDUPS, type RoundupId } from '.';
+	import { app, datedDescription, lastChecked, longDate, ROUNDUPS, type RoundupId } from '.';
 
 	/**
 	 * A Roundup (GLOSSARY.md): the apps for one need, ranked from the
@@ -43,7 +43,7 @@
 
 <SearchPage
 	title={item.meta.title}
-	description={fill(item.meta.description, { date })}
+	description={datedDescription(item.meta.description, { date })}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: tc.hub.crumb, path: href('/compare') },

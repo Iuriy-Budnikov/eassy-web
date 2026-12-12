@@ -1,4 +1,4 @@
-import { href, type Lang } from '$lib/i18n';
+import { fit, href, type Lang } from '$lib/i18n';
 
 import { COMPETITOR_NAMES, type CompetitorId } from './ids';
 import type { App, Fact, FactKey } from './types';
@@ -88,4 +88,13 @@ export function sourceLink(url: string) {
 	const own = /^https:\/\/eassy\.app(\/[^?#]*)?$/.exec(url);
 	if (own) return { href: href(own[1] ?? '/') };
 	return { href: url, rel: 'nofollow noopener', target: '_blank' };
+}
+
+/**
+ * A page description that ends on when the facts were checked ("Last checked
+ * {date}."): without that sentence when it would run past 160 characters. The
+ * page itself still shows the date.
+ */
+export function datedDescription(template: string, vars: Record<string, string>) {
+	return fit([template, template.replace(/\s+[^.]*\{date\}\.$/, '')], vars, 160);
 }
