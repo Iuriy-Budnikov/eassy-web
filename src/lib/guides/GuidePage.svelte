@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PageDates } from '$lib/server/dates';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { termPath } from '$lib/glossary';
@@ -14,7 +15,7 @@
 	 * questions, its sources, the terms it covers and the tools, Feature
 	 * landings and Exercise pages it relates to. Article and FAQPage JSON-LD.
 	 */
-	let { guide: g }: { guide: Guide } = $props();
+	let { guide: g, dates = {} }: { guide: Guide; dates?: PageDates } = $props();
 
 	const t = $derived(m().guides);
 	const path = $derived(href(guidePath(g.id)));
@@ -25,6 +26,7 @@
 		{
 			'@context': 'https://schema.org',
 			'@type': 'Article',
+			...dates,
 			headline: g.title,
 			description: g.description,
 			inLanguage: LANGUAGES[lang()].tag,

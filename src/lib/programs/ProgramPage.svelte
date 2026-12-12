@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PageDates } from '$lib/server/dates';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { fill, href, m, plural } from '$lib/i18n';
@@ -13,7 +14,7 @@
 	 * Exercise pages), how to progress, questions and the program's source.
 	 * ExercisePlan and FAQPage JSON-LD.
 	 */
-	let { program: p }: { program: Program } = $props();
+	let { program: p, dates = {} }: { program: Program; dates?: PageDates } = $props();
 
 	const t = $derived(m().programs);
 	const path = $derived(href(programPath(p.id)));
@@ -23,6 +24,7 @@
 		{
 			'@context': 'https://schema.org',
 			'@type': 'ExercisePlan',
+			...dates,
 			name: p.title,
 			description: p.description,
 			url: absolute(path),

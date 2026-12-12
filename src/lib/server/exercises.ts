@@ -62,9 +62,20 @@ const FILES = import.meta.glob<Record<string, Ours>>('../exercises/i18n/*/*.json
 	import: 'default'
 });
 const I18N: Record<string, Record<string, Ours>> = {};
+/** Which file holds each exercise's translation, per language, for its page's dates. */
+const SOURCE: Record<string, Record<string, string>> = {};
 for (const [file, entries] of Object.entries(FILES)) {
 	const lang = file.split('/').at(-2)!;
 	Object.assign((I18N[lang] ??= {}), entries);
+	for (const slug of Object.keys(entries)) {
+		(SOURCE[lang] ??= {})[slug] = file.replace('../', 'src/lib/');
+	}
+}
+
+/** The files an Exercise page is built from, from the repo root. */
+export function exerciseFiles(slug: string, lang: Lang): string[] {
+	const own = SOURCE[lang]?.[slug];
+	return ['src/lib/exercises/data/exercises.json', ...(own ? [own] : [])];
 }
 
 /**

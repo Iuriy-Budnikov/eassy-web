@@ -7,10 +7,10 @@
 
 {#if data.kind === 'muscle'}
 	{#key data.muscleGuide.muscle}
-		<MuscleGuidePage guide={data.muscleGuide} />
+		<MuscleGuidePage guide={data.muscleGuide} dates={data.dates} />
 	{/key}
 {:else}
 	{#key data.guide.id}
-		<GuidePage guide={data.guide} />
+		<GuidePage guide={data.guide} dates={data.dates} />
 	{/key}
 {/if}

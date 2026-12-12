@@ -5,5 +5,5 @@
 </script>
 
 {#key data.program.id}
-	<ProgramPage program={data.program} />
+	<ProgramPage program={data.program} dates={data.dates} />
 {/key}

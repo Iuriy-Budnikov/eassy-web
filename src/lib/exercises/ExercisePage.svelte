@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PageDates } from '$lib/server/dates';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { fill, fit, href, lang, LANGUAGES, m, num } from '$lib/i18n';
@@ -22,12 +23,15 @@
 	let {
 		exercise: e,
 		similar,
-		alternatives = false
+		alternatives = false,
+		dates = {}
 	}: {
 		exercise: Exercise;
 		similar: { slug: string; name: string }[];
 		/** Whether it has an alternatives page. */
 		alternatives?: boolean;
+		/** When its content was first published and last changed (JSON-LD). */
+		dates?: PageDates;
 	} = $props();
 
 	const t = $derived(m().exercises);
@@ -109,6 +113,7 @@
 		{
 			'@context': 'https://schema.org',
 			'@type': 'HowTo',
+			...dates,
 			name: e.name,
 			description: e.description,
 			image: absolute(image(e.slug, 960)),

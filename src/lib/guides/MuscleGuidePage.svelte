@@ -1,4 +1,5 @@
 <script lang="ts">
+	import type { PageDates } from '$lib/server/dates';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { image, musclePath, type Muscle } from '$lib/exercises';
@@ -14,8 +15,10 @@
 	 * Article, ItemList and FAQPage JSON-LD.
 	 */
 	let {
-		guide: g
+		guide: g,
+		dates = {}
 	}: {
+		dates?: PageDates;
 		guide: {
 			muscle: string;
 			slug: string;
@@ -47,6 +50,7 @@
 		{
 			'@context': 'https://schema.org',
 			'@type': 'Article',
+			...dates,
 			headline: g.title,
 			description: g.description,
 			inLanguage: LANGUAGES[lang()].tag,

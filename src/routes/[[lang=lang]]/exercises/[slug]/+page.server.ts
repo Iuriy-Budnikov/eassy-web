@@ -2,7 +2,8 @@ import { error } from '@sveltejs/kit';
 
 import { isLang } from '$lib/i18n/languages';
 import ALTERNATIVES from '$lib/exercises/data/alternatives.json';
-import { EXERCISE_SLUGS, exercise, similar } from '$lib/server/exercises';
+import { pageDates } from '$lib/server/dates';
+import { EXERCISE_SLUGS, exercise, exerciseFiles, similar } from '$lib/server/exercises';
 import { exercisesNav } from '$lib/server/section-nav';
 
 import type { EntryGenerator } from './$types';
@@ -21,6 +22,7 @@ export const load = async ({ params }: { params: { lang?: string; slug: string }
 		exercise: found,
 		similar: similar(params.slug, lang),
 		alternatives: params.slug in ALTERNATIVES.pages,
+		dates: await pageDates(...exerciseFiles(params.slug, lang)),
 		nav: await exercisesNav(lang, { muscle: found.main })
 	};
 };
