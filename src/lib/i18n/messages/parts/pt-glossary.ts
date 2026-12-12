@@ -14,7 +14,7 @@ export default {
 	},
 	meta: {
 		title: '{term}: o que significa — eassy',
-		descriptions: ['{short} O que significa no treino de força e termos relacionados.', '{short}']
+		descriptions: ['{short} O que significa no treino de força, porque importa e termos relacionados.', '{short} O que significa no treino de força e termos relacionados.', '{short} O que significa na prática.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Ler o guia: {title}',

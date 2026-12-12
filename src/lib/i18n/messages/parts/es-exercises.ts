@@ -35,6 +35,7 @@ export default {
 		],
 		descriptions: [
 			'Cómo hacer {name}: la técnica paso a paso, los músculos que trabaja, claves de técnica y errores frecuentes, de la biblioteca de ejercicios de la app eassy.',
+			'Cómo hacer {name}: la técnica paso a paso, los músculos que trabaja, claves de técnica y errores frecuentes, en la app eassy.',
 			'Cómo hacer {name}: la técnica paso a paso, los músculos que trabaja, claves de técnica y errores frecuentes.',
 			'Cómo hacer {name}: la técnica paso a paso, los músculos que trabaja y errores frecuentes.',
 		]
@@ -183,6 +184,7 @@ export default {
 		metaDescs: [
 			'Alternativas a «{name}» que trabajan los mismos músculos, primero las más parecidas: con mancuernas, en polea, en máquina o sin material, de la biblioteca de ejercicios de eassy.',
 			'Alternativas a «{name}» que trabajan los mismos músculos, primero las más parecidas: con mancuernas, en polea, en máquina o sin material.',
+			'Alternativas a «{name}» que trabajan los mismos músculos, primero las más parecidas, en la app eassy.',
 			'Alternativas a «{name}» que trabajan los mismos músculos, primero las más parecidas.',
 		],
 		lead: '¿La máquina está ocupada, te molesta una articulación o solo quieres variar? Estos ejercicios de la biblioteca de eassy trabajan el mismo músculo principal que «{name}» ({muscle}) y casi todos los de alrededor, primero los más parecidos.',

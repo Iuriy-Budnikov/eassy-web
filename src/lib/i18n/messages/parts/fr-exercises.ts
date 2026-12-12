@@ -35,6 +35,7 @@ export default {
 		],
 		descriptions: [
 			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
+			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, dans l’app eassy.',
 			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes.',
 			'{name} : l’exécution pas à pas, les muscles sollicités et les erreurs fréquentes.',
 		]
@@ -183,6 +184,7 @@ export default {
 		metaDescs: [
 			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel, tirées de la bibliothèque d’exercices d’eassy.',
 			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel.',
+			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord, dans l’app eassy.',
 			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord.',
 		],
 		lead: 'Machine occupée, articulation sensible ou envie de varier ? Ces exercices de la bibliothèque d’eassy sollicitent le même muscle principal que « {name} » ({muscle}) et la plupart des muscles autour, les plus proches d’abord.',

@@ -14,7 +14,7 @@ export default {
 	},
 	meta: {
 		title: '{term}: що це означає — eassy',
-		descriptions: ['{short} Що це означає в силових тренуваннях і які терміни з цим пов’язані.', '{short}']
+		descriptions: ['{short} Що це означає в силових тренуваннях, навіщо це знати і які терміни з цим пов’язані.', '{short} Що це означає в силових тренуваннях і які терміни з цим пов’язані.', '{short} Що це означає на практиці.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Читати посібник: {title}',

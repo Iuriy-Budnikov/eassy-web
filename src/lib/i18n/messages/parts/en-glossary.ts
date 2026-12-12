@@ -15,7 +15,7 @@ export default {
 	meta: {
 		title: '{term}: what it means — eassy',
 		/** The Term page's description, longest first: the definition with this after it, or alone past 160 characters. */
-		descriptions: ['{short} What it means in strength training, with related terms.', '{short}']
+		descriptions: ['{short} What it means in strength training, why it matters, and the related terms.', '{short} What it means in strength training, with related terms.', '{short} What it means in practice.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Read the guide: {title}',

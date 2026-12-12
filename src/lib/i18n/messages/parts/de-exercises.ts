@@ -35,6 +35,7 @@ export default {
 		],
 		descriptions: [
 			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.',
+			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, in der eassy-App.',
 			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler.',
 			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln und typische Fehler.',
 		]
@@ -183,6 +184,7 @@ export default {
 		metaDescs: [
 			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment, aus der Übungsbibliothek von eassy.',
 			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment.',
+			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst, in der eassy-App.',
 			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst.',
 		],
 		lead: 'Gerät besetzt, Gelenk zwickt oder Lust auf Abwechslung? Diese Übungen aus der Bibliothek von eassy trainieren denselben Hauptmuskel wie „{name}“ ({muscle}) und die meisten Muskeln drumherum, die ähnlichsten zuerst.',

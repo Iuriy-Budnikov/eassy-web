@@ -42,6 +42,7 @@ export default {
 		],
 		descriptions: [
 			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes, from the exercise library in the eassy app.',
+			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes, in the eassy app.',
 			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes.',
 			'How to do the {name}: step-by-step form, the muscles it works and common mistakes.',
 		]
@@ -190,6 +191,7 @@ export default {
 		metaDescs: [
 			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment, from eassy’s exercise library.',
 			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment.',
+			'Alternatives to the {name} that work the same muscles, the closest first, in the eassy app.',
 			'Alternatives to the {name} that work the same muscles, the closest first.',
 		],
 		lead: 'Machine taken, a sore joint or just after variety? These exercises from eassy’s library work the same main muscle as the {name} ({muscle}) and most of the muscles around it, the closest match first.',

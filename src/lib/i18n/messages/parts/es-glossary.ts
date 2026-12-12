@@ -14,7 +14,7 @@ export default {
 	},
 	meta: {
 		title: '{term}: qué significa — eassy',
-		descriptions: ['{short} Qué significa en el entrenamiento de fuerza y términos relacionados.', '{short}']
+		descriptions: ['{short} Qué significa en el entrenamiento de fuerza, por qué importa y términos relacionados.', '{short} Qué significa en el entrenamiento de fuerza y términos relacionados.', '{short} Qué significa en la práctica.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Lee la guía: {title}',

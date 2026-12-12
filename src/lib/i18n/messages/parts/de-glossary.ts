@@ -14,7 +14,7 @@ export default {
 	},
 	meta: {
 		title: '{term}: Was bedeutet das? — eassy',
-		descriptions: ['{short} Was das im Krafttraining bedeutet, mit verwandten Begriffen.', '{short}']
+		descriptions: ['{short} Was das im Krafttraining bedeutet, warum es zählt, und verwandte Begriffe.', '{short} Was das im Krafttraining bedeutet, mit verwandten Begriffen.', '{short} Was das in der Praxis heißt.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Zum Ratgeber: {title}',

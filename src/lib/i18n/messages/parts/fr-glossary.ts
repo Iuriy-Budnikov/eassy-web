@@ -14,7 +14,7 @@ export default {
 	},
 	meta: {
 		title: '{term} : définition — eassy',
-		descriptions: ['{short} Ce que ça veut dire en musculation, et les termes qui s’y rattachent.', '{short}']
+		descriptions: ['{short} Ce que ça veut dire en musculation, pourquoi ça compte, et les termes qui s’y rattachent.', '{short} Ce que ça veut dire en musculation, et les termes qui s’y rattachent.', '{short} Ce que ça veut dire en pratique.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Lire le guide : {title}',
