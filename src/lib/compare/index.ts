@@ -1,4 +1,4 @@
-import type { Lang } from '$lib/i18n';
+import { href, type Lang } from '$lib/i18n';
 
 import { COMPETITOR_NAMES, type CompetitorId } from './ids';
 import type { App, Fact, FactKey } from './types';
@@ -77,4 +77,15 @@ export function longDate(iso: string, tag: string): string {
 		year: 'numeric',
 		timeZone: 'UTC'
 	});
+}
+
+/**
+ * A fact's source as link attributes. One of eassy's own pages is an ordinary
+ * internal link, to that page in the reader's language; anyone else's opens
+ * in a new tab and passes no ranking.
+ */
+export function sourceLink(url: string) {
+	const own = /^https:\/\/eassy\.app(\/[^?#]*)?$/.exec(url);
+	if (own) return { href: href(own[1] ?? '/') };
+	return { href: url, rel: 'nofollow noopener', target: '_blank' };
 }

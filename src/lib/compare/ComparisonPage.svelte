@@ -11,6 +11,7 @@
 		lastChecked,
 		listKey,
 		say,
+		sourceLink,
 		type CompetitorId,
 		type Fact
 	} from '.';
@@ -92,9 +93,7 @@
 									{cell.text}
 									<a
 										class="source"
-										href={cell.fact.source}
-										rel="nofollow noopener"
-										target="_blank"
+										{...sourceLink(cell.fact.source)}
 										aria-label={fill(t.sourceFor, { app: cell.app.name, row: row.label })}
 										>{t.source}</a
 									>
@@ -116,7 +115,7 @@
 				{#each them.strengths.filter(known) as f (f.value)}
 					<li class="intro">
 						{say(lang(), listKey(id, 'strengths', them.strengths.indexOf(f)), f)}
-						<a class="source" href={f.source} rel="nofollow noopener" target="_blank">{t.source}</a>
+						<a class="source" {...sourceLink(f.source)}>{t.source}</a>
 					</li>
 				{/each}
 			</ul>
@@ -127,7 +126,7 @@
 				{#each us.strengths as f, i (f.value)}
 					<li class="intro">
 						{say(lang(), listKey('eassy', 'strengths', i), f)}
-						<a class="source" href={f.source}>{t.source}</a>
+						<a class="source" {...sourceLink(f.source)}>{t.source}</a>
 					</li>
 				{/each}
 			</ul>

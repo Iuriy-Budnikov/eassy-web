@@ -10,6 +10,7 @@
 		listKey,
 		longDate,
 		say,
+		sourceLink,
 		type App,
 		type CompetitorId,
 		type Fact,
@@ -80,7 +81,7 @@
 				{#if known(f)}
 					<li class="intro">
 						{say(lang(), listKey(id, 'painPoints', i), f)}
-						<a class="source" href={f.source} rel="nofollow noopener" target="_blank">{tc.source}</a>
+						<a class="source" {...sourceLink(f.source)}>{tc.source}</a>
 					</li>
 				{/if}
 			{/each}

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { APP_STORE_URL } from '$lib';
 	import { fill, href, lang, m } from '$lib/i18n';
-	import { factKey, listKey, say, type App, type Fact, type FactKey } from '.';
+	import { factKey, listKey, say, sourceLink, type App, type Fact, type FactKey } from '.';
 
 	/**
 	 * One app in an Alternatives page or a Roundup: its rank, name, what it
@@ -40,9 +40,7 @@
 						{say(lang(), factKey(app.id, key), f)}
 						<a
 							class="source"
-							href={f.source}
-							rel={ours ? undefined : 'nofollow noopener'}
-							target={ours ? undefined : '_blank'}>{tc.source}</a
+							{...sourceLink(f.source)}>{tc.source}</a
 						>
 					{:else}
 						<span class="unknown">{fill(tc.unknown, { name: app.name })}</span>
