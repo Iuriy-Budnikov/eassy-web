@@ -4,7 +4,7 @@
  */
 export default {
 	meta: {
-		title: 'eassy — Application de musculation pour iPhone et Apple Watch',
+		title: 'eassy — App de musculation pour iPhone et Apple Watch',
 		description:
 			'Application de musculation gratuite pour iPhone et Apple Watch. Enregistre tes séances, comprends ta forme et suis tes progrès dans le temps. Sans compte.',
 		share: 'Suivi de musculation gratuit et épuré pour iPhone et Apple Watch.',

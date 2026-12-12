@@ -10,7 +10,7 @@ export default {
 
 	readiness: {
 		meta: {
-			title: 'Preparación para entrenar: tu recuperación diaria según la VFC y el sueño — eassy',
+			title: 'Preparación para entrenar: recuperación según tu VFC y sueño — eassy',
 			description:
 				'La preparación para entrenar une sueño, VFC, pulso en reposo y carga en una puntuación diaria frente a tu base de 28 días. Gratis en iPhone y Apple Watch.',
 			ldDescription:
@@ -156,7 +156,7 @@ export default {
 
 	balance: {
 		meta: {
-			title: 'Equilibrio de entrenamiento: el ratio agudo:crónico de tu carga de entrenamiento — eassy',
+			title: 'Equilibrio de entrenamiento: ratio agudo:crónico de carga — eassy',
 			description:
 				'El equilibrio de entrenamiento compara tu carga a 7 y a 42 días: Óptimo, Desentrenamiento o riesgo más alto. Gratis en iPhone y Apple Watch.',
 			ldDescription:

@@ -13,7 +13,7 @@ export default {
 	items: {
 		'apple-watch-weightlifting-app': {
 			meta: {
-				title: 'Die besten Krafttraining-Apps für die Apple Watch im Vergleich — eassy',
+				title: 'Die besten Krafttraining-Apps für die Apple Watch — eassy',
 				description:
 					'Die besten Krafttraining-Apps für die Apple Watch, bewertet nach Erfassen am Handgelenk, Training ohne iPhone und Preis, belegt mit den Seiten der Apps selbst. Zuletzt geprüft am {date}.'
 			},
@@ -30,7 +30,7 @@ export default {
 		},
 		'free-workout-tracker': {
 			meta: {
-				title: 'Die besten kostenlosen Trainingstracker fürs iPhone im Vergleich — eassy',
+				title: 'Die besten kostenlosen Trainingstracker fürs iPhone — eassy',
 				description:
 					'Die besten kostenlosen Trainingstracker und Trainingstagebuch-Apps fürs iPhone, bewertet nach Umfang der Gratisversion, Werbung und Kontopflicht, belegt mit den Seiten der Apps selbst. Zuletzt geprüft am {date}.'
 			},

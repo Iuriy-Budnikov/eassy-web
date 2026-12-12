@@ -4,7 +4,7 @@
  */
 export default {
 	meta: {
-		title: 'eassy — Trainingstagebuch-App für Krafttraining & Apple Watch',
+		title: 'eassy — Krafttraining-Tagebuch für iPhone & Apple Watch',
 		description:
 			'Kostenlose Krafttraining-App und Trainingstagebuch für iPhone und Apple Watch. Trainings erfassen, Bereitschaft verstehen, Fortschritt sehen. Ohne Konto.',
 		share: 'Schlichter, kostenloser Krafttraining-Tracker für iPhone und Apple Watch.',

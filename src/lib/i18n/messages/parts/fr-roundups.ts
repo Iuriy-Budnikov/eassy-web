@@ -13,7 +13,7 @@ export default {
 	items: {
 		'apple-watch-weightlifting-app': {
 			meta: {
-				title: 'Meilleures applications de musculation pour Apple Watch : comparatif — eassy',
+				title: 'Meilleures applications de musculation pour Apple Watch — eassy',
 				description:
 					'Les meilleures applications de musculation pour Apple Watch, classées selon le suivi au poignet, l’entraînement sans iPhone et le prix, d’après les pages de chaque app. Vérifié le {date}.'
 			},
@@ -30,7 +30,7 @@ export default {
 		},
 		'free-workout-tracker': {
 			meta: {
-				title: 'Meilleurs carnets d’entraînement gratuits pour iPhone : comparatif — eassy',
+				title: 'Meilleurs carnets d’entraînement gratuits pour iPhone — eassy',
 				description:
 					'Les meilleurs carnets d’entraînement et apps de suivi gratuits pour iPhone, classés selon ce que garde la version gratuite, la publicité et le compte demandé, d’après les pages de chaque app. Vérifié le {date}.'
 			},
@@ -47,7 +47,7 @@ export default {
 		},
 		'gym-app-iphone': {
 			meta: {
-				title: 'Meilleures applications de salle de sport pour iPhone : comparatif — eassy',
+				title: 'Meilleures applications de salle de sport pour iPhone — eassy',
 				description:
 					'Les meilleures apps de salle de sport et de musculation pour iPhone, classées selon le suivi, la planification, la progression, l’Apple Watch et le prix, d’après les pages de chaque app. Vérifié le {date}.'
 			},

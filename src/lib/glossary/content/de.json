@@ -136,7 +136,7 @@
 	},
 	"amrap": {
 		"slug": "amrap",
-		"term": "AMRAP (so viele Wiederholungen wie möglich)",
+		"term": "AMRAP (möglichst viele Wiederholungen)",
 		"short": "Ein Satz, in dem du so viele saubere Wiederholungen machst, wie du schaffst.",
 		"body": [
 			"Ein AMRAP-Satz hat keine feste Wiederholungszahl: Du machst weiter, bis keine saubere Wiederholung mehr geht. Die Zahl, die du erreichst, zeigt, wie stark du an diesem Tag bist.",

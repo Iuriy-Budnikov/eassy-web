@@ -10,7 +10,7 @@ export default {
 
 	readiness: {
 		meta: {
-			title: 'Forme d’entraînement : un score de récupération quotidien d’après la VFC et le sommeil — eassy',
+			title: 'Forme d’entraînement : score de récupération quotidien — eassy',
 			description:
 				'La forme d’entraînement réunit sommeil, VFC, pouls au repos et charge en un score du jour, face à tes 28 derniers jours. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:
@@ -83,7 +83,7 @@ export default {
 
 	progression: {
 		meta: {
-			title: 'Application de surcharge progressive : la progression intelligente — eassy',
+			title: 'App de surcharge progressive : la progression intelligente — eassy',
 			description:
 				'La progression intelligente te propose un peu plus de charge ou de répétitions quand tu l’as mérité, selon tes séances. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:
@@ -156,7 +156,7 @@ export default {
 
 	balance: {
 		meta: {
-			title: 'Équilibre d’entraînement : le ratio aigu:chronique de ta charge d’entraînement — eassy',
+			title: 'Équilibre d’entraînement : ratio de charge aigu:chronique — eassy',
 			description:
 				'L’équilibre d’entraînement compare ta charge à 7 et 42 jours et te classe en Optimal, Désentraînement ou plus à risque. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:

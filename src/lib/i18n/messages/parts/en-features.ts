@@ -17,7 +17,7 @@ export default {
 
 	readiness: {
 		meta: {
-			title: 'Training Readiness: a daily recovery score from HRV and sleep — eassy',
+			title: 'Training Readiness: daily recovery score from HRV and sleep — eassy',
 			description:
 				'Training Readiness turns sleep, HRV, resting heart rate and recent load into one daily score against your 28-day baseline. Free on iPhone and Apple Watch.',
 			ldDescription:

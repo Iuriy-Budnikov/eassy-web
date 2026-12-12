@@ -399,7 +399,7 @@ const es: Messages = {
 	},
 
 	warmUp: {
-		title: 'Calculadora de calentamiento y series de aproximación, en kg y lb — eassy',
+		title: 'Calculadora de calentamiento y series de aproximación — eassy',
 		description:
 			'Introduce tu peso de trabajo y obtén las series de calentamiento desde la barra vacía, redondeadas a tus discos y con los discos por lado. En kg y lb.',
 		ldDescription:
@@ -656,7 +656,7 @@ const es: Messages = {
 		},
 		dots: {
 			name: 'Calculadora DOTS',
-			title: 'Calculadora DOTS: puntuación DOTS de powerlifting, en kg y lb — eassy',
+			title: 'Calculadora DOTS: puntuación DOTS en powerlifting, kg y lb — eassy',
 			description:
 				'Calcula tu puntuación DOTS a partir de tu sexo, tu peso corporal y tu total, con Wilks e IPF GL al lado. Coeficientes publicados, en kg y lb, sin registro.',
 			ldDescription:

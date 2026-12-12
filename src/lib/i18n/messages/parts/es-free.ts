@@ -4,7 +4,7 @@
  */
 export default {
 	meta: {
-		title: 'App gratis para registrar entrenamientos en iPhone y Apple Watch — eassy',
+		title: 'Registro de entrenamiento gratis para iPhone y Apple Watch — eassy',
 		description:
 			'Registro de entrenamiento gratis para iPhone y Apple Watch: sin suscripción, compras en la app, anuncios ni cuenta. Registra cada serie y mira tu progreso.',
 		ldDescription:

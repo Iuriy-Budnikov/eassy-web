@@ -4,7 +4,7 @@
  */
 export default {
 	meta: {
-		title: 'A melhor alternativa ao {name} para iPhone e Apple Watch — eassy',
+		title: 'Melhor alternativa ao {name} para iPhone e Apple Watch — eassy',
 		description:
 			'Procuras uma alternativa ao {name}? Porque é que há quem troque o {name} e quatro apps comparadas no preço, na versão grátis e no Apple Watch, a partir das páginas de cada uma. Verificado a {date}.'
 	},

@@ -10,7 +10,7 @@ export default {
 
 	readiness: {
 		meta: {
-			title: 'Trainingsbereitschaft: täglicher Erholungswert aus HRV und Schlaf — eassy',
+			title: 'Trainingsbereitschaft: Erholungswert aus HRV und Schlaf — eassy',
 			description:
 				'Trainingsbereitschaft: ein Tageswert aus Schlaf, HRV, Ruhepuls und Belastung, gemessen an deinem 28-Tage-Normalwert. Kostenlos für iPhone und Apple Watch.',
 			ldDescription:
@@ -156,7 +156,7 @@ export default {
 
 	balance: {
 		meta: {
-			title: 'Trainingsbalance: Acute:Chronic Workload Ratio deiner Trainingsbelastung — eassy',
+			title: 'Trainingsbalance: deine Acute:Chronic Workload Ratio — eassy',
 			description:
 				'Die Trainingsbalance vergleicht deine 7- und 42-Tage-Belastung und zeigt „Optimal“, „Detraining“ oder höheres Risiko. Kostenlos für iPhone und Apple Watch.',
 			ldDescription:

@@ -399,7 +399,7 @@ const fr: Messages = {
 	},
 
 	warmUp: {
-		title: 'Calculateur d’échauffement musculation : séries d’approche, kg et lb — eassy',
+		title: 'Calculateur d’échauffement : séries d’approche, kg et lb — eassy',
 		description:
 			'Entre ta charge de travail et obtiens tes séries d’échauffement depuis la barre à vide, arrondies à tes disques, avec le chargement par côté. En kg et lb.',
 		ldDescription:

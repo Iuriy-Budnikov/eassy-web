@@ -10,7 +10,7 @@ export default {
 
 	readiness: {
 		meta: {
-			title: 'Prontidão de treino: recuperação diária a partir da VFC (HRV) e do sono — eassy',
+			title: 'Prontidão de treino: recuperação diária pela VFC e pelo sono — eassy',
 			description:
 				'A prontidão de treino une sono, VFC, pulsação em repouso e carga recente num valor diário, face à tua base de 28 dias. Grátis no iPhone e Apple Watch.',
 			ldDescription:
@@ -156,7 +156,7 @@ export default {
 
 	balance: {
 		meta: {
-			title: 'Equilíbrio de treino: o rácio agudo:crónico da tua carga de treino — eassy',
+			title: 'Equilíbrio de treino: o rácio agudo:crónico da tua carga — eassy',
 			description:
 				'O equilíbrio de treino compara a tua carga de 7 dias com a de 42 e diz se estás em Ótimo, Destreino ou em risco acrescido. Grátis no iPhone e Apple Watch.',
 			ldDescription:

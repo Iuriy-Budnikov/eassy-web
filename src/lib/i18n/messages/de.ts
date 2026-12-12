@@ -657,7 +657,7 @@ const de: Messages = {
 		},
 		dots: {
 			name: 'DOTS-Rechner',
-			title: 'DOTS-Rechner: DOTS-Punkte im Kraftdreikampf berechnen, kg & lb — eassy',
+			title: 'DOTS-Rechner: DOTS-Punkte im Kraftdreikampf, kg & lb — eassy',
 			description:
 				'Berechne deine DOTS-Punkte aus Geschlecht, Körpergewicht und Total, daneben Wilks und IPF GL. Veröffentlichte Koeffizienten, kg und lb, ohne Anmeldung.',
 			ldDescription:
