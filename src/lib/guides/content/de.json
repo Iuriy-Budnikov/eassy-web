@@ -236,7 +236,7 @@
 	"rpe-training": {
 		"slug": "rpe-training",
 		"title": "Training mit RPE",
-		"description": "Wie die RPE-Skala im Krafttraining funktioniert, wie du Sätze ehrlich bewertest, mit RPE-Zielen deine Gewichte wählst und was RPE mit Prozent vom 1RM zu tun hat.",
+		"description": "Wie die RPE-Skala im Krafttraining funktioniert, wie du Sätze ehrlich bewertest, mit RPE-Zielen Gewichte wählst und was RPE mit Prozent vom 1RM zu tun hat.",
 		"lead": "Prozentwerte deines Maximums setzen voraus, dass du jeden Tag gleich stark bist. Mit RPE richtet sich das Gewicht danach, wie du wirklich drauf bist: Du peilst einen Satz an, der sich auf eine bestimmte Art anfühlt, und wählst das Gewicht, mit dem du dort landest.",
 		"sections": [
 			{
@@ -407,7 +407,7 @@
 	"one-rep-max": {
 		"slug": "1rm-bestimmen",
 		"title": "So bestimmst du dein One Rep Max",
-		"description": "Zwei Wege zu deinem 1RM: sicher testen mit gestaffeltem Aufwärmen oder aus einem Satz mit der Epley- oder Brzycki-Formel schätzen, und wie du es im Training nutzt.",
+		"description": "Zwei Wege zu deinem 1RM: sicher testen mit gestaffeltem Aufwärmen oder per Epley- oder Brzycki-Formel aus einem Satz schätzen. Dazu, wie du es nutzt.",
 		"lead": "Dein One Rep Max ist der Maßstab, nach dem die meisten Programme die Gewichte festlegen. Du kannst es direkt testen oder aus einem leichteren Satz schätzen, und für die meisten ist die Schätzung die bessere Wahl.",
 		"sections": [
 			{
@@ -466,7 +466,7 @@
 	"workout-split": {
 		"slug": "trainingssplit",
 		"title": "Den passenden Trainingssplit wählen",
-		"description": "Welcher Trainingssplit zu drei, vier, fünf oder sechs Tagen pro Woche passt: Ganzkörper, Oberkörper/Unterkörper, Push/Pull/Legs und Splits nach Muskelgruppen, und was die Forschung dazu sagt, wie oft du jeden Muskel trainieren solltest.",
+		"description": "Welcher Trainingssplit zu 3–6 Tagen pro Woche passt: Ganzkörper, Ober-/Unterkörper, Push/Pull/Legs oder Muskelgruppen, und wie oft du jeden Muskel trainierst.",
 		"lead": "Ein Trainingssplit legt fest, wie du dein Training über die Woche verteilst. Der beste ist der, der zu den Tagen passt, an denen du wirklich trainieren kannst, jedem Muskel genug Sätze gibt und dich erholt ins nächste Training gehen lässt.",
 		"sections": [
 			{
@@ -516,7 +516,7 @@
 	"periodization": {
 		"slug": "periodisierung",
 		"title": "Periodisierung: dein Training in Blöcken planen",
-		"description": "Was Periodisierung ist, worin sich lineare, Block- und wellenförmige Pläne unterscheiden, was die Forschung zu Kraft und Muskelaufbau sagt und wie du sie nutzt, ohne dein Training zu verkomplizieren.",
+		"description": "Was Periodisierung ist, wie sich lineare, Block- und wellenförmige Pläne unterscheiden, was die Forschung sagt und wie du sie nutzt, ohne es zu verkomplizieren.",
 		"lead": "Periodisierung heißt, zu planen, wie sich dein Training über Wochen und Monate verändert, statt in jeder Einheit dasselbe zu machen. Sie ordnet schwere und leichte Phasen, Phasen mit viel und mit wenig Volumen so an, dass du weiter vorankommst und dich rechtzeitig erholst.",
 		"sections": [
 			{
@@ -564,7 +564,7 @@
 	"rest-between-sets": {
 		"slug": "satzpause",
 		"title": "Satzpause: wie lange zwischen den Sätzen?",
-		"description": "Wie lange du zwischen den Sätzen für Kraft, Muskelaufbau und Ausdauer pausierst, was Studien zu kurzen und langen Pausen zeigen und wann kürzere Pausen sinnvoll sind.",
+		"description": "Wie lange du zwischen den Sätzen für Kraft, Muskelaufbau und Ausdauer pausierst, was Studien zu kurzen und langen Pausen zeigen und wann kürzere sinnvoll sind.",
 		"lead": "Die Pause zwischen den Sätzen entscheidet, wie viel du im nächsten Satz schaffst. Ist sie zu kurz, brechen deine Wiederholungen ein; ist sie lang genug, zählt jeder Satz. Für die meiste Arbeit an Kraft und Muskeln heißt das bei großen Übungen ein paar Minuten oder mehr.",
 		"sections": [
 			{
@@ -613,7 +613,7 @@
 	"rep-ranges": {
 		"slug": "wiederholungen-muskelaufbau",
 		"title": "Wie viele Wiederholungen für Muskelaufbau und Kraft?",
-		"description": "Wie viele Wiederholungen pro Satz du für Muskelaufbau, Kraft oder Ausdauer machst, warum Sätze mit 5 bis 30 Wiederholungen alle Muskeln aufbauen, wenn sie nah ans Muskelversagen gehen, und wie du deinen Wiederholungsbereich wählst.",
+		"description": "Wie viele Wiederholungen pro Satz für Muskelaufbau, Kraft oder Ausdauer, warum 5 bis 30 nah am Muskelversagen funktionieren und wie du deinen Bereich wählst.",
 		"lead": "Für den Muskelaufbau zählt die Zahl der Wiederholungen weniger als lange gedacht: Leichte und schwere Sätze funktionieren beide, wenn sie nah ans Muskelversagen gehen. Für maximale Kraft sind schwerere Sätze mit weniger Wiederholungen am besten.",
 		"sections": [
 			{
@@ -662,7 +662,7 @@
 	"supersets": {
 		"slug": "supersaetze",
 		"title": "Supersätze: was sie sind und wie du sie einsetzt",
-		"description": "Was Supersätze sind, die wichtigsten Arten (Gegenspieler, gleicher Muskel, Ober- und Unterkörper), was die Forschung zur Zeitersparnis sagt und wie du sie in dein Training einbaust.",
+		"description": "Was Supersätze sind, die wichtigsten Arten (Gegenspieler, gleicher Muskel, Ober- und Unterkörper), wie viel Zeit sie sparen und wie du sie einbaust.",
 		"lead": "Ein Supersatz besteht aus zwei Übungen direkt nacheinander, mit wenig oder gar keiner Pause dazwischen, danach folgt eine Pause vor der nächsten Runde. Richtig gemacht, verkürzen Supersätze das Training, ohne an der Arbeit zu sparen.",
 		"sections": [
 			{

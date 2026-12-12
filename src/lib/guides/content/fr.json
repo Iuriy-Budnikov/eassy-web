@@ -466,7 +466,7 @@
 	"workout-split": {
 		"slug": "split-musculation",
 		"title": "Comment choisir son split de musculation",
-		"description": "Comment choisir un split pour trois, quatre, cinq ou six jours par semaine : full body, haut/bas, push/pull/legs ou un groupe musculaire par jour, et ce que dit la recherche sur la fréquence d’entraînement de chaque muscle.",
+		"description": "Choisir un split de trois à six jours par semaine : full body, haut/bas, push/pull/legs ou un muscle par jour, et à quelle fréquence entraîner chaque muscle.",
 		"lead": "Un split, c’est la façon de répartir ton entraînement sur la semaine. Le meilleur est celui qui colle aux jours où tu peux vraiment t’entraîner, donne assez de séries à chaque muscle et te laisse récupéré pour la séance suivante.",
 		"sections": [
 			{
@@ -516,7 +516,7 @@
 	"periodization": {
 		"slug": "periodisation-musculation",
 		"title": "La périodisation : planifier ton entraînement par blocs",
-		"description": "Ce qu’est la périodisation, ce qui distingue les modèles linéaire, par blocs et ondulatoire, ce que dit la recherche sur la force et le muscle, et comment l’appliquer sans compliquer ton entraînement.",
+		"description": "Ce qu’est la périodisation, ce qui distingue les modèles linéaire, par blocs et ondulatoire, ce que dit la recherche, et comment l’appliquer simplement.",
 		"lead": "Périodiser, c’est planifier l’évolution de ton entraînement sur des semaines et des mois au lieu de faire la même chose à chaque séance. On organise les phases lourdes et légères, à gros et à faible volume, pour continuer à progresser et récupérer à temps.",
 		"sections": [
 			{
@@ -564,7 +564,7 @@
 	"rest-between-sets": {
 		"slug": "temps-de-repos-entre-series",
 		"title": "Combien de temps se reposer entre les séries",
-		"description": "Combien de temps te reposer entre les séries pour la force, la prise de muscle et l’endurance, ce que montre la recherche sur les repos courts et longs, et quand un repos plus court se justifie.",
+		"description": "Combien de temps te reposer entre les séries pour la force, le muscle et l’endurance, ce que montre la recherche, et quand un repos plus court se justifie.",
 		"lead": "Le repos entre les séries décide de ce que tu pourras soulever sur la suivante. Trop court, tes répétitions chutent ; suffisant, chaque série compte. Pour l’essentiel du travail de force et de muscle, ça veut dire deux minutes ou plus sur les gros mouvements.",
 		"sections": [
 			{
@@ -613,7 +613,7 @@
 	"rep-ranges": {
 		"slug": "nombre-de-repetitions",
 		"title": "Combien de répétitions pour prendre du muscle et de la force",
-		"description": "Combien de répétitions par série pour prendre du muscle, de la force ou de l’endurance, pourquoi des séries de 5 à 30 répétitions font toutes progresser le muscle quand elles vont près de l’échec, et comment choisir ta fourchette.",
+		"description": "Combien de répétitions par série pour le muscle, la force ou l’endurance, pourquoi de 5 à 30 répétitions près de l’échec fonctionnent, et comment choisir.",
 		"lead": "Pour la prise de muscle, le nombre de répétitions compte moins qu’on ne le pensait : séries légères et lourdes marchent toutes les deux quand elles vont près de l’échec. Pour la force maximale, des séries plus lourdes avec moins de répétitions restent le meilleur choix.",
 		"sections": [
 			{
@@ -662,7 +662,7 @@
 	"supersets": {
 		"slug": "supersets",
 		"title": "Les supersets : ce que c’est et comment les utiliser",
-		"description": "Ce que sont les supersets, leurs principaux types (muscles opposés, même muscle, haut et bas du corps), ce que dit la recherche sur le gain de temps, et comment les intégrer à ta séance.",
+		"description": "Ce que sont les supersets, leurs types (muscles opposés, même muscle, haut et bas du corps), le temps qu’ils font gagner et comment les intégrer à ta séance.",
 		"lead": "Un superset, ce sont deux exercices enchaînés avec peu ou pas de repos entre les deux, puis une pause avant le tour suivant. Bien faits, les supersets raccourcissent la séance sans réduire le travail.",
 		"sections": [
 			{

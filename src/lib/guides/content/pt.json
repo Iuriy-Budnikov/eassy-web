@@ -348,7 +348,7 @@
 	"warm-up-sets": {
 		"slug": "aquecimento",
 		"title": "Como aquecer para o treino de força",
-		"description": "Um aquecimento simples para o treino de força: aquecimento geral, séries de aproximação até ao peso de trabalho, quantas repetições e séries, e como não te cansar.",
+		"description": "Um aquecimento simples para o treino de força: aquecimento geral, séries de aproximação até ao peso de trabalho, quantas repetições e como não te cansares.",
 		"lead": "Um bom aquecimento leva-te à primeira série de trabalho pronto, mas não cansado. No treino de força, isso quer dizer sobretudo algumas séries mais leves do exercício que vais fazer.",
 		"sections": [
 			{
@@ -466,7 +466,7 @@
 	"workout-split": {
 		"slug": "divisao-de-treino",
 		"title": "Como escolher a divisão de treino",
-		"description": "Como escolher uma divisão de treino para três, quatro, cinco ou seis dias por semana: corpo inteiro, superior/inferior, push/pull/legs e divisões por grupo muscular, e o que diz a investigação sobre quantas vezes treinar cada músculo.",
+		"description": "Como escolher a divisão de treino para três a seis dias por semana: corpo inteiro, superior/inferior, push/pull/legs ou por músculo, e com que frequência.",
 		"lead": "A divisão de treino é a forma como repartes o treino pela semana. A melhor é a que cabe nos dias em que consegues mesmo treinar, dá a cada músculo séries suficientes e te deixa recuperado para a sessão seguinte.",
 		"sections": [
 			{
@@ -516,7 +516,7 @@
 	"periodization": {
 		"slug": "periodizacao",
 		"title": "Periodização: planear o treino por blocos",
-		"description": "O que é a periodização, em que diferem os planos lineares, por blocos e ondulados, o que diz a investigação sobre força e massa muscular e como a usar sem complicar o treino.",
+		"description": "O que é a periodização, em que diferem os planos lineares, por blocos e ondulatórios, o que diz a investigação e como a usar sem complicar o treino.",
 		"lead": "Periodizar é planear como o treino muda ao longo de semanas e meses, em vez de fazeres o mesmo em todas as sessões. Organiza as fases pesadas e leves, de muito e de pouco volume, para continuares a progredir e recuperares a tempo.",
 		"sections": [
 			{
@@ -564,7 +564,7 @@
 	"rest-between-sets": {
 		"slug": "descanso-entre-series",
 		"title": "Quanto tempo descansar entre séries",
-		"description": "Quanto tempo descansar entre séries para força, massa muscular e resistência, o que mostra a investigação sobre descansos curtos e longos e quando faz sentido descansar menos.",
+		"description": "Quanto tempo descansar entre séries para força, massa muscular e resistência, o que mostra a investigação e quando faz sentido descansar menos.",
 		"lead": "O descanso entre séries decide quanto consegues levantar na seguinte. Pouco demais e as repetições caem; o suficiente e cada série conta. Para a maior parte do trabalho de força e de massa muscular, isso quer dizer uns dois minutos ou mais nos exercícios grandes.",
 		"sections": [
 			{
@@ -613,7 +613,7 @@
 	"rep-ranges": {
 		"slug": "quantas-repeticoes",
 		"title": "Quantas repetições fazer para ganhar músculo e força",
-		"description": "Quantas repetições por série fazer para ganhar músculo, força ou resistência, porque é que séries de 5 a 30 fazem todas crescer o músculo quando levadas perto da falha e como escolher um intervalo de repetições.",
+		"description": "Quantas repetições por série para ganhar músculo, força ou resistência, porque é que séries de 5 a 30 funcionam perto da falha e como escolher um intervalo.",
 		"lead": "Para a hipertrofia, o número de repetições conta menos do que se pensava: séries leves e pesadas resultam ambas quando são levadas perto da falha. Para a força máxima, séries mais pesadas com menos repetições resultam melhor.",
 		"sections": [
 			{
@@ -662,7 +662,7 @@
 	"supersets": {
 		"slug": "superseries",
 		"title": "Superséries: o que são e como as usar",
-		"description": "O que são superséries, os principais tipos (músculos opostos, mesmo músculo e superior com inferior), o que diz a investigação sobre poupar tempo e como as incluir num treino.",
+		"description": "O que são superséries, os principais tipos (músculos opostos, mesmo músculo e superior com inferior), o que diz a investigação e como as incluir num treino.",
 		"lead": "Uma supersérie é um par de exercícios feitos seguidos, com pouco ou nenhum descanso entre eles, e depois um descanso antes da volta seguinte. Bem feitas, as superséries encurtam o treino sem cortar o trabalho.",
 		"sections": [
 			{

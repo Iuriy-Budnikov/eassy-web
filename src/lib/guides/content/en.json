@@ -503,7 +503,7 @@
 	},
 	"one-rep-max": {
 		"title": "How to find your one rep max",
-		"description": "Two ways to find your 1RM: testing it safely with a warm-up ladder, or estimating it from a set of reps with the Epley or Brzycki formula, and how to use it in training.",
+		"description": "Two ways to find your 1RM: test it safely with a warm-up ladder or estimate it from a set of reps with the Epley or Brzycki formula, and how to use it.",
 		"lead": "Your one rep max is the yardstick most programs use to set weights. You can test it directly or estimate it from a lighter set, and for most lifters the estimate is the better choice.",
 		"sections": [
 			{
@@ -579,7 +579,7 @@
 	},
 	"workout-split": {
 		"title": "How to choose a workout split",
-		"description": "How to pick a workout split for three, four, five or six days a week: full body, upper/lower, push/pull/legs and body-part splits, and what the research says about how often to train each muscle.",
+		"description": "How to pick a workout split for three to six days a week: full body, upper/lower, push/pull/legs or body-part splits, and how often to train each muscle.",
 		"lead": "A workout split is how you divide your training across the week. The best one is the one that fits the days you can actually train, lets each muscle get enough sets, and leaves you recovered for the next session.",
 		"sections": [
 			{
@@ -648,7 +648,7 @@
 	},
 	"periodization": {
 		"title": "Periodization: planning your training in blocks",
-		"description": "What periodization is, how linear, block and undulating plans differ, what the research says about strength and muscle, and how to use it without overcomplicating your training.",
+		"description": "What periodization is, how linear, block and undulating plans differ, what the research says, and how to use it without overcomplicating your training.",
 		"lead": "Periodization means planning how your training changes over weeks and months, instead of doing the same thing every session. It organises the heavy and light, high-volume and low-volume phases so you keep progressing and recover in time.",
 		"sections": [
 			{
@@ -775,7 +775,7 @@
 	},
 	"rep-ranges": {
 		"title": "How many reps to build muscle and strength",
-		"description": "How many reps per set to build muscle, strength or endurance, why sets of 5 to 30 can all grow muscle when taken close to failure, and how to choose a rep range.",
+		"description": "How many reps per set for muscle, strength or endurance, why sets of 5 to 30 all grow muscle when taken close to failure, and how to choose a rep range.",
 		"lead": "For muscle growth, the number of reps matters less than once thought: light and heavy sets both work when they’re taken close to failure. For maximum strength, heavier sets with fewer reps work best.",
 		"sections": [
 			{
@@ -838,7 +838,7 @@
 	},
 	"supersets": {
 		"title": "Supersets: what they are and how to use them",
-		"description": "What supersets are, the main types (antagonist, same-muscle and upper/lower pairs), what the research says about saving time, and how to build them into a workout.",
+		"description": "What supersets are, the main types (antagonist, same-muscle and upper/lower pairs), what the research says about saving time, and how to build them in.",
 		"lead": "A superset is two exercises done back to back with little or no rest between them, then a rest before the next round. Done well, supersets cut workout time without cutting the work.",
 		"sections": [
 			{

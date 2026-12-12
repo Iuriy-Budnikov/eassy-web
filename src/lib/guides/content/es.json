@@ -466,7 +466,7 @@
 	"workout-split": {
 		"slug": "tipos-de-rutina",
 		"title": "Cómo elegir el tipo de rutina",
-		"description": "Cómo elegir rutina para tres, cuatro, cinco o seis días por semana: full body, torso/pierna, push/pull/legs y rutinas por grupos musculares, y qué dice la investigación sobre cuántas veces trabajar cada músculo.",
+		"description": "Cómo elegir rutina para tres a seis días por semana: full body, torso/pierna, push/pull/legs o por grupos musculares, y cuántas veces trabajar cada músculo.",
 		"lead": "La rutina es cómo repartes el entrenamiento a lo largo de la semana. La mejor es la que encaja con los días que de verdad puedes entrenar, da a cada músculo series suficientes y te deja recuperado para la siguiente sesión.",
 		"sections": [
 			{
@@ -516,7 +516,7 @@
 	"periodization": {
 		"slug": "periodizacion",
 		"title": "Periodización: planifica tu entrenamiento por bloques",
-		"description": "Qué es la periodización, en qué se diferencian la lineal, la de bloques y la ondulante, qué dice la investigación sobre fuerza y músculo y cómo usarla sin complicarte el entrenamiento.",
+		"description": "Qué es la periodización, en qué se diferencian la lineal, la de bloques y la ondulante, qué dice la investigación y cómo usarla sin complicarte.",
 		"lead": "Periodizar es planificar cómo cambia tu entrenamiento a lo largo de semanas y meses, en lugar de hacer lo mismo en cada sesión. Ordena las fases pesadas y ligeras, de mucho y de poco volumen, para que sigas progresando y te recuperes a tiempo.",
 		"sections": [
 			{
@@ -564,7 +564,7 @@
 	"rest-between-sets": {
 		"slug": "descanso-entre-series",
 		"title": "Cuánto descansar entre series",
-		"description": "Cuánto descansar entre series para fuerza, hipertrofia y resistencia, qué muestra la investigación sobre los descansos cortos y largos y cuándo tiene sentido descansar menos.",
+		"description": "Cuánto descansar entre series para fuerza, hipertrofia y resistencia, qué muestra la investigación sobre los descansos y cuándo tiene sentido descansar menos.",
 		"lead": "El descanso entre series decide cuánto puedes levantar en la siguiente. Si es poco, pierdes repeticiones; si es suficiente, cada serie cuenta. En casi todo el trabajo de fuerza y músculo, eso son un par de minutos o más en los ejercicios grandes.",
 		"sections": [
 			{
@@ -613,7 +613,7 @@
 	"rep-ranges": {
 		"slug": "cuantas-repeticiones",
 		"title": "Cuántas repeticiones hacer para ganar músculo y fuerza",
-		"description": "Cuántas repeticiones por serie hacer para ganar músculo, fuerza o resistencia, por qué las series de 5 a 30 sirven para ganar músculo si las llevas cerca del fallo y cómo elegir un rango de repeticiones.",
+		"description": "Cuántas repeticiones por serie para ganar músculo, fuerza o resistencia, por qué de 5 a 30 sirven si las llevas cerca del fallo y cómo elegir tu rango.",
 		"lead": "Para ganar músculo, el número de repeticiones importa menos de lo que se creía: las series ligeras y las pesadas funcionan si las llevas cerca del fallo. Para la fuerza máxima, lo mejor son series más pesadas con menos repeticiones.",
 		"sections": [
 			{
@@ -662,7 +662,7 @@
 	"supersets": {
 		"slug": "superseries",
 		"title": "Superseries: qué son y cómo usarlas",
-		"description": "Qué son las superseries, sus tipos principales (músculos antagonistas, mismo músculo y torso con pierna), qué dice la investigación sobre el ahorro de tiempo y cómo meterlas en un entrenamiento.",
+		"description": "Qué son las superseries, sus tipos (antagonistas, mismo músculo y torso con pierna), qué dice la investigación sobre el ahorro de tiempo y cómo usarlas.",
 		"lead": "Una superserie son dos ejercicios seguidos, con poco o ningún descanso entre ellos, y después un descanso antes de la siguiente vuelta. Bien hechas, las superseries acortan el entrenamiento sin recortar el trabajo.",
 		"sections": [
 			{
