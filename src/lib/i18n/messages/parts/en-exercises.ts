@@ -26,9 +26,17 @@ export default {
 		anyEquipment: 'All'
 	},
 	meta: {
-		title: '{name}: how to do it and muscles worked — eassy',
-		/** With the short name people search for (src/lib/exercises/data/search-names.json). */
-		titleSearch: '{name} ({search}): how to do it and muscles worked — eassy',
+		/**
+		 * The page title, longest first: the page uses the longest that fits in
+		 * 60 characters, else the last. {name} carries the short search name in
+		 * brackets when there is one (src/lib/exercises/data/search-names.json).
+		 */
+		titles: [
+			'{name}: how to do it and muscles worked — eassy',
+			'{name}: how to do it and muscles worked',
+			'{name}: how to do it',
+			'{name}'
+		],
 		description:
 			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes, from the exercise library in the eassy app.'
 	},

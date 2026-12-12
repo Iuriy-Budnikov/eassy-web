@@ -24,6 +24,16 @@ export const href = (key: string) => localise(key, lang());
 export const fill = (text: string, vars: Record<string, string | number>) =>
 	text.replace(/\{(\w+)\}/g, (all, key) => (key in vars ? String(vars[key]) : all));
 
+/**
+ * The longest of `variants` (longest first) that fits in `max` characters
+ * once filled, else the last: a page title short enough not to be cut off
+ * in search results, without cutting a name.
+ */
+export const fit = (variants: readonly string[], vars: Record<string, string | number>, max = 60) => {
+	const filled = variants.map((v) => fill(v, vars));
+	return filled.find((t) => t.length <= max) ?? filled[filled.length - 1];
+};
+
 /** A number as the current language writes it: 2.5 → "2,5" in German. */
 export const num = (value: number, maximumFractionDigits = 2) =>
 	value.toLocaleString(LANGUAGES[lang()].numbers, { maximumFractionDigits });

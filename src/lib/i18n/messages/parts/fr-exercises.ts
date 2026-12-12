@@ -24,8 +24,12 @@ export default {
 		anyEquipment: 'Tout'
 	},
 	meta: {
-		title: '{name} : exécution et muscles sollicités — eassy',
-		titleSearch: '{name} ({search}) : exécution et muscles sollicités — eassy',
+		titles: [
+			'{name} : exécution et muscles sollicités — eassy',
+			'{name} : exécution et muscles sollicités',
+			'{name} : exécution',
+			'{name}'
+		],
 		description:
 			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.'
 	},
