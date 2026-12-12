@@ -35,7 +35,7 @@
 	"starting-strength": {
 		"slug": "starting-strength",
 		"title": "Starting Strength: a progressão linear para iniciantes",
-		"description": "O programa Starting Strength de Mark Rippetoe para iniciantes: agachamento em todos os treinos, press e supino alternados, três séries de cinco e mais peso em cada sessão.",
+		"description": "O Starting Strength de Mark Rippetoe para principiantes: agachamento em cada treino, press e supino alternados, três séries de cinco, sempre mais peso.",
 		"lead": "O programa de Mark Rippetoe para quem começa assenta em poucos exercícios com barra, feitos três vezes por semana em três séries de cinco, com mais peso em todos os treinos enquanto isso durar.",
 		"schedule": "Três treinos por semana em dias não seguidos, alternando A e B.",
 		"days": [
@@ -68,7 +68,7 @@
 	"5-3-1": {
 		"slug": "5-3-1",
 		"title": "O 5/3/1 de Jim Wendler",
-		"description": "O programa de força 5/3/1 de Jim Wendler: quatro exercícios principais, uma onda mensal de 5, 3 e 5/3/1 calculada a partir de um training max e o trabalho acessório Triumvirate.",
+		"description": "O programa de força 5/3/1 de Jim Wendler: quatro exercícios principais, onda mensal de 5, 3 e 5/3/1 a partir de um training max e acessórios Triumvirate.",
 		"lead": "O 5/3/1 troca o progresso rápido por ganhos constantes a longo prazo. Todos os meses vais subindo por séries de cinco, três e uma em quatro exercícios principais, a partir de um training max um pouco abaixo do teu máximo real.",
 		"schedule": "Quatro treinos por semana, um para cada exercício principal. Cada ciclo dura quatro semanas.",
 		"days": [
@@ -107,7 +107,7 @@
 	"gzclp": {
 		"slug": "gzclp",
 		"title": "GZCLP: a progressão linear de Cody Lefever",
-		"description": "O GZCLP, o programa de Cody Lefever para iniciantes: exercícios de nível 1 pesados, de nível 2 moderados e trabalho leve de nível 3, com um plano claro para quando estagnas.",
+		"description": "O GZCLP, o programa de Cody Lefever para principiantes: nível 1 pesado, nível 2 moderado e nível 3 leve, com um plano claro para quando estagnas.",
 		"lead": "O GZCLP organiza cada treino em três níveis: um exercício principal pesado, um segundo mais leve para fazer volume e trabalho acessório com mais repetições. O seu ponto forte é o que acontece quando estagnas: mudam as séries, em vez de o programa acabar.",
 		"schedule": "Roda quatro treinos, A1, B1, A2, B2, três ou quatro dias por semana.",
 		"days": [
@@ -146,7 +146,7 @@
 	"push-pull-legs": {
 		"slug": "push-pull-legs",
 		"title": "Rotina push/pull/legs",
-		"description": "Uma rotina push/pull/legs para ganhar massa muscular: um dia para peito, ombros e tríceps, outro para costas e bíceps e outro para pernas, três ou seis dias por semana.",
+		"description": "Uma rotina push/pull/legs para ganhar massa muscular: peito, ombros e tríceps num dia, costas e bíceps noutro, pernas noutro, três ou seis dias por semana.",
 		"lead": "O push/pull/legs divide o treino por movimento: os músculos de empurrar num dia, os de puxar no seguinte e as pernas no terceiro. Cada sessão trabalha a fundo um grupo de músculos, e a divisão repete-se uma ou duas vezes por semana.",
 		"schedule": "Empurrar, puxar, pernas e depois um dia de descanso ou logo a volta seguinte. Três dias por semana trabalham cada músculo uma vez; seis dias, duas.",
 		"days": [
@@ -181,7 +181,7 @@
 	"upper-lower": {
 		"slug": "superior-inferior",
 		"title": "Divisão superior/inferior",
-		"description": "Uma divisão superior/inferior em quatro dias: dois treinos de parte superior e dois de parte inferior por semana, um mais pesado e outro com mais repetições, com cada músculo trabalhado duas vezes por semana.",
+		"description": "Uma divisão superior/inferior em quatro dias: dois treinos de cada por semana, um mais pesado e outro com mais repetições, cada músculo duas vezes.",
 		"lead": "A divisão superior/inferior alterna dias de parte superior e de parte inferior do corpo, quatro vezes por semana, para treinar cada músculo duas vezes. É o passo natural depois dos treinos de corpo inteiro.",
 		"schedule": "Quatro treinos por semana, por exemplo superior na segunda, inferior na terça, superior na quinta e inferior na sexta.",
 		"days": [
@@ -219,7 +219,7 @@
 	"pplul": {
 		"slug": "pplul",
 		"title": "PPLUL: uma divisão push/pull/legs/superior/inferior em cinco dias",
-		"description": "Uma divisão PPLUL em cinco dias: dias de empurrar, puxar e pernas seguidos de um dia de parte superior e outro de parte inferior, para treinar cada músculo cerca de duas vezes por semana em cinco sessões.",
+		"description": "Uma divisão PPLUL em cinco dias: empurrar, puxar e pernas, depois superior e inferior, para treinar cada músculo cerca de duas vezes por semana.",
 		"lead": "O PPLUL junta um bloco push/pull/legs com um bloco superior/inferior. Cinco sessões por semana treinam cada músculo cerca de duas vezes, com menos um dia de ginásio do que um PPL de seis dias.",
 		"schedule": "Empurrar, puxar, pernas, descanso, superior, inferior, descanso.",
 		"days": [
@@ -260,7 +260,7 @@
 	"full-body-3-day": {
 		"slug": "corpo-inteiro-3-dias",
 		"title": "Plano de treino de corpo inteiro em três dias",
-		"description": "Um plano de treino de corpo inteiro em três dias para iniciantes e para quem tem pouco tempo: duas sessões alternadas, cada uma com um agachamento, uma dobradiça da anca, um press e uma puxada.",
+		"description": "Corpo inteiro em três dias, para principiantes e quem tem pouco tempo: duas sessões alternadas, com agachamento, dobradiça da anca, press e puxada.",
 		"lead": "Três sessões de corpo inteiro por semana treinam cada músculo três vezes com apenas três idas ao ginásio. Cada treino cobre o essencial: um agachamento ou uma dobradiça da anca, um press e uma puxada.",
 		"schedule": "Três treinos por semana em dias não seguidos, alternando A e B.",
 		"days": [
@@ -333,7 +333,7 @@
 	"arnold-split": {
 		"slug": "arnold-split",
 		"title": "O Arnold split",
-		"description": "A divisão de seis dias de Arnold Schwarzenegger: peito e costas, ombros e braços e depois pernas, cada um treinado duas vezes por semana com muito volume, e o plano dia a dia.",
+		"description": "A divisão de seis dias de Arnold Schwarzenegger: peito e costas, ombros e braços e depois pernas, cada um treinado duas vezes por semana com muito volume.",
 		"lead": "A divisão que Arnold Schwarzenegger propôs na sua enciclopédia de culturismo: peito e costas juntos, ombros e braços juntos e pernas à parte, tudo duas vezes por semana. É muito trabalho, pensado para ganhar massa muscular mais do que força.",
 		"schedule": "Seis treinos por semana: peito e costas, ombros e braços, pernas e depois os mesmos três outra vez, com um dia de descanso. Os músculos opostos partilham o dia, por isso peito e costas podem ser treinados um a seguir ao outro.",
 		"days": [
@@ -354,7 +354,7 @@
 	"phul": {
 		"slug": "phul",
 		"title": "PHUL: força e hipertrofia em superior/inferior",
-		"description": "O PHUL, o programa de quatro dias de Brandon Campbell: um dia pesado de superior e de inferior para a força e um dia mais leve de superior e de inferior para a massa muscular, todas as semanas.",
+		"description": "O PHUL, o programa de quatro dias de Brandon Campbell: um dia pesado de superior e de inferior para a força e um mais leve de cada para a massa muscular.",
 		"lead": "O PHUL, sigla de power hypertrophy upper lower, treina a parte superior e a inferior do corpo duas vezes por semana: uma vez pesado, com poucas repetições, para a força, e outra mais leve, com mais repetições, para o músculo. Serve quem quer as duas coisas.",
 		"schedule": "Quatro treinos por semana: superior de força, inferior de força, um dia de descanso, superior de hipertrofia, inferior de hipertrofia e depois dois dias de folga.",
 		"days": [
@@ -376,7 +376,7 @@
 	"nsuns": {
 		"slug": "nsuns",
 		"title": "nSuns 5/3/1 LP",
-		"description": "O nSuns 5/3/1 LP, uma versão de alto volume do 5/3/1 nascida no Reddit: um exercício principal em nove séries e um segundo em oito, cinco dias por semana, com o training max a subir todas as semanas.",
+		"description": "O nSuns 5/3/1 LP, um 5/3/1 de alto volume do Reddit: cinco dias, um principal em nove séries e outro em oito, com o training max a subir todas as semanas.",
 		"lead": "O nSuns é um programa de alto volume assente no 5/3/1 de Jim Wendler, que progride todas as semanas e não todos os meses. Cada dia junta um exercício principal em nove séries a um exercício relacionado em oito, e as repetições que fazes numa série levada ao limite decidem quanto peso acrescentas.",
 		"schedule": "Cinco treinos por semana, com versões de quatro e de seis dias. Cada dia começa com um exercício principal (nove séries em percentagens do teu training max, uma delas com o máximo de repetições possível), segue-se um segundo exercício em oito séries e, no fim, um pouco de trabalho acessório.",
 		"days": [
@@ -399,7 +399,7 @@
 	"4-day-split": {
 		"slug": "treino-4-dias",
 		"title": "Plano de treino de 4 dias por semana",
-		"description": "Um plano de treino de quatro dias para ganhar massa muscular: peito e tríceps, costas e bíceps, pernas e ombros com braços, cada dia com os exercícios, as séries e as repetições a fazer.",
+		"description": "Um plano de quatro dias para ganhar massa muscular: peito e tríceps, costas e bíceps, pernas, e ombros com braços, com exercícios, séries e repetições.",
 		"lead": "Uma divisão de quatro dias dá a cada grande grupo muscular o seu dia: peito com tríceps, costas com bíceps, pernas e, por fim, ombros. Cabe em quatro idas ao ginásio por semana e permite muitas séries para cada músculo.",
 		"schedule": "Quatro treinos por semana, por exemplo segunda, terça, quinta e sexta, com os dias de descanso pelo meio. Cada músculo é treinado a fundo uma vez por semana, e os braços levam algum trabalho extra no dia de ombros.",
 		"days": [
@@ -421,7 +421,7 @@
 	"texas-method": {
 		"slug": "texas-method",
 		"title": "O Texas Method",
-		"description": "O Texas Method, o passo clássico depois de um programa de iniciação: um dia de volume, um dia leve e um dia de intensidade por semana, com novos recordes a cinco repetições à sexta.",
+		"description": "O Texas Method, o passo clássico depois de um programa de iniciação: um dia de volume, um leve e um de intensidade, e recordes a cinco repetições à sexta.",
 		"lead": "O Texas Method é um programa semanal para quem já não ganha força ao ritmo de iniciante. A segunda acumula esforço com cinco séries de cinco, a quarta é leve e a sexta transforma esse trabalho numa nova melhor série de cinco.",
 		"schedule": "Três treinos por semana. A segunda é o dia de volume, a quarta o dia leve de recuperação e a sexta o dia de intensidade. O supino e o press alternam, uma semana cada.",
 		"days": [
@@ -442,7 +442,7 @@
 	"madcow-5x5": {
 		"slug": "madcow-5x5",
 		"title": "Madcow 5×5",
-		"description": "O Madcow 5×5, uma versão intermédia do 5×5 de Bill Starr: três dias por semana com séries que sobem de peso, uma nova série de topo à sexta e cerca de 2,5 % mais peso todas as semanas.",
+		"description": "O Madcow 5×5, versão intermédia do 5×5 de Bill Starr: três dias por semana com séries a subir, nova série de topo à sexta e mais cerca de 2,5 % por semana.",
 		"lead": "O Madcow 5×5 é uma progressão semanal assente no 5×5 que Bill Starr criou para jogadores de futebol americano. As séries sobem de peso até uma série de topo; a segunda é pesada, a quarta leve e a sexta traz um novo recorde.",
 		"schedule": "Três treinos por semana, por exemplo segunda, quarta e sexta. Cada série sobe cerca de 12,5 % de peso até à série de topo, por isso só a última é pesada.",
 		"days": [

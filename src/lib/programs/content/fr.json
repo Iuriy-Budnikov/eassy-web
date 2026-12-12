@@ -2,7 +2,7 @@
 	"5x5": {
 		"slug": "5x5",
 		"title": "Le programme 5×5 (StrongLifts 5×5)",
-		"description": "Le StrongLifts 5×5 pour débutants : deux séances à la barre en alternance, trois jours par semaine, cinq séries de cinq et un peu plus de charge à chaque séance.",
+		"description": "Le StrongLifts 5×5 pour débutants : deux séances à la barre en alternance, trois jours par semaine, cinq séries de cinq et plus de charge à chaque séance.",
 		"lead": "Cinq séries de cinq sur quelques mouvements à la barre, trois fois par semaine, avec un peu plus de charge à chaque séance. C’est l’un des moyens les plus simples pour un débutant de prendre beaucoup de force rapidement.",
 		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B : A, B, A une semaine, puis B, A, B la suivante.",
 		"days": [
@@ -35,7 +35,7 @@
 	"starting-strength": {
 		"slug": "starting-strength",
 		"title": "Starting Strength : la progression linéaire du débutant",
-		"description": "Le programme débutant Starting Strength de Mark Rippetoe : squat à chaque séance, développé militaire et développé couché en alternance, trois séries de cinq et plus lourd à chaque fois.",
+		"description": "Starting Strength de Mark Rippetoe, pour débutants : squat à chaque séance, militaire et couché en alternance, trois séries de cinq, toujours plus lourd.",
 		"lead": "Le programme de Mark Rippetoe pour les nouveaux pratiquants repose sur quelques mouvements à la barre, trois fois par semaine, en trois séries de cinq, avec une charge qui monte à chaque séance aussi longtemps que ça dure.",
 		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B.",
 		"days": [
@@ -68,7 +68,7 @@
 	"5-3-1": {
 		"slug": "5-3-1",
 		"title": "Le 5/3/1 de Jim Wendler",
-		"description": "Le programme de force 5/3/1 de Jim Wendler : quatre mouvements principaux, un cycle mensuel de 5, de 3 et de 5/3/1 calculé sur un training max, et l’assistance Triumvirate.",
+		"description": "Le 5/3/1 de Jim Wendler : quatre mouvements principaux, un cycle mensuel de 5, 3 et 5/3/1 calculé sur un training max, et l’assistance Triumvirate.",
 		"lead": "Le 5/3/1 échange une progression rapide contre des gains réguliers sur le long terme. Chaque mois, tu enchaînes des séries de cinq, de trois puis d’une répétition sur quatre mouvements principaux, à partir d’un training max fixé un peu sous ton vrai max.",
 		"schedule": "Quatre séances par semaine, une par mouvement principal. Un cycle dure quatre semaines.",
 		"days": [
@@ -107,7 +107,7 @@
 	"gzclp": {
 		"slug": "gzclp",
 		"title": "GZCLP : la progression linéaire de Cody Lefever",
-		"description": "GZCLP, le programme débutant de Cody Lefever : des mouvements tier 1 lourds, des tier 2 modérés et du travail tier 3 léger, avec un plan clair pour quand tu stagnes.",
+		"description": "GZCLP, le programme débutant de Cody Lefever : du tier 1 lourd, du tier 2 modéré et du tier 3 léger, avec un plan clair pour quand tu stagnes.",
 		"lead": "GZCLP répartit chaque séance en trois niveaux : un mouvement principal lourd, un second plus léger pour le volume et de l’assistance à plus de répétitions. Son point fort, c’est ce qui se passe quand tu stagnes : les séries changent au lieu que le programme s’arrête.",
 		"schedule": "Enchaîne quatre séances, A1, B1, A2, B2, trois ou quatre jours par semaine.",
 		"days": [
@@ -146,7 +146,7 @@
 	"push-pull-legs": {
 		"slug": "push-pull-legs",
 		"title": "Programme push/pull/legs",
-		"description": "Un programme push/pull/legs pour prendre du muscle : un jour pour les pectoraux, les épaules et les triceps, un pour le dos et les biceps, un pour les jambes, sur trois ou six jours par semaine.",
+		"description": "Un programme push/pull/legs pour prendre du muscle : pectoraux, épaules et triceps, puis dos et biceps, puis jambes, sur trois ou six jours par semaine.",
 		"lead": "Le push/pull/legs répartit l’entraînement par type de mouvement : les muscles de poussée un jour, ceux de tirage le lendemain, les jambes le troisième. Chaque séance travaille complètement un groupe de muscles, et le cycle revient une ou deux fois par semaine.",
 		"schedule": "Push, pull, legs, puis un jour de repos ou directement le tour suivant. Sur trois jours par semaine, chaque muscle est travaillé une fois ; sur six jours, deux fois.",
 		"days": [
@@ -181,7 +181,7 @@
 	"upper-lower": {
 		"slug": "haut-bas",
 		"title": "Split haut/bas",
-		"description": "Un split haut/bas sur quatre jours : deux séances haut du corps et deux séances bas du corps par semaine, une plus lourde et une à plus de répétitions, pour travailler chaque muscle deux fois.",
+		"description": "Un split haut/bas sur quatre jours : deux séances haut et deux bas par semaine, une lourde et une à plus de répétitions, chaque muscle deux fois.",
 		"lead": "Le split haut/bas alterne des jours haut du corps et bas du corps, quatre fois par semaine, pour travailler chaque muscle deux fois. C’est l’étape logique après le full body.",
 		"schedule": "Quatre séances par semaine, par exemple haut le lundi, bas le mardi, haut le jeudi, bas le vendredi.",
 		"days": [
@@ -219,7 +219,7 @@
 	"pplul": {
 		"slug": "pplul",
 		"title": "PPLUL : un split push/pull/legs/haut/bas sur cinq jours",
-		"description": "Un split PPLUL sur cinq jours : push, pull et legs, puis un jour haut et un jour bas, pour travailler chaque muscle environ deux fois par semaine en cinq séances.",
+		"description": "Un split PPLUL sur cinq jours : push, pull et legs, puis un jour haut et un jour bas, pour travailler chaque muscle environ deux fois par semaine.",
 		"lead": "Le PPLUL combine un bloc push/pull/legs et un bloc haut/bas. Cinq séances par semaine travaillent chaque muscle environ deux fois, avec un jour de salle de moins qu’un PPL sur six jours.",
 		"schedule": "Push, pull, legs, repos, haut, bas, repos.",
 		"days": [
@@ -260,7 +260,7 @@
 	"full-body-3-day": {
 		"slug": "full-body-3-jours",
 		"title": "Programme full body sur trois jours",
-		"description": "Un programme full body sur trois jours pour les débutants et ceux qui ont peu de temps : deux séances en alternance, avec un squat, une charnière, un développé et un tirage à chaque fois.",
+		"description": "Un full body sur trois jours pour débutants et pour ceux qui manquent de temps : deux séances en alternance, avec squat, hip hinge, développé et tirage.",
 		"lead": "Trois séances full body par semaine font travailler chaque muscle trois fois en seulement trois passages à la salle. Chaque séance couvre l’essentiel : un squat ou une charnière de hanche, un développé et un tirage.",
 		"schedule": "Trois séances par semaine, jamais deux jours de suite, en alternant A et B.",
 		"days": [
@@ -292,7 +292,7 @@
 	"bro-split": {
 		"slug": "split-classique",
 		"title": "Le split classique : un groupe musculaire par jour",
-		"description": "Le split classique du bodybuilding, ou bro split : pectoraux, dos, épaules, bras et jambes, chacun son jour, cinq jours par semaine, avec beaucoup de volume par séance.",
+		"description": "Le bro split classique du bodybuilding : pectoraux, dos, épaules, bras et jambes, chacun son jour, cinq jours par semaine, avec beaucoup de volume.",
 		"lead": "Le split classique donne à chaque groupe musculaire son jour dans la semaine. Chaque séance cible une zone avec beaucoup de séries, puis le muscle se repose une semaine entière.",
 		"schedule": "Cinq séances par semaine : pectoraux, dos, épaules, bras, jambes, et repos le week-end.",
 		"days": [
@@ -333,7 +333,7 @@
 	"arnold-split": {
 		"slug": "split-arnold",
 		"title": "Le split Arnold",
-		"description": "Le split sur six jours d’Arnold Schwarzenegger : pectoraux et dos, épaules et bras, puis jambes, chacun travaillé deux fois par semaine avec beaucoup de volume, détaillé jour par jour.",
+		"description": "Le split sur six jours d’Arnold Schwarzenegger : pectoraux et dos, épaules et bras, puis jambes, chacun deux fois par semaine avec beaucoup de volume.",
 		"lead": "Le split qu’Arnold Schwarzenegger présente dans son encyclopédie du bodybuilding : pectoraux et dos ensemble, épaules et bras ensemble, jambes à part, chacun deux fois par semaine. C’est beaucoup de travail, pensé pour la masse musculaire plus que pour la force.",
 		"schedule": "Six séances par semaine : pectoraux et dos, épaules et bras, jambes, puis les trois mêmes une deuxième fois, avec un jour de repos. Les muscles opposés partagent la même séance, ce qui permet d’enchaîner pectoraux et dos.",
 		"days": [
@@ -354,7 +354,7 @@
 	"phul": {
 		"slug": "phul",
 		"title": "PHUL : power hypertrophy upper lower",
-		"description": "PHUL, le programme sur quatre jours de Brandon Campbell : chaque semaine, un jour haut et un jour bas lourds pour la force, et un jour haut et un jour bas plus légers pour le muscle.",
+		"description": "PHUL, le programme sur quatre jours de Brandon Campbell : un haut et un bas lourds pour la force, puis un haut et un bas plus légers pour le muscle.",
 		"lead": "PHUL, pour power hypertrophy upper lower, travaille le haut et le bas du corps deux fois par semaine : une fois lourd, avec peu de répétitions pour la force, et une fois plus léger, avec plus de répétitions pour le muscle. Il convient à ceux qui veulent les deux.",
 		"schedule": "Quatre séances par semaine : force haut du corps, force bas du corps, un jour de repos, hypertrophie haut du corps, hypertrophie bas du corps, puis deux jours de repos.",
 		"days": [
@@ -376,7 +376,7 @@
 	"nsuns": {
 		"slug": "nsuns",
 		"title": "nSuns 5/3/1 LP",
-		"description": "nSuns 5/3/1 LP, une version à gros volume du 5/3/1 née sur Reddit : cinq séances avec un mouvement principal sur neuf séries et un second sur huit, et un training max qui monte chaque semaine.",
+		"description": "nSuns 5/3/1 LP, le 5/3/1 à gros volume de Reddit : cinq jours, un principal sur neuf séries, un second sur huit, et un training max relevé chaque semaine.",
 		"lead": "nSuns est un programme à gros volume basé sur le 5/3/1 de Jim Wendler, qui progresse chaque semaine et non chaque mois. Chaque séance associe un mouvement principal sur neuf séries à un mouvement proche sur huit, et le nombre de répétitions faites sur une série à fond décide de la charge à ajouter.",
 		"schedule": "Cinq séances par semaine, avec une version sur quatre ou six jours. Chaque séance commence par un mouvement principal (neuf séries en pourcentage de ton training max, dont une avec autant de répétitions que possible), puis un second mouvement sur huit séries, puis un peu d’assistance.",
 		"days": [
@@ -399,7 +399,7 @@
 	"4-day-split": {
 		"slug": "programme-4-jours",
 		"title": "Programme de musculation sur 4 jours",
-		"description": "Un programme de musculation sur quatre jours pour prendre du muscle : pectoraux et triceps, dos et biceps, jambes, puis épaules et bras, avec les exercices, les séries et les répétitions de chaque séance.",
+		"description": "Un programme sur quatre jours pour prendre du muscle : pectoraux et triceps, dos et biceps, jambes, puis épaules et bras, séries et répétitions comprises.",
 		"lead": "Un split sur quatre jours donne à chaque grand groupe musculaire sa propre séance : pectoraux avec triceps, dos avec biceps, jambes, puis épaules. Il tient en quatre jours de salle par semaine et permet de mettre beaucoup de séries sur chaque muscle.",
 		"schedule": "Quatre séances par semaine, par exemple lundi, mardi, jeudi et vendredi, avec des jours de repos intercalés. Chaque muscle est travaillé dur une fois par semaine, et les bras ont un peu de travail en plus le jour des épaules.",
 		"days": [
@@ -421,7 +421,7 @@
 	"texas-method": {
 		"slug": "texas-method",
 		"title": "La Texas Method",
-		"description": "La Texas Method, l’étape classique après un programme débutant : un jour de volume, un jour léger et un jour d’intensité chaque semaine, avec de nouveaux records sur cinq répétitions le vendredi.",
+		"description": "La Texas Method, l’étape classique après un programme débutant : jour de volume, jour léger, jour d’intensité, records sur cinq répétitions le vendredi.",
 		"lead": "La Texas Method est un programme à progression hebdomadaire pour ceux dont les gains de débutant ralentissent. Le lundi, cinq séries de cinq accumulent la fatigue, le mercredi est léger, et le vendredi transforme ce travail en nouveau record sur une série de cinq.",
 		"schedule": "Trois séances par semaine. Le lundi est le jour de volume, le mercredi le jour léger de récupération et le vendredi le jour d’intensité. Le développé couché et le développé militaire alternent, une semaine chacun.",
 		"days": [
@@ -442,7 +442,7 @@
 	"madcow-5x5": {
 		"slug": "madcow-5x5",
 		"title": "Madcow 5×5",
-		"description": "Madcow 5×5, une version intermédiaire du 5×5 de Bill Starr : trois séances par semaine avec des séries qui montent en charge, une nouvelle série record le vendredi et environ 2,5 % de charge en plus chaque semaine.",
+		"description": "Madcow 5×5, le 5×5 de Bill Starr pour intermédiaires : trois séances en séries montantes, un record le vendredi et environ 2,5 % de plus par semaine.",
 		"lead": "Madcow 5×5 est une progression hebdomadaire basée sur le 5×5 que Bill Starr avait conçu pour les joueurs de football américain. Les séries montent en charge jusqu’à une seule série lourde, le lundi est lourd, le mercredi léger, et le vendredi est le jour du record.",
 		"schedule": "Trois séances par semaine, par exemple lundi, mercredi et vendredi. Chaque série prend environ 12,5 % de charge de plus que la précédente jusqu’à la série lourde, si bien que seule la dernière est vraiment lourde.",
 		"days": [

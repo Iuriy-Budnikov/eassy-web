@@ -2,7 +2,7 @@
 	"5x5": {
 		"slug": "5x5",
 		"title": "El programa 5×5 (StrongLifts 5×5)",
-		"description": "El programa StrongLifts 5×5 para principiantes: dos entrenamientos con barra que se alternan tres días por semana, cinco series de cinco y más peso en cada sesión.",
+		"description": "El StrongLifts 5×5 para principiantes: dos entrenamientos con barra que se alternan tres días por semana, cinco series de cinco y más peso en cada sesión.",
 		"lead": "Cinco series de cinco en unos pocos ejercicios con barra, tres veces por semana, sumando un poco de peso en cada entrenamiento. Es una de las formas más sencillas de que un principiante gane mucha fuerza en poco tiempo.",
 		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B: A, B, A una semana y B, A, B la siguiente.",
 		"days": [
@@ -35,7 +35,7 @@
 	"starting-strength": {
 		"slug": "starting-strength",
 		"title": "Starting Strength: la progresión lineal para novatos",
-		"description": "El programa para novatos Starting Strength de Mark Rippetoe: sentadilla en cada entrenamiento, press militar y press de banca alternos, tres series de cinco y más peso en cada sesión.",
+		"description": "Starting Strength, de Mark Rippetoe, para novatos: sentadilla en cada sesión, press militar y banca alternos, tres series de cinco y más peso cada vez.",
 		"lead": "El programa de Mark Rippetoe para quien empieza con la barra se basa en unos pocos ejercicios hechos tres veces por semana, a tres series de cinco, con más peso en cada entrenamiento mientras se pueda.",
 		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B.",
 		"days": [
@@ -68,7 +68,7 @@
 	"5-3-1": {
 		"slug": "5-3-1",
 		"title": "5/3/1 de Jim Wendler",
-		"description": "El programa de fuerza 5/3/1 de Jim Wendler: cuatro ejercicios principales, una ola mensual de 5, 3 y 5/3/1 a partir de un máximo de entrenamiento y los accesorios de la plantilla Triumvirate.",
+		"description": "El programa de fuerza 5/3/1 de Jim Wendler: cuatro básicos, un ciclo mensual de 5, 3 y 5/3/1 sobre un máximo de entrenamiento y los accesorios Triumvirate.",
 		"lead": "5/3/1 cambia el progreso rápido por avances constantes a largo plazo. Cada mes vas subiendo por series de cinco, tres y una en cuatro ejercicios principales, a partir de un máximo de entrenamiento algo por debajo de tu máximo real.",
 		"schedule": "Cuatro entrenamientos por semana, uno por ejercicio principal. Cada ciclo dura cuatro semanas.",
 		"days": [
@@ -107,7 +107,7 @@
 	"gzclp": {
 		"slug": "gzclp",
 		"title": "GZCLP: la progresión lineal de Cody Lefever",
-		"description": "GZCLP, el programa para principiantes de Cody Lefever: ejercicios de nivel 1 pesados, de nivel 2 moderados y trabajo ligero de nivel 3, con un plan claro para cuando te estancas.",
+		"description": "GZCLP, el programa para principiantes de Cody Lefever: nivel 1 pesado, nivel 2 moderado y nivel 3 ligero, con un plan claro para cuando te estancas.",
 		"lead": "GZCLP ordena cada entrenamiento en tres niveles: un ejercicio principal pesado, un segundo ejercicio más ligero para sumar volumen y accesorios a más repeticiones. Su punto fuerte es qué pasa cuando te estancas: cambian las series en vez de acabarse el programa.",
 		"schedule": "Rota cuatro entrenamientos, A1, B1, A2 y B2, tres o cuatro días por semana.",
 		"days": [
@@ -181,7 +181,7 @@
 	"upper-lower": {
 		"slug": "rutina-torso-pierna",
 		"title": "Rutina torso/pierna",
-		"description": "Una rutina torso/pierna de cuatro días: dos entrenamientos de torso y dos de pierna por semana, uno más pesado y otro a más repeticiones, con cada músculo dos veces por semana.",
+		"description": "Una rutina torso/pierna de cuatro días: dos sesiones de torso y dos de pierna, una más pesada y otra a más repeticiones, cada músculo dos veces por semana.",
 		"lead": "Una rutina torso/pierna alterna días de tren superior y de tren inferior, cuatro veces por semana, así que cada músculo se trabaja dos veces. Es el paso natural después de la full body.",
 		"schedule": "Cuatro entrenamientos por semana, por ejemplo torso el lunes, pierna el martes, torso el jueves y pierna el viernes.",
 		"days": [
@@ -219,7 +219,7 @@
 	"pplul": {
 		"slug": "pplul",
 		"title": "PPLUL: rutina de cinco días push/pull/legs/torso/pierna",
-		"description": "Una rutina PPLUL de cinco días: empuje, tirón y pierna, seguidos de un día de torso y otro de tren inferior, para trabajar cada músculo unas dos veces por semana en cinco sesiones.",
+		"description": "Una rutina PPLUL de cinco días: empuje, tirón y pierna, luego torso y tren inferior, para trabajar cada músculo unas dos veces por semana.",
 		"lead": "La PPLUL une un bloque push/pull/legs con un bloque torso/pierna. Con cinco sesiones por semana trabajas cada músculo unas dos veces, con un día menos de gimnasio que una PPL de seis días.",
 		"schedule": "Empuje, tirón, pierna, descanso, torso, tren inferior, descanso.",
 		"days": [
@@ -260,7 +260,7 @@
 	"full-body-3-day": {
 		"slug": "rutina-full-body-3-dias",
 		"title": "Rutina full body de tres días",
-		"description": "Una rutina full body de tres días para principiantes y para quien va justo de tiempo: dos sesiones que se alternan, con una sentadilla, una bisagra, un empuje y un tirón cada vez.",
+		"description": "Una rutina full body de tres días para principiantes y quien va justo de tiempo: dos sesiones alternas con sentadilla, bisagra de cadera, empuje y tirón.",
 		"lead": "Tres sesiones full body por semana trabajan cada músculo tres veces yendo solo tres días al gimnasio. Cada entrenamiento cubre lo básico: una sentadilla o una bisagra, un empuje y un tirón.",
 		"schedule": "Tres entrenamientos por semana en días no consecutivos, alternando A y B.",
 		"days": [
@@ -354,7 +354,7 @@
 	"phul": {
 		"slug": "phul",
 		"title": "PHUL: power hypertrophy upper lower",
-		"description": "PHUL, el programa de cuatro días de Brandon Campbell: cada semana, un día pesado de torso y otro de pierna para la fuerza, y uno más ligero de cada para el músculo.",
+		"description": "PHUL, el programa de cuatro días de Brandon Campbell: un día pesado de torso y otro de pierna para la fuerza, y uno más ligero de cada para el músculo.",
 		"lead": "PHUL, siglas de power hypertrophy upper lower, trabaja torso y pierna dos veces por semana: una vez pesado, con pocas repeticiones para la fuerza, y otra más ligero, con más repeticiones para el músculo. Es para quien quiere las dos cosas.",
 		"schedule": "Cuatro días por semana: torso de fuerza, pierna de fuerza, un día de descanso, torso de hipertrofia, pierna de hipertrofia y dos días libres.",
 		"days": [
@@ -376,7 +376,7 @@
 	"nsuns": {
 		"slug": "nsuns",
 		"title": "nSuns 5/3/1 LP",
-		"description": "nSuns 5/3/1 LP, una versión de 5/3/1 con mucho volumen salida de Reddit: un ejercicio principal a nueve series y otro a ocho en cada uno de los cinco días, y el máximo de entrenamiento sube cada semana.",
+		"description": "nSuns 5/3/1 LP, un 5/3/1 de mucho volumen de Reddit: cinco días con un básico a nueve series y otro a ocho, y el máximo de entrenamiento sube cada semana.",
 		"lead": "nSuns es un programa de mucho volumen basado en el 5/3/1 de Jim Wendler que progresa cada semana, no cada mes. Cada día junta un ejercicio principal a nueve series con otro relacionado a ocho, y las repeticiones que sacas en una serie a tope deciden cuánto peso sumas.",
 		"schedule": "Cinco días por semana, con versiones de cuatro y de seis días. Cada día empieza con un ejercicio principal (nueve series en porcentajes de tu máximo de entrenamiento, una de ellas a todas las repeticiones que puedas), sigue con un segundo ejercicio a ocho series y termina con algo de accesorios.",
 		"days": [
@@ -399,7 +399,7 @@
 	"4-day-split": {
 		"slug": "rutina-4-dias",
 		"title": "Rutina de 4 días",
-		"description": "Una rutina de cuatro días para ganar músculo: pecho y tríceps, espalda y bíceps, pierna, y hombros con brazos, cada día con sus ejercicios, series y repeticiones.",
+		"description": "Una rutina de cuatro días para ganar músculo: pecho y tríceps, espalda y bíceps, pierna, y hombros con brazos, con sus ejercicios, series y repeticiones.",
 		"lead": "Una rutina de cuatro días da a cada grupo muscular grande su propio día: pecho con tríceps, espalda con bíceps, pierna y, por último, hombros. Encaja en cuatro días de gimnasio a la semana y te deja meter muchas series a cada músculo.",
 		"schedule": "Cuatro días por semana, por ejemplo lunes, martes, jueves y viernes, con los descansos entre medias. Cada músculo se trabaja a fondo una vez por semana, y los brazos reciben algo de trabajo extra el día de hombros.",
 		"days": [
@@ -421,7 +421,7 @@
 	"texas-method": {
 		"slug": "texas-method",
 		"title": "El Texas Method",
-		"description": "El Texas Method, el paso clásico después de un programa de principiante: cada semana, un día de volumen, uno ligero y uno de intensidad, con nuevos récords a cinco repeticiones el viernes.",
+		"description": "El Texas Method, el paso clásico tras un programa de novato: un día de volumen, uno ligero, uno de intensidad y récords a cinco repeticiones el viernes.",
 		"lead": "El Texas Method es un programa semanal para quien ya no progresa tan rápido como al principio. El lunes acumula estrés con cinco series de cinco, el miércoles es ligero y el viernes convierte ese trabajo en un nuevo récord en una serie de cinco.",
 		"schedule": "Tres días por semana. El lunes es el día de volumen, el miércoles el día ligero de recuperación y el viernes el de intensidad. El press de banca y el press militar se alternan, una semana cada uno.",
 		"days": [
@@ -442,7 +442,7 @@
 	"madcow-5x5": {
 		"slug": "madcow-5x5",
 		"title": "Madcow 5×5",
-		"description": "Madcow 5×5, una versión para intermedios del 5×5 de Bill Starr: tres días por semana de series que van subiendo de peso, una nueva serie tope el viernes y alrededor de un 2,5 % más de peso cada semana.",
+		"description": "Madcow 5×5, el 5×5 de Bill Starr para intermedios: tres días por semana de series ascendentes, una nueva serie tope el viernes y un 2,5 % más cada semana.",
 		"lead": "Madcow 5×5 es una progresión semanal basada en el 5×5 que Bill Starr creó para jugadores de fútbol americano. Las series suben de peso hasta una serie tope, el lunes es pesado, el miércoles ligero y el viernes marca un nuevo récord.",
 		"schedule": "Tres días por semana, como lunes, miércoles y viernes. Cada serie sube alrededor de un 12,5 % de peso hacia la serie tope, así que solo la última es pesada.",
 		"days": [

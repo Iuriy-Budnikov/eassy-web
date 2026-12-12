@@ -2,7 +2,7 @@
 	"5x5": {
 		"slug": "5x5",
 		"title": "Das 5×5-Programm (StrongLifts 5×5)",
-		"description": "StrongLifts 5×5 für Einsteiger: zwei abwechselnde Langhanteltrainings an drei Tagen pro Woche, fünf Sätze à fünf Wiederholungen und mehr Gewicht in jeder Einheit.",
+		"description": "StrongLifts 5×5 für Einsteiger: zwei abwechselnde Langhanteltrainings an drei Tagen pro Woche, fünf Sätze à fünf und mehr Gewicht in jeder Einheit.",
 		"lead": "Fünf Sätze à fünf Wiederholungen bei ein paar Langhantelübungen, dreimal pro Woche, mit etwas mehr Gewicht in jedem Training. Für Einsteiger ist das einer der einfachsten Wege, schnell deutlich stärker zu werden.",
 		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B: in der einen Woche A, B, A, in der nächsten B, A, B.",
 		"days": [
@@ -35,7 +35,7 @@
 	"starting-strength": {
 		"slug": "starting-strength",
 		"title": "Starting Strength: lineare Progression für Einsteiger",
-		"description": "Das Einsteigerprogramm Starting Strength von Mark Rippetoe: Kniebeugen in jedem Training, abwechselnd Schulterdrücken und Bankdrücken, drei Sätze à fünf und mehr Gewicht in jeder Einheit.",
+		"description": "Mark Rippetoes Starting Strength für Einsteiger: Kniebeugen in jedem Training, im Wechsel Schulter- und Bankdrücken, drei Sätze à fünf, stets mehr Gewicht.",
 		"lead": "Mark Rippetoes Programm für Neueinsteiger baut auf wenigen Langhantelübungen auf: dreimal pro Woche, drei Sätze à fünf und jedes Training etwas schwerer, so lange das geht.",
 		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B.",
 		"days": [
@@ -68,7 +68,7 @@
 	"5-3-1": {
 		"slug": "5-3-1",
 		"title": "5/3/1 von Jim Wendler",
-		"description": "Jim Wendlers Kraftprogramm 5/3/1: vier Hauptübungen, ein monatlicher Zyklus aus Fünfern, Dreiern und 5/3/1 auf Basis eines Trainingsmax und die Hilfsübungen nach Triumvirate.",
+		"description": "Jim Wendlers Kraftprogramm 5/3/1: vier Hauptübungen, ein Monatszyklus aus Fünfern, Dreiern und 5/3/1 vom Trainingsmax, dazu Hilfsübungen nach Triumvirate.",
 		"lead": "5/3/1 tauscht schnelle Fortschritte gegen stetige auf lange Sicht. Jeden Monat arbeitest du dich bei vier Hauptübungen über Sätze mit fünf, drei und einer Wiederholung nach oben, ausgehend von einem Trainingsmax, das etwas unter deinem echten Maximum liegt.",
 		"schedule": "Vier Trainings pro Woche, eins pro Hauptübung. Ein Zyklus dauert vier Wochen.",
 		"days": [
@@ -107,7 +107,7 @@
 	"gzclp": {
 		"slug": "gzclp",
 		"title": "GZCLP: die lineare Progression von Cody Lefever",
-		"description": "GZCLP, das Einsteigerprogramm von Cody Lefever: schwere Tier-1-Übungen, mittelschwere Tier-2-Übungen und leichte Tier-3-Arbeit, mit einem klaren Plan für den Fall, dass du stagnierst.",
+		"description": "GZCLP, Cody Lefevers Einsteigerprogramm: schwere Tier-1-, mittelschwere Tier-2- und leichte Tier-3-Übungen, dazu ein klarer Plan, wenn du stagnierst.",
 		"lead": "GZCLP teilt jedes Training in drei Stufen, die Tiers: eine schwere Hauptübung, eine leichtere zweite Übung für Volumen und Hilfsübungen mit mehr Wiederholungen. Seine Stärke zeigt sich, wenn du stagnierst: Dann ändern sich die Sätze, statt dass das Programm endet.",
 		"schedule": "Vier Trainings im Wechsel, A1, B1, A2, B2, an drei oder vier Tagen pro Woche.",
 		"days": [
@@ -146,7 +146,7 @@
 	"push-pull-legs": {
 		"slug": "push-pull-legs",
 		"title": "Push/Pull/Legs-Trainingsplan",
-		"description": "Ein Push/Pull/Legs-Plan für den Muskelaufbau: ein Tag für Brust, Schultern und Trizeps, einer für Rücken und Bizeps, einer für die Beine, an drei oder sechs Tagen pro Woche.",
+		"description": "Ein Push/Pull/Legs-Plan für Muskelaufbau: Brust, Schultern und Trizeps an einem Tag, Rücken und Bizeps am nächsten, dann Beine, an drei oder sechs Tagen.",
 		"lead": "Push/Pull/Legs teilt das Training nach Bewegungen auf: an einem Tag die drückenden Muskeln, am nächsten die ziehenden, am dritten die Beine. Jede Einheit trainiert eine Muskelgruppe komplett, und der Split läuft ein- oder zweimal pro Woche durch.",
 		"schedule": "Push, Pull, Beine, dann ein Ruhetag oder direkt die nächste Runde. An drei Tagen pro Woche trainierst du jeden Muskel einmal, an sechs Tagen zweimal.",
 		"days": [
@@ -181,7 +181,7 @@
 	"upper-lower": {
 		"slug": "oberkoerper-unterkoerper-split",
 		"title": "Oberkörper/Unterkörper-Split",
-		"description": "Ein Oberkörper/Unterkörper-Split an vier Tagen: pro Woche zwei Trainings für den Oberkörper und zwei für den Unterkörper, eins schwerer, eins mit mehr Wiederholungen, jeder Muskel zweimal pro Woche.",
+		"description": "Ober-/Unterkörper-Split an vier Tagen: zwei Einheiten oben, zwei unten, je eine schwer und eine mit mehr Wiederholungen, jeder Muskel zweimal pro Woche.",
 		"lead": "Ein Oberkörper/Unterkörper-Split wechselt Oberkörper- und Unterkörpertage ab, viermal pro Woche, sodass jeder Muskel zweimal trainiert wird. Nach dem Ganzkörpertraining ist das der naheliegende nächste Schritt.",
 		"schedule": "Vier Trainings pro Woche, etwa Montag Oberkörper, Dienstag Unterkörper, Donnerstag Oberkörper, Freitag Unterkörper.",
 		"days": [
@@ -219,7 +219,7 @@
 	"pplul": {
 		"slug": "pplul",
 		"title": "PPLUL: ein Fünf-Tage-Split aus Push/Pull/Legs und Oberkörper/Unterkörper",
-		"description": "Ein PPLUL-Split an fünf Tagen: Push-, Pull- und Beintag, danach ein Oberkörper- und ein Unterkörpertag, sodass jeder Muskel in fünf Einheiten etwa zweimal pro Woche drankommt.",
+		"description": "Ein PPLUL-Split an fünf Tagen: Push-, Pull- und Beintag, danach ein Oberkörper- und ein Unterkörpertag, so kommt jeder Muskel etwa zweimal pro Woche dran.",
 		"lead": "PPLUL verbindet einen Push/Pull/Legs-Block mit einem Oberkörper/Unterkörper-Block. Fünf Einheiten pro Woche trainieren jeden Muskel etwa zweimal, mit einem Tag weniger im Studio als bei PPL an sechs Tagen.",
 		"schedule": "Push, Pull, Beine, Ruhetag, Oberkörper, Unterkörper, Ruhetag.",
 		"days": [
@@ -260,7 +260,7 @@
 	"full-body-3-day": {
 		"slug": "ganzkoerper-trainingsplan-3-tage",
 		"title": "Ganzkörper-Trainingsplan für drei Tage",
-		"description": "Ein Ganzkörper-Trainingsplan an drei Tagen für Einsteiger und alle mit wenig Zeit: zwei abwechselnde Einheiten, jedes Mal mit Kniebeuge, Hip Hinge, einer Drück- und einer Zugübung.",
+		"description": "Ein Ganzkörperplan an drei Tagen für Einsteiger und alle mit wenig Zeit: zwei abwechselnde Einheiten mit Kniebeuge, Hip Hinge, Drück- und Zugübung.",
 		"lead": "Drei Ganzkörpereinheiten pro Woche trainieren jeden Muskel dreimal, mit nur drei Besuchen im Studio. Jedes Training deckt die Basics ab: Kniebeuge oder Hip Hinge, eine Drück- und eine Zugübung.",
 		"schedule": "Drei Trainings pro Woche an nicht aufeinanderfolgenden Tagen, abwechselnd A und B.",
 		"days": [
@@ -292,7 +292,7 @@
 	"bro-split": {
 		"slug": "bro-split",
 		"title": "Der Bro-Split: eine Muskelgruppe pro Tag",
-		"description": "Der klassische Bro-Split aus dem Bodybuilding: Brust, Rücken, Schultern, Arme und Beine, jeweils an einem eigenen Tag, fünf Tage pro Woche und mit viel Volumen pro Einheit.",
+		"description": "Der klassische Bro-Split aus dem Bodybuilding: Brust, Rücken, Schultern, Arme und Beine an je einem Tag, fünf Tage pro Woche, mit viel Volumen pro Einheit.",
 		"lead": "Beim Bro-Split bekommt jede Muskelgruppe ihren eigenen Wochentag. Jede Einheit nimmt sich einen Bereich mit vielen Sätzen vor, danach hat der Muskel eine volle Woche Pause.",
 		"schedule": "Fünf Trainings pro Woche: Brust, Rücken, Schultern, Arme, Beine, das Wochenende ist frei.",
 		"days": [
@@ -333,7 +333,7 @@
 	"arnold-split": {
 		"slug": "arnold-split",
 		"title": "Der Arnold-Split",
-		"description": "Arnold Schwarzeneggers Sechs-Tage-Split: Brust und Rücken, Schultern und Arme, dann Beine, jede Muskelgruppe zweimal pro Woche mit viel Volumen, Tag für Tag aufgeschlüsselt.",
+		"description": "Arnold Schwarzeneggers Sechs-Tage-Split: Brust und Rücken, Schultern und Arme, dann Beine, jede Muskelgruppe zweimal pro Woche mit viel Volumen.",
 		"lead": "Diesen Split hat Arnold Schwarzenegger in seiner Bodybuilding-Enzyklopädie beschrieben: Brust und Rücken zusammen, Schultern und Arme zusammen, Beine für sich, alles zweimal pro Woche. Das ist viel Arbeit, ausgelegt auf Muskelmasse, nicht auf Kraft.",
 		"schedule": "Sechs Trainings pro Woche: Brust und Rücken, Schultern und Arme, Beine, dann dieselben drei noch einmal, dazu ein Ruhetag. Gegenspieler teilen sich einen Tag, sodass du Brust und Rücken im direkten Wechsel trainieren kannst.",
 		"days": [
@@ -376,7 +376,7 @@
 	"nsuns": {
 		"slug": "nsuns",
 		"title": "nSuns 5/3/1 LP",
-		"description": "nSuns 5/3/1 LP, eine 5/3/1-Variante mit viel Volumen von Reddit: an fünf Tagen je eine Hauptübung über neun Sätze und eine zweite über acht, und das Trainingsmax steigt jede Woche.",
+		"description": "nSuns 5/3/1 LP, ein volumenreiches 5/3/1 von Reddit: an fünf Tagen eine Hauptübung über neun Sätze, eine zweite über acht, wöchentlich mehr Trainingsmax.",
 		"lead": "nSuns ist ein Programm mit hohem Volumen auf Basis von Jim Wendlers 5/3/1, das jede Woche steigert statt jeden Monat. Jeder Tag kombiniert eine Hauptübung mit neun Sätzen und eine verwandte Übung mit acht, und wie viele Wiederholungen du in einem Satz bis zum Limit schaffst, entscheidet, wie viel Gewicht dazukommt.",
 		"schedule": "Fünf Trainings pro Woche, alternativ in einer Version mit vier oder sechs Tagen. Jeder Tag beginnt mit einer Hauptübung (neun Sätze in Prozent deines Trainingsmax, einer davon mit so vielen Wiederholungen wie möglich), dann folgen eine zweite Übung über acht Sätze und etwas Hilfsarbeit.",
 		"days": [
@@ -421,7 +421,7 @@
 	"texas-method": {
 		"slug": "texas-method",
 		"title": "Die Texas Method",
-		"description": "Die Texas Method, der klassische nächste Schritt nach einem Einsteigerprogramm: pro Woche ein Volumentag, ein leichter Tag und ein Intensitätstag, mit neuen Fünfer-Rekorden am Freitag.",
+		"description": "Die Texas Method, der klassische Schritt nach dem Einsteigerprogramm: ein Volumentag, ein leichter und ein Intensitätstag, freitags neue Fünfer-Rekorde.",
 		"lead": "Die Texas Method ist ein Wochenprogramm für alle, deren Fortschritte als Einsteiger nachgelassen haben. Der Montag setzt mit fünf Sätzen à fünf den Reiz, der Mittwoch ist leicht, und am Freitag wird aus dieser Arbeit ein neuer bester Fünfersatz.",
 		"schedule": "Drei Trainings pro Woche. Montag ist der Volumentag, Mittwoch der leichte Erholungstag und Freitag der Intensitätstag. Bankdrücken und Schulterdrücken wechseln sich wochenweise ab.",
 		"days": [
@@ -442,7 +442,7 @@
 	"madcow-5x5": {
 		"slug": "madcow-5x5",
 		"title": "Madcow 5×5",
-		"description": "Madcow 5×5, eine Version von Bill Starrs 5×5 für Fortgeschrittene: drei Tage pro Woche mit ansteigenden Sätzen, einem neuen Topsatz am Freitag und etwa 2,5 % mehr Gewicht pro Woche.",
+		"description": "Madcow 5×5, Bill Starrs 5×5 für Fortgeschrittene: drei Tage pro Woche mit ansteigenden Sätzen, freitags ein neuer Topsatz, jede Woche rund 2,5 % mehr.",
 		"lead": "Madcow 5×5 ist eine wöchentliche Progression auf Basis von Bill Starrs 5×5 für Footballspieler. Die Sätze steigen im Gewicht bis zu einem Topsatz an, Montag ist schwer, Mittwoch leicht, und am Freitag fällt ein neuer Rekord.",
 		"schedule": "Drei Trainings pro Woche, etwa Montag, Mittwoch und Freitag. Von Satz zu Satz steigt das Gewicht um etwa 12,5 % bis zum Topsatz, sodass nur der letzte Satz schwer ist.",
 		"days": [
