@@ -91,10 +91,12 @@ export function sourceLink(url: string) {
 }
 
 /**
- * A page description that ends on when the facts were checked ("Last checked
- * {date}."): without that sentence when it would run past 160 characters. The
- * page itself still shows the date.
+ * A page description that ends on where the facts come from and when they
+ * were checked ("…, from each app’s own pages. Last checked {date}."). When
+ * it would run past 160 characters the date goes, then the source clause:
+ * the page itself shows both.
  */
 export function datedDescription(template: string, vars: Record<string, string>) {
-	return fit([template, template.replace(/\s+[^.]*\{date\}\.$/, '')], vars, 160);
+	const undated = template.replace(/\s+[^.]*\{date\}\.$/, '');
+	return fit([template, undated, undated.replace(/,[^,]*\.$/, '.')], vars, 160);
 }

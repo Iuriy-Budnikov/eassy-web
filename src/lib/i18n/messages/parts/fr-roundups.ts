@@ -32,7 +32,7 @@ export default {
 			meta: {
 				title: 'Meilleurs carnets d’entraînement gratuits pour iPhone : comparatif — eassy',
 				description:
-					'Les meilleurs carnets d’entraînement et applications de suivi gratuits pour iPhone, classés selon ce que garde la version gratuite, la publicité et le compte demandé, d’après les pages de chaque app. Vérifié le {date}.'
+					'Les meilleurs carnets d’entraînement et apps de suivi gratuits pour iPhone, classés selon ce que garde la version gratuite, la publicité et le compte demandé, d’après les pages de chaque app. Vérifié le {date}.'
 			},
 			crumb: 'Meilleurs carnets d’entraînement gratuits',
 			heading: 'Les meilleurs carnets d’entraînement gratuits.',
@@ -49,7 +49,7 @@ export default {
 			meta: {
 				title: 'Meilleures applications de salle de sport pour iPhone : comparatif — eassy',
 				description:
-					'Les meilleures applications de salle de sport et de musculation pour iPhone, classées selon le suivi, la planification, la progression, l’Apple Watch et le prix, d’après les pages de chaque app. Vérifié le {date}.'
+					'Les meilleures apps de salle de sport et de musculation pour iPhone, classées selon le suivi, la planification, la progression, l’Apple Watch et le prix, d’après les pages de chaque app. Vérifié le {date}.'
 			},
 			crumb: 'Meilleures applications de salle de sport pour iPhone',
 			heading: 'Les meilleures applications de salle de sport pour iPhone.',
