@@ -6,7 +6,7 @@ export default {
 		crumb: 'Comparer',
 		title: 'eassy face aux autres applications de musculation — eassy',
 		description:
-			'eassy face à Hevy et aux autres applications de suivi de musculation : prix, version gratuite, suivi sur Apple Watch, Apple Santé, export des données et confidentialité, d’après les pages de chaque app.',
+			'eassy face à Hevy et aux autres apps de musculation : prix, version gratuite, suivi sur Apple Watch, Apple Santé, export des données et confidentialité.',
 		heading: 'eassy face aux autres.',
 		intro: 'Comment eassy se situe face aux autres applications de suivi de musculation, d’après les pages de chaque app. Chaque information renvoie à l’endroit où elle est publiée.',
 		vs: 'eassy vs {name}',

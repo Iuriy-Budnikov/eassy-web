@@ -12,7 +12,7 @@ export default {
 		meta: {
 			title: 'Preparación para entrenar: tu recuperación diaria según la VFC y el sueño — eassy',
 			description:
-				'La preparación para entrenar convierte tu sueño, tu VFC, tu frecuencia cardíaca en reposo y tu carga de entrenamiento reciente en una puntuación diaria, medida frente a tu propia base de 28 días. Gratis en iPhone y Apple Watch.',
+				'La preparación para entrenar une sueño, VFC, pulso en reposo y carga en una puntuación diaria frente a tu base de 28 días. Gratis en iPhone y Apple Watch.',
 			ldDescription:
 				'Una app de entrenamiento de fuerza para iPhone y Apple Watch con preparación para entrenar, una puntuación diaria de recuperación a partir del sueño, la VFC, la frecuencia cardíaca en reposo y la carga de entrenamiento.'
 		},
@@ -85,7 +85,7 @@ export default {
 		meta: {
 			title: 'App de sobrecarga progresiva: Smart Progression — eassy',
 			description:
-				'Smart Progression te sugiere pequeños aumentos de peso o repeticiones cuando te los has ganado, a partir de lo que has levantado de verdad. Cinco niveles, y mantiene la carga tras un parón o en un día de preparación baja. Gratis en iPhone y Apple Watch.',
+				'Smart Progression te sugiere subir el peso o las repeticiones cuando te lo has ganado, según tus series. Cinco niveles. Gratis en iPhone y Apple Watch.',
 			ldDescription:
 				'Una app de entrenamiento de fuerza para iPhone y Apple Watch con Smart Progression, que aplica la sobrecarga progresiva fijando tus próximos pesos y repeticiones a partir de los entrenamientos que registras.'
 		},
@@ -158,7 +158,7 @@ export default {
 		meta: {
 			title: 'Equilibrio de entrenamiento: el ratio agudo:crónico de tu carga de entrenamiento — eassy',
 			description:
-				'El equilibrio de entrenamiento compara tu carga de los últimos 7 días con la de los últimos 42, el ratio agudo:crónico, y te muestra si estás en Óptimo, en Desentrenamiento o con un riesgo más alto. Gratis en iPhone y Apple Watch.',
+				'El equilibrio de entrenamiento compara tu carga a 7 y a 42 días: Óptimo, Desentrenamiento o riesgo más alto. Gratis en iPhone y Apple Watch.',
 			ldDescription:
 				'Una app de entrenamiento de fuerza para iPhone y Apple Watch con equilibrio de entrenamiento, que sigue el ratio agudo:crónico de tu carga de entrenamiento.'
 		},

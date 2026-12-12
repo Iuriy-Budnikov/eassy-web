@@ -9,7 +9,7 @@ export default {
 		crumb: 'Compare',
 		title: 'eassy compared with other workout apps — eassy',
 		description:
-			'eassy side by side with Hevy and other workout trackers: price, free plan, Apple Watch logging, Apple Health, data export and privacy, from each app’s own pages.',
+			'eassy compared with Hevy and other workout trackers: price, free plan, Apple Watch logging, Apple Health, data export and privacy, from each app’s pages.',
 		heading: 'eassy, compared.',
 		intro: 'How eassy stacks up against other workout trackers, from each app’s own pages. Every fact links to where it’s stated.',
 		vs: 'eassy vs {name}',

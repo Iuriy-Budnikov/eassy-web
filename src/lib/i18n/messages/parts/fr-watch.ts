@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'Application musculation pour Apple Watch — eassy',
 		description:
-			'Enregistre chaque série depuis ton Apple Watch : charge et répétitions, un minuteur de repos qui démarre tout seul et ta fréquence cardiaque en direct. Application de musculation gratuite pour Apple Watch et iPhone.',
+			'Enregistre chaque série sur ton Apple Watch : charge, répétitions, minuteur de repos automatique, pouls en direct. Application de musculation gratuite.',
 		ldDescription:
 			'Une application de musculation pour Apple Watch et iPhone : séries enregistrées au poignet, repos chronométré automatiquement et fréquence cardiaque en direct, le tout dans Apple Santé.'
 	},

@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'Krafttraining-App für die Apple Watch — eassy',
 		description:
-			'Jeden Satz an der Apple Watch erfassen: Gewicht und Wiederholungen, ein Pausen-Timer, der von selbst startet, und deine Herzfrequenz live. Kostenlose Krafttraining-App für Apple Watch und iPhone.',
+			'Jeden Satz an der Apple Watch erfassen: Gewicht, Wiederholungen, Pausen-Timer, der von selbst startet, und dein Puls live. Kostenlose Krafttraining-App.',
 		ldDescription:
 			'Eine Krafttraining-App für Apple Watch und iPhone: Sätze am Handgelenk erfassen, Pausen automatisch messen und die Herzfrequenz live sehen, alles in Apple Health gespeichert.'
 	},

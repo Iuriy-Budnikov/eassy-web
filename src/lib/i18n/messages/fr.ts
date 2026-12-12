@@ -721,7 +721,7 @@ const fr: Messages = {
 			name: 'Calculateur IPF GL',
 			title: 'Calculateur IPF GL : points IPF GL, classique et équipé — eassy',
 			description:
-				'Calcule tes points IPF GL en force athlétique ou au développé couché, classique ou équipé, à partir du sexe, du poids de corps et du total. Coefficients officiels de l’IPF, kg et lb.',
+				'Calcule tes points IPF GL en force athlétique ou au développé couché, classique ou équipé, selon ton sexe, ton poids et ton total, en kg ou en lb.',
 			ldDescription:
 				'Un calculateur IPF GL qui note un résultat de force athlétique ou de développé couché selon le sexe, le poids de corps et l’équipement, avec les coefficients publiés par l’IPF.',
 			eyebrow: 'Calculateur IPF GL',

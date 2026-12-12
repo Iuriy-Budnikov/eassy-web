@@ -12,7 +12,7 @@ export default {
 		meta: {
 			title: 'Prontidão de treino: recuperação diária a partir da VFC (HRV) e do sono — eassy',
 			description:
-				'A prontidão de treino transforma o sono, a VFC, a frequência cardíaca em repouso e a carga de treino recente numa pontuação diária, comparada com a tua própria base dos últimos 28 dias. Grátis para iPhone e Apple Watch.',
+				'A prontidão de treino une sono, VFC, pulsação em repouso e carga recente num valor diário, face à tua base de 28 dias. Grátis no iPhone e Apple Watch.',
 			ldDescription:
 				'Uma app de treino de força para iPhone e Apple Watch com prontidão de treino, uma pontuação diária de recuperação a partir do sono, da VFC, da frequência cardíaca em repouso e da carga de treino.'
 		},
@@ -85,7 +85,7 @@ export default {
 		meta: {
 			title: 'App de sobrecarga progressiva: Progressão Inteligente — eassy',
 			description:
-				'A Progressão Inteligente sugere pequenos aumentos de peso ou repetições quando os mereces, a partir do que levantaste de facto. Cinco níveis, e mantém tudo igual depois de uma pausa ou num dia de prontidão baixa. Grátis para iPhone e Apple Watch.',
+				'A Progressão Inteligente sugere subir o peso ou as repetições quando o mereces, com base no que levantaste. Cinco níveis. Grátis no iPhone e Apple Watch.',
 			ldDescription:
 				'Uma app de treino de força para iPhone e Apple Watch com Progressão Inteligente, que aplica a sobrecarga progressiva ao definir os teus próximos pesos e repetições a partir dos treinos que registas.'
 		},
@@ -158,7 +158,7 @@ export default {
 		meta: {
 			title: 'Equilíbrio de treino: o rácio agudo:crónico da tua carga de treino — eassy',
 			description:
-				'O equilíbrio de treino compara a tua carga de treino dos últimos 7 dias com a dos últimos 42, o rácio agudo:crónico, e mostra se estás em Ótimo, em Destreino ou com risco mais elevado. Grátis para iPhone e Apple Watch.',
+				'O equilíbrio de treino compara a tua carga de 7 dias com a de 42 e diz se estás em Ótimo, Destreino ou em risco acrescido. Grátis no iPhone e Apple Watch.',
 			ldDescription:
 				'Uma app de treino de força para iPhone e Apple Watch com equilíbrio de treino, que acompanha o rácio agudo:crónico da tua carga de treino.'
 		},

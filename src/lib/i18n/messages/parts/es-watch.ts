@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'App de gimnasio para Apple Watch — eassy',
 		description:
-			'Registra cada serie desde tu Apple Watch: peso y repeticiones, un temporizador de descanso que arranca solo y tu frecuencia cardíaca en directo. App gratuita de entrenamiento de fuerza para Apple Watch y iPhone.',
+			'Registra cada serie desde el Apple Watch: peso, repeticiones, un temporizador de descanso que arranca solo y tu pulso en directo. App de gimnasio gratis.',
 		ldDescription:
 			'Una app de entrenamiento de fuerza para Apple Watch y iPhone: registra series desde la muñeca, cronometra el descanso solo y muestra la frecuencia cardíaca en directo, todo guardado en Apple Health.'
 	},

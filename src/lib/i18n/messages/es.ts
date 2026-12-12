@@ -587,7 +587,7 @@ const es: Messages = {
 			name: 'Calculadora Wilks',
 			title: 'Calculadora Wilks: puntuación Wilks y Wilks2, en kg y lb — eassy',
 			description:
-				'Calcula tu puntuación Wilks a partir de tu sexo, tu peso corporal y tu total, con la de Wilks2 (2020) al lado. Coeficientes publicados, en kg y lb, sin registro.',
+				'Calcula tu puntuación Wilks a partir de tu sexo, tu peso corporal y tu total, con la Wilks2 (2020) al lado. Coeficientes publicados, kg y lb, sin registro.',
 			ldDescription:
 				'Una calculadora Wilks que puntúa un total de powerlifting según el sexo y el peso corporal, con la fórmula Wilks original y con Wilks2 (2020).',
 			eyebrow: 'Calculadora Wilks',
@@ -721,7 +721,7 @@ const es: Messages = {
 			name: 'Calculadora IPF GL',
 			title: 'Calculadora IPF GL: puntos IPF GL, clásico y equipado — eassy',
 			description:
-				'Calcula tus puntos IPF GL en powerlifting y press de banca, clásico o equipado, a partir de tu sexo, tu peso corporal y tu total. Coeficientes de la IPF, en kg y lb.',
+				'Calcula tus puntos IPF GL en powerlifting y press de banca, clásico o equipado, a partir de tu sexo, peso corporal y total. Coeficientes IPF, kg y lb.',
 			ldDescription:
 				'Una calculadora IPF GL que puntúa un resultado de powerlifting o de press de banca según el sexo, el peso corporal y el equipamiento, con los coeficientes publicados por la IPF.',
 			eyebrow: 'Calculadora IPF GL',

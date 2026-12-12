@@ -8,7 +8,7 @@ export default {
 		crumb: 'Programmes',
 		title: 'Programmes de musculation : 5×5, 5/3/1, PPL et plus — eassy',
 		description:
-			'Des programmes de musculation connus, jour par jour : StrongLifts 5×5, Starting Strength, 5/3/1, GZCLP, push/pull/legs, haut/bas du corps et plus, avec la progression.',
+			'Programmes de musculation connus, jour par jour : StrongLifts 5×5, Starting Strength, 5/3/1, GZCLP, push/pull/legs, haut/bas du corps, et leur progression.',
 		heading: 'Programmes.',
 		lead: 'Des programmes connus, jour par jour : les exercices, les séries et répétitions, et comment progresser. Chaque exercice mène à son exécution.'
 	},

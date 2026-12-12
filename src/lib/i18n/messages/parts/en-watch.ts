@@ -8,7 +8,7 @@ export default {
 	meta: {
 		title: 'Weightlifting app for Apple Watch — eassy',
 		description:
-			'Log every set from your Apple Watch: weight and reps, a rest timer that starts itself, and your heart rate live. A free strength training app for Apple Watch and iPhone.',
+			'Log every set on Apple Watch: weight and reps, a rest timer that starts itself, live heart rate. A free strength training app for Apple Watch and iPhone.',
 		ldDescription:
 			'A weightlifting app for Apple Watch and iPhone: log sets from the wrist, time rest automatically and see your heart rate live, all saved to Apple Health.'
 	},

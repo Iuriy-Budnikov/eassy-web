@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'Kostenloser Trainingstracker für iPhone und Apple Watch — eassy',
 		description:
-			'Kostenloser Trainingstracker und Trainingstagebuch für iPhone und Apple Watch: kein Abo, keine In-App-Käufe, keine Werbung und kein Konto. Erfasse jeden Satz, trainiere nach Vorlagen und sieh deinen Fortschritt.',
+			'Kostenloser Trainingstracker und Trainingstagebuch für iPhone und Apple Watch: ohne Abo, In-App-Käufe, Werbung und Konto. Erfasse jeden Satz.',
 		ldDescription:
 			'Ein kostenloser Trainingstracker und Trainingstagebuch für iPhone und Apple Watch, ohne Abo, In-App-Käufe, Werbung oder Konto.'
 	},

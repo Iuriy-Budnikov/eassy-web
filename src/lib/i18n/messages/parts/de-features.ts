@@ -12,7 +12,7 @@ export default {
 		meta: {
 			title: 'Trainingsbereitschaft: täglicher Erholungswert aus HRV und Schlaf — eassy',
 			description:
-				'Die Trainingsbereitschaft macht aus Schlaf, HRV, Ruhepuls und deiner jüngsten Trainingsbelastung einen täglichen Wert, gemessen an deinem eigenen Normalwert der letzten 28 Tage. Kostenlos für iPhone und Apple Watch.',
+				'Trainingsbereitschaft: ein Tageswert aus Schlaf, HRV, Ruhepuls und Belastung, gemessen an deinem 28-Tage-Normalwert. Kostenlos für iPhone und Apple Watch.',
 			ldDescription:
 				'Eine Krafttraining-App für iPhone und Apple Watch mit Trainingsbereitschaft, einem täglichen Erholungswert aus Schlaf, HRV, Ruhepuls und Trainingsbelastung.'
 		},
@@ -85,7 +85,7 @@ export default {
 		meta: {
 			title: 'App für Progressive Overload: Smart Progression — eassy',
 			description:
-				'Smart Progression schlägt kleine Steigerungen bei Gewicht oder Wiederholungen vor, sobald du sie dir verdient hast, ausgehend von dem, was du tatsächlich gehoben hast. Fünf Stufen, und nach einer Pause oder an einem Tag mit geringer Bereitschaft bleibt es beim Bisherigen. Kostenlos für iPhone und Apple Watch.',
+				'Smart Progression schlägt mehr Gewicht oder Wiederholungen vor, sobald du es verdient hast, anhand deiner Sätze. Kostenlos für iPhone und Apple Watch.',
 			ldDescription:
 				'Eine Krafttraining-App für iPhone und Apple Watch mit Smart Progression, die Progressive Overload umsetzt und deine nächsten Gewichte und Wiederholungen aus deinen erfassten Trainings festlegt.'
 		},
@@ -158,7 +158,7 @@ export default {
 		meta: {
 			title: 'Trainingsbalance: Acute:Chronic Workload Ratio deiner Trainingsbelastung — eassy',
 			description:
-				'Die Trainingsbalance vergleicht deine Trainingsbelastung der letzten 7 Tage mit der der letzten 42, die Acute:Chronic Workload Ratio, und zeigt, ob du bei „Optimal“, „Detraining“ oder erhöhtem Risiko liegst. Kostenlos für iPhone und Apple Watch.',
+				'Die Trainingsbalance vergleicht deine 7- und 42-Tage-Belastung und zeigt „Optimal“, „Detraining“ oder höheres Risiko. Kostenlos für iPhone und Apple Watch.',
 			ldDescription:
 				'Eine Krafttraining-App für iPhone und Apple Watch mit Trainingsbalance, die die Acute:Chronic Workload Ratio deiner Trainingsbelastung verfolgt.'
 		},

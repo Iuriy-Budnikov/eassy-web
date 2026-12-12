@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'App gratis para registrar entrenamientos en iPhone y Apple Watch — eassy',
 		description:
-			'Registro de entrenamiento gratis para iPhone y Apple Watch: sin suscripción, sin compras dentro de la app, sin anuncios y sin cuenta. Registra cada serie, sigue tus plantillas y mira tu progreso.',
+			'Registro de entrenamiento gratis para iPhone y Apple Watch: sin suscripción, compras en la app, anuncios ni cuenta. Registra cada serie y mira tu progreso.',
 		ldDescription:
 			'Una app de gimnasio gratis para registrar entrenamientos en iPhone y Apple Watch, sin suscripción, compras dentro de la app, anuncios ni cuenta.'
 	},

@@ -8,7 +8,7 @@ export default {
 		crumb: 'Programs',
 		title: 'Workout programs: 5×5, 5/3/1, PPL and more — eassy',
 		description:
-			'Well-known strength training programs laid out day by day: StrongLifts 5×5, Starting Strength, 5/3/1, GZCLP, push/pull/legs, upper/lower and more, with how to progress.',
+			'Strength training programs day by day: StrongLifts 5×5, Starting Strength, 5/3/1, GZCLP, push/pull/legs, upper/lower and more, with how to progress.',
 		heading: 'Programs.',
 		lead: 'Well-known training programs, day by day: the exercises, sets and reps, and how to progress. Each exercise links to how to do it.'
 	},

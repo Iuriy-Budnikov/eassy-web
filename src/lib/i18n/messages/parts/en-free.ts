@@ -9,7 +9,7 @@ export default {
 	meta: {
 		title: 'Free workout tracker for iPhone and Apple Watch — eassy',
 		description:
-			'A free workout tracker and gym log for iPhone and Apple Watch: no subscription, no in-app purchases, no ads and no account. Log every set, follow templates and see your progress.',
+			'A free workout tracker and gym log for iPhone and Apple Watch: no subscription, in-app purchases, ads or account. Log every set and see your progress.',
 		ldDescription:
 			'A free workout tracker and gym log app for iPhone and Apple Watch, with no subscription, in-app purchases, ads or account.'
 	},

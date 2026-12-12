@@ -588,7 +588,7 @@ const de: Messages = {
 			name: 'Wilks-Rechner',
 			title: 'Wilks-Rechner: Wilks- & Wilks2-Punkte berechnen, kg & lb — eassy',
 			description:
-				'Berechne deine Wilks-Punkte aus Geschlecht, Körpergewicht und Total, daneben die Wilks2-Punkte von 2020. Veröffentlichte Koeffizienten, kg und lb, ohne Anmeldung.',
+				'Berechne deine Wilks-Punkte aus Geschlecht, Körpergewicht und Total, daneben Wilks2 von 2020. Veröffentlichte Koeffizienten, kg und lb, ohne Anmeldung.',
 			ldDescription:
 				'Ein Wilks-Rechner, der ein Total im Kraftdreikampf nach Geschlecht und Körpergewicht bewertet, mit der ursprünglichen Wilks-Formel und mit Wilks2 (2020).',
 			eyebrow: 'Wilks-Rechner',
@@ -722,7 +722,7 @@ const de: Messages = {
 			name: 'IPF-GL-Rechner',
 			title: 'IPF-GL-Rechner: IPF-GL-Punkte für Classic & Equipped — eassy',
 			description:
-				'Berechne deine IPF-GL-Punkte für Kraftdreikampf und Bankdrücken, Classic oder Equipped, aus Geschlecht, Körpergewicht und Total. Veröffentlichte IPF-Koeffizienten, kg und lb.',
+				'Berechne IPF-GL-Punkte für Kraftdreikampf und Bankdrücken, Classic oder Equipped, aus Geschlecht, Körpergewicht und Total. IPF-Koeffizienten, kg und lb.',
 			ldDescription:
 				'Ein IPF-GL-Rechner, der ein Ergebnis im Kraftdreikampf oder Bankdrücken nach Geschlecht, Körpergewicht und Ausrüstung mit den veröffentlichten Koeffizienten der IPF bewertet.',
 			eyebrow: 'IPF-GL-Rechner',

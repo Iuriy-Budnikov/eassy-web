@@ -12,7 +12,7 @@ export default {
 		meta: {
 			title: 'Forme d’entraînement : un score de récupération quotidien d’après la VFC et le sommeil — eassy',
 			description:
-				'La forme d’entraînement réunit ton sommeil, ta VFC, ta fréquence cardiaque au repos et ta charge d’entraînement récente en un score quotidien, comparé à ta propre référence sur 28 jours. Application gratuite sur iPhone et Apple Watch.',
+				'La forme d’entraînement réunit sommeil, VFC, pouls au repos et charge en un score du jour, face à tes 28 derniers jours. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:
 				'Une application de musculation pour iPhone et Apple Watch avec la forme d’entraînement, un score de récupération quotidien calculé d’après le sommeil, la VFC, la fréquence cardiaque au repos et la charge d’entraînement.'
 		},
@@ -85,7 +85,7 @@ export default {
 		meta: {
 			title: 'Application de surcharge progressive : la progression intelligente — eassy',
 			description:
-				'La progression intelligente te propose de petites hausses de charge ou de répétitions quand tu les as méritées, d’après ce que tu as réellement soulevé. Cinq niveaux, et elle maintient tes objectifs après une pause ou un jour de forme faible. Application gratuite sur iPhone et Apple Watch.',
+				'La progression intelligente te propose un peu plus de charge ou de répétitions quand tu l’as mérité, selon tes séances. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:
 				'Une application de musculation pour iPhone et Apple Watch avec la progression intelligente, qui applique la surcharge progressive en fixant les prochaines charges et répétitions d’après les séances enregistrées.'
 		},
@@ -158,7 +158,7 @@ export default {
 		meta: {
 			title: 'Équilibre d’entraînement : le ratio aigu:chronique de ta charge d’entraînement — eassy',
 			description:
-				'L’équilibre d’entraînement compare ta charge d’entraînement des 7 derniers jours à celle des 42 derniers, le ratio aigu:chronique, et indique si tu es en Optimal, en Désentraînement ou à risque plus élevé. Application gratuite sur iPhone et Apple Watch.',
+				'L’équilibre d’entraînement compare ta charge à 7 et 42 jours et te classe en Optimal, Désentraînement ou plus à risque. Gratuit sur iPhone et Apple Watch.',
 			ldDescription:
 				'Une application de musculation pour iPhone et Apple Watch avec l’équilibre d’entraînement, qui suit le ratio aigu:chronique de la charge d’entraînement.'
 		},

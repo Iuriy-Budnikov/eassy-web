@@ -6,7 +6,7 @@ export default {
 	meta: {
 		title: 'Carnet d’entraînement gratuit pour iPhone et Apple Watch — eassy',
 		description:
-			'Une application de musculation et un carnet d’entraînement gratuits pour iPhone et Apple Watch : sans abonnement, sans achats intégrés, sans publicité et sans compte. Enregistre chaque série, suis tes modèles et vois tes progrès.',
+			'Application de musculation et carnet d’entraînement gratuits pour iPhone et Apple Watch : sans abonnement, achats intégrés, publicité ni compte.',
 		ldDescription:
 			'Une application de musculation et un carnet d’entraînement gratuits pour iPhone et Apple Watch, sans abonnement, achats intégrés, publicité ni compte.'
 	},

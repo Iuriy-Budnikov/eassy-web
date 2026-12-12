@@ -8,7 +8,7 @@ export default {
 		crumb: 'Guías',
 		title: 'Guías de entrenamiento de fuerza — eassy',
 		description:
-			'Guías a fondo sobre las ideas de un entrenamiento más inteligente: sobrecarga progresiva, descarga, VFC, carga de entrenamiento, RPE, RIR, calentamiento y tu 1RM.',
+			'Guías a fondo sobre entrenar de forma más inteligente: sobrecarga progresiva, descarga, VFC, carga de entrenamiento, RPE, RIR, calentamiento y tu 1RM.',
 		heading: 'Guías.',
 		lead: 'Las ideas detrás de un entrenamiento de fuerza más inteligente, explicadas con la investigación que las respalda.'
 	},

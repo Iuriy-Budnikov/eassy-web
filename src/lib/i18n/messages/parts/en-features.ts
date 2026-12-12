@@ -19,7 +19,7 @@ export default {
 		meta: {
 			title: 'Training Readiness: a daily recovery score from HRV and sleep — eassy',
 			description:
-				'Training Readiness turns your sleep, HRV, resting heart rate and recent training load into one daily score, measured against your own 28-day baseline. Free on iPhone and Apple Watch.',
+				'Training Readiness turns sleep, HRV, resting heart rate and recent load into one daily score against your 28-day baseline. Free on iPhone and Apple Watch.',
 			ldDescription:
 				'A strength training app for iPhone and Apple Watch with Training Readiness, a daily recovery score from sleep, HRV, resting heart rate and training load.'
 		},
@@ -92,7 +92,7 @@ export default {
 		meta: {
 			title: 'Progressive overload app: Smart Progression — eassy',
 			description:
-				'Smart Progression suggests small increases in weight or reps when you’ve earned them, from what you actually lifted. Five levels, and it holds after a break or on a low-readiness day. Free on iPhone and Apple Watch.',
+				'Smart Progression suggests small weight or rep increases when you’ve earned them, from your actual lifts. Five levels. Free on iPhone and Apple Watch.',
 			ldDescription:
 				'A strength training app for iPhone and Apple Watch with Smart Progression, which applies progressive overload by setting your next weights and reps from your logged workouts.'
 		},
@@ -165,7 +165,7 @@ export default {
 		meta: {
 			title: 'Training Balance: your acute:chronic workload ratio — eassy',
 			description:
-				'Training Balance compares your last 7 days of training load with your last 42, the acute:chronic workload ratio, and shows whether you’re Optimal, Detraining or at higher risk. Free on iPhone and Apple Watch.',
+				'Training Balance compares your 7-day and 42-day training load and shows if you’re Optimal, Detraining or at higher risk. Free on iPhone and Apple Watch.',
 			ldDescription:
 				'A strength training app for iPhone and Apple Watch with Training Balance, which tracks the acute:chronic workload ratio of your training load.'
 		},

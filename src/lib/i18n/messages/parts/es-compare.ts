@@ -7,7 +7,7 @@ export default {
 		crumb: 'Comparativas',
 		title: 'eassy frente a otras apps de entrenamiento — eassy',
 		description:
-			'eassy frente a Hevy y otras apps para registrar entrenamientos: precio, versión gratuita, registro en el Apple Watch, Apple Health, exportación de datos y privacidad, según las páginas de cada app.',
+			'eassy frente a Hevy y otras apps de entrenamiento: precio, versión gratuita, registro en el Apple Watch, Apple Health, exportación de datos y privacidad.',
 		heading: 'eassy, frente a frente.',
 		intro: 'Cómo se compara eassy con otras apps para registrar entrenamientos, según las páginas de cada una. Cada dato enlaza a donde se publica.',
 		vs: 'eassy vs {name}',
