@@ -92,7 +92,7 @@
 </script>
 
 <SearchPage
-	title={fill(t.metaTitle, { name: e.name })}
+	title={fit(t.metaTitles, { name: e.name })}
 	description={fit(t.metaDescs, { name: e.name }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },

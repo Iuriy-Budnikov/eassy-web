@@ -115,7 +115,7 @@
 </script>
 
 <SearchPage
-	title={fill(t.muscle.meta.title, { title })}
+	title={fit(t.muscle.meta.titles, { title })}
 	description={fit(t.muscle.meta.descriptions, { title }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },

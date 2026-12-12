@@ -2,7 +2,7 @@
 	import type { PageDates } from '$lib/server/dates';
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
-	import { fill, href, m, plural } from '$lib/i18n';
+	import { fill, fitTitle, href, m, plural } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
@@ -44,7 +44,7 @@
 </script>
 
 <SearchPage
-	title={fill(t.meta.title, { title: p.title })}
+	title={fitTitle(t.meta.title, { title: p.title })}
 	description={p.description}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },

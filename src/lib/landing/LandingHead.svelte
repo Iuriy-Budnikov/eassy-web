@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { APP_STORE_URL } from '$lib';
-	import { href, m } from '$lib/i18n';
+	import { href, m, pageTitle } from '$lib/i18n';
 	import { softwareApplication, type AppRating } from '$lib/rating';
 	import { absolute } from '$lib/search/site';
 
@@ -46,7 +46,7 @@
 </script>
 
 <svelte:head>
-	<title>{title}</title>
+	<title>{pageTitle(title)}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={url} />
 	<meta name="robots" content="index, follow" />

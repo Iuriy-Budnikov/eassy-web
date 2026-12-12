@@ -34,6 +34,24 @@ export const fit = (variants: readonly string[], vars: Record<string, string | n
 	return filled.find((t) => t.length <= max) ?? filled[filled.length - 1];
 };
 
+/**
+ * A title template ("{title}: the full program — eassy") filled to fit in 60
+ * characters: whole, then without the brand, then only what comes before its
+ * first colon. The placeholders are never cut.
+ */
+export const fitTitle = (template: string, vars: Record<string, string | number>) => {
+	const plain = template.replace(/ — eassy$/, '');
+	const head = plain.split(':')[0].replace(/[\s\u00a0\u202f]+$/, '');
+	return fit([template, plain, head], vars);
+};
+
+/**
+ * A page's <title>: without the trailing " — eassy" when the whole would run
+ * past 60 characters, so search results show the page's own words in full.
+ */
+export const pageTitle = (title: string, max = 60) =>
+	title.length > max && title.endsWith(' — eassy') ? title.slice(0, -' — eassy'.length) : title;
+
 /** A number as the current language writes it: 2.5 → "2,5" in German. */
 export const num = (value: number, maximumFractionDigits = 2) =>
 	value.toLocaleString(LANGUAGES[lang()].numbers, { maximumFractionDigits });

@@ -6,7 +6,7 @@
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
-	import { lang, lookup, m } from '$lib/i18n';
+	import { lang, lookup, m, pageTitle } from '$lib/i18n';
 	import { absolute, type Crumb } from '$lib/search/site';
 
 	import SectionNav from './SectionNav.svelte';
@@ -74,7 +74,7 @@
 </script>
 
 <svelte:head>
-	<title>{title}</title>
+	<title>{pageTitle(title)}</title>
 	<meta name="description" content={description} />
 	<link rel="canonical" href={url} />
 	<meta name="robots" content="index, follow" />

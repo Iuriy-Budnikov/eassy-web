@@ -67,7 +67,11 @@ export default {
 		/** The /exercises/ hub's list of Muscle hubs. */
 		by: 'Nach Muskel',
 		meta: {
-			title: '{title}: So führst du jede richtig aus — eassy',
+			titles: [
+				'{title}: So führst du jede richtig aus — eassy',
+				'{title}: So führst du jede richtig aus',
+				'{title}',
+			],
 			descriptions: [
 				'{title} aus der Übungsbibliothek von eassy, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.',
 				'{title}, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.',
@@ -171,7 +175,11 @@ export default {
 	swaps: {
 		quote: ['„', '“'],
 		heading: 'Alternativen zu „{name}“',
-		metaTitle: 'Alternativen zu „{name}“: Übungen für dieselben Muskeln — eassy',
+		metaTitles: [
+			'Alternativen zu „{name}“: Übungen für dieselben Muskeln — eassy',
+			'Alternativen zu „{name}“: Übungen für dieselben Muskeln',
+			'Alternativen zu „{name}“',
+		],
 		metaDescs: [
 			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment, aus der Übungsbibliothek von eassy.',
 			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment.',

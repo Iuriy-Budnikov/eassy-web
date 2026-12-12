@@ -74,7 +74,11 @@ export default {
 		/** The /exercises/ hub's list of Muscle hubs. */
 		by: 'By muscle',
 		meta: {
-			title: '{title}: how to do each one — eassy',
+			titles: [
+				'{title}: how to do each one — eassy',
+				'{title}: how to do each one',
+				'{title}',
+			],
 			descriptions: [
 				'{title} from the eassy exercise library, most popular first: how to do each one, the muscles it works and the mistakes to avoid.',
 				'{title}, most popular first: how to do each one, the muscles it works and the mistakes to avoid.',
@@ -178,7 +182,11 @@ export default {
 	swaps: {
 		quote: ['', ''],
 		heading: 'Alternatives to the {name}',
-		metaTitle: '{name} alternatives: exercises that work the same muscles — eassy',
+		metaTitles: [
+			'{name} alternatives: exercises that work the same muscles — eassy',
+			'{name} alternatives: exercises that work the same muscles',
+			'{name} alternatives',
+		],
 		metaDescs: [
 			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment, from eassy’s exercise library.',
 			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment.',

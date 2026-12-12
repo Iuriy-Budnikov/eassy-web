@@ -67,7 +67,11 @@ export default {
 		/** The /exercises/ hub's list of Muscle hubs. */
 		by: 'Por músculo',
 		meta: {
-			title: '{title}: como fazer cada um — eassy',
+			titles: [
+				'{title}: como fazer cada um — eassy',
+				'{title}: como fazer cada um',
+				'{title}',
+			],
 			descriptions: [
 				'{title} da biblioteca de exercícios da eassy, os mais populares primeiro: como fazer cada um, que músculos trabalha e que erros evitar.',
 				'{title}, os mais populares primeiro: como fazer cada um, que músculos trabalha e que erros evitar.',
@@ -171,7 +175,11 @@ export default {
 	swaps: {
 		quote: ['«', '»'],
 		heading: 'Alternativas a «{name}»',
-		metaTitle: 'Alternativas a «{name}»: exercícios para os mesmos músculos — eassy',
+		metaTitles: [
+			'Alternativas a «{name}»: exercícios para os mesmos músculos — eassy',
+			'Alternativas a «{name}»: exercícios para os mesmos músculos',
+			'Alternativas a «{name}»',
+		],
 		metaDescs: [
 			'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento, da biblioteca de exercícios da eassy.',
 			'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento.',
