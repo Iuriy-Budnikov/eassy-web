@@ -5,10 +5,12 @@ export const PLATE_CALCULATOR_PATH = '/tools/plate-calculator';
 /**
  * A link that opens the Plate calculator at a weight, from another Tool:
  * `plateLink(href(PLATE_CALCULATOR_PATH), 135, 'lb')` →
- * `/tools/plate-calculator?weight=135&unit=lb`.
+ * `/tools/plate-calculator#weight=135&unit=lb`. The values ride in the fragment, so
+ * search engines don't take each preset for a page of its own; `readPlateLink`
+ * still reads the old `?weight=` form.
  */
 export const plateLink = (path: string, weight: number, unit: Unit) =>
-	`${path}?weight=${weight}&unit=${unit}`;
+	`${path}#weight=${weight}&unit=${unit}`;
 
 /** The weight and unit a `plateLink` carries, if it carries a usable one. */
 export function readPlateLink(search: string): { weight: number; unit: Unit } | null {

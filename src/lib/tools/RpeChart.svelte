@@ -24,7 +24,7 @@
 	 * the table people search for. A one rep max turns every cell into a
 	 * weight rounded to a pair of the smallest plates, with its percentage
 	 * under it and a link to the Plate calculator. A link from the One rep max
-	 * calculator can carry the max (`?1rm=140&unit=kg`), read once the page is
+	 * calculator can carry the max (`#1rm=140&unit=kg`), read once the page is
 	 * running.
 	 */
 
@@ -65,7 +65,7 @@
 
 	onMount(() => {
 		loadUnit();
-		const link = readRpeLink(location.search);
+		const link = readRpeLink(location.hash.slice(1) || location.search);
 		if (link) {
 			// The linking Tool's unit, for this view only.
 			units.unit = link.unit;

@@ -23,7 +23,7 @@
 	 *
 	 * The bar and plates are the shared plate setup, remembered between
 	 * visits. A link from another Tool can carry the target
-	 * (`?weight=135&unit=lb`), read once the page is running.
+	 * (`#weight=135&unit=lb`), read once the page is running.
 	 */
 
 	// Prerendered in lb, like the One rep max calculator: 225 lb on a 45 lb bar.
@@ -40,7 +40,7 @@
 	onMount(() => {
 		const before = units.unit;
 		loadUnit();
-		const link = readPlateLink(location.search);
+		const link = readPlateLink(location.hash.slice(1) || location.search);
 		if (link) {
 			// The linking Tool's unit, for this view only.
 			units.unit = link.unit;

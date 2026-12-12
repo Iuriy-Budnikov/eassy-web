@@ -27,10 +27,11 @@ export function percentOf(reps: number, rpe: number): number {
 
 /**
  * A link that opens the RPE chart at a one rep max, from another Tool:
- * `rpeLink(href(RPE_CHART_PATH), 140, 'kg')` → `/tools/rpe-chart?1rm=140&unit=kg`.
+ * `rpeLink(href(RPE_CHART_PATH), 140, 'kg')` → `/tools/rpe-chart#1rm=140&unit=kg`,
+ * in the fragment as `plateLink` does; `readRpeLink` still reads `?1rm=`.
  */
 export const rpeLink = (path: string, oneRepMax: number, unit: Unit) =>
-	`${path}?1rm=${oneRepMax}&unit=${unit}`;
+	`${path}#1rm=${oneRepMax}&unit=${unit}`;
 
 /** The one rep max and unit an `rpeLink` carries, if it carries a usable one. */
 export function readRpeLink(search: string): { oneRepMax: number; unit: Unit } | null {
