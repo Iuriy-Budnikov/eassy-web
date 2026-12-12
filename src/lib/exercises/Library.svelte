@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { fill, href, m } from '$lib/i18n';
+	import { fill, fit, href, m } from '$lib/i18n';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
 
@@ -38,7 +38,9 @@
 	const pageHref = (k: number) => href(libraryPath(k));
 
 	const title = $derived(n > 1 ? fill(t.hub.pageTitle, { n }) : t.hub.title);
-	const description = $derived(n > 1 ? `${label}. ${t.hub.description}` : t.hub.description);
+	const description = $derived(
+		fit(t.hub.descriptions.map((d) => (n > 1 ? `${label}. ${d}` : d)), {}, 160)
+	);
 
 	const crumbs = $derived([
 		{ name: m().common.home, path: href('/') },

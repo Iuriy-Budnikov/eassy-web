@@ -8,8 +8,11 @@ export default {
 	hub: {
 		crumb: 'Exercises',
 		title: 'Exercise library: how to do each exercise — eassy',
-		description:
+		descriptions: [
 			'How to do the gym’s most common exercises: step-by-step form, the muscles each one works, form cues and common mistakes, from the exercise library in the eassy app.',
+			'How to do the gym’s most common exercises: step-by-step form, the muscles each one works, form cues and common mistakes.',
+			'How to do the gym’s most common exercises: step-by-step form, the muscles each one works and common mistakes.',
+		],
 		heading: 'Every exercise. Chest. Back. Legs. Shoulders.',
 		lead: 'How to do each exercise, the muscles it works and the mistakes to avoid. The same exercises you log in eassy.',
 		/** A later page of the library: its crumb and title, and the links between pages. */
@@ -37,8 +40,11 @@ export default {
 			'{name}: how to do it',
 			'{name}'
 		],
-		description:
-			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes, from the exercise library in the eassy app.'
+		descriptions: [
+			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes, from the exercise library in the eassy app.',
+			'How to do the {name}: step-by-step form, the muscles it works, form cues and common mistakes.',
+			'How to do the {name}: step-by-step form, the muscles it works and common mistakes.',
+		]
 	},
 	alt: '{name}',
 	facts: {
@@ -69,8 +75,11 @@ export default {
 		by: 'By muscle',
 		meta: {
 			title: '{title}: how to do each one — eassy',
-			description:
-				'{title} from the eassy exercise library, most popular first: how to do each one, the muscles it works and the mistakes to avoid.'
+			descriptions: [
+				'{title} from the eassy exercise library, most popular first: how to do each one, the muscles it works and the mistakes to avoid.',
+				'{title}, most popular first: how to do each one, the muscles it works and the mistakes to avoid.',
+				'{title}: how to do each one, the muscles it works and the mistakes to avoid.',
+			]
 		},
 		lead: 'The exercises that work this muscle hardest, most popular first. Each one shows how to do it, the muscles it works and the mistakes to avoid.',
 		more: 'More exercises for this muscle',
@@ -170,7 +179,11 @@ export default {
 		quote: ['', ''],
 		heading: 'Alternatives to the {name}',
 		metaTitle: '{name} alternatives: exercises that work the same muscles — eassy',
-		metaDesc: 'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment, from eassy’s exercise library.',
+		metaDescs: [
+			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment, from eassy’s exercise library.',
+			'Alternatives to the {name} that work the same muscles, the closest first: with dumbbells, cables, machines or no equipment.',
+			'Alternatives to the {name} that work the same muscles, the closest first.',
+		],
 		lead: 'Machine taken, a sore joint or just after variety? These exercises from eassy’s library work the same main muscle as the {name} ({muscle}) and most of the muscles around it, the closest match first.',
 		match: '{n}% muscle match',
 		how: 'How they’re picked: how much of the muscles and effort each one shares with the {name} in eassy’s library, with no more than three of any kind of equipment.',

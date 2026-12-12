@@ -6,8 +6,11 @@ export default {
 	hub: {
 		crumb: 'Übungen',
 		title: 'Übungsbibliothek: So führst du jede Übung richtig aus — eassy',
-		description:
+		descriptions: [
 			'So machst du die gängigsten Übungen im Gym: Ausführung Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.',
+			'So machst du die gängigsten Übungen im Gym: Ausführung Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler.',
+			'So machst du die gängigsten Übungen im Gym: Ausführung Schritt für Schritt, beanspruchte Muskeln und typische Fehler.',
+		],
 		heading: 'Alle Übungen. Brust. Rücken. Beine. Schultern.',
 		lead: 'Wie du jede Übung ausführst, welche Muskeln sie trainiert und welche Fehler du vermeiden solltest. Dieselben Übungen, die du in eassy protokollierst.',
 		/** A later page of the library: its crumb and title, and the links between pages. */
@@ -30,8 +33,11 @@ export default {
 			'{name}: richtige Ausführung',
 			'{name}'
 		],
-		description:
-			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.'
+		descriptions: [
+			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler, aus der Übungsbibliothek der eassy-App.',
+			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln, Technik-Tipps und typische Fehler.',
+			'{name} richtig ausführen: Schritt für Schritt, beanspruchte Muskeln und typische Fehler.',
+		]
 	},
 	alt: '{name}',
 	facts: {
@@ -62,8 +68,11 @@ export default {
 		by: 'Nach Muskel',
 		meta: {
 			title: '{title}: So führst du jede richtig aus — eassy',
-			description:
-				'{title} aus der Übungsbibliothek von eassy, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.'
+			descriptions: [
+				'{title} aus der Übungsbibliothek von eassy, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.',
+				'{title}, die beliebtesten zuerst: Ausführung, beanspruchte Muskeln und typische Fehler.',
+				'{title}: Ausführung, beanspruchte Muskeln und typische Fehler.',
+			]
 		},
 		lead: 'Die Übungen, die diesen Muskel am stärksten fordern, die beliebtesten zuerst. Zu jeder: Ausführung, beanspruchte Muskeln und typische Fehler.',
 		more: 'Weitere Übungen für diesen Muskel',
@@ -163,7 +172,11 @@ export default {
 		quote: ['„', '“'],
 		heading: 'Alternativen zu „{name}“',
 		metaTitle: 'Alternativen zu „{name}“: Übungen für dieselben Muskeln — eassy',
-		metaDesc: 'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment, aus der Übungsbibliothek von eassy.',
+		metaDescs: [
+			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment, aus der Übungsbibliothek von eassy.',
+			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst: mit Kurzhanteln, am Kabelzug, an Geräten oder ohne Equipment.',
+			'Alternativen zu „{name}“, die dieselben Muskeln trainieren, die ähnlichsten zuerst.',
+		],
 		lead: 'Gerät besetzt, Gelenk zwickt oder Lust auf Abwechslung? Diese Übungen aus der Bibliothek von eassy trainieren denselben Hauptmuskel wie „{name}“ ({muscle}) und die meisten Muskeln drumherum, die ähnlichsten zuerst.',
 		match: '{n} % Muskelübereinstimmung',
 		how: 'So wählen wir aus: danach, wie stark sich Muskeln und Belastung mit „{name}“ in der Bibliothek von eassy decken, höchstens drei pro Art von Equipment.',

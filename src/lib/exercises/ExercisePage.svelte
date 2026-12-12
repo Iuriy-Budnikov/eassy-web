@@ -129,7 +129,7 @@
 
 <SearchPage
 	title={fit(t.meta.titles, { name: e.search ? `${e.name} (${e.search})` : e.name })}
-	description={fill(t.meta.description, { name: e.name })}
+	description={fit(t.meta.descriptions, { name: e.name }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: t.hub.crumb, path: href('/exercises') },

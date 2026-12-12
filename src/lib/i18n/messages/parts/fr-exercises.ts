@@ -6,8 +6,11 @@ export default {
 	hub: {
 		crumb: 'Exercices',
 		title: 'Bibliothèque d’exercices : comment faire chaque exercice — eassy',
-		description:
+		descriptions: [
 			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
+			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes.',
+			'Comment faire les exercices de musculation les plus courants : l’exécution pas à pas, les muscles sollicités et les erreurs fréquentes.',
+		],
 		heading: 'Tous les exercices. Pectoraux. Dos. Jambes. Épaules.',
 		lead: 'Comment faire chaque exercice, les muscles qu’il sollicite et les erreurs à éviter. Les mêmes exercices que tu enregistres dans eassy.',
 		/** A later page of the library: its crumb and title, and the links between pages. */
@@ -30,8 +33,11 @@ export default {
 			'{name} : exécution',
 			'{name}'
 		],
-		description:
-			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.'
+		descriptions: [
+			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes, tirés de la bibliothèque d’exercices de l’app eassy.',
+			'{name} : l’exécution pas à pas, les muscles sollicités, les points techniques et les erreurs fréquentes.',
+			'{name} : l’exécution pas à pas, les muscles sollicités et les erreurs fréquentes.',
+		]
 	},
 	alt: '{name}',
 	facts: {
@@ -62,8 +68,11 @@ export default {
 		by: 'Par muscle',
 		meta: {
 			title: '{title} : comment faire chacun — eassy',
-			description:
-				'{title} tirés de la bibliothèque d’exercices d’eassy, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.'
+			descriptions: [
+				'{title} tirés de la bibliothèque d’exercices d’eassy, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.',
+				'{title}, les plus populaires d’abord : l’exécution, les muscles sollicités et les erreurs à éviter.',
+				'{title} : l’exécution, les muscles sollicités et les erreurs à éviter.',
+			]
 		},
 		lead: 'Les exercices qui sollicitent le plus ce muscle, les plus populaires d’abord. Pour chacun : l’exécution, les muscles sollicités et les erreurs à éviter.',
 		more: 'Plus d’exercices pour ce muscle',
@@ -163,7 +172,11 @@ export default {
 		quote: ['« ', ' »'],
 		heading: 'Alternatives à « {name} »',
 		metaTitle: 'Alternatives à « {name} » : exercices pour les mêmes muscles — eassy',
-		metaDesc: 'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel, tirées de la bibliothèque d’exercices d’eassy.',
+		metaDescs: [
+			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel, tirées de la bibliothèque d’exercices d’eassy.',
+			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord : aux haltères, à la poulie, sur machine ou sans matériel.',
+			'Des alternatives à « {name} » qui sollicitent les mêmes muscles, les plus proches d’abord.',
+		],
 		lead: 'Machine occupée, articulation sensible ou envie de varier ? Ces exercices de la bibliothèque d’eassy sollicitent le même muscle principal que « {name} » ({muscle}) et la plupart des muscles autour, les plus proches d’abord.',
 		match: 'Muscles en commun : {n} %',
 		how: 'Comment on les choisit : selon la part de muscles et d’effort en commun avec « {name} » dans la bibliothèque d’eassy, avec au plus trois exercices par type de matériel.',

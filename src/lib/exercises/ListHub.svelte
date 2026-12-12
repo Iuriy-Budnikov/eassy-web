@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
-	import { fill, href, lang, LANGUAGES, m } from '$lib/i18n';
+	import { fill, fit, href, lang, LANGUAGES, m } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
@@ -116,7 +116,7 @@
 
 <SearchPage
 	title={fill(t.muscle.meta.title, { title })}
-	description={fill(t.muscle.meta.description, { title })}
+	description={fit(t.muscle.meta.descriptions, { title }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: t.hub.crumb, path: href('/exercises') },

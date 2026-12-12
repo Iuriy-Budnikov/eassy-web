@@ -6,8 +6,11 @@ export default {
 	hub: {
 		crumb: 'Exercícios',
 		title: 'Biblioteca de exercícios: como fazer cada exercício — eassy',
-		description:
+		descriptions: [
 			'Como fazer os exercícios mais comuns no ginásio: a execução passo a passo, os músculos que cada um trabalha, dicas de técnica e erros comuns, da biblioteca de exercícios da app eassy.',
+			'Como fazer os exercícios mais comuns no ginásio: a execução passo a passo, os músculos que cada um trabalha, dicas de técnica e erros comuns.',
+			'Como fazer os exercícios mais comuns no ginásio: a execução passo a passo, os músculos que cada um trabalha e erros comuns.',
+		],
 		heading: 'Todos os exercícios. Peito. Costas. Pernas. Ombros.',
 		lead: 'Como fazer cada exercício, que músculos trabalha e que erros evitar. Os mesmos exercícios que registas na eassy.',
 		/** A later page of the library: its crumb and title, and the links between pages. */
@@ -30,8 +33,11 @@ export default {
 			'{name}: como fazer',
 			'{name}'
 		],
-		description:
-			'Como fazer {name}: a execução passo a passo, os músculos que trabalha, dicas de técnica e erros comuns, da biblioteca de exercícios da app eassy.'
+		descriptions: [
+			'Como fazer {name}: a execução passo a passo, os músculos que trabalha, dicas de técnica e erros comuns, da biblioteca de exercícios da app eassy.',
+			'Como fazer {name}: a execução passo a passo, os músculos que trabalha, dicas de técnica e erros comuns.',
+			'Como fazer {name}: a execução passo a passo, os músculos que trabalha e erros comuns.',
+		]
 	},
 	alt: '{name}',
 	facts: {
@@ -62,8 +68,11 @@ export default {
 		by: 'Por músculo',
 		meta: {
 			title: '{title}: como fazer cada um — eassy',
-			description:
-				'{title} da biblioteca de exercícios da eassy, os mais populares primeiro: como fazer cada um, que músculos trabalha e que erros evitar.'
+			descriptions: [
+				'{title} da biblioteca de exercícios da eassy, os mais populares primeiro: como fazer cada um, que músculos trabalha e que erros evitar.',
+				'{title}, os mais populares primeiro: como fazer cada um, que músculos trabalha e que erros evitar.',
+				'{title}: como fazer cada um, que músculos trabalha e que erros evitar.',
+			]
 		},
 		lead: 'Os exercícios que mais trabalham este músculo, os mais populares primeiro. Cada um com a execução, os músculos que trabalha e os erros a evitar.',
 		more: 'Mais exercícios para este músculo',
@@ -163,7 +172,11 @@ export default {
 		quote: ['«', '»'],
 		heading: 'Alternativas a «{name}»',
 		metaTitle: 'Alternativas a «{name}»: exercícios para os mesmos músculos — eassy',
-		metaDesc: 'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento, da biblioteca de exercícios da eassy.',
+		metaDescs: [
+			'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento, da biblioteca de exercícios da eassy.',
+			'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro: com halteres, na polia, em máquina ou sem equipamento.',
+			'Alternativas a «{name}» que trabalham os mesmos músculos, as mais parecidas primeiro.',
+		],
 		lead: 'Máquina ocupada, uma articulação a queixar-se ou só queres variar? Estes exercícios da biblioteca da eassy trabalham o mesmo músculo principal que «{name}» ({muscle}) e quase todos à volta, os mais parecidos primeiro.',
 		match: '{n} % de músculos em comum',
 		how: 'Como os escolhemos: pela parte de músculos e de esforço em comum com «{name}» na biblioteca da eassy, com no máximo três por tipo de equipamento.',

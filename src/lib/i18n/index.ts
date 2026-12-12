@@ -26,8 +26,8 @@ export const fill = (text: string, vars: Record<string, string | number>) =>
 
 /**
  * The longest of `variants` (longest first) that fits in `max` characters
- * once filled, else the last: a page title short enough not to be cut off
- * in search results, without cutting a name.
+ * once filled, else the last: a page title (60) or description (160) short
+ * enough not to be cut off in search results, without cutting a name.
  */
 export const fit = (variants: readonly string[], vars: Record<string, string | number>, max = 60) => {
 	const filled = variants.map((v) => fill(v, vars));

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { fill, href, lang, LANGUAGES, m, num } from '$lib/i18n';
+	import { fill, fit, href, lang, LANGUAGES, m, num } from '$lib/i18n';
 	import Questions from '$lib/search/Questions.svelte';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
@@ -93,7 +93,7 @@
 
 <SearchPage
 	title={fill(t.metaTitle, { name: e.name })}
-	description={fill(t.metaDesc, { name: e.name })}
+	description={fit(t.metaDescs, { name: e.name }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: x.hub.crumb, path: href('/exercises') },
