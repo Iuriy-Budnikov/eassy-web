@@ -42,6 +42,7 @@
 </script>
 
 <SearchPage
+	dates={{ dateModified: checkedIso }}
 	title={item.meta.title}
 	description={datedDescription(item.meta.description, { date })}
 	crumbs={[

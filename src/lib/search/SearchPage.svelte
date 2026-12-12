@@ -6,7 +6,7 @@
 	import AppStoreBadge from '$lib/AppStoreBadge.svelte';
 	import Footer from '$lib/Footer.svelte';
 	import SiteHeader from '$lib/SiteHeader.svelte';
-	import { lang, lookup, m, pageTitle } from '$lib/i18n';
+	import { href, lang, LANGUAGES, lookup, m, pageTitle } from '$lib/i18n';
 	import { absolute, type Crumb } from '$lib/search/site';
 
 	import SectionNav from './SectionNav.svelte';
@@ -29,6 +29,7 @@
 		jsonLd = [],
 		reload = false,
 		placement,
+		dates,
 		children
 	}: {
 		title: string;
@@ -44,6 +45,11 @@
 		reload?: boolean;
 		/** App Store click placement for analytics, e.g. "tool-1rm". */
 		placement: string;
+		/**
+		 * When the content was first published and last changed, as article meta
+		 * tags; from the page's server load when not given.
+		 */
+		dates?: { datePublished?: string; dateModified?: string };
 		children: Snippet;
 	} = $props();
 
@@ -54,9 +60,37 @@
 		(page.data.nav as Nav | undefined) ?? copyNav(lookup(path)?.key ?? '', lang(), m())
 	);
 	const url = $derived(absolute(path));
+	const when = $derived(
+		dates ?? (page.data.dates as { datePublished?: string; dateModified?: string } | undefined) ?? {}
+	);
+
+	/**
+	 * A dated page is also an Article (headline, dates, eassy as author), so
+	 * search and AI tools can read when it was written; unless the page's own
+	 * JSON-LD already is one.
+	 */
+	const article = $derived(
+		when.dateModified && !jsonLd.some((d) => (d as { '@type'?: string })['@type'] === 'Article')
+			? [
+					{
+						'@context': 'https://schema.org',
+						'@type': 'Article',
+						headline: pageTitle(title),
+						description,
+						inLanguage: LANGUAGES[lang()].tag,
+						url,
+						mainEntityOfPage: url,
+						...when,
+						author: { '@type': 'Organization', name: 'eassy', url: absolute(href('/')) },
+						publisher: { '@type': 'Organization', name: 'eassy', url: absolute(href('/')) }
+					}
+				]
+			: []
+	);
 
 	const structured = $derived([
 		...jsonLd,
+		...article,
 		{
 			'@context': 'https://schema.org',
 			'@type': 'BreadcrumbList',
@@ -81,6 +115,8 @@
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={description} />
 	<meta property="og:type" content="website" />
+	{#if when.datePublished}<meta property="article:published_time" content={when.datePublished} />{/if}
+	{#if when.dateModified}<meta property="article:modified_time" content={when.dateModified} />{/if}
 	<meta property="og:url" content={url} />
 	<meta property="og:image" content="https://eassy.app/og.jpg" />
 	<meta property="og:image:width" content="1200" />

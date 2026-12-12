@@ -2,8 +2,9 @@ import { error } from '@sveltejs/kit';
 
 import { COMBO_KEYS, muscleBySlug, musclePath, type Muscle } from '$lib/exercises';
 import type { Group } from '$lib/exercises/equipment';
+import { pageDates } from '$lib/server/dates';
 import { isLang } from '$lib/i18n/languages';
-import { comboHub } from '$lib/server/exercises';
+import { exerciseListFiles, comboHub } from '$lib/server/exercises';
 import { exerciseFilters } from '$lib/server/exercise-filter';
 import { exercisesNav } from '$lib/server/section-nav';
 
@@ -30,6 +31,7 @@ export const load = async ({ params }: { params: { lang?: string; muscle: string
 		items: hub.indexed.map((e) => ({ slug: e.slug, name: e.name, difficulty: e.difficulty })),
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
 		nav: await exercisesNav(lang, { muscle }),
-		filters: await exerciseFilters(lang, { muscle, group })
+		filters: await exerciseFilters(lang, { muscle, group }),
+		dates: await pageDates(...exerciseListFiles(lang))
 	};
 };

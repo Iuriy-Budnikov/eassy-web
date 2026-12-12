@@ -1,8 +1,9 @@
 import { error } from '@sveltejs/kit';
 
 import { MUSCLES, muscleBySlug, musclePath } from '$lib/exercises';
+import { pageDates } from '$lib/server/dates';
 import { isLang } from '$lib/i18n/languages';
-import { muscleHub } from '$lib/server/exercises';
+import { exerciseListFiles, muscleHub } from '$lib/server/exercises';
 import { muscleGuides } from '$lib/server/muscle-guides';
 import { exerciseFilters } from '$lib/server/exercise-filter';
 import { exercisesNav } from '$lib/server/section-nav';
@@ -26,6 +27,7 @@ export const load = async ({ params }: { params: { lang?: string; muscle: string
 		english: hub.english.map((e) => ({ slug: e.slug, name: e.name })),
 		guide: muscleGuides(lang).find((g) => g.muscle === muscle),
 		nav: await exercisesNav(lang, { muscle }),
-		filters: await exerciseFilters(lang, { muscle })
+		filters: await exerciseFilters(lang, { muscle }),
+		dates: await pageDates(...exerciseListFiles(lang))
 	};
 };

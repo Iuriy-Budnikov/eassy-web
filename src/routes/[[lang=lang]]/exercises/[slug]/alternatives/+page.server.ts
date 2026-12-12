@@ -1,8 +1,9 @@
 import { error } from '@sveltejs/kit';
 
 import PAGES from '$lib/exercises/data/alternatives.json';
+import { pageDates } from '$lib/server/dates';
 import { isLang } from '$lib/i18n/languages';
-import { exercise, swaps } from '$lib/server/exercises';
+import { exercise, exerciseFiles, swaps } from '$lib/server/exercises';
 import { exercisesNav } from '$lib/server/section-nav';
 
 import type { EntryGenerator } from './$types';
@@ -19,6 +20,10 @@ export const load = async ({ params }: { params: { lang?: string; slug: string }
 	return {
 		exercise: { slug: found.slug, name: found.name, muscle: found.muscles[0]?.name ?? '' },
 		swaps: swaps(params.slug, lang),
-		nav: await exercisesNav(lang, { muscle: found.main, own: found.slug })
+		nav: await exercisesNav(lang, { muscle: found.main, own: found.slug }),
+		dates: await pageDates(
+			...exerciseFiles(params.slug, lang),
+			'src/lib/exercises/data/alternatives.json'
+		)
 	};
 };

@@ -4,6 +4,7 @@ import TERMS from '$lib/exercises/data/terms.json';
 import SEARCH from '$lib/exercises/data/search-names.json';
 import type { Exercise } from '$lib/exercises';
 import { groupsOf, type Group } from '$lib/exercises/equipment';
+import { pageDates } from '$lib/server/dates';
 import { exerciseFilters } from '$lib/server/exercise-filter';
 
 /**
@@ -70,6 +71,11 @@ for (const [file, entries] of Object.entries(FILES)) {
 	for (const slug of Object.keys(entries)) {
 		(SOURCE[lang] ??= {})[slug] = file.replace('../', 'src/lib/');
 	}
+}
+
+/** The files the exercise lists (library, hubs) are built from, from the repo root. */
+export function exerciseListFiles(lang: Lang): string[] {
+	return ['src/lib/exercises/data/exercises.json', `src/lib/i18n/messages/parts/${lang}-exercises.ts`];
 }
 
 /** The files an Exercise page is built from, from the repo root. */
@@ -333,6 +339,7 @@ export function comboHub(muscle: string, group: Group, lang: Lang): { indexed: E
 export async function libraryData(lang: Lang) {
 	return {
 		items: exercises(lang).map((e) => ({ slug: e.slug, name: e.name, muscle: e.muscles[0]?.name ?? '' })),
-		filters: await exerciseFilters(lang)
+		filters: await exerciseFilters(lang),
+		dates: await pageDates(...exerciseListFiles(lang))
 	};
 }
