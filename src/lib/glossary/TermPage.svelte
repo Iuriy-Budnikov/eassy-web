@@ -2,7 +2,7 @@
 	import Arrow from '$lib/ui/Arrow.svelte';
 	import Roll from '$lib/ui/Roll.svelte';
 	import { guidePath } from '$lib/guides';
-	import { fill, href, m } from '$lib/i18n';
+	import { fill, fit, href, m } from '$lib/i18n';
 	import { resolveLink } from '$lib/links';
 	import SearchPage from '$lib/search/SearchPage.svelte';
 	import { absolute } from '$lib/search/site';
@@ -34,7 +34,7 @@
 
 <SearchPage
 	title={fill(g.meta.title, { term: t.term })}
-	description={t.short}
+	description={fit(g.meta.descriptions, { short: t.short }, 160)}
 	crumbs={[
 		{ name: m().common.home, path: href('/') },
 		{ name: g.hub.crumb, path: href('/glossary') },

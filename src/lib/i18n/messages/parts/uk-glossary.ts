@@ -13,7 +13,8 @@ export default {
 		lead: 'Слова, якими говорять у залі, простою мовою, і як eassy використовує ідеї, що за ними стоять.'
 	},
 	meta: {
-		title: '{term}: що це означає — eassy'
+		title: '{term}: що це означає — eassy',
+		descriptions: ['{short} Що це означає в силових тренуваннях і які терміни з цим пов’язані.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Читати посібник: {title}',

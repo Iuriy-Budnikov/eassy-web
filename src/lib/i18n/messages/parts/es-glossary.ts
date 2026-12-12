@@ -13,7 +13,8 @@ export default {
 		lead: 'Las palabras que se usan en el gimnasio, en lenguaje claro, y cómo eassy aplica las ideas que hay detrás.'
 	},
 	meta: {
-		title: '{term}: qué significa — eassy'
+		title: '{term}: qué significa — eassy',
+		descriptions: ['{short} Qué significa en el entrenamiento de fuerza y términos relacionados.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Lee la guía: {title}',

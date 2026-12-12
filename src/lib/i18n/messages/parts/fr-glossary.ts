@@ -13,7 +13,8 @@ export default {
 		lead: 'Les mots de la salle, expliqués simplement, et comment eassy utilise les idées qui sont derrière.'
 	},
 	meta: {
-		title: '{term} : définition — eassy'
+		title: '{term} : définition — eassy',
+		descriptions: ['{short} Ce que ça veut dire en musculation, et les termes qui s’y rattachent.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Lire le guide : {title}',

@@ -13,7 +13,8 @@ export default {
 		lead: 'Die Begriffe aus dem Gym, einfach erklärt, und wie eassy die Ideen dahinter nutzt.'
 	},
 	meta: {
-		title: '{term}: Was bedeutet das? — eassy'
+		title: '{term}: Was bedeutet das? — eassy',
+		descriptions: ['{short} Was das im Krafttraining bedeutet, mit verwandten Begriffen.', '{short}']
 	},
 	/** On a Term page, the link to the Guide that covers it. */
 	guide: 'Zum Ratgeber: {title}',
